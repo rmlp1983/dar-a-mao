@@ -9,19 +9,19 @@ O site tem de ser gratuito, ultrarrápido em telemóveis de gama baixa com 3G, f
 
 ## Decisão
 
-| Área | Escolha |
-|---|---|
-| Gerador | **Astro 5**, `output: 'static'` |
-| Linguagem | **TypeScript** em modo `strict` |
-| Validação de dados | Content Collections do Astro com esquemas **Zod** |
-| Interatividade | TypeScript puro, módulos pequenos por página. **Sem Preact/React.** |
-| CSS | CSS próprio com design tokens (custom properties), ficheiros externos (`build.inlineStylesheets: 'never'`) |
-| Pesquisa | **Pagefind** (índice estático gerado no build, JS carregado só em `/pesquisa`) |
-| PWA | Service worker próprio e mínimo (ver ADR 003) |
-| QR code | Gerador pequeno, vendorizado e auditado, a correr no dispositivo |
-| Testes | Vitest, Playwright, @axe-core/playwright, Lighthouse CI, lychee |
-| Qualidade | ESLint, Prettier, `astro check`, Husky + lint-staged, Renovate, gitleaks |
-| Alojamento | Vercel (ver ADR 005) |
+| Área               | Escolha                                                                                                    |
+| ------------------ | ---------------------------------------------------------------------------------------------------------- |
+| Gerador            | **Astro 7**, `output: 'static'`                                                                            |
+| Linguagem          | **TypeScript** em modo `strict`                                                                            |
+| Validação de dados | Content Collections do Astro com esquemas **Zod**                                                          |
+| Interatividade     | TypeScript puro, módulos pequenos por página. **Sem Preact/React.**                                        |
+| CSS                | CSS próprio com design tokens (custom properties), ficheiros externos (`build.inlineStylesheets: 'never'`) |
+| Pesquisa           | **Pagefind** (índice estático gerado no build, JS carregado só em `/pesquisa`)                             |
+| PWA                | Service worker próprio e mínimo (ver ADR 003)                                                              |
+| QR code            | Gerador pequeno, vendorizado e auditado, a correr no dispositivo                                           |
+| Testes             | Vitest, Playwright, @axe-core/playwright, Lighthouse CI, lychee                                            |
+| Qualidade          | ESLint, Prettier, `astro check`, Husky + lint-staged, Renovate, gitleaks                                   |
+| Alojamento         | Vercel (ver ADR 005)                                                                                       |
 
 ## Justificação
 
