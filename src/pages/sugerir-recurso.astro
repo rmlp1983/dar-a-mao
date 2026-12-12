@@ -1,0 +1,45 @@
+---
+/** Suggest a local service. Phase 8 adds an issue template; for now, email or GitHub. */
+import Base from '../layouts/Base.astro';
+import { site } from '../config/site';
+---
+
+<Base
+  subject="Sugerir um serviço"
+  description="Conheces um serviço de apoio que não está no guia? Diz-nos."
+>
+  <div class="container prose">
+    <h1>Sugerir um serviço</h1>
+    <p>
+      Conheces uma cantina social, um gabinete de apoio ou outro serviço que não está aqui? Diz-nos
+      o nome, o concelho e onde encontraste a informação (por exemplo, o site da câmara).
+    </p>
+    <p>
+      Antes de publicar, confirmamos cada serviço numa fonte oficial ou por telefone. Por isso pode
+      demorar alguns dias.
+    </p>
+    <h2>Como enviar</h2>
+    <ul>
+      <li>
+        Por email:{' '}
+        <a href={`mailto:${site.contactEmail}?subject=Sugestão de serviço`}>{site.contactEmail}</a>
+      </li>
+      <li>
+        No GitHub, se tiveres conta:{' '}
+        <a href={`${site.repoUrl}/issues/new`} rel="noopener noreferrer">
+          abrir um pedido
+        </a>
+      </li>
+    </ul>
+    <p class="notice">
+      Não envies dados pessoais teus nem de outras pessoas. Só precisamos da informação pública do
+      serviço.
+    </p>
+  </div>
+</Base>
+
+<style>
+  .prose {
+    max-width: var(--measure);
+  }
+</style>

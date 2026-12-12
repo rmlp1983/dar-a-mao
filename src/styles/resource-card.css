@@ -1,0 +1,92 @@
+/* Resource card (src/components/ResourceCard.astro). Global: cards are also inserted by the questionnaire. */
+
+.resource {
+  padding: var(--sp-5);
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-m);
+}
+
+.resource.is-match {
+  outline: 3px solid var(--c-primary);
+  outline-offset: -3px;
+}
+
+.resource-name {
+  font-size: var(--fs-1);
+  margin-bottom: var(--sp-2);
+}
+
+.resource-kind {
+  margin: 0 0 var(--sp-3);
+  color: var(--c-ink-muted);
+}
+
+.resource-badge {
+  display: inline-block;
+  margin-right: var(--sp-1);
+  padding: 0 var(--sp-2);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-pill);
+  color: var(--c-ink);
+  font-size: var(--fs--1);
+}
+
+.resource-match {
+  margin: 0 0 var(--sp-3);
+  font-weight: 700;
+  color: var(--c-primary);
+}
+
+.resource-channels {
+  display: grid;
+  gap: var(--sp-4);
+  margin: var(--sp-4) 0;
+  padding: 0;
+  list-style: none;
+}
+
+.resource-channel .resource-meta {
+  margin: var(--sp-2) 0 0;
+  color: var(--c-ink-muted);
+}
+
+.resource-address {
+  margin: 0 0 var(--sp-2);
+}
+
+.btn-call {
+  background: var(--c-primary);
+  color: var(--c-on-primary);
+}
+
+.resource-stale {
+  padding: var(--sp-3);
+  background: var(--c-notice);
+  color: var(--c-on-notice);
+  border-radius: var(--radius-s);
+}
+
+.resource-provenance {
+  margin: 0;
+  font-size: var(--fs--1);
+  color: var(--c-ink-muted);
+}
+
+/* Filled in by src/scripts/open-now.ts */
+.open-status {
+  display: block;
+  margin-top: var(--sp-2);
+  font-weight: 700;
+}
+
+.open-status[data-kind='open'] {
+  color: var(--c-primary);
+}
+
+/* Long emails and labels wrap instead of overflowing at 320 px and large text (WCAG 1.4.10). */
+.resource .btn {
+  max-width: 100%;
+  text-align: center;
+  overflow-wrap: anywhere;
+}

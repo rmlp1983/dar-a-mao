@@ -1,7 +1,16 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 
-const PAGES = ['/', '/ajuda-urgente', '/pagina-que-nao-existe'];
+const PAGES = [
+  '/',
+  '/ajuda-urgente',
+  '/pagina-que-nao-existe',
+  '/encontrar-ajuda',
+  '/encontrar-ajuda/a1',
+  '/resultados?c=a1&l=1317',
+  '/resultados',
+  '/sugerir-recurso',
+];
 const SCHEMES = ['light', 'dark'] as const;
 
 for (const colorScheme of SCHEMES) {
@@ -44,4 +53,30 @@ test('touch targets are at least 44 × 44 px', async ({ page }) => {
       .map(({ text, rect }) => `${text} ${Math.round(rect.width)}×${Math.round(rect.height)}`),
   );
   expect(small).toEqual([]);
+});
+
+test.describe('questionnaire steps (with JavaScript)', () => {
+  for (const colorScheme of SCHEMES) {
+    test(`no serious violations on the place and results steps (${colorScheme})`, async ({
+      page,
+    }) => {
+      await page.emulateMedia({ colorScheme, reducedMotion: 'reduce' });
+      await page.goto('/encontrar-ajuda');
+      await page.getByRole('link', { name: 'Comida' }).click();
+      await page.getByRole('combobox', { name: 'Concelho' }).fill('gaia');
+      const check = async () => {
+        const { violations } = await new AxeBuilder({ page })
+          .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice'])
+          .analyze();
+        return violations
+          .filter((v) => v.impact === 'serious' || v.impact === 'critical')
+          .map((v) => `${v.id}: ${v.help} (${v.nodes.length})`);
+      };
+      expect(await check(), 'place step').toEqual([]);
+      await page.getByRole('option', { name: /Vila Nova de Gaia/ }).click();
+      await page.getByRole('button', { name: 'Ver ajuda' }).click();
+      await expect(page.getByRole('heading', { name: 'A ajuda que encontrámos' })).toBeVisible();
+      expect(await check(), 'results step').toEqual([]);
+    });
+  }
 });

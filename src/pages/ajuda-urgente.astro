@@ -1,11 +1,12 @@
 ---
 /**
- * All emergency and helplines. Pure HTML, no JS.
- * 112 and 144 are always shown (principle 1: never block access to help).
+ * All emergency and helplines. Pure HTML, no JS needed.
+ * 112 and 144 are always shown, first (principle 1: never block access to help).
  * Every other line comes from verified data (data/resources), grouped by need.
  */
 import Base from '../layouts/Base.astro';
-import HelplineCard from '../components/HelplineCard.astro';
+import CoreLines from '../components/CoreLines.astro';
+import ResourceCard from '../components/ResourceCard.astro';
 import { getData } from '../lib/data/load';
 import type { Resource } from '../lib/data/schema';
 
@@ -32,10 +33,7 @@ const coreInData = new Set(lines.flatMap(numbersOf).filter((n) => CORE.includes(
 
 // Group by the first category, in taxonomy order.
 const groups = data.taxonomy.categories
-  .map((cat) => ({
-    cat,
-    items: lines.filter((r) => r.categories[0] === cat.id),
-  }))
+  .map((cat) => ({ cat, items: lines.filter((r) => r.categories[0] === cat.id) }))
   .filter((g) => g.items.length > 0);
 ---
 
@@ -47,30 +45,7 @@ const groups = data.taxonomy.categories
     <h1>Ajuda urgente</h1>
     <p class="lead">Se tu ou outra pessoa estão em perigo agora, liga 112.</p>
 
-    {(!coreInData.has('112') || !coreInData.has('144')) && (
-      <ul class="lines" role="list">
-        {!coreInData.has('112') && (
-          <li class="line-card">
-            <h2>Número Europeu de Emergência</h2>
-            <p>
-              Para perigo imediato: polícia, bombeiros ou ambulância. 24 horas. Chamada gratuita.
-            </p>
-            <a class="btn btn-emergency" href="tel:112">
-              Ligar 112
-            </a>
-          </li>
-        )}
-        {!coreInData.has('144') && (
-          <li class="line-card">
-            <h2>Linha Nacional de Emergência Social</h2>
-            <p>Para situações de emergência social. 24 horas, todos os dias. Chamada gratuita.</p>
-            <a class="btn btn-emergency" href="tel:144">
-              Ligar 144
-            </a>
-          </li>
-        )}
-      </ul>
-    )}
+    <CoreLines show112={!coreInData.has('112')} show144={!coreInData.has('144')} />
 
     {groups.map((g) => (
       <section class="group" aria-labelledby={`g-${g.cat.id}`}>
@@ -78,7 +53,7 @@ const groups = data.taxonomy.categories
         <ul class="lines" role="list">
           {g.items.map((r) => (
             <li>
-              <HelplineCard resource={r} today={data.today} />
+              <ResourceCard resource={r} today={data.today} group="now" />
             </li>
           ))}
         </ul>
@@ -110,23 +85,5 @@ const groups = data.taxonomy.categories
     padding: 0;
     list-style: none;
     max-width: var(--measure);
-  }
-
-  .line-card {
-    padding: var(--sp-5);
-    background: var(--c-surface);
-    border: 1px solid var(--c-border);
-    border-radius: var(--radius-m);
-  }
-
-  .line-card h2 {
-    font-size: var(--fs-1);
-    margin-bottom: var(--sp-2);
-  }
-
-  .btn-emergency {
-    background: var(--c-emergency);
-    color: var(--c-on-emergency);
-    font-size: var(--fs-1);
   }
 </style>

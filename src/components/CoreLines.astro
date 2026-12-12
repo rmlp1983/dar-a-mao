@@ -1,0 +1,65 @@
+---
+/**
+ * 112 and 144: shown whenever the data on a page does not already include them
+ * (principle 2: never a screen without a way to get help). Pure HTML.
+ */
+interface Props {
+  show112?: boolean;
+  show144?: boolean;
+  headingLevel?: 2 | 3;
+}
+const { show112 = true, show144 = true, headingLevel = 2 } = Astro.props;
+const Heading = `h${headingLevel}` as 'h2' | 'h3';
+---
+
+{(show112 || show144) && (
+  <ul class="core-lines" role="list" data-core>
+    {show112 && (
+      <li class="core-card" data-number="112">
+        <Heading>Número Europeu de Emergência</Heading>
+        <p>Para perigo imediato: polícia, bombeiros ou ambulância. 24 horas. Chamada gratuita.</p>
+        <a class="btn btn-emergency" href="tel:112">
+          Ligar 112
+        </a>
+      </li>
+    )}
+    {show144 && (
+      <li class="core-card" data-number="144">
+        <Heading>Linha Nacional de Emergência Social</Heading>
+        <p>Para situações de emergência social. 24 horas, todos os dias. Chamada gratuita.</p>
+        <a class="btn btn-emergency" href="tel:144">
+          Ligar 144
+        </a>
+      </li>
+    )}
+  </ul>
+)}
+
+<style>
+  .core-lines {
+    display: grid;
+    gap: var(--sp-4);
+    margin: var(--sp-5) 0;
+    padding: 0;
+    list-style: none;
+    max-width: var(--measure);
+  }
+
+  .core-card {
+    padding: var(--sp-5);
+    background: var(--c-surface);
+    border: 1px solid var(--c-border);
+    border-radius: var(--radius-m);
+  }
+
+  .core-card :is(h2, h3) {
+    font-size: var(--fs-1);
+    margin-bottom: var(--sp-2);
+  }
+
+  .btn-emergency {
+    background: var(--c-emergency);
+    color: var(--c-on-emergency);
+    font-size: var(--fs-1);
+  }
+</style>

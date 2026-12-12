@@ -1,0 +1,26 @@
+---
+/**
+ * Every published resource card, pre-rendered once. The questionnaire downloads this
+ * same file for everyone and filters it on the device, so the answers never leave it
+ * (principle 3). Not meant to be visited.
+ */
+import ResourceCard from '../../components/ResourceCard.astro';
+import { getData } from '../../lib/data/load';
+import { timeZoneOf } from '../../lib/results';
+
+const data = getData();
+---
+
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex" />
+    <title>Guia Útil</title>
+  </head>
+  <body>
+    {data.published.resources.map((r) => (
+      <ResourceCard resource={r} today={data.today} timeZone={timeZoneOf(r, data.geo.concelhos)} />
+    ))}
+  </body>
+</html>

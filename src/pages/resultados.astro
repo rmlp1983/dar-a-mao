@@ -1,0 +1,22 @@
+---
+/**
+ * /resultados without valid answers (the host rewrites valid ones to /r/<l>/<c>).
+ * Never a dead end: start the questionnaire, or call for help now.
+ */
+import Base from '../layouts/Base.astro';
+import CoreLines from '../components/CoreLines.astro';
+---
+
+<Base subject="Resultados" description="Encontra ajuda perto de ti." noindex>
+  <div class="container">
+    <h1>Ainda não sabemos o que procuras</h1>
+    <p>Responde a duas perguntas rápidas para veres a ajuda certa.</p>
+    <p>
+      <a class="btn btn-primary" href="/encontrar-ajuda">
+        Encontrar ajuda
+      </a>
+    </p>
+    <h2>Se for urgente</h2>
+    <CoreLines headingLevel={3} />
+  </div>
+</Base>

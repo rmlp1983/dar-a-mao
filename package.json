@@ -21,7 +21,8 @@
     "verify": "npm run lint && npm run check && npm test && npm run data:report && npm run build && npm run budgets && npm run test:e2e",
     "prepare": "husky",
     "data:report": "node scripts/data-report.mjs",
-    "geo:fetch": "node scripts/fetch-geo.mjs"
+    "geo:fetch": "node scripts/fetch-geo.mjs",
+    "serve": "node scripts/serve.mjs"
   },
   "lint-staged": {
     "*.{js,mjs,ts,astro}": [

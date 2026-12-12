@@ -1,0 +1,86 @@
+---
+/**
+ * F3 — Results grouped in the agreed order, with the empty state.
+ * Never empty: without local help it says so and shows national lines and the 144.
+ */
+import type { Dataset } from '../lib/data/load';
+import { GROUP_ORDER, hasNoLocal, timeZoneOf, type Group, type Ranked } from '../lib/results';
+import CoreLines from './CoreLines.astro';
+import ResourceCard from './ResourceCard.astro';
+
+interface Props {
+  ranked: Ranked[];
+  data: Dataset;
+  /** Municipality name, or undefined when the person preferred not to say. */
+  placeName?: string | undefined;
+}
+const { ranked, data, placeName } = Astro.props;
+
+const TITLES: Record<Group, string> = {
+  now: 'Agora mesmo, 24 horas',
+  local: placeName ? `Em ${placeName}` : 'Perto de ti',
+  regional: 'Na tua região',
+  national: 'Em todo o país',
+};
+const numbers = new Set(
+  ranked.flatMap((x) => x.resource.channels.flatMap((c) => ('number' in c ? [c.number] : []))),
+);
+const groups = GROUP_ORDER.map((g) => ({ g, items: ranked.filter((x) => x.group === g) })).filter(
+  (x) => x.items.length,
+);
+const noLocal = placeName !== undefined && hasNoLocal(ranked);
+---
+
+<div class="results" data-results data-count={ranked.length}>
+  {noLocal && (
+    <p class="notice empty-local" data-empty-local>
+      Ainda não temos recursos confirmados em {placeName}. Estes serviços nacionais podem ajudar-te
+      já. Conheces um serviço local? <a href="/sugerir-recurso">Sugere-o aqui</a>.
+    </p>
+  )}
+  {groups.map(({ g, items }) => (
+    <section class="group" data-group-section={g} aria-labelledby={`grp-${g}`}>
+      <h2 id={`grp-${g}`}>{TITLES[g]}</h2>
+      <ul class="cards" role="list">
+        {items.map((x) => (
+          <li>
+            <ResourceCard
+              resource={x.resource}
+              today={data.today}
+              group={g}
+              timeZone={timeZoneOf(x.resource, data.geo.concelhos)}
+            />
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+  <section class="group" data-group-section="core" aria-labelledby="grp-core">
+    <h2 id="grp-core">
+      {numbers.has('112') && numbers.has('144') ? 'Se for urgente' : 'Linhas de emergência'}
+    </h2>
+    <CoreLines show112={!numbers.has('112')} show144={!numbers.has('144')} headingLevel={3} />
+    <p>
+      <a href="/ajuda-urgente">Ver todas as linhas de ajuda</a>
+    </p>
+  </section>
+</div>
+
+<style>
+  .group {
+    margin-top: var(--sp-6);
+  }
+
+  .cards {
+    display: grid;
+    gap: var(--sp-4);
+    margin: var(--sp-4) 0;
+    padding: 0;
+    list-style: none;
+    max-width: var(--measure);
+  }
+
+  .empty-local {
+    max-width: var(--measure);
+  }
+</style>

@@ -1,6 +1,15 @@
 import { expect, test } from '@playwright/test';
 
-const PAGES = ['/', '/ajuda-urgente', '/pagina-que-nao-existe'];
+const PAGES = [
+  '/',
+  '/ajuda-urgente',
+  '/pagina-que-nao-existe',
+  '/encontrar-ajuda',
+  '/encontrar-ajuda/a1',
+  '/resultados?c=a1&l=1317',
+  '/resultados',
+  '/sugerir-recurso',
+];
 
 test.describe('emergency bar without JavaScript', () => {
   test.use({ javaScriptEnabled: false });
@@ -59,7 +68,11 @@ for (const textSize of TEXT_SIZES)
       await page.setViewportSize({ width, height: 800 });
       for (const path of PAGES) {
         await page.goto(path);
-        await page.addStyleTag({ content: `html { font-size: ${textSize} !important; }` });
+        // CSSOM, not an inline <style>: the strict CSP (served in tests too) blocks the latter.
+        await page.evaluate(
+          (size) => document.documentElement.style.setProperty('font-size', size, 'important'),
+          textSize,
+        );
         const overflow = await page.evaluate(() => {
           const inner = document.querySelector('.emergency-inner')!;
           return Math.max(
@@ -77,7 +90,10 @@ for (const textSize of TEXT_SIZES)
     for (const width of WIDTHS) {
       await page.setViewportSize({ width, height: 800 });
       await page.goto('/');
-      await page.addStyleTag({ content: `html { font-size: ${textSize} !important; }` });
+      await page.evaluate(
+        (size) => document.documentElement.style.setProperty('font-size', size, 'important'),
+        textSize,
+      );
       const covered = await page.evaluate(() => {
         const exit = document.querySelector('.quick-exit')!.getBoundingClientRect();
         return [...document.querySelectorAll<HTMLElement>('.emergency a')]

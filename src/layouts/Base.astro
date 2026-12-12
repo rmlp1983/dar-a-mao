@@ -16,9 +16,11 @@ interface Props {
    * are kept out of search snippets of their subject (ADR 002).
    */
   sensitive?: boolean;
+  /** Utility pages (pre-built results) stay out of search engines. */
+  noindex?: boolean;
 }
 
-const { subject, description, locale = 'pt', sensitive = false } = Astro.props;
+const { subject, description, locale = 'pt', sensitive = false, noindex = false } = Astro.props;
 const title = sensitive ? pageTitle('Contactos') : pageTitle(subject);
 const ogDescription = sensitive ? 'Contactos e informação útil.' : description;
 const canonical = new URL(Astro.url.pathname, Astro.site);
@@ -40,6 +42,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <meta property="og:description" content={ogDescription} />
     <meta property="og:site_name" content={site.neutralName} />
     <meta name="referrer" content="no-referrer" />
+    {noindex && <meta name="robots" content="noindex" />}
   </head>
   <body>
     <a class="skip-link" href="#main">
