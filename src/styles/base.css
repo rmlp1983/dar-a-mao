@@ -155,3 +155,8 @@ svg {
   border-radius: var(--radius-m);
   border-left: 0.375rem solid var(--c-accent);
 }
+
+/* The hidden attribute always wins over component display rules (grid, flex). */
+[hidden] {
+  display: none !important;
+}

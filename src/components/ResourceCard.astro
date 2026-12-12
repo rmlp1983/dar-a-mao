@@ -1,0 +1,168 @@
+---
+/**
+ * F3 — Resource card: name, type, what they offer, one clear action per channel,
+ * hours in plain language (+ "aberto agora" computed on the device), appointment,
+ * cost, and the official source with its verification date.
+ *
+ * data-* attributes let the browser merge, filter and highlight cards without
+ * downloading the dataset (see src/scripts/quiz.ts).
+ */
+import type { Resource } from '../lib/data/schema';
+import { daysBetween, STALE_DAYS } from '../lib/data/validate';
+import { describeHours, formatPhone, monthYear } from '../lib/format';
+import type { TimeZone } from '../lib/opening-hours';
+import '../styles/resource-card.css';
+import { cardFacts, type Group } from '../lib/results';
+
+interface Props {
+  resource: Resource;
+  today: string;
+  group?: Group;
+  timeZone?: TimeZone;
+  headingLevel?: 2 | 3;
+}
+const {
+  resource: r,
+  today,
+  group = 'national',
+  timeZone = 'Europe/Lisbon',
+  headingLevel = 3,
+} = Astro.props;
+const Heading = `h${headingLevel}` as 'h2' | 'h3';
+const verifiedAt = r.verification.verifiedAt!;
+const stale = daysBetween(verifiedAt, today) > STALE_DAYS;
+const facts = cardFacts(r);
+
+const TYPE_LABEL: Record<Resource['provider']['type'], string> = {
+  publico: 'Serviço público',
+  autarquia: 'Câmara ou junta de freguesia',
+  ipss: 'Instituição de solidariedade',
+  misericordia: 'Misericórdia',
+  ong: 'Associação',
+  outro: 'Outra entidade',
+};
+const costText = (free: boolean | 'desconhecido') =>
+  free === true ? 'Gratuito.' : free === false ? 'Tem custo de chamada.' : 'Custo por confirmar.';
+const appointmentText = (a: boolean | 'desconhecido') =>
+  a === true ? 'Precisa de marcação.' : a === false ? 'Sem marcação.' : 'Marcação: por confirmar.';
+const hoursAttr = (h: unknown) => JSON.stringify(h);
+const mapUrl = (address: string, postalCode: string) =>
+  `https://www.openstreetmap.org/search?query=${encodeURIComponent(`${address}, ${postalCode}`)}`;
+---
+
+<article
+  class="resource"
+  data-result
+  data-id={r.id}
+  data-group={group}
+  data-name={r.name}
+  data-phone={facts.phone ? '1' : '0'}
+  data-noappt={facts.noAppointment ? '1' : '0'}
+  data-aud={facts.audiences.join(' ')}
+  data-cats={r.categories.join(' ')}
+  data-scope={r.scope}
+  data-locs={(r.locations ?? []).map((l) => l.concelho).join(' ')}
+  data-now={r.emergency || r.available24h ? '1' : '0'}
+  data-emergency={r.emergency ? '1' : '0'}
+>
+  <Heading class="resource-name">{r.name}</Heading>
+  <p class="resource-kind">
+    <span class="resource-badge">{TYPE_LABEL[r.provider.type]}</span> {r.provider.name}
+  </p>
+  <p class="resource-match" hidden>
+    Indicado para a tua situação
+  </p>
+  <p class="resource-what">{r.shortDescription}</p>
+  <ul class="resource-channels" role="list">
+    {r.channels.map((c) => (
+      <li
+        class="resource-channel"
+        data-hours={'hours' in c ? hoursAttr(c.hours) : undefined}
+        data-tz={'hours' in c ? timeZone : undefined}
+      >
+        {c.type === 'phone' && (
+          <>
+            <a class="btn btn-call" href={`tel:${c.number}`}>
+              Ligar {formatPhone(c.number)}
+            </a>
+            <p class="resource-meta">
+              {c.label && <span>{c.label}. </span>}
+              {describeHours(c.hours)}. {costText(c.free)}
+            </p>
+          </>
+        )}
+        {c.type === 'sms' && (
+          <>
+            <a class="btn btn-secondary" href={`sms:${c.number}`}>
+              Enviar SMS para {formatPhone(c.number)}
+            </a>
+            <p class="resource-meta">
+              {describeHours(c.hours)}. {costText(c.free)}
+            </p>
+          </>
+        )}
+        {c.type === 'whatsapp' && (
+          <>
+            <a
+              class="btn btn-secondary"
+              href={`https://wa.me/351${c.number}`}
+              rel="noopener noreferrer"
+            >
+              Escrever no WhatsApp ({formatPhone(c.number)})
+            </a>
+            <p class="resource-meta">{describeHours(c.hours)}.</p>
+          </>
+        )}
+        {c.type === 'email' && (
+          <a class="btn btn-secondary" href={`mailto:${c.address}`}>
+            Enviar email para {c.address}
+          </a>
+        )}
+        {c.type === 'web' && (
+          <a href={c.url} rel="noopener noreferrer">
+            {c.label ?? 'Site oficial'}
+          </a>
+        )}
+        {c.type === 'presencial' && (
+          <>
+            <p class="resource-address">
+              {c.address}, {c.postalCode}
+            </p>
+            <a
+              class="btn btn-secondary"
+              href={mapUrl(c.address, c.postalCode)}
+              rel="noopener noreferrer"
+            >
+              Ver morada no mapa
+            </a>
+            <p class="resource-meta">
+              {describeHours(c.hours)}. {appointmentText(c.requiresAppointment)}
+            </p>
+          </>
+        )}
+        {'note' in c && c.note && <p class="resource-meta">{c.note}</p>}
+      </li>
+    ))}
+  </ul>
+  {stale && (
+    <p class="resource-stale">
+      Esta informação foi verificada há mais de 6 meses. Confirma antes de te deslocares.
+    </p>
+  )}
+  <p class="resource-provenance">
+    Verificado em {monthYear(verifiedAt)}. Fonte:{' '}
+    {r.sources.map((s, i) => (
+      <>
+        {i > 0 && ', '}
+        <a href={s.url} rel="noopener noreferrer">
+          {s.title}
+        </a>
+      </>
+    ))}
+  </p>
+</article>
+
+<script>
+  import { annotateOpenNow } from '../scripts/open-now';
+  annotateOpenNow(document);
+</script>

@@ -1,0 +1,499 @@
+---
+/**
+ * F2 — Questionnaire. One page, so it leaves the fewest entries in the history (ADR 002).
+ *
+ * Without JS: question 2 is a list of links to /encontrar-ajuda/<code> (question 3),
+ * which submits a GET form to /resultados?c=<code>&l=<code> (neutral codes).
+ * With JS (src/scripts/quiz.ts): every step and the results appear on this page;
+ * answers stay in memory and sessionStorage, never in the URL or on the network.
+ */
+import '../styles/resource-card.css';
+import Base from '../layouts/Base.astro';
+import CoreLines from '../components/CoreLines.astro';
+import NeedIcon from '../components/NeedIcon.astro';
+import { getData } from '../lib/data/load';
+import { quizCategories, SITUATIONS } from '../lib/quiz';
+
+const data = getData();
+const options = quizCategories(data.taxonomy.categories);
+/** [code, id, label] for the browser script. */
+const categoryMap = JSON.stringify(options.map((c) => [c.code, c.id, c.quizLabel ?? c.name]));
+const situationMap = JSON.stringify(SITUATIONS.map((s) => [s.id, s.audiences]));
+---
+
+<Base
+  subject="Encontrar ajuda"
+  description="Responde a três perguntas simples e vê a quem ligar e onde pedir ajuda."
+>
+  <div
+    class="container quiz"
+    id="quiz"
+    data-categories={categoryMap}
+    data-situations={situationMap}
+  >
+    <!-- Question 2 -->
+    <section class="step" data-step="need" aria-labelledby="q-need">
+      <p class="progress">
+        <span>Passo 2 de 3</span>
+        <span class="bar" aria-hidden="true">
+          <span class="fill fill-2"></span>
+        </span>
+      </p>
+      <h1 id="q-need" tabindex="-1">
+        Com o que precisas de ajuda?
+      </h1>
+      <p class="hint" data-hint-single>
+        Escolhe o que é mais importante agora.
+      </p>
+
+      <ul class="options" role="list" data-single>
+        {options.map((c) => (
+          <li>
+            <a class="option" href={`/encontrar-ajuda/${c.code}`} data-cat={c.code}>
+              <NeedIcon id={c.id} />
+              <span>{c.quizLabel ?? c.name}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+
+      <form class="multi" data-multi hidden>
+        <fieldset>
+          <legend>Escolhe tudo aquilo em que precisas de ajuda</legend>
+          <ul class="options" role="list">
+            {options.map((c) => (
+              <li>
+                <label class="option option-check">
+                  <input type="checkbox" name="c" value={c.code} />
+                  <NeedIcon id={c.id} />
+                  <span>{c.quizLabel ?? c.name}</span>
+                </label>
+              </li>
+            ))}
+          </ul>
+        </fieldset>
+        <p class="form-error" data-multi-error hidden role="alert">
+          Escolhe pelo menos uma opção.
+        </p>
+        <button class="btn btn-primary" type="submit">
+          Continuar
+        </button>
+      </form>
+
+      <p class="secondary-actions" data-js-only hidden>
+        <button class="btn-link" type="button" data-toggle-multi aria-pressed="false">
+          Preciso de ajuda com várias coisas
+        </button>
+      </p>
+      <p class="urgent-note">
+        Em perigo agora? <a href="/ajuda-urgente">Vê as linhas de ajuda urgente</a>.
+      </p>
+    </section>
+
+    <!-- Question 3 (JS). Without JS, /encontrar-ajuda/<code> asks this question. -->
+    <section class="step" data-step="place" aria-labelledby="q-place" hidden>
+      <p class="progress">
+        <span>Passo 3 de 3</span>
+        <span class="bar" aria-hidden="true">
+          <span class="fill fill-3"></span>
+        </span>
+      </p>
+      <h2 id="q-place" class="step-title" tabindex="-1">
+        Onde estás?
+      </h2>
+      <form data-place-form>
+        <label for="place-input">Concelho</label>
+        <p class="hint" id="place-hint">
+          Escreve o nome. Por exemplo: Vila Nova de Gaia.
+        </p>
+        <div class="combo">
+          <input
+            id="place-input"
+            type="text"
+            role="combobox"
+            autocomplete="off"
+            autocapitalize="off"
+            spellcheck="false"
+            aria-autocomplete="list"
+            aria-expanded="false"
+            aria-controls="place-list"
+            aria-describedby="place-hint"
+          />
+          <ul id="place-list" role="listbox" aria-label="Concelhos" hidden></ul>
+        </div>
+        <p class="sr-status visually-hidden" role="status" data-place-status></p>
+        <p class="form-error" data-place-error hidden role="alert">
+          Escolhe um concelho da lista, ou carrega em «Prefiro não dizer».
+        </p>
+        <p class="geo-result" data-geo-result hidden role="status"></p>
+        <div class="place-actions">
+          <button class="btn btn-primary" type="submit">
+            Ver ajuda
+          </button>
+          <button class="btn btn-secondary" type="button" data-geo hidden>
+            Usar a minha localização
+          </button>
+          <button class="btn btn-secondary" type="button" data-no-place>
+            Prefiro não dizer
+          </button>
+        </div>
+        <p class="privacy-note">
+          A localização é usada só neste telemóvel ou computador, para encontrar o concelho mais
+          próximo. Não a guardamos nem a enviamos.
+        </p>
+      </form>
+      <p>
+        <button class="btn-link" type="button" data-back>
+          Voltar
+        </button>
+      </p>
+    </section>
+
+    <!-- Results (JS). Without JS, /resultados shows pre-built pages. -->
+    <section class="step" data-step="results" aria-labelledby="q-results" hidden>
+      <h2 id="q-results" class="step-title" tabindex="-1">
+        A ajuda que encontrámos
+      </h2>
+      <p class="summary">
+        <span data-summary></span>
+        <button class="btn-link" type="button" data-restart>
+          Mudar respostas
+        </button>
+      </p>
+
+      <details class="refine">
+        <summary>Alguma destas situações se aplica? (opcional)</summary>
+        <p class="hint">Serve só para pôr primeiro o que é mais indicado. Nunca esconde ajuda.</p>
+        <fieldset>
+          <legend class="visually-hidden">Situações</legend>
+          {SITUATIONS.map((s) => (
+            <label class="check">
+              <input type="checkbox" name="s" value={s.id} data-situation />
+              <span>{s.label}</span>
+            </label>
+          ))}
+        </fieldset>
+      </details>
+
+      <div class="chips" role="group" aria-label="Filtros">
+        <button class="chip" type="button" aria-pressed="false" data-filter="open">
+          Aberto agora
+        </button>
+        <button class="chip" type="button" aria-pressed="false" data-filter="noappt">
+          Sem marcação
+        </button>
+        <button class="chip" type="button" aria-pressed="false" data-filter="phone">
+          Atendimento telefónico
+        </button>
+      </div>
+      <p class="count" role="status" data-count></p>
+
+      <p class="notice" data-empty-local hidden></p>
+      <p class="notice" data-filtered-out hidden>
+        Nenhum resultado com estes filtros.
+        <button class="btn-link" type="button" data-clear-filters>
+          Limpar filtros
+        </button>
+      </p>
+      <div data-groups></div>
+
+      <section class="group" aria-labelledby="core-title">
+        <h3 id="core-title">Se for urgente</h3>
+        <div data-core-slot>
+          <CoreLines headingLevel={3} />
+        </div>
+        <p>
+          <a href="/ajuda-urgente">Ver todas as linhas de ajuda</a>
+        </p>
+      </section>
+      <p class="load-error notice" data-load-error hidden role="alert">
+        Não foi possível carregar os resultados. Verifica a ligação à internet. Os números de
+        emergência acima funcionam sempre.
+      </p>
+    </section>
+  </div>
+</Base>
+
+<script>
+  import { initQuiz } from '../scripts/quiz';
+  initQuiz();
+</script>
+
+<style>
+  .quiz {
+    max-width: 44rem;
+  }
+
+  .progress {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-3);
+    color: var(--c-ink-muted);
+    font-weight: 600;
+  }
+
+  .bar {
+    flex: 1;
+    max-width: 12rem;
+    height: 0.5rem;
+    background: var(--c-surface);
+    border: 1px solid var(--c-border);
+    border-radius: var(--radius-pill);
+    overflow: hidden;
+  }
+
+  .fill {
+    display: block;
+    height: 100%;
+    background: var(--c-primary);
+  }
+
+  .fill-2 {
+    width: 66%;
+  }
+
+  .fill-3 {
+    width: 100%;
+  }
+
+  .hint {
+    color: var(--c-ink-muted);
+  }
+
+  .options {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
+    gap: var(--sp-3);
+    margin: var(--sp-5) 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .options > li {
+    display: flex;
+  }
+
+  .option {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-3);
+    flex: 1;
+    min-height: calc(var(--target-min) + var(--sp-3));
+    padding: var(--sp-3) var(--sp-4);
+    background: var(--c-surface);
+    border: 2px solid var(--c-border);
+    border-radius: var(--radius-m);
+    color: var(--c-ink);
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+  }
+
+  .option:hover,
+  .option:has(input:checked) {
+    border-color: var(--c-primary);
+  }
+
+  .option:has(input:checked) {
+    background: color-mix(in srgb, var(--c-primary) 10%, var(--c-surface));
+  }
+
+  .option-check input {
+    width: 1.5rem;
+    height: 1.5rem;
+    accent-color: var(--c-primary);
+    flex: none;
+  }
+
+  .option :global(.need-icon) {
+    color: var(--c-primary);
+  }
+
+  .multi fieldset,
+  .refine fieldset {
+    min-width: 0; /* fieldsets default to min-content and would overflow at 320 px */
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  .multi legend {
+    font-weight: 600;
+  }
+
+  .btn-link {
+    min-height: var(--target-min);
+    padding: 0;
+    background: none;
+    border: 0;
+    color: var(--c-primary);
+    font: inherit;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+
+  .urgent-note,
+  .privacy-note {
+    color: var(--c-ink-muted);
+  }
+
+  .step-title {
+    font-size: var(--fs-3);
+  }
+
+  .combo {
+    position: relative;
+    max-width: 28rem;
+  }
+
+  #place-input {
+    width: 100%;
+    min-height: var(--target-min);
+    padding: var(--sp-2) var(--sp-3);
+    border: 2px solid var(--c-border);
+    border-radius: var(--radius-s);
+    background: var(--c-surface);
+    color: var(--c-ink);
+    font: inherit;
+  }
+
+  #place-input[aria-invalid='true'] {
+    border-color: var(--c-emergency);
+  }
+
+  #place-list {
+    margin: var(--sp-1) 0 0;
+    padding: var(--sp-1);
+    list-style: none;
+    background: var(--c-surface);
+    border: 1px solid var(--c-border);
+    border-radius: var(--radius-s);
+  }
+
+  #place-list :global([role='option']) {
+    display: flex;
+    align-items: center;
+    min-height: var(--target-min);
+    padding: var(--sp-2) var(--sp-3);
+    border-radius: var(--radius-s);
+    cursor: pointer;
+  }
+
+  #place-list :global([role='option'][aria-selected='true']),
+  #place-list :global([role='option']:hover) {
+    background: var(--c-primary);
+    color: var(--c-on-primary);
+  }
+
+  #place-list :global(.place-district) {
+    margin-left: var(--sp-2);
+    font-size: var(--fs--1);
+    opacity: 0.85;
+  }
+
+  .place-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--sp-3);
+    margin: var(--sp-5) 0 var(--sp-4);
+  }
+
+  .form-error {
+    color: var(--c-emergency);
+    font-weight: 700;
+  }
+
+  .summary {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--sp-3);
+    align-items: center;
+    font-size: var(--fs-1);
+  }
+
+  .refine {
+    margin: var(--sp-4) 0;
+    padding: var(--sp-3) var(--sp-4);
+    background: var(--c-surface);
+    border: 1px solid var(--c-border);
+    border-radius: var(--radius-m);
+  }
+
+  .refine summary {
+    min-height: var(--target-min);
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .check {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-3);
+    min-height: var(--target-min);
+  }
+
+  .check input {
+    width: 1.5rem;
+    height: 1.5rem;
+    accent-color: var(--c-primary);
+  }
+
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--sp-2);
+    margin: var(--sp-4) 0 var(--sp-2);
+  }
+
+  .chip {
+    min-height: var(--target-min);
+    padding: var(--sp-2) var(--sp-4);
+    background: var(--c-surface);
+    border: 2px solid var(--c-border);
+    border-radius: var(--radius-pill);
+    color: var(--c-ink);
+    font: inherit;
+    cursor: pointer;
+  }
+
+  .chip[aria-pressed='true'] {
+    background: var(--c-primary);
+    border-color: var(--c-primary);
+    color: var(--c-on-primary);
+  }
+
+  .chip[aria-pressed='true']::before {
+    content: '✓ ';
+  }
+
+  .count {
+    color: var(--c-ink-muted);
+  }
+
+  .group {
+    margin-top: var(--sp-6);
+  }
+
+  [data-groups] :global(.cards) {
+    display: grid;
+    gap: var(--sp-4);
+    margin: var(--sp-4) 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .step:not([hidden]) {
+      animation: step-in var(--dur-med) ease-out;
+    }
+
+    @keyframes step-in {
+      from {
+        opacity: 0;
+        transform: translateY(0.5rem);
+      }
+    }
+  }
+</style>
