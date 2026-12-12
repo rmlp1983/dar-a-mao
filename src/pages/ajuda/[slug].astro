@@ -8,6 +8,7 @@ import Base from '../../layouts/Base.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import CoreLines from '../../components/CoreLines.astro';
 import ResourceCard from '../../components/ResourceCard.astro';
+import ShareTools from '../../components/ShareTools.astro';
 import { getData } from '../../lib/data/load';
 import {
   benefitPath,
@@ -68,6 +69,8 @@ const empty = national.length === 0 && benefits.length === 0 && places.length ==
         </ul>
       </section>
     )}
+
+    {national.length > 0 && <ShareTools />}
 
     {benefits.length > 0 && (
       <section aria-labelledby="benefits">

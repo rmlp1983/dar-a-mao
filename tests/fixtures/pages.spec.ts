@@ -270,3 +270,42 @@ test('320 px wide: the resource page reflows without horizontal scroll', async (
   );
   expect(overflow).toBeLessThanOrEqual(0);
 });
+
+test.describe('share (F8)', () => {
+  test('copies a plain message with names, phones and links when Web Share is missing', async ({
+    page,
+    context,
+    browserName,
+  }) => {
+    test.skip(browserName !== 'chromium', 'clipboard permissions');
+    await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+    await page.addInitScript(() => {
+      Object.defineProperty(navigator, 'share', { value: undefined, configurable: true });
+    });
+    await page.goto('/concelho/vila-nova-de-gaia');
+    await page.getByRole('button', { name: 'Partilhar estes contactos' }).click();
+    await expect(page.locator('[data-share-status]')).toContainText('Mensagem copiada');
+    // The Windows clipboard turns \n into \r\n.
+    const text = (await page.evaluate(() => navigator.clipboard.readText())).replace(/\r\n/g, '\n');
+    expect(text).toContain('Cantina Exemplo de Gaia\nTelefone: 220 000 001\n');
+    expect(text).toContain('/recurso/cantina-exemplo-gaia');
+    expect(text).toContain('112');
+  });
+
+  test('uses Web Share when there is one', async ({ page }) => {
+    await page.addInitScript(() => {
+      Object.defineProperty(navigator, 'share', {
+        value: async (d: ShareData) => {
+          (window as unknown as { shared: ShareData }).shared = d;
+        },
+        configurable: true,
+      });
+    });
+    await page.goto('/recurso/cantina-exemplo-gaia');
+    await page.getByRole('button', { name: 'Partilhar estes contactos' }).click();
+    const shared = await page.evaluate(() => (window as unknown as { shared: ShareData }).shared);
+    expect(shared.text).toMatch(
+      /^Contactos de ajuda:\n\nCantina Exemplo de Gaia\nTelefone: 220 000 001\nhttp/,
+    );
+  });
+});

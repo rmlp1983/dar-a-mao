@@ -8,6 +8,7 @@ import Base from '../../layouts/Base.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import CoreLines from '../../components/CoreLines.astro';
 import ResourceCard from '../../components/ResourceCard.astro';
+import ShareTools from '../../components/ShareTools.astro';
 import { getData } from '../../lib/data/load';
 import { listedCategories, placeArea, servingPlace } from '../../lib/catalog';
 import { paths } from '../../lib/paths';
@@ -81,6 +82,8 @@ const empty = local.length === 0 && regional.length === 0;
         </ul>
       </section>
     )}
+
+    {!empty && <ShareTools />}
 
     <section aria-labelledby="needs">
       <h2 id="needs">Em todo o país</h2>

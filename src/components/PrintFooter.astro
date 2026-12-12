@@ -1,0 +1,22 @@
+---
+/**
+ * F8 — Only on paper: the page address and its QR code (generated locally), so a printed
+ * list leads back to the up-to-date page. Hidden on screen.
+ */
+import Qr from './Qr.astro';
+
+interface Props {
+  url: string;
+}
+const { url } = Astro.props;
+const shown = url.replace(/^https:\/\//, '');
+---
+
+<aside class="print-only print-footer" aria-hidden="true">
+  <Qr url={url} label="Código QR desta página" />
+  <p>
+    Informação atualizada em <strong>{shown}</strong>
+    <br />
+    Em perigo: 112. Emergência social: 144. Chamadas gratuitas, 24 horas.
+  </p>
+</aside>

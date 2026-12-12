@@ -9,7 +9,7 @@
  */
 import type { Resource } from '../lib/data/schema';
 import { daysBetween, STALE_DAYS } from '../lib/data/validate';
-import { monthYear } from '../lib/format';
+import { formatPhone, monthYear } from '../lib/format';
 import ChannelList from './ChannelList.astro';
 import type { TimeZone } from '../lib/opening-hours';
 import '../styles/resource-card.css';
@@ -35,6 +35,7 @@ const {
   showDetails = true,
 } = Astro.props;
 const detailsHref = paths.resource(r, getData().taxonomy.categories);
+const firstPhone = r.channels.find((c) => c.type === 'phone');
 const Heading = `h${headingLevel}` as 'h2' | 'h3';
 const verifiedAt = r.verification.verifiedAt!;
 const stale = daysBetween(verifiedAt, today) > STALE_DAYS;
@@ -53,6 +54,12 @@ const TYPE_LABEL: Record<Resource['provider']['type'], string> = {
 <article
   class="resource"
   data-result
+  data-share-item
+  data-share-name={r.name}
+  data-share-phone={
+    firstPhone && 'number' in firstPhone ? formatPhone(firstPhone.number) : undefined
+  }
+  data-share-url={detailsHref}
   data-id={r.id}
   data-group={group}
   data-name={r.name}

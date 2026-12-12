@@ -84,14 +84,14 @@ const mapPoint = (g: { lat: number; lon: number }) =>
             {c.address}, {c.postalCode}
           </p>
           <a
-            class="btn btn-secondary"
+            class="btn btn-secondary no-print"
             href={detailed && c.geo ? mapPoint(c.geo) : mapSearch(c.address, c.postalCode)}
             rel="noopener noreferrer"
           >
             {detailed ? 'Abrir no mapa' : 'Ver morada no mapa'}
           </a>
           {detailed && c.geo && (
-            <p class="resource-meta">
+            <p class="resource-meta no-print">
               <a href={`geo:${c.geo.lat},${c.geo.lon}`}>Abrir na app de mapas do telemóvel</a>
             </p>
           )}

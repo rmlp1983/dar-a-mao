@@ -7,6 +7,7 @@ import type { Dataset } from '../lib/data/load';
 import { GROUP_ORDER, hasNoLocal, timeZoneOf, type Group, type Ranked } from '../lib/results';
 import CoreLines from './CoreLines.astro';
 import ResourceCard from './ResourceCard.astro';
+import ShareTools from './ShareTools.astro';
 
 interface Props {
   ranked: Ranked[];
@@ -55,6 +56,7 @@ const noLocal = placeName !== undefined && hasNoLocal(ranked);
       </ul>
     </section>
   ))}
+  {ranked.length > 0 && <ShareTools />}
   <section class="group" data-group-section="core" aria-labelledby="grp-core">
     <h2 id="grp-core">
       {numbers.has('112') && numbers.has('144') ? 'Se for urgente' : 'Linhas de emergência'}

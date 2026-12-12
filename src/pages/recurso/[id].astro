@@ -13,6 +13,8 @@ import DocumentChecklist from '../../components/DocumentChecklist.astro';
 import JsonLd from '../../components/JsonLd.astro';
 import Provenance from '../../components/Provenance.astro';
 import ReportError from '../../components/ReportError.astro';
+import ShareTools from '../../components/ShareTools.astro';
+import { formatPhone } from '../../lib/format';
 import { getData } from '../../lib/data/load';
 import type { Resource } from '../../lib/data/schema';
 import { categoryById, documentItems, placeArea, resourcePath } from '../../lib/catalog';
@@ -114,12 +116,21 @@ const jsonLd = {
     return [];
   }),
 };
+const firstPhone = r.channels.find((c) => c.type === 'phone');
 const hasCore = r.channels.some((c) => 'number' in c && (c.number === '112' || c.number === '144'));
 ---
 
 <Base subject={r.name} description={r.shortDescription} sensitive={sensitive}>
   <JsonLd slot="head" data={jsonLd} />
-  <div class="container detail">
+  <div
+    class="container detail"
+    data-share-item
+    data-share-name={r.name}
+    data-share-phone={
+      firstPhone && 'number' in firstPhone ? formatPhone(firstPhone.number) : undefined
+    }
+    data-share-url={cleanPath(Astro.url.pathname)}
+  >
     <Breadcrumbs
       items={[{ label: category.name, href: paths.category(category) }, { label: r.name }]}
     />
@@ -170,6 +181,8 @@ const hasCore = r.channels.some((c) => 'number' in c && (c.number === '112' || c
       <h2 id="contact">Como contactar</h2>
       <ChannelList channels={r.channels} timeZone={tz} detailed />
     </section>
+
+    <ShareTools />
 
     {r.howToAccess && r.howToAccess.length > 0 && (
       <section aria-labelledby="access">

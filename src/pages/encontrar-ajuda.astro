@@ -10,6 +10,7 @@
 import '../styles/resource-card.css';
 import Base from '../layouts/Base.astro';
 import CoreLines from '../components/CoreLines.astro';
+import ShareTools from '../components/ShareTools.astro';
 import NeedIcon from '../components/NeedIcon.astro';
 import { getData } from '../lib/data/load';
 import { quizCategories, SITUATIONS } from '../lib/quiz';
@@ -196,6 +197,7 @@ const situationMap = JSON.stringify(SITUATIONS.map((s) => [s.id, s.audiences]));
         </button>
       </p>
       <div data-groups></div>
+      <ShareTools />
 
       <section class="group" aria-labelledby="core-title">
         <h3 id="core-title">Se for urgente</h3>

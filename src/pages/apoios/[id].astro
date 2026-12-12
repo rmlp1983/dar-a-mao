@@ -10,6 +10,7 @@ import DocumentChecklist from '../../components/DocumentChecklist.astro';
 import JsonLd from '../../components/JsonLd.astro';
 import Provenance from '../../components/Provenance.astro';
 import ReportError from '../../components/ReportError.astro';
+import ShareTools from '../../components/ShareTools.astro';
 import { getData } from '../../lib/data/load';
 import { benefitPath, categoryById, documentItems, resourcePath } from '../../lib/catalog';
 import { cleanPath, isSensitive, paths } from '../../lib/paths';
@@ -41,7 +42,12 @@ const jsonLd = {
 
 <Base subject={b.name} description={b.summary} sensitive={sensitive}>
   <JsonLd slot="head" data={jsonLd} />
-  <div class="container prose">
+  <div
+    class="container prose"
+    data-share-item
+    data-share-name={b.name}
+    data-share-url={cleanPath(Astro.url.pathname)}
+  >
     <Breadcrumbs
       items={[
         { label: 'Apoios', href: paths.benefits },
@@ -123,6 +129,8 @@ const jsonLd = {
         </ul>
       </section>
     )}
+
+    <ShareTools />
 
     <Provenance record={b} today={data.today} />
 
