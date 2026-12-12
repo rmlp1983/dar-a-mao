@@ -1,0 +1,25 @@
+id: abono-de-familia
+name: Abono de família para crianças e jovens
+summary: Uma prestação mensal em dinheiro para ajudar a pagar o sustento e a educação das crianças e dos jovens.
+whoCanApply:
+  - Os pais, os representantes legais, as instituições ou o próprio jovem, se tiver mais de 18 anos.
+  - A criança ou o jovem tem de viver em Portugal e não trabalhar (exceto em férias escolares).
+  - A partir dos 16 anos, só se o jovem estiver a estudar no nível de ensino exigido.
+whatYouGet: Um valor mensal que depende do escalão de rendimentos da família, com acréscimos para famílias monoparentais (a pedido) e numerosas. Também uma bolsa de estudo igual ao abono, atribuída automaticamente nos casos previstos.
+requiredDocuments: []
+howToApply:
+  - title: Pede o abono de família
+    detail: Vê os passos na página do gov.pt indicada na fonte.
+categories: [familia, dinheiro]
+audiences: [criancas, jovens]
+sources:
+  - url: https://www.gov.pt/guias/apoio-a-familia/abono-de-familia
+    title: gov.pt — Abono de família
+    accessedAt: 2026-12-12
+verification:
+  status: por-verificar
+notes: >-
+  A página do serviço (https://www.gov.pt/servicos/requerer-o-abono-de-familia-para-criancas-e-jovens)
+  não foi lida: completar os passos e os documentos a partir dela. A Garantia para a Infância
+  não ficou como ficha própria porque as páginas lidas não a descrevem como uma prestação com
+  regras.

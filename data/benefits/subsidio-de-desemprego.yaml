@@ -1,0 +1,22 @@
+id: subsidio-de-desemprego
+name: Subsídio de desemprego
+summary: Uma prestação em dinheiro para quem perdeu o emprego sem ser por sua vontade, para compensar o salário que deixou de receber.
+whoCanApply:
+  - Trabalhadores por conta de outrem que ficaram desempregados sem ser por sua vontade.
+  - Também algumas vítimas de violência doméstica que saíram do trabalho por iniciativa própria.
+  - É preciso estar inscrito no centro de emprego.
+whatYouGet: Uma percentagem do salário que recebias, com um valor mínimo e um máximo, e um acréscimo para alguns casais com filhos e famílias monoparentais. O tempo depende da tua idade e de há quanto tempo descontas.
+requiredDocuments: []
+howToApply:
+  - title: Inscreve-te no centro de emprego e pede o subsídio
+categories: [trabalho, dinheiro]
+sources:
+  - url: https://www.gov.pt/servicos/requerer-o-subsidio-de-desemprego
+    title: gov.pt — Pedir o subsídio de desemprego
+    accessedAt: 2026-12-12
+verification:
+  status: por-verificar
+notes: >-
+  Os passos do pedido e os documentos não foram extraídos da página: completar antes de
+  publicar. A frase "inscrito no centro de emprego" vem do FAQ da Garantia para a Infância.
+  Fica fora da PSU (o subsídio SOCIAL de desemprego é que entra na PSU).

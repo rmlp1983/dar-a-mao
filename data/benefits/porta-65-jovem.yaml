@@ -1,0 +1,35 @@
+id: porta-65-jovem
+name: Porta 65 Jovem
+summary: Uma ajuda mensal para pagar parte da renda da casa, para jovens que vivem sozinhos, em casal ou a partilhar casa.
+whoCanApply:
+  - Jovens dos 18 aos 35 anos, com ou sem contrato de arrendamento.
+  - Não serve para rendas de quartos.
+  - Ninguém da casa pode ser dono ou arrendatário de outra habitação, nem familiar do senhorio.
+  - A renda não pode passar de 60% do rendimento médio mensal bruto da casa.
+whatYouGet: Uma percentagem da renda, paga todos os meses, com acréscimos em alguns casos (por exemplo, filhos a cargo ou família monoparental). Cada candidatura dura 12 meses, até 5 anos no total.
+requiredDocuments:
+  - Contrato de arrendamento (Modelo 2 das Finanças) ou contrato-promessa, se já tiveres
+  - Documento de identificação de todas as pessoas
+  - IRS do ano anterior ou os 3 últimos recibos de vencimento
+howToApply:
+  - title: Entra no Portal da Habitação
+    detail: Com o Cartão de Cidadão, a Chave Móvel Digital ou o NIF e a senha das Finanças.
+  - title: Preenche o formulário e junta os documentos
+    detail: Todas as pessoas da candidatura têm de se autenticar e preencher os seus dados.
+  - title: Submete e guarda o comprovativo
+deadlines: Podes candidatar-te em qualquer altura. A análise demora até 45 dias úteis.
+categories: [habitacao]
+audiences: [jovens]
+sources:
+  - url: https://www.gov.pt/servicos/candidatar-se-ao-porta-65-jovem
+    title: gov.pt — Candidatar-se ao Porta 65-Jovem
+    accessedAt: 2026-12-12
+  - url: https://www.portaldahabitacao.pt/porta-65-jovem1
+    title: Portal da Habitação — Porta 65 Jovem (perguntas frequentes)
+    accessedAt: 2026-12-12
+verification:
+  status: por-verificar
+notes: >-
+  CONFLITO: idade dos casais. gov.pt diz "um dos elementos pode ter 36 anos" e o FAQ do
+  Portal da Habitação diz "até 37 anos". Por isso a regra dos casais ficou de fora: confirmar
+  com o IHRU. Os contactos do programa não foram lidos.

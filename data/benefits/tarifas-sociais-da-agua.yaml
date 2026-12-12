@@ -1,0 +1,23 @@
+id: tarifas-sociais-da-agua
+name: Tarifas sociais da água e dos resíduos
+summary: Um desconto na fatura da água e dos resíduos, nos concelhos que o aplicam, para famílias com prestações sociais ou rendimentos baixos.
+whoCanApply:
+  - Quem recebe o complemento solidário para idosos, o rendimento social de inserção, o subsídio social de desemprego, o abono de família, a pensão social de invalidez ou a pensão social de velhice.
+  - Ou quem vive numa casa com rendimentos anuais baixos, até um limite que sobe com o número de pessoas sem rendimentos.
+  - Só nos concelhos que aderiram. Pergunta à câmara municipal ou à entidade que te fornece a água.
+whatYouGet: Uma isenção ou redução na fatura da água e dos resíduos. O valor depende do concelho.
+requiredDocuments: []
+howToApply:
+  - title: Pergunta à entidade que te fornece a água ou à câmara municipal
+    detail: Nos concelhos que aderiram ao regime automático, não precisas de pedir.
+categories: [dinheiro]
+sources:
+  - url: https://www.ersar.pt/pt_consumidor_tarifas-dos-servicos_tarifarios-sociais.html
+    title: ERSAR — Tarifários sociais
+    accessedAt: 2026-12-12
+verification:
+  status: por-verificar
+notes: >-
+  A lista de prestações da ERSAR ainda inclui o RSI e o subsídio social de desemprego, que a
+  PSU substitui a 31/12/2026: confirmar o que muda. A ERSAR avisa que a lista de concelhos é
+  de 2021.

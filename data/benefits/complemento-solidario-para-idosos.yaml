@@ -1,0 +1,24 @@
+id: complemento-solidario-para-idosos
+name: Complemento Solidário para Idosos (CSI)
+summary: Um apoio mensal em dinheiro para pessoas idosas com poucos recursos, com idade igual ou superior à idade da reforma.
+whoCanApply:
+  - Pessoas com idade igual ou superior à idade da reforma.
+  - Que vivem em Portugal há pelo menos 6 anos.
+  - Que têm poucos recursos.
+whatYouGet: Uma prestação mensal em dinheiro e medicamentos comparticipados gratuitos na farmácia, com receita médica, depois do primeiro pagamento.
+requiredDocuments: []
+howToApply:
+  - title: Pede online na Segurança Social Direta ou num balcão da Segurança Social
+categories: [idosos, dinheiro]
+audiences: [idosos]
+sources:
+  - url: https://www.gov.pt/servicos/pedir-o-complemento-solidario-para-idosos
+    title: gov.pt — Pedir o complemento solidário para idosos
+    accessedAt: 2026-12-12
+verification:
+  status: por-verificar
+notes: >-
+  O canal de pedido vem de um resumo de pesquisa: a secção "Como e onde se pode pedir" não foi
+  extraída. Confirmar na página. A idade da reforma não foi escrita de propósito (a página diz
+  "66 anos e 7 meses em 2025" e o guia diz "66 anos e 5 meses"). Segundo o comunicado do
+  Governo, o CSI mantém-se com a PSU e pode acumular.

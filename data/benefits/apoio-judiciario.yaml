@@ -1,0 +1,33 @@
+id: apoio-judiciario
+name: Apoio judiciário (proteção jurídica)
+summary: Um serviço gratuito para quem não pode pagar um advogado e as despesas de um processo em tribunal.
+whoCanApply:
+  - Cidadãos portugueses e da União Europeia.
+  - Estrangeiros com autorização de residência válida num país da União Europeia.
+  - Quem não pode pagar as despesas de um processo, consoante o tipo de processo e a sua situação económica.
+whatYouGet: Conforme a situação, um advogado nomeado e pago, a dispensa ou o pagamento em prestações da taxa de justiça e das custas do processo, ou um agente de execução.
+requiredDocuments:
+  - Documento de identificação válido (e autorização de residência, se fores estrangeiro)
+  - Última declaração de IRS e nota de liquidação, ou certidão das Finanças se não entregaste
+  - Recibos de vencimento dos últimos seis meses (ou declarações de IVA, se trabalhas por conta própria)
+  - Comprovativos de subsídios ou pensões
+howToApply:
+  - title: Pede online na Segurança Social Direta
+    detail: Precisas do número de Segurança Social (NISS).
+  - title: Ou em qualquer balcão da Segurança Social, ou por correio
+    detail: Com o formulário MOD PJ 1 - DGSS.
+deadlines: O pedido é gratuito.
+categories: [direitos]
+sources:
+  - url: https://justica.gov.pt/Servicos/Pedir-apoio-judiciario
+    title: Justiça.gov.pt — Pedir apoio judiciário
+    accessedAt: 2026-12-12
+  - url: https://justica.gov.pt/Guias/como-pedir-apoio-judiciario
+    title: Justiça.gov.pt — Como pedir apoio judiciário
+    accessedAt: 2026-12-12
+verification:
+  status: por-verificar
+notes: >-
+  "deadlines" ficou com o custo porque as páginas não indicam prazo para pedir: rever (o campo
+  é opcional). A Linha Justiça (800 910 220, dias úteis 9h-18h) deve ser um recurso à parte.
+  A lista de documentos foi encurtada: confirmar na página do serviço.
