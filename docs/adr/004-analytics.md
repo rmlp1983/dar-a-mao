@@ -12,12 +12,12 @@
 
 Contador agregado, sem cookies, gratuito para projetos sem fins lucrativos.
 
-| Prós | Contras |
-|---|---|
+| Prós                                                | Contras                                                                   |
+| --------------------------------------------------- | ------------------------------------------------------------------------- |
 | Saber que páginas de concelho e categoria são úteis | Envia um pedido a um terceiro (exige mudar a CSP `connect-src`/`img-src`) |
-| Medir adoção para convencer parceiros | O terceiro vê o IP de quem visita, mesmo sem o guardar |
-| Sem cookies nem dados pessoais guardados | Contradiz a promessa simples "zero terceiros" |
-| | Páginas sensíveis teriam de ficar excluídas |
+| Medir adoção para convencer parceiros               | O terceiro vê o IP de quem visita, mesmo sem o guardar                    |
+| Sem cookies nem dados pessoais guardados            | Contradiz a promessa simples "zero terceiros"                             |
+|                                                     | Páginas sensíveis teriam de ficar excluídas                               |
 
 Se for adotado: só contagens de páginas, excluir páginas sensíveis, atualizar `/privacidade` e a CSP, e registar um novo ADR.
 

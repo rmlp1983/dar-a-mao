@@ -22,10 +22,23 @@ Site estático, gratuito, rápido e acessível, para pessoas em Portugal em situ
 
 - [Plano por fases](docs/plano.md)
 - Decisões de arquitetura: [docs/adr](docs/adr)
+- [Publicar na Vercel](docs/deploy-vercel.md)
 
 ## Correr localmente
 
-Instruções disponíveis a partir da Fase 1.
+Requisitos: Node.js 22.23 ou mais recente (o CI usa a versão em `.nvmrc`).
+
+```sh
+npm install
+npm run dev        # servidor de desenvolvimento em http://localhost:4321
+npm run verify     # tudo o que o CI corre: lint, tipos, testes, build, orçamentos, E2E e axe
+```
+
+Outros comandos: `npm run build`, `npm run preview`, `npm test` (unitários), `npm run test:e2e` (Playwright; na primeira vez corre `npx playwright install chromium`), `npm run budgets` (orçamentos de performance e verificações de CSP).
+
+## Publicar
+
+Alojado na Vercel. Ver [docs/deploy-vercel.md](docs/deploy-vercel.md).
 
 ## Aviso
 
