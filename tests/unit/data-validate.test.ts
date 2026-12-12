@@ -197,3 +197,26 @@ describe('validateDataset', () => {
     expect(run([resource({ telefone: '144' })]).errors.join()).toMatch(/telefone|Unrecognized/i);
   });
 });
+
+it('rejects unknown keys inside channels (e.g. an unquoted comma in a YAML flow map)', () => {
+  const files: RawFile[] = [
+    {
+      file: 'data/resources/x.yaml',
+      expectedId: 'linha-teste',
+      data: resource({
+        channels: [
+          { type: 'email', address: 'a@b.pt', note: 'Para questões', 'pedidos de apoio.': null },
+        ],
+      }),
+    },
+  ];
+  const r = validateDataset({
+    resources: files,
+    benefits: [],
+    documents: [],
+    taxonomy,
+    concelhos,
+    today: TODAY,
+  });
+  expect(r.errors.join()).toMatch(/pedidos de apoio|Unrecognized/i);
+});

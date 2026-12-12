@@ -47,7 +47,7 @@ const yesNoUnknown = z.union([z.boolean(), z.literal('desconhecido')]);
 const channelNote = z.string().max(200).optional();
 
 export const channel = z.discriminatedUnion('type', [
-  z.object({
+  z.strictObject({
     type: z.literal('phone'),
     number: phoneNumber,
     label: z.string().max(80).optional(),
@@ -55,22 +55,22 @@ export const channel = z.discriminatedUnion('type', [
     hours: openingHours,
     note: channelNote,
   }),
-  z.object({
+  z.strictObject({
     type: z.literal('sms'),
     number: phoneNumber,
     free: yesNoUnknown,
     hours: openingHours,
     note: channelNote,
   }),
-  z.object({
+  z.strictObject({
     type: z.literal('whatsapp'),
     number: phoneNumber,
     hours: openingHours,
     note: channelNote,
   }),
-  z.object({ type: z.literal('email'), address: z.email(), note: channelNote }),
-  z.object({ type: z.literal('web'), url: httpsUrl, label: z.string().max(80).optional() }),
-  z.object({
+  z.strictObject({ type: z.literal('email'), address: z.email(), note: channelNote }),
+  z.strictObject({ type: z.literal('web'), url: httpsUrl, label: z.string().max(80).optional() }),
+  z.strictObject({
     type: z.literal('presencial'),
     address: z.string().min(5),
     postalCode: z.string().regex(/^\d{4}-\d{3}$/, 'Use NNNN-NNN'),
@@ -82,7 +82,7 @@ export const channel = z.discriminatedUnion('type', [
   }),
 ]);
 
-export const source = z.object({
+export const source = z.strictObject({
   url: httpsUrl,
   title: z.string().min(3),
   accessedAt: isoDate,
@@ -90,7 +90,7 @@ export const source = z.object({
 
 export const STATUSES = ['verificado', 'por-verificar', 'desatualizado', 'arquivado'] as const;
 
-export const verification = z.object({
+export const verification = z.strictObject({
   status: z.enum(STATUSES),
   verifiedAt: isoDate.optional(),
   /** Curator pseudonym. Never personal data. */

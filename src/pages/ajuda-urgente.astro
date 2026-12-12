@@ -13,10 +13,17 @@ const data = getData();
 const CORE = ['112', '144'];
 const numbersOf = (r: Resource) => r.channels.flatMap((c) => ('number' in c ? [c.number] : []));
 
+/** 112 first, then 144, then everything else. */
+const corePriority = (r: Resource) => {
+  const i = CORE.findIndex((n) => numbersOf(r).includes(n));
+  return i === -1 ? CORE.length : i;
+};
+
 const lines = data.published.resources
   .filter((r) => r.scope === 'nacional' && (r.emergency || r.available24h))
   .sort(
     (a, b) =>
+      corePriority(a) - corePriority(b) ||
       Number(b.emergency) - Number(a.emergency) ||
       Number(b.available24h) - Number(a.available24h) ||
       a.name.localeCompare(b.name, 'pt'),
