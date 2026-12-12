@@ -23,3 +23,23 @@ As pessoas podem ter pouca rede ou pouco saldo. Depois da primeira visita, o sit
 
 - O service worker tem testes E2E próprios (offline, atualização de versão).
 - O pré-cache não conta para o orçamento de 150 KB da primeira visita, mas é medido e reportado.
+
+## Implementação (Fase 5, 2026-12-12)
+
+O que mudou em relação à decisão acima, e porquê:
+
+- **Não há `data-version.json`.** A versão (data dos dados + carimbo do build) vai dentro do próprio `/sw.js`, que é servido com `Cache-Control: no-cache`. Cada deploy muda o ficheiro, o browser instala o novo worker e a ativação apaga as caches antigas. Um ficheiro só, menos um pedido, o mesmo efeito.
+- **A página do concelho escolhido não é pré-carregada.** Pedi-la em segundo plano revelaria ao servidor a resposta dada no questionário (ADR 002). O questionário funciona offline na mesma, porque usa os dados JSON (`/d/cartoes`, `/d/concelhos.json`), que são iguais para toda a gente e estão no pré-cache.
+- **O pré-cache é igual para toda a gente:** início, ajuda urgente, questionário, pesquisa, apoios, documentos, concelhos, sugerir, `/sem-ligacao`, todas as páginas de necessidade, as fichas de apoios e documentos, os dados JSON, o manifest e os ícones. Junta-se o CSS e o JS que essas páginas usam (incluindo os módulos que o JS importa).
+- **As páginas visitadas também ficam guardadas** (stale-while-revalidate), exceto as fichas sensíveis (`/recurso/c-…`, `/apoios/c-…`), que nunca são guardadas por navegação.
+- **24 horas:** cada cópia leva a hora em que foi guardada. Com mais de 24 h, só é usada se a rede falhar. Pedidos à rede têm um limite de 8 s.
+- Uma página nunca guardada, sem rede, mostra `/sem-ligacao` (com o 112 e o 144).
+- **Indicador offline:** uma linha discreta por baixo da barra de emergência, com a data dos dados da cópia que está a ser vista.
+
+Medido no build (`npm run budgets`): `sw.js` com 2,2 KB gzip. Pré-cache com cerca de 100 KB gzip: 26 páginas e ficheiros de dados (84 KB) e 22 ficheiros CSS/JS (16 KB). O limite está em 250 KB e é verificado em cada build.
+
+Testes: `tests/e2e/offline.spec.ts`. Cobrem o funcionamento sem rede depois da primeira visita (incluindo o questionário), o indicador, a página `/sem-ligacao`, o manifest e a limpeza das caches de versões anteriores.
+
+### Limites conhecidos
+
+- A cache guarda as páginas não sensíveis que a pessoa visitou. Quem tiver acesso ao dispositivo e souber procurar nas ferramentas do browser pode vê-las, tal como no histórico. A saída rápida não apaga esta cache: apagá-la tiraria também o acesso offline. As páginas de violência nunca são guardadas por navegação. A página `/ajuda/contactos-protecao` está no pré-cache de toda a gente, por isso a sua presença não revela nada.

@@ -1,0 +1,46 @@
+---
+/**
+ * F9 — Shown by the service worker when there is no connection and the page asked for
+ * was never saved on this device. Pre-cached for everyone.
+ */
+import Base from '../layouts/Base.astro';
+import CoreLines from '../components/CoreLines.astro';
+import { paths } from '../lib/paths';
+---
+
+<Base subject="Sem ligação" description="Não há ligação à internet." noindex>
+  <div class="container prose">
+    <h1>Não tens ligação à internet</h1>
+    <p class="lead">
+      Esta página ainda não está guardada no teu dispositivo. As chamadas telefónicas funcionam sem
+      internet.
+    </p>
+    <CoreLines />
+    <h2>Páginas que podes abrir sem internet</h2>
+    <ul>
+      <li>
+        <a href={paths.urgent}>Ajuda urgente: todas as linhas de ajuda</a>
+      </li>
+      <li>
+        <a href={paths.quiz}>Encontrar ajuda perto de ti</a>
+      </li>
+      <li>
+        <a href={paths.search}>Pesquisar</a>
+      </li>
+    </ul>
+  </div>
+</Base>
+
+<style>
+  .prose {
+    max-width: calc(var(--measure) + 2 * var(--sp-4));
+  }
+
+  .lead {
+    font-size: var(--fs-1);
+  }
+
+  h2 {
+    margin-top: var(--sp-6);
+  }
+</style>

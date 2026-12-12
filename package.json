@@ -17,7 +17,7 @@
     "format": "prettier --write .",
     "test": "vitest run",
     "test:e2e": "playwright test",
-    "budgets": "node scripts/check-budgets.mjs dist && node scripts/check-budgets.mjs dist-fixtures --skip-missing",
+    "budgets": "node scripts/check-budgets.mjs dist && node scripts/precache-report.mjs dist && node scripts/check-budgets.mjs dist-fixtures --skip-missing",
     "verify": "npm run lint && npm run check && npm test && npm run data:report && npm run build && npm run build:fixtures && npm run budgets && npm run test:e2e",
     "prepare": "husky",
     "data:report": "node scripts/data-report.mjs",
@@ -33,7 +33,8 @@
     "*.{css,json,md,yml,yaml}": "prettier --write"
   },
   "dependencies": {
-    "astro": "7.5.1"
+    "astro": "7.5.1",
+    "uqr": "0.1.3"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",

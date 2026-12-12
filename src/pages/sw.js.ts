@@ -1,0 +1,45 @@
+/**
+ * /sw.js — the service worker (src/sw/sw.js) with this build's version and precache list.
+ * Every deploy changes the version, so browsers install the new worker and drop old caches.
+ */
+import type { APIRoute } from 'astro';
+import source from '../sw/sw.js?raw';
+import { getData } from '../lib/data/load';
+import { benefitPath, listedCategories } from '../lib/catalog';
+import { paths } from '../lib/paths';
+
+const CONFIG_LINE = "const CONFIG = { version: 'dev', precache: ['/'] };";
+
+/** The same pages and data for everyone (ADR 003): nothing here depends on the person. */
+export function precacheList(): string[] {
+  const data = getData();
+  return [
+    paths.home,
+    paths.urgent,
+    paths.quiz,
+    paths.search,
+    paths.benefits,
+    paths.documents,
+    paths.places,
+    paths.suggest,
+    '/sem-ligacao',
+    ...listedCategories(data).map((c) => paths.category(c)),
+    ...data.published.benefits.map((b) => benefitPath(data, b)),
+    ...data.published.documents.map((d) => paths.document(d)),
+    '/d/concelhos.json',
+    '/d/cartoes',
+    '/d/pesquisa.json',
+    '/manifest.webmanifest',
+    '/favicon.svg',
+    '/icon-192.png',
+  ];
+}
+
+export const GET: APIRoute = () => {
+  if (!source.includes(CONFIG_LINE)) throw new Error('sw.js: CONFIG line not found');
+  const version = `${getData().today}-${Date.now().toString(36)}`;
+  const config = `const CONFIG = ${JSON.stringify({ version, precache: precacheList() })};`;
+  return new Response(source.replace(CONFIG_LINE, config), {
+    headers: { 'Content-Type': 'text/javascript; charset=utf-8' },
+  });
+};

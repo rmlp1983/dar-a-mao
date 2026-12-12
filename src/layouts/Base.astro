@@ -4,9 +4,11 @@ import '../styles/print.css';
 import EmergencyBar from '../components/EmergencyBar.astro';
 import QuickExit from '../components/QuickExit.astro';
 import SiteNav from '../components/SiteNav.astro';
+import PrintFooter from '../components/PrintFooter.astro';
 import { pageTitle, site } from '../config/site';
 import { htmlLang, t, type Locale } from '../i18n';
 import { cleanPath } from '../lib/paths';
+import { getData } from '../lib/data/load';
 
 interface Props {
   /** Page subject for the tab title, e.g. "Ajuda urgente". Neutral name always comes first. */
@@ -25,6 +27,9 @@ interface Props {
 const { subject, description, locale = 'pt', sensitive = false, noindex = false } = Astro.props;
 const title = sensitive ? pageTitle('Contactos') : pageTitle(subject);
 const ogDescription = sensitive ? 'Contactos e informação útil.' : description;
+const builtOn = new Intl.DateTimeFormat('pt-PT', { dateStyle: 'long' }).format(
+  new Date(`${getData().today}T12:00:00Z`),
+);
 const canonical = new URL(cleanPath(Astro.url.pathname), Astro.site);
 ---
 
@@ -37,6 +42,8 @@ const canonical = new URL(cleanPath(Astro.url.pathname), Astro.site);
     <meta name="description" content={ogDescription} />
     <link rel="canonical" href={canonical} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icon-192.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
     <meta name="theme-color" content="#f4f8f7" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0f1a19" media="(prefers-color-scheme: dark)" />
     <meta property="og:type" content="website" />
@@ -54,19 +61,33 @@ const canonical = new URL(cleanPath(Astro.url.pathname), Astro.site);
     <QuickExit locale={locale} />
     <header class="site-header">
       <EmergencyBar locale={locale} />
+      <p class="offline-note" role="status" data-offline hidden>
+        Sem internet. Estás a ver uma cópia guardada desta página, atualizada a {builtOn}. As
+        chamadas para o 112 e o 144 funcionam na mesma.
+      </p>
     </header>
     <SiteNav />
     <main id="main" tabindex="-1">
       <slot />
+      <PrintFooter url={canonical.href} />
     </main>
     <footer class="site-footer">
       <div class="container">
         <p>{t(locale, 'footer.privacy')}</p>
         <p>{t(locale, 'footer.disclaimer')}</p>
+        <p>
+          <a href="/para-tecnicos">Para técnicos e parceiros</a> ·
+          <a href="/sugerir-recurso">Sugerir um serviço</a>
+        </p>
       </div>
     </footer>
   </body>
 </html>
+
+<script>
+  import { initApp } from '../scripts/app';
+  initApp();
+</script>
 
 <style is:global>
   @media (min-height: 36em) {
@@ -79,6 +100,15 @@ const canonical = new URL(cleanPath(Astro.url.pathname), Astro.site);
     html {
       scroll-padding-top: 7rem;
     }
+  }
+
+  .offline-note {
+    margin: 0;
+    padding: var(--sp-2) var(--sp-4);
+    background: var(--c-notice);
+    color: var(--c-on-notice);
+    font-size: var(--fs--1);
+    border-bottom: 1px solid var(--c-border);
   }
 
   main {
