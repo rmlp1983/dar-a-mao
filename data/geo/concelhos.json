@@ -1,0 +1,4018 @@
+{
+  "source": "Direção-Geral do Território — Carta Administrativa Oficial de Portugal",
+  "version": "CAOP2025",
+  "urls": [
+    "https://ogcapi.dgterritorio.gov.pt/collections/municipios/items?f=json&limit=1000",
+    "https://geo2.dgterritorio.gov.pt/geoserver/caop_raa/wfs?service=wfs&version=2.0.0&request=GetFeature&typeNames=caop_raa%3Araa_cen_ori_municipios&outputFormat=application%2Fjson&srsName=EPSG%3A4326",
+    "https://geo2.dgterritorio.gov.pt/geoserver/caop_raa/wfs?service=wfs&version=2.0.0&request=GetFeature&typeNames=caop_raa%3Araa_oci_municipios&outputFormat=application%2Fjson&srsName=EPSG%3A4326",
+    "https://geo2.dgterritorio.gov.pt/geoserver/caop_ram/wfs?service=wfs&version=2.0.0&request=GetFeature&typeNames=caop_ram%3Aram_municipios&outputFormat=application%2Fjson&srsName=EPSG%3A4326"
+  ],
+  "accessedAt": "2026-12-12",
+  "note": "code = DTMN (2-digit district/island + 2-digit municipality). centroid is approximate, for on-device nearest-municipality lookup only.",
+  "concelhos": [
+    {
+      "code": "0101",
+      "slug": "agueda",
+      "name": "Águeda",
+      "distrito": "Aveiro",
+      "nuts3": "Região de Aveiro",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.586,
+        "lon": -8.3956
+      }
+    },
+    {
+      "code": "0102",
+      "slug": "albergaria-a-velha",
+      "name": "Albergaria-a-Velha",
+      "distrito": "Aveiro",
+      "nuts3": "Região de Aveiro",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.7001,
+        "lon": -8.4955
+      }
+    },
+    {
+      "code": "0103",
+      "slug": "anadia",
+      "name": "Anadia",
+      "distrito": "Aveiro",
+      "nuts3": "Região de Aveiro",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.4526,
+        "lon": -8.4428
+      }
+    },
+    {
+      "code": "0104",
+      "slug": "arouca",
+      "name": "Arouca",
+      "distrito": "Aveiro",
+      "nuts3": "Área Metropolitana do Porto",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.9288,
+        "lon": -8.2517
+      }
+    },
+    {
+      "code": "0105",
+      "slug": "aveiro",
+      "name": "Aveiro",
+      "distrito": "Aveiro",
+      "nuts3": "Região de Aveiro",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.6422,
+        "lon": -8.6283
+      }
+    },
+    {
+      "code": "0106",
+      "slug": "castelo-de-paiva",
+      "name": "Castelo de Paiva",
+      "distrito": "Aveiro",
+      "nuts3": "Tâmega e Sousa",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.0182,
+        "lon": -8.303
+      }
+    },
+    {
+      "code": "0107",
+      "slug": "espinho",
+      "name": "Espinho",
+      "distrito": "Aveiro",
+      "nuts3": "Área Metropolitana do Porto",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.9948,
+        "lon": -8.6258
+      }
+    },
+    {
+      "code": "0108",
+      "slug": "estarreja",
+      "name": "Estarreja",
+      "distrito": "Aveiro",
+      "nuts3": "Região de Aveiro",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.7616,
+        "lon": -8.5758
+      }
+    },
+    {
+      "code": "0109",
+      "slug": "santa-maria-da-feira",
+      "name": "Santa Maria da Feira",
+      "distrito": "Aveiro",
+      "nuts3": "Área Metropolitana do Porto",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.967,
+        "lon": -8.5105
+      }
+    },
+    {
+      "code": "0110",
+      "slug": "ilhavo",
+      "name": "Ílhavo",
+      "distrito": "Aveiro",
+      "nuts3": "Região de Aveiro",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.6062,
+        "lon": -8.6999
+      }
+    },
+    {
+      "code": "0111",
+      "slug": "mealhada",
+      "name": "Mealhada",
+      "distrito": "Aveiro",
+      "nuts3": "Região de Coimbra",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.3538,
+        "lon": -8.441
+      }
+    },
+    {
+      "code": "0112",
+      "slug": "murtosa",
+      "name": "Murtosa",
+      "distrito": "Aveiro",
+      "nuts3": "Região de Aveiro",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.7577,
+        "lon": -8.6734
+      }
+    },
+    {
+      "code": "0113",
+      "slug": "oliveira-de-azemeis",
+      "name": "Oliveira de Azeméis",
+      "distrito": "Aveiro",
+      "nuts3": "Área Metropolitana do Porto",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.8422,
+        "lon": -8.4684
+      }
+    },
+    {
+      "code": "0114",
+      "slug": "oliveira-do-bairro",
+      "name": "Oliveira do Bairro",
+      "distrito": "Aveiro",
+      "nuts3": "Região de Aveiro",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.5159,
+        "lon": -8.5515
+      }
+    },
+    {
+      "code": "0115",
+      "slug": "ovar",
+      "name": "Ovar",
+      "distrito": "Aveiro",
+      "nuts3": "Região de Aveiro",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.8762,
+        "lon": -8.6198
+      }
+    },
+    {
+      "code": "0116",
+      "slug": "sao-joao-da-madeira",
+      "name": "São João da Madeira",
+      "distrito": "Aveiro",
+      "nuts3": "Área Metropolitana do Porto",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.8956,
+        "lon": -8.4904
+      }
+    },
+    {
+      "code": "0117",
+      "slug": "sever-do-vouga",
+      "name": "Sever do Vouga",
+      "distrito": "Aveiro",
+      "nuts3": "Região de Aveiro",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.7241,
+        "lon": -8.352
+      }
+    },
+    {
+      "code": "0118",
+      "slug": "vagos",
+      "name": "Vagos",
+      "distrito": "Aveiro",
+      "nuts3": "Região de Aveiro",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.5155,
+        "lon": -8.6896
+      }
+    },
+    {
+      "code": "0119",
+      "slug": "vale-de-cambra",
+      "name": "Vale de Cambra",
+      "distrito": "Aveiro",
+      "nuts3": "Área Metropolitana do Porto",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.8332,
+        "lon": -8.3362
+      }
+    },
+    {
+      "code": "0201",
+      "slug": "aljustrel",
+      "name": "Aljustrel",
+      "distrito": "Beja",
+      "nuts3": "Baixo Alentejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 37.8879,
+        "lon": -8.1881
+      }
+    },
+    {
+      "code": "0202",
+      "slug": "almodovar",
+      "name": "Almodôvar",
+      "distrito": "Beja",
+      "nuts3": "Baixo Alentejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 37.475,
+        "lon": -8.0845
+      }
+    },
+    {
+      "code": "0203",
+      "slug": "alvito",
+      "name": "Alvito",
+      "distrito": "Beja",
+      "nuts3": "Baixo Alentejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.2441,
+        "lon": -8.0415
+      }
+    },
+    {
+      "code": "0204",
+      "slug": "barrancos",
+      "name": "Barrancos",
+      "distrito": "Beja",
+      "nuts3": "Baixo Alentejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.1482,
+        "lon": -7.0522
+      }
+    },
+    {
+      "code": "0205",
+      "slug": "beja",
+      "name": "Beja",
+      "distrito": "Beja",
+      "nuts3": "Baixo Alentejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 37.9625,
+        "lon": -7.8559
+      }
+    },
+    {
+      "code": "0206",
+      "slug": "castro-verde",
+      "name": "Castro Verde",
+      "distrito": "Beja",
+      "nuts3": "Baixo Alentejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 37.7047,
+        "lon": -8.0283
+      }
+    },
+    {
+      "code": "0207",
+      "slug": "cuba",
+      "name": "Cuba",
+      "distrito": "Beja",
+      "nuts3": "Baixo Alentejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.1928,
+        "lon": -7.9135
+      }
+    },
+    {
+      "code": "0208",
+      "slug": "ferreira-do-alentejo",
+      "name": "Ferreira do Alentejo",
+      "distrito": "Beja",
+      "nuts3": "Baixo Alentejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.0883,
+        "lon": -8.1889
+      }
+    },
+    {
+      "code": "0209",
+      "slug": "mertola",
+      "name": "Mértola",
+      "distrito": "Beja",
+      "nuts3": "Baixo Alentejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 37.6468,
+        "lon": -7.7066
+      }
+    },
+    {
+      "code": "0210",
+      "slug": "moura",
+      "name": "Moura",
+      "distrito": "Beja",
+      "nuts3": "Baixo Alentejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.1334,
+        "lon": -7.2874
+      }
+    },
+    {
+      "code": "0211",
+      "slug": "odemira",
+      "name": "Odemira",
+      "distrito": "Beja",
+      "nuts3": "Alentejo Litoral",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 37.6073,
+        "lon": -8.5768
+      }
+    },
+    {
+      "code": "0212",
+      "slug": "ourique",
+      "name": "Ourique",
+      "distrito": "Beja",
+      "nuts3": "Baixo Alentejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 37.6399,
+        "lon": -8.2911
+      }
+    },
+    {
+      "code": "0213",
+      "slug": "serpa",
+      "name": "Serpa",
+      "distrito": "Beja",
+      "nuts3": "Baixo Alentejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 37.9329,
+        "lon": -7.4896
+      }
+    },
+    {
+      "code": "0214",
+      "slug": "vidigueira",
+      "name": "Vidigueira",
+      "distrito": "Beja",
+      "nuts3": "Baixo Alentejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.1688,
+        "lon": -7.7171
+      }
+    },
+    {
+      "code": "0301",
+      "slug": "amares",
+      "name": "Amares",
+      "distrito": "Braga",
+      "nuts3": "Cávado",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.6517,
+        "lon": -8.3453
+      }
+    },
+    {
+      "code": "0302",
+      "slug": "barcelos",
+      "name": "Barcelos",
+      "distrito": "Braga",
+      "nuts3": "Cávado",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.5367,
+        "lon": -8.6237
+      }
+    },
+    {
+      "code": "0303",
+      "slug": "braga",
+      "name": "Braga",
+      "distrito": "Braga",
+      "nuts3": "Cávado",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.5445,
+        "lon": -8.4209
+      }
+    },
+    {
+      "code": "0304",
+      "slug": "cabeceiras-de-basto",
+      "name": "Cabeceiras de Basto",
+      "distrito": "Braga",
+      "nuts3": "Ave",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.5402,
+        "lon": -7.9539
+      }
+    },
+    {
+      "code": "0305",
+      "slug": "celorico-de-basto",
+      "name": "Celorico de Basto",
+      "distrito": "Braga",
+      "nuts3": "Tâmega e Sousa",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.4013,
+        "lon": -8.0396
+      }
+    },
+    {
+      "code": "0306",
+      "slug": "esposende",
+      "name": "Esposende",
+      "distrito": "Braga",
+      "nuts3": "Cávado",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.5469,
+        "lon": -8.758
+      }
+    },
+    {
+      "code": "0307",
+      "slug": "fafe",
+      "name": "Fafe",
+      "distrito": "Braga",
+      "nuts3": "Ave",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.4773,
+        "lon": -8.1483
+      }
+    },
+    {
+      "code": "0308",
+      "slug": "guimaraes",
+      "name": "Guimarães",
+      "distrito": "Braga",
+      "nuts3": "Ave",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.4608,
+        "lon": -8.3156
+      }
+    },
+    {
+      "code": "0309",
+      "slug": "povoa-de-lanhoso",
+      "name": "Póvoa de Lanhoso",
+      "distrito": "Braga",
+      "nuts3": "Ave",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.5882,
+        "lon": -8.2526
+      }
+    },
+    {
+      "code": "0310",
+      "slug": "terras-de-bouro",
+      "name": "Terras de Bouro",
+      "distrito": "Braga",
+      "nuts3": "Cávado",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.7391,
+        "lon": -8.1912
+      }
+    },
+    {
+      "code": "0311",
+      "slug": "vieira-do-minho",
+      "name": "Vieira do Minho",
+      "distrito": "Braga",
+      "nuts3": "Ave",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.6315,
+        "lon": -8.104
+      }
+    },
+    {
+      "code": "0312",
+      "slug": "vila-nova-de-famalicao",
+      "name": "Vila Nova de Famalicão",
+      "distrito": "Braga",
+      "nuts3": "Ave",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.4086,
+        "lon": -8.5034
+      }
+    },
+    {
+      "code": "0313",
+      "slug": "vila-verde",
+      "name": "Vila Verde",
+      "distrito": "Braga",
+      "nuts3": "Cávado",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.6808,
+        "lon": -8.4435
+      }
+    },
+    {
+      "code": "0314",
+      "slug": "vizela",
+      "name": "Vizela",
+      "distrito": "Braga",
+      "nuts3": "Ave",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.3733,
+        "lon": -8.2956
+      }
+    },
+    {
+      "code": "0401",
+      "slug": "alfandega-da-fe",
+      "name": "Alfândega da Fé",
+      "distrito": "Bragança",
+      "nuts3": "Terras de Trás-os-Montes",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.3498,
+        "lon": -6.9511
+      }
+    },
+    {
+      "code": "0402",
+      "slug": "braganca",
+      "name": "Bragança",
+      "distrito": "Bragança",
+      "nuts3": "Terras de Trás-os-Montes",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.7709,
+        "lon": -6.7353
+      }
+    },
+    {
+      "code": "0403",
+      "slug": "carrazeda-de-ansiaes",
+      "name": "Carrazeda de Ansiães",
+      "distrito": "Bragança",
+      "nuts3": "Douro",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.228,
+        "lon": -7.308
+      }
+    },
+    {
+      "code": "0404",
+      "slug": "freixo-de-espada-a-cinta",
+      "name": "Freixo de Espada à Cinta",
+      "distrito": "Bragança",
+      "nuts3": "Douro",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.1135,
+        "lon": -6.8327
+      }
+    },
+    {
+      "code": "0405",
+      "slug": "macedo-de-cavaleiros",
+      "name": "Macedo de Cavaleiros",
+      "distrito": "Bragança",
+      "nuts3": "Terras de Trás-os-Montes",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.5434,
+        "lon": -6.9063
+      }
+    },
+    {
+      "code": "0406",
+      "slug": "miranda-do-douro",
+      "name": "Miranda do Douro",
+      "distrito": "Bragança",
+      "nuts3": "Terras de Trás-os-Montes",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.5106,
+        "lon": -6.3585
+      }
+    },
+    {
+      "code": "0407",
+      "slug": "mirandela",
+      "name": "Mirandela",
+      "distrito": "Bragança",
+      "nuts3": "Terras de Trás-os-Montes",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.5085,
+        "lon": -7.1877
+      }
+    },
+    {
+      "code": "0408",
+      "slug": "mogadouro",
+      "name": "Mogadouro",
+      "distrito": "Bragança",
+      "nuts3": "Terras de Trás-os-Montes",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.3334,
+        "lon": -6.67
+      }
+    },
+    {
+      "code": "0409",
+      "slug": "torre-de-moncorvo",
+      "name": "Torre de Moncorvo",
+      "distrito": "Bragança",
+      "nuts3": "Douro",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.1726,
+        "lon": -7.0168
+      }
+    },
+    {
+      "code": "0410",
+      "slug": "vila-flor",
+      "name": "Vila Flor",
+      "distrito": "Bragança",
+      "nuts3": "Terras de Trás-os-Montes",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.3217,
+        "lon": -7.1595
+      }
+    },
+    {
+      "code": "0411",
+      "slug": "vimioso",
+      "name": "Vimioso",
+      "distrito": "Bragança",
+      "nuts3": "Terras de Trás-os-Montes",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.5707,
+        "lon": -6.5308
+      }
+    },
+    {
+      "code": "0412",
+      "slug": "vinhais",
+      "name": "Vinhais",
+      "distrito": "Bragança",
+      "nuts3": "Terras de Trás-os-Montes",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.8325,
+        "lon": -7.0487
+      }
+    },
+    {
+      "code": "0501",
+      "slug": "belmonte",
+      "name": "Belmonte",
+      "distrito": "Castelo Branco",
+      "nuts3": "Beiras e Serra da Estrela",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.3308,
+        "lon": -7.3297
+      }
+    },
+    {
+      "code": "0502",
+      "slug": "castelo-branco",
+      "name": "Castelo Branco",
+      "distrito": "Castelo Branco",
+      "nuts3": "Beira Baixa",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.8548,
+        "lon": -7.5017
+      }
+    },
+    {
+      "code": "0503",
+      "slug": "covilha",
+      "name": "Covilhã",
+      "distrito": "Castelo Branco",
+      "nuts3": "Beiras e Serra da Estrela",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.2567,
+        "lon": -7.5626
+      }
+    },
+    {
+      "code": "0504",
+      "slug": "fundao",
+      "name": "Fundão",
+      "distrito": "Castelo Branco",
+      "nuts3": "Beiras e Serra da Estrela",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.1215,
+        "lon": -7.4824
+      }
+    },
+    {
+      "code": "0505",
+      "slug": "idanha-a-nova",
+      "name": "Idanha-a-Nova",
+      "distrito": "Castelo Branco",
+      "nuts3": "Beira Baixa",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.9003,
+        "lon": -7.113
+      }
+    },
+    {
+      "code": "0506",
+      "slug": "oleiros",
+      "name": "Oleiros",
+      "distrito": "Castelo Branco",
+      "nuts3": "Beira Baixa",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.9446,
+        "lon": -7.8711
+      }
+    },
+    {
+      "code": "0507",
+      "slug": "penamacor",
+      "name": "Penamacor",
+      "distrito": "Castelo Branco",
+      "nuts3": "Beira Baixa",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.1765,
+        "lon": -7.1368
+      }
+    },
+    {
+      "code": "0508",
+      "slug": "proenca-a-nova",
+      "name": "Proença-a-Nova",
+      "distrito": "Castelo Branco",
+      "nuts3": "Beira Baixa",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.7383,
+        "lon": -7.8558
+      }
+    },
+    {
+      "code": "0509",
+      "slug": "serta",
+      "name": "Sertã",
+      "distrito": "Castelo Branco",
+      "nuts3": "Beira Baixa",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.8244,
+        "lon": -8.0992
+      }
+    },
+    {
+      "code": "0510",
+      "slug": "vila-de-rei",
+      "name": "Vila de Rei",
+      "distrito": "Castelo Branco",
+      "nuts3": "Beira Baixa",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.6831,
+        "lon": -8.1443
+      }
+    },
+    {
+      "code": "0511",
+      "slug": "vila-velha-de-rodao",
+      "name": "Vila Velha de Ródão",
+      "distrito": "Castelo Branco",
+      "nuts3": "Beira Baixa",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.6809,
+        "lon": -7.6638
+      }
+    },
+    {
+      "code": "0601",
+      "slug": "arganil",
+      "name": "Arganil",
+      "distrito": "Coimbra",
+      "nuts3": "Região de Coimbra",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.229,
+        "lon": -7.9855
+      }
+    },
+    {
+      "code": "0602",
+      "slug": "cantanhede",
+      "name": "Cantanhede",
+      "distrito": "Coimbra",
+      "nuts3": "Região de Coimbra",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.355,
+        "lon": -8.6373
+      }
+    },
+    {
+      "code": "0603",
+      "slug": "coimbra",
+      "name": "Coimbra",
+      "distrito": "Coimbra",
+      "nuts3": "Região de Coimbra",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.2162,
+        "lon": -8.4462
+      }
+    },
+    {
+      "code": "0604",
+      "slug": "condeixa-a-nova",
+      "name": "Condeixa-a-Nova",
+      "distrito": "Coimbra",
+      "nuts3": "Região de Coimbra",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.0987,
+        "lon": -8.4996
+      }
+    },
+    {
+      "code": "0605",
+      "slug": "figueira-da-foz",
+      "name": "Figueira da Foz",
+      "distrito": "Coimbra",
+      "nuts3": "Região de Coimbra",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.1689,
+        "lon": -8.8088
+      }
+    },
+    {
+      "code": "0606",
+      "slug": "gois",
+      "name": "Góis",
+      "distrito": "Coimbra",
+      "nuts3": "Região de Coimbra",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.1025,
+        "lon": -8.0894
+      }
+    },
+    {
+      "code": "0607",
+      "slug": "lousa",
+      "name": "Lousã",
+      "distrito": "Coimbra",
+      "nuts3": "Região de Coimbra",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.1318,
+        "lon": -8.2284
+      }
+    },
+    {
+      "code": "0608",
+      "slug": "mira",
+      "name": "Mira",
+      "distrito": "Coimbra",
+      "nuts3": "Região de Coimbra",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.4331,
+        "lon": -8.7547
+      }
+    },
+    {
+      "code": "0609",
+      "slug": "miranda-do-corvo",
+      "name": "Miranda do Corvo",
+      "distrito": "Coimbra",
+      "nuts3": "Região de Coimbra",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.1049,
+        "lon": -8.3274
+      }
+    },
+    {
+      "code": "0610",
+      "slug": "montemor-o-velho",
+      "name": "Montemor-o-Velho",
+      "distrito": "Coimbra",
+      "nuts3": "Região de Coimbra",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.2147,
+        "lon": -8.6584
+      }
+    },
+    {
+      "code": "0611",
+      "slug": "oliveira-do-hospital",
+      "name": "Oliveira do Hospital",
+      "distrito": "Coimbra",
+      "nuts3": "Região de Coimbra",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.3685,
+        "lon": -7.8637
+      }
+    },
+    {
+      "code": "0612",
+      "slug": "pampilhosa-da-serra",
+      "name": "Pampilhosa da Serra",
+      "distrito": "Coimbra",
+      "nuts3": "Região de Coimbra",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.0843,
+        "lon": -7.9164
+      }
+    },
+    {
+      "code": "0613",
+      "slug": "penacova",
+      "name": "Penacova",
+      "distrito": "Coimbra",
+      "nuts3": "Região de Coimbra",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.2976,
+        "lon": -8.2676
+      }
+    },
+    {
+      "code": "0614",
+      "slug": "penela",
+      "name": "Penela",
+      "distrito": "Coimbra",
+      "nuts3": "Região de Coimbra",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.0101,
+        "lon": -8.3698
+      }
+    },
+    {
+      "code": "0615",
+      "slug": "soure",
+      "name": "Soure",
+      "distrito": "Coimbra",
+      "nuts3": "Região de Coimbra",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.0668,
+        "lon": -8.6196
+      }
+    },
+    {
+      "code": "0616",
+      "slug": "tabua",
+      "name": "Tábua",
+      "distrito": "Coimbra",
+      "nuts3": "Região de Coimbra",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.3342,
+        "lon": -8.0152
+      }
+    },
+    {
+      "code": "0617",
+      "slug": "vila-nova-de-poiares",
+      "name": "Vila Nova de Poiares",
+      "distrito": "Coimbra",
+      "nuts3": "Região de Coimbra",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.2169,
+        "lon": -8.2504
+      }
+    },
+    {
+      "code": "0701",
+      "slug": "alandroal",
+      "name": "Alandroal",
+      "distrito": "Évora",
+      "nuts3": "Alentejo Central",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.6158,
+        "lon": -7.3829
+      }
+    },
+    {
+      "code": "0702",
+      "slug": "arraiolos",
+      "name": "Arraiolos",
+      "distrito": "Évora",
+      "nuts3": "Alentejo Central",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.7868,
+        "lon": -7.9164
+      }
+    },
+    {
+      "code": "0703",
+      "slug": "borba",
+      "name": "Borba",
+      "distrito": "Évora",
+      "nuts3": "Alentejo Central",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.8165,
+        "lon": -7.4693
+      }
+    },
+    {
+      "code": "0704",
+      "slug": "estremoz",
+      "name": "Estremoz",
+      "distrito": "Évora",
+      "nuts3": "Alentejo Central",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.8455,
+        "lon": -7.6137
+      }
+    },
+    {
+      "code": "0705",
+      "slug": "evora",
+      "name": "Évora",
+      "distrito": "Évora",
+      "nuts3": "Alentejo Central",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.5331,
+        "lon": -7.8702
+      }
+    },
+    {
+      "code": "0706",
+      "slug": "montemor-o-novo",
+      "name": "Montemor-o-Novo",
+      "distrito": "Évora",
+      "nuts3": "Alentejo Central",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.6486,
+        "lon": -8.2961
+      }
+    },
+    {
+      "code": "0707",
+      "slug": "mora",
+      "name": "Mora",
+      "distrito": "Évora",
+      "nuts3": "Alentejo Central",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.9189,
+        "lon": -8.0888
+      }
+    },
+    {
+      "code": "0708",
+      "slug": "mourao",
+      "name": "Mourão",
+      "distrito": "Évora",
+      "nuts3": "Alentejo Central",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.3182,
+        "lon": -7.2749
+      }
+    },
+    {
+      "code": "0709",
+      "slug": "portel",
+      "name": "Portel",
+      "distrito": "Évora",
+      "nuts3": "Alentejo Central",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.3018,
+        "lon": -7.6967
+      }
+    },
+    {
+      "code": "0710",
+      "slug": "redondo",
+      "name": "Redondo",
+      "distrito": "Évora",
+      "nuts3": "Alentejo Central",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.6256,
+        "lon": -7.5988
+      }
+    },
+    {
+      "code": "0711",
+      "slug": "reguengos-de-monsaraz",
+      "name": "Reguengos de Monsaraz",
+      "distrito": "Évora",
+      "nuts3": "Alentejo Central",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.3961,
+        "lon": -7.4774
+      }
+    },
+    {
+      "code": "0712",
+      "slug": "vendas-novas",
+      "name": "Vendas Novas",
+      "distrito": "Évora",
+      "nuts3": "Alentejo Central",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.655,
+        "lon": -8.5148
+      }
+    },
+    {
+      "code": "0713",
+      "slug": "viana-do-alentejo",
+      "name": "Viana do Alentejo",
+      "distrito": "Évora",
+      "nuts3": "Alentejo Central",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.3846,
+        "lon": -8.1224
+      }
+    },
+    {
+      "code": "0714",
+      "slug": "vila-vicosa",
+      "name": "Vila Viçosa",
+      "distrito": "Évora",
+      "nuts3": "Alentejo Central",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.7689,
+        "lon": -7.3532
+      }
+    },
+    {
+      "code": "0801",
+      "slug": "albufeira",
+      "name": "Albufeira",
+      "distrito": "Faro",
+      "nuts3": "Algarve",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 37.1337,
+        "lon": -8.2326
+      }
+    },
+    {
+      "code": "0802",
+      "slug": "alcoutim",
+      "name": "Alcoutim",
+      "distrito": "Faro",
+      "nuts3": "Algarve",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 37.4198,
+        "lon": -7.652
+      }
+    },
+    {
+      "code": "0803",
+      "slug": "aljezur",
+      "name": "Aljezur",
+      "distrito": "Faro",
+      "nuts3": "Algarve",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 37.2972,
+        "lon": -8.8008
+      }
+    },
+    {
+      "code": "0804",
+      "slug": "castro-marim",
+      "name": "Castro Marim",
+      "distrito": "Faro",
+      "nuts3": "Algarve",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 37.2926,
+        "lon": -7.5169
+      }
+    },
+    {
+      "code": "0805",
+      "slug": "faro",
+      "name": "Faro",
+      "distrito": "Faro",
+      "nuts3": "Algarve",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 37.0556,
+        "lon": -7.9182
+      }
+    },
+    {
+      "code": "0806",
+      "slug": "lagoa-faro",
+      "name": "Lagoa",
+      "distrito": "Faro",
+      "nuts3": "Algarve",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 37.1257,
+        "lon": -8.4533
+      }
+    },
+    {
+      "code": "0807",
+      "slug": "lagos",
+      "name": "Lagos",
+      "distrito": "Faro",
+      "nuts3": "Algarve",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 37.1519,
+        "lon": -8.728
+      }
+    },
+    {
+      "code": "0808",
+      "slug": "loule",
+      "name": "Loulé",
+      "distrito": "Faro",
+      "nuts3": "Algarve",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 37.2252,
+        "lon": -8.0469
+      }
+    },
+    {
+      "code": "0809",
+      "slug": "monchique",
+      "name": "Monchique",
+      "distrito": "Faro",
+      "nuts3": "Algarve",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 37.3162,
+        "lon": -8.5917
+      }
+    },
+    {
+      "code": "0810",
+      "slug": "olhao",
+      "name": "Olhão",
+      "distrito": "Faro",
+      "nuts3": "Algarve",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 37.062,
+        "lon": -7.8105
+      }
+    },
+    {
+      "code": "0811",
+      "slug": "portimao",
+      "name": "Portimão",
+      "distrito": "Faro",
+      "nuts3": "Algarve",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 37.1916,
+        "lon": -8.583
+      }
+    },
+    {
+      "code": "0812",
+      "slug": "sao-bras-de-alportel",
+      "name": "São Brás de Alportel",
+      "distrito": "Faro",
+      "nuts3": "Algarve",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 37.1957,
+        "lon": -7.8786
+      }
+    },
+    {
+      "code": "0813",
+      "slug": "silves",
+      "name": "Silves",
+      "distrito": "Faro",
+      "nuts3": "Algarve",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 37.2703,
+        "lon": -8.3458
+      }
+    },
+    {
+      "code": "0814",
+      "slug": "tavira",
+      "name": "Tavira",
+      "distrito": "Faro",
+      "nuts3": "Algarve",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 37.2252,
+        "lon": -7.7323
+      }
+    },
+    {
+      "code": "0815",
+      "slug": "vila-do-bispo",
+      "name": "Vila do Bispo",
+      "distrito": "Faro",
+      "nuts3": "Algarve",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 37.0863,
+        "lon": -8.8835
+      }
+    },
+    {
+      "code": "0816",
+      "slug": "vila-real-de-santo-antonio",
+      "name": "Vila Real de Santo António",
+      "distrito": "Faro",
+      "nuts3": "Algarve",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 37.1943,
+        "lon": -7.5193
+      }
+    },
+    {
+      "code": "0901",
+      "slug": "aguiar-da-beira",
+      "name": "Aguiar da Beira",
+      "distrito": "Guarda",
+      "nuts3": "Viseu Dão Lafões",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.7812,
+        "lon": -7.5284
+      }
+    },
+    {
+      "code": "0902",
+      "slug": "almeida",
+      "name": "Almeida",
+      "distrito": "Guarda",
+      "nuts3": "Beiras e Serra da Estrela",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.623,
+        "lon": -6.914
+      }
+    },
+    {
+      "code": "0903",
+      "slug": "celorico-da-beira",
+      "name": "Celorico da Beira",
+      "distrito": "Guarda",
+      "nuts3": "Beiras e Serra da Estrela",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.6223,
+        "lon": -7.3849
+      }
+    },
+    {
+      "code": "0904",
+      "slug": "figueira-de-castelo-rodrigo",
+      "name": "Figueira de Castelo Rodrigo",
+      "distrito": "Guarda",
+      "nuts3": "Beiras e Serra da Estrela",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.8845,
+        "lon": -6.9594
+      }
+    },
+    {
+      "code": "0905",
+      "slug": "fornos-de-algodres",
+      "name": "Fornos de Algodres",
+      "distrito": "Guarda",
+      "nuts3": "Beiras e Serra da Estrela",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.651,
+        "lon": -7.5001
+      }
+    },
+    {
+      "code": "0906",
+      "slug": "gouveia",
+      "name": "Gouveia",
+      "distrito": "Guarda",
+      "nuts3": "Beiras e Serra da Estrela",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.5014,
+        "lon": -7.5803
+      }
+    },
+    {
+      "code": "0907",
+      "slug": "guarda",
+      "name": "Guarda",
+      "distrito": "Guarda",
+      "nuts3": "Beiras e Serra da Estrela",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.5195,
+        "lon": -7.2451
+      }
+    },
+    {
+      "code": "0908",
+      "slug": "manteigas",
+      "name": "Manteigas",
+      "distrito": "Guarda",
+      "nuts3": "Beiras e Serra da Estrela",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.3911,
+        "lon": -7.5201
+      }
+    },
+    {
+      "code": "0909",
+      "slug": "meda",
+      "name": "Mêda",
+      "distrito": "Guarda",
+      "nuts3": "Beiras e Serra da Estrela",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.9366,
+        "lon": -7.2528
+      }
+    },
+    {
+      "code": "0910",
+      "slug": "pinhel",
+      "name": "Pinhel",
+      "distrito": "Guarda",
+      "nuts3": "Beiras e Serra da Estrela",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.742,
+        "lon": -7.1101
+      }
+    },
+    {
+      "code": "0911",
+      "slug": "sabugal",
+      "name": "Sabugal",
+      "distrito": "Guarda",
+      "nuts3": "Beiras e Serra da Estrela",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.3733,
+        "lon": -7.0325
+      }
+    },
+    {
+      "code": "0912",
+      "slug": "seia",
+      "name": "Seia",
+      "distrito": "Guarda",
+      "nuts3": "Beiras e Serra da Estrela",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.3778,
+        "lon": -7.7192
+      }
+    },
+    {
+      "code": "0913",
+      "slug": "trancoso",
+      "name": "Trancoso",
+      "distrito": "Guarda",
+      "nuts3": "Beiras e Serra da Estrela",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.7915,
+        "lon": -7.3347
+      }
+    },
+    {
+      "code": "0914",
+      "slug": "vila-nova-de-foz-coa",
+      "name": "Vila Nova de Foz Côa",
+      "distrito": "Guarda",
+      "nuts3": "Douro",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.0526,
+        "lon": -7.1699
+      }
+    },
+    {
+      "code": "1001",
+      "slug": "alcobaca",
+      "name": "Alcobaça",
+      "distrito": "Leiria",
+      "nuts3": "Oeste",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.5524,
+        "lon": -8.9904
+      }
+    },
+    {
+      "code": "1002",
+      "slug": "alvaiazere",
+      "name": "Alvaiázere",
+      "distrito": "Leiria",
+      "nuts3": "Região de Leiria",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.8192,
+        "lon": -8.3954
+      }
+    },
+    {
+      "code": "1003",
+      "slug": "ansiao",
+      "name": "Ansião",
+      "distrito": "Leiria",
+      "nuts3": "Região de Leiria",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.9342,
+        "lon": -8.4387
+      }
+    },
+    {
+      "code": "1004",
+      "slug": "batalha",
+      "name": "Batalha",
+      "distrito": "Leiria",
+      "nuts3": "Região de Leiria",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.6371,
+        "lon": -8.7655
+      }
+    },
+    {
+      "code": "1005",
+      "slug": "bombarral",
+      "name": "Bombarral",
+      "distrito": "Leiria",
+      "nuts3": "Oeste",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.2841,
+        "lon": -9.1579
+      }
+    },
+    {
+      "code": "1006",
+      "slug": "caldas-da-rainha",
+      "name": "Caldas da Rainha",
+      "distrito": "Leiria",
+      "nuts3": "Oeste",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.4076,
+        "lon": -9.0882
+      }
+    },
+    {
+      "code": "1007",
+      "slug": "castanheira-de-pera",
+      "name": "Castanheira de Pêra",
+      "distrito": "Leiria",
+      "nuts3": "Região de Leiria",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.0199,
+        "lon": -8.1958
+      }
+    },
+    {
+      "code": "1008",
+      "slug": "figueiro-dos-vinhos",
+      "name": "Figueiró dos Vinhos",
+      "distrito": "Leiria",
+      "nuts3": "Região de Leiria",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.9252,
+        "lon": -8.2821
+      }
+    },
+    {
+      "code": "1009",
+      "slug": "leiria",
+      "name": "Leiria",
+      "distrito": "Leiria",
+      "nuts3": "Região de Leiria",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.7895,
+        "lon": -8.8023
+      }
+    },
+    {
+      "code": "1010",
+      "slug": "marinha-grande",
+      "name": "Marinha Grande",
+      "distrito": "Leiria",
+      "nuts3": "Região de Leiria",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.7852,
+        "lon": -8.9526
+      }
+    },
+    {
+      "code": "1011",
+      "slug": "nazare",
+      "name": "Nazaré",
+      "distrito": "Leiria",
+      "nuts3": "Oeste",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.5946,
+        "lon": -9.045
+      }
+    },
+    {
+      "code": "1012",
+      "slug": "obidos",
+      "name": "Óbidos",
+      "distrito": "Leiria",
+      "nuts3": "Oeste",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.3633,
+        "lon": -9.1893
+      }
+    },
+    {
+      "code": "1013",
+      "slug": "pedrogao-grande",
+      "name": "Pedrógão Grande",
+      "distrito": "Leiria",
+      "nuts3": "Região de Leiria",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.9349,
+        "lon": -8.1826
+      }
+    },
+    {
+      "code": "1014",
+      "slug": "peniche",
+      "name": "Peniche",
+      "distrito": "Leiria",
+      "nuts3": "Oeste",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.3387,
+        "lon": -9.3194
+      }
+    },
+    {
+      "code": "1015",
+      "slug": "pombal",
+      "name": "Pombal",
+      "distrito": "Leiria",
+      "nuts3": "Região de Leiria",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.9266,
+        "lon": -8.6777
+      }
+    },
+    {
+      "code": "1016",
+      "slug": "porto-de-mos",
+      "name": "Porto de Mós",
+      "distrito": "Leiria",
+      "nuts3": "Região de Leiria",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.5579,
+        "lon": -8.817
+      }
+    },
+    {
+      "code": "1101",
+      "slug": "alenquer",
+      "name": "Alenquer",
+      "distrito": "Lisboa",
+      "nuts3": "Oeste",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.0982,
+        "lon": -9.0391
+      }
+    },
+    {
+      "code": "1102",
+      "slug": "arruda-dos-vinhos",
+      "name": "Arruda dos Vinhos",
+      "distrito": "Lisboa",
+      "nuts3": "Oeste",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.9747,
+        "lon": -9.0942
+      }
+    },
+    {
+      "code": "1103",
+      "slug": "azambuja",
+      "name": "Azambuja",
+      "distrito": "Lisboa",
+      "nuts3": "Lezíria do Tejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.1337,
+        "lon": -8.8969
+      }
+    },
+    {
+      "code": "1104",
+      "slug": "cadaval",
+      "name": "Cadaval",
+      "distrito": "Lisboa",
+      "nuts3": "Oeste",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.2349,
+        "lon": -9.0675
+      }
+    },
+    {
+      "code": "1105",
+      "slug": "cascais",
+      "name": "Cascais",
+      "distrito": "Lisboa",
+      "nuts3": "Grande Lisboa",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.725,
+        "lon": -9.401
+      }
+    },
+    {
+      "code": "1106",
+      "slug": "lisboa",
+      "name": "Lisboa",
+      "distrito": "Lisboa",
+      "nuts3": "Grande Lisboa",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.7377,
+        "lon": -9.1568
+      }
+    },
+    {
+      "code": "1107",
+      "slug": "loures",
+      "name": "Loures",
+      "distrito": "Lisboa",
+      "nuts3": "Grande Lisboa",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.8613,
+        "lon": -9.1517
+      }
+    },
+    {
+      "code": "1108",
+      "slug": "lourinha",
+      "name": "Lourinhã",
+      "distrito": "Lisboa",
+      "nuts3": "Oeste",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.2465,
+        "lon": -9.2692
+      }
+    },
+    {
+      "code": "1109",
+      "slug": "mafra",
+      "name": "Mafra",
+      "distrito": "Lisboa",
+      "nuts3": "Grande Lisboa",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.9611,
+        "lon": -9.3089
+      }
+    },
+    {
+      "code": "1110",
+      "slug": "oeiras",
+      "name": "Oeiras",
+      "distrito": "Lisboa",
+      "nuts3": "Grande Lisboa",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.717,
+        "lon": -9.2763
+      }
+    },
+    {
+      "code": "1111",
+      "slug": "sintra",
+      "name": "Sintra",
+      "distrito": "Lisboa",
+      "nuts3": "Grande Lisboa",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.823,
+        "lon": -9.3577
+      }
+    },
+    {
+      "code": "1112",
+      "slug": "sobral-de-monte-agraco",
+      "name": "Sobral de Monte Agraço",
+      "distrito": "Lisboa",
+      "nuts3": "Oeste",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.9951,
+        "lon": -9.1607
+      }
+    },
+    {
+      "code": "1113",
+      "slug": "torres-vedras",
+      "name": "Torres Vedras",
+      "distrito": "Lisboa",
+      "nuts3": "Oeste",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.1049,
+        "lon": -9.2604
+      }
+    },
+    {
+      "code": "1114",
+      "slug": "vila-franca-de-xira",
+      "name": "Vila Franca de Xira",
+      "distrito": "Lisboa",
+      "nuts3": "Grande Lisboa",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.9221,
+        "lon": -8.9845
+      }
+    },
+    {
+      "code": "1115",
+      "slug": "amadora",
+      "name": "Amadora",
+      "distrito": "Lisboa",
+      "nuts3": "Grande Lisboa",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.7598,
+        "lon": -9.2295
+      }
+    },
+    {
+      "code": "1116",
+      "slug": "odivelas",
+      "name": "Odivelas",
+      "distrito": "Lisboa",
+      "nuts3": "Grande Lisboa",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.7979,
+        "lon": -9.1993
+      }
+    },
+    {
+      "code": "1201",
+      "slug": "alter-do-chao",
+      "name": "Alter do Chão",
+      "distrito": "Portalegre",
+      "nuts3": "Alto Alentejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.213,
+        "lon": -7.7249
+      }
+    },
+    {
+      "code": "1202",
+      "slug": "arronches",
+      "name": "Arronches",
+      "distrito": "Portalegre",
+      "nuts3": "Alto Alentejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.1169,
+        "lon": -7.2433
+      }
+    },
+    {
+      "code": "1203",
+      "slug": "avis",
+      "name": "Avis",
+      "distrito": "Portalegre",
+      "nuts3": "Alto Alentejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.0697,
+        "lon": -7.9129
+      }
+    },
+    {
+      "code": "1204",
+      "slug": "campo-maior",
+      "name": "Campo Maior",
+      "distrito": "Portalegre",
+      "nuts3": "Alto Alentejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.0262,
+        "lon": -7.0505
+      }
+    },
+    {
+      "code": "1205",
+      "slug": "castelo-de-vide",
+      "name": "Castelo de Vide",
+      "distrito": "Portalegre",
+      "nuts3": "Alto Alentejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.4646,
+        "lon": -7.4933
+      }
+    },
+    {
+      "code": "1206",
+      "slug": "crato",
+      "name": "Crato",
+      "distrito": "Portalegre",
+      "nuts3": "Alto Alentejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.3133,
+        "lon": -7.645
+      }
+    },
+    {
+      "code": "1207",
+      "slug": "elvas",
+      "name": "Elvas",
+      "distrito": "Portalegre",
+      "nuts3": "Alto Alentejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.9105,
+        "lon": -7.2289
+      }
+    },
+    {
+      "code": "1208",
+      "slug": "fronteira",
+      "name": "Fronteira",
+      "distrito": "Portalegre",
+      "nuts3": "Alto Alentejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.076,
+        "lon": -7.6266
+      }
+    },
+    {
+      "code": "1209",
+      "slug": "gaviao",
+      "name": "Gavião",
+      "distrito": "Portalegre",
+      "nuts3": "Alto Alentejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.4388,
+        "lon": -7.895
+      }
+    },
+    {
+      "code": "1210",
+      "slug": "marvao",
+      "name": "Marvão",
+      "distrito": "Portalegre",
+      "nuts3": "Alto Alentejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.4053,
+        "lon": -7.3628
+      }
+    },
+    {
+      "code": "1211",
+      "slug": "monforte",
+      "name": "Monforte",
+      "distrito": "Portalegre",
+      "nuts3": "Alto Alentejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.0479,
+        "lon": -7.4354
+      }
+    },
+    {
+      "code": "1212",
+      "slug": "nisa",
+      "name": "Nisa",
+      "distrito": "Portalegre",
+      "nuts3": "Alto Alentejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.5229,
+        "lon": -7.6676
+      }
+    },
+    {
+      "code": "1213",
+      "slug": "ponte-de-sor",
+      "name": "Ponte de Sor",
+      "distrito": "Portalegre",
+      "nuts3": "Alto Alentejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.1879,
+        "lon": -8.0824
+      }
+    },
+    {
+      "code": "1214",
+      "slug": "portalegre",
+      "name": "Portalegre",
+      "distrito": "Portalegre",
+      "nuts3": "Alto Alentejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.2693,
+        "lon": -7.3996
+      }
+    },
+    {
+      "code": "1215",
+      "slug": "sousel",
+      "name": "Sousel",
+      "distrito": "Portalegre",
+      "nuts3": "Alto Alentejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.9615,
+        "lon": -7.7395
+      }
+    },
+    {
+      "code": "1301",
+      "slug": "amarante",
+      "name": "Amarante",
+      "distrito": "Porto",
+      "nuts3": "Tâmega e Sousa",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.2725,
+        "lon": -8.0421
+      }
+    },
+    {
+      "code": "1302",
+      "slug": "baiao",
+      "name": "Baião",
+      "distrito": "Porto",
+      "nuts3": "Tâmega e Sousa",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.1576,
+        "lon": -7.9893
+      }
+    },
+    {
+      "code": "1303",
+      "slug": "felgueiras",
+      "name": "Felgueiras",
+      "distrito": "Porto",
+      "nuts3": "Tâmega e Sousa",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.3506,
+        "lon": -8.2016
+      }
+    },
+    {
+      "code": "1304",
+      "slug": "gondomar",
+      "name": "Gondomar",
+      "distrito": "Porto",
+      "nuts3": "Área Metropolitana do Porto",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.1096,
+        "lon": -8.483
+      }
+    },
+    {
+      "code": "1305",
+      "slug": "lousada",
+      "name": "Lousada",
+      "distrito": "Porto",
+      "nuts3": "Tâmega e Sousa",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.2855,
+        "lon": -8.2751
+      }
+    },
+    {
+      "code": "1306",
+      "slug": "maia",
+      "name": "Maia",
+      "distrito": "Porto",
+      "nuts3": "Área Metropolitana do Porto",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.2449,
+        "lon": -8.6013
+      }
+    },
+    {
+      "code": "1307",
+      "slug": "marco-de-canaveses",
+      "name": "Marco de Canaveses",
+      "distrito": "Porto",
+      "nuts3": "Tâmega e Sousa",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.1556,
+        "lon": -8.1583
+      }
+    },
+    {
+      "code": "1308",
+      "slug": "matosinhos",
+      "name": "Matosinhos",
+      "distrito": "Porto",
+      "nuts3": "Área Metropolitana do Porto",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.213,
+        "lon": -8.6714
+      }
+    },
+    {
+      "code": "1309",
+      "slug": "pacos-de-ferreira",
+      "name": "Paços de Ferreira",
+      "distrito": "Porto",
+      "nuts3": "Tâmega e Sousa",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.2885,
+        "lon": -8.38
+      }
+    },
+    {
+      "code": "1310",
+      "slug": "paredes",
+      "name": "Paredes",
+      "distrito": "Porto",
+      "nuts3": "Área Metropolitana do Porto",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.1815,
+        "lon": -8.3961
+      }
+    },
+    {
+      "code": "1311",
+      "slug": "penafiel",
+      "name": "Penafiel",
+      "distrito": "Porto",
+      "nuts3": "Tâmega e Sousa",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.1506,
+        "lon": -8.2938
+      }
+    },
+    {
+      "code": "1312",
+      "slug": "porto",
+      "name": "Porto",
+      "distrito": "Porto",
+      "nuts3": "Área Metropolitana do Porto",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.1617,
+        "lon": -8.6209
+      }
+    },
+    {
+      "code": "1313",
+      "slug": "povoa-de-varzim",
+      "name": "Póvoa de Varzim",
+      "distrito": "Porto",
+      "nuts3": "Área Metropolitana do Porto",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.4191,
+        "lon": -8.7179
+      }
+    },
+    {
+      "code": "1314",
+      "slug": "santo-tirso",
+      "name": "Santo Tirso",
+      "distrito": "Porto",
+      "nuts3": "Área Metropolitana do Porto",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.3209,
+        "lon": -8.444
+      }
+    },
+    {
+      "code": "1315",
+      "slug": "valongo",
+      "name": "Valongo",
+      "distrito": "Porto",
+      "nuts3": "Área Metropolitana do Porto",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.2067,
+        "lon": -8.4942
+      }
+    },
+    {
+      "code": "1316",
+      "slug": "vila-do-conde",
+      "name": "Vila do Conde",
+      "distrito": "Porto",
+      "nuts3": "Área Metropolitana do Porto",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.338,
+        "lon": -8.6829
+      }
+    },
+    {
+      "code": "1317",
+      "slug": "vila-nova-de-gaia",
+      "name": "Vila Nova de Gaia",
+      "distrito": "Porto",
+      "nuts3": "Área Metropolitana do Porto",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.0744,
+        "lon": -8.5805
+      }
+    },
+    {
+      "code": "1318",
+      "slug": "trofa",
+      "name": "Trofa",
+      "distrito": "Porto",
+      "nuts3": "Área Metropolitana do Porto",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.3114,
+        "lon": -8.5673
+      }
+    },
+    {
+      "code": "1401",
+      "slug": "abrantes",
+      "name": "Abrantes",
+      "distrito": "Santarém",
+      "nuts3": "Médio Tejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.4263,
+        "lon": -8.1579
+      }
+    },
+    {
+      "code": "1402",
+      "slug": "alcanena",
+      "name": "Alcanena",
+      "distrito": "Santarém",
+      "nuts3": "Médio Tejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.4724,
+        "lon": -8.6893
+      }
+    },
+    {
+      "code": "1403",
+      "slug": "almeirim",
+      "name": "Almeirim",
+      "distrito": "Santarém",
+      "nuts3": "Lezíria do Tejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.1589,
+        "lon": -8.58
+      }
+    },
+    {
+      "code": "1404",
+      "slug": "alpiarca",
+      "name": "Alpiarça",
+      "distrito": "Santarém",
+      "nuts3": "Lezíria do Tejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.2411,
+        "lon": -8.5706
+      }
+    },
+    {
+      "code": "1405",
+      "slug": "benavente",
+      "name": "Benavente",
+      "distrito": "Santarém",
+      "nuts3": "Lezíria do Tejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.8678,
+        "lon": -8.8111
+      }
+    },
+    {
+      "code": "1406",
+      "slug": "cartaxo",
+      "name": "Cartaxo",
+      "distrito": "Santarém",
+      "nuts3": "Lezíria do Tejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.1458,
+        "lon": -8.7896
+      }
+    },
+    {
+      "code": "1407",
+      "slug": "chamusca",
+      "name": "Chamusca",
+      "distrito": "Santarém",
+      "nuts3": "Lezíria do Tejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.2717,
+        "lon": -8.3804
+      }
+    },
+    {
+      "code": "1408",
+      "slug": "constancia",
+      "name": "Constância",
+      "distrito": "Santarém",
+      "nuts3": "Médio Tejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.4257,
+        "lon": -8.2915
+      }
+    },
+    {
+      "code": "1409",
+      "slug": "coruche",
+      "name": "Coruche",
+      "distrito": "Santarém",
+      "nuts3": "Lezíria do Tejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.9402,
+        "lon": -8.4475
+      }
+    },
+    {
+      "code": "1410",
+      "slug": "entroncamento",
+      "name": "Entroncamento",
+      "distrito": "Santarém",
+      "nuts3": "Médio Tejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.4644,
+        "lon": -8.4787
+      }
+    },
+    {
+      "code": "1411",
+      "slug": "ferreira-do-zezere",
+      "name": "Ferreira do Zêzere",
+      "distrito": "Santarém",
+      "nuts3": "Médio Tejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.7214,
+        "lon": -8.3169
+      }
+    },
+    {
+      "code": "1412",
+      "slug": "golega",
+      "name": "Golegã",
+      "distrito": "Santarém",
+      "nuts3": "Lezíria do Tejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.3821,
+        "lon": -8.511
+      }
+    },
+    {
+      "code": "1413",
+      "slug": "macao",
+      "name": "Mação",
+      "distrito": "Santarém",
+      "nuts3": "Médio Tejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.6052,
+        "lon": -7.9749
+      }
+    },
+    {
+      "code": "1414",
+      "slug": "rio-maior",
+      "name": "Rio Maior",
+      "distrito": "Santarém",
+      "nuts3": "Lezíria do Tejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.3289,
+        "lon": -8.9014
+      }
+    },
+    {
+      "code": "1415",
+      "slug": "salvaterra-de-magos",
+      "name": "Salvaterra de Magos",
+      "distrito": "Santarém",
+      "nuts3": "Lezíria do Tejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.0467,
+        "lon": -8.6878
+      }
+    },
+    {
+      "code": "1416",
+      "slug": "santarem",
+      "name": "Santarém",
+      "distrito": "Santarém",
+      "nuts3": "Lezíria do Tejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.337,
+        "lon": -8.7292
+      }
+    },
+    {
+      "code": "1417",
+      "slug": "sardoal",
+      "name": "Sardoal",
+      "distrito": "Santarém",
+      "nuts3": "Médio Tejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.563,
+        "lon": -8.1385
+      }
+    },
+    {
+      "code": "1418",
+      "slug": "tomar",
+      "name": "Tomar",
+      "distrito": "Santarém",
+      "nuts3": "Médio Tejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.6029,
+        "lon": -8.3868
+      }
+    },
+    {
+      "code": "1419",
+      "slug": "torres-novas",
+      "name": "Torres Novas",
+      "distrito": "Santarém",
+      "nuts3": "Médio Tejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.5056,
+        "lon": -8.5508
+      }
+    },
+    {
+      "code": "1420",
+      "slug": "vila-nova-da-barquinha",
+      "name": "Vila Nova da Barquinha",
+      "distrito": "Santarém",
+      "nuts3": "Médio Tejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.4817,
+        "lon": -8.4004
+      }
+    },
+    {
+      "code": "1421",
+      "slug": "ourem",
+      "name": "Ourém",
+      "distrito": "Santarém",
+      "nuts3": "Médio Tejo",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 39.6924,
+        "lon": -8.5742
+      }
+    },
+    {
+      "code": "1501",
+      "slug": "alcacer-do-sal",
+      "name": "Alcácer do Sal",
+      "distrito": "Setúbal",
+      "nuts3": "Alentejo Litoral",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.3695,
+        "lon": -8.4809
+      }
+    },
+    {
+      "code": "1502",
+      "slug": "alcochete",
+      "name": "Alcochete",
+      "distrito": "Setúbal",
+      "nuts3": "Península de Setúbal",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.7356,
+        "lon": -8.9159
+      }
+    },
+    {
+      "code": "1503",
+      "slug": "almada",
+      "name": "Almada",
+      "distrito": "Setúbal",
+      "nuts3": "Península de Setúbal",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.6356,
+        "lon": -9.1931
+      }
+    },
+    {
+      "code": "1504",
+      "slug": "barreiro",
+      "name": "Barreiro",
+      "distrito": "Setúbal",
+      "nuts3": "Península de Setúbal",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.6284,
+        "lon": -9.045
+      }
+    },
+    {
+      "code": "1505",
+      "slug": "grandola",
+      "name": "Grândola",
+      "distrito": "Setúbal",
+      "nuts3": "Alentejo Litoral",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.1855,
+        "lon": -8.5814
+      }
+    },
+    {
+      "code": "1506",
+      "slug": "moita",
+      "name": "Moita",
+      "distrito": "Setúbal",
+      "nuts3": "Península de Setúbal",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.6535,
+        "lon": -9.0014
+      }
+    },
+    {
+      "code": "1507",
+      "slug": "montijo",
+      "name": "Montijo",
+      "distrito": "Setúbal",
+      "nuts3": "Península de Setúbal",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.7299,
+        "lon": -8.6936
+      }
+    },
+    {
+      "code": "1508",
+      "slug": "palmela",
+      "name": "Palmela",
+      "distrito": "Setúbal",
+      "nuts3": "Península de Setúbal",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.6178,
+        "lon": -8.8066
+      }
+    },
+    {
+      "code": "1509",
+      "slug": "santiago-do-cacem",
+      "name": "Santiago do Cacém",
+      "distrito": "Setúbal",
+      "nuts3": "Alentejo Litoral",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 37.9531,
+        "lon": -8.5681
+      }
+    },
+    {
+      "code": "1510",
+      "slug": "seixal",
+      "name": "Seixal",
+      "distrito": "Setúbal",
+      "nuts3": "Península de Setúbal",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.6046,
+        "lon": -9.1088
+      }
+    },
+    {
+      "code": "1511",
+      "slug": "sesimbra",
+      "name": "Sesimbra",
+      "distrito": "Setúbal",
+      "nuts3": "Península de Setúbal",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.4949,
+        "lon": -9.1201
+      }
+    },
+    {
+      "code": "1512",
+      "slug": "setubal",
+      "name": "Setúbal",
+      "distrito": "Setúbal",
+      "nuts3": "Península de Setúbal",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 38.5161,
+        "lon": -8.8875
+      }
+    },
+    {
+      "code": "1513",
+      "slug": "sines",
+      "name": "Sines",
+      "distrito": "Setúbal",
+      "nuts3": "Alentejo Litoral",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 37.9249,
+        "lon": -8.7778
+      }
+    },
+    {
+      "code": "1601",
+      "slug": "arcos-de-valdevez",
+      "name": "Arcos de Valdevez",
+      "distrito": "Viana do Castelo",
+      "nuts3": "Alto Minho",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.9029,
+        "lon": -8.3645
+      }
+    },
+    {
+      "code": "1602",
+      "slug": "caminha",
+      "name": "Caminha",
+      "distrito": "Viana do Castelo",
+      "nuts3": "Alto Minho",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.8476,
+        "lon": -8.7909
+      }
+    },
+    {
+      "code": "1603",
+      "slug": "melgaco",
+      "name": "Melgaço",
+      "distrito": "Viana do Castelo",
+      "nuts3": "Alto Minho",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 42.0496,
+        "lon": -8.2133
+      }
+    },
+    {
+      "code": "1604",
+      "slug": "moncao",
+      "name": "Monção",
+      "distrito": "Viana do Castelo",
+      "nuts3": "Alto Minho",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 42.0272,
+        "lon": -8.4264
+      }
+    },
+    {
+      "code": "1605",
+      "slug": "paredes-de-coura",
+      "name": "Paredes de Coura",
+      "distrito": "Viana do Castelo",
+      "nuts3": "Alto Minho",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.9102,
+        "lon": -8.5721
+      }
+    },
+    {
+      "code": "1606",
+      "slug": "ponte-da-barca",
+      "name": "Ponte da Barca",
+      "distrito": "Viana do Castelo",
+      "nuts3": "Alto Minho",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.8067,
+        "lon": -8.3098
+      }
+    },
+    {
+      "code": "1607",
+      "slug": "ponte-de-lima",
+      "name": "Ponte de Lima",
+      "distrito": "Viana do Castelo",
+      "nuts3": "Alto Minho",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.7574,
+        "lon": -8.5875
+      }
+    },
+    {
+      "code": "1608",
+      "slug": "valenca",
+      "name": "Valença",
+      "distrito": "Viana do Castelo",
+      "nuts3": "Alto Minho",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.9983,
+        "lon": -8.6064
+      }
+    },
+    {
+      "code": "1609",
+      "slug": "viana-do-castelo",
+      "name": "Viana do Castelo",
+      "distrito": "Viana do Castelo",
+      "nuts3": "Alto Minho",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.717,
+        "lon": -8.7594
+      }
+    },
+    {
+      "code": "1610",
+      "slug": "vila-nova-de-cerveira",
+      "name": "Vila Nova de Cerveira",
+      "distrito": "Viana do Castelo",
+      "nuts3": "Alto Minho",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.9173,
+        "lon": -8.7066
+      }
+    },
+    {
+      "code": "1701",
+      "slug": "alijo",
+      "name": "Alijó",
+      "distrito": "Vila Real",
+      "nuts3": "Douro",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.3038,
+        "lon": -7.486
+      }
+    },
+    {
+      "code": "1702",
+      "slug": "boticas",
+      "name": "Boticas",
+      "distrito": "Vila Real",
+      "nuts3": "Alto Tâmega e Barroso",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.6759,
+        "lon": -7.734
+      }
+    },
+    {
+      "code": "1703",
+      "slug": "chaves",
+      "name": "Chaves",
+      "distrito": "Vila Real",
+      "nuts3": "Alto Tâmega e Barroso",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.7502,
+        "lon": -7.4371
+      }
+    },
+    {
+      "code": "1704",
+      "slug": "mesao-frio",
+      "name": "Mesão Frio",
+      "distrito": "Vila Real",
+      "nuts3": "Douro",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.1639,
+        "lon": -7.871
+      }
+    },
+    {
+      "code": "1705",
+      "slug": "mondim-de-basto",
+      "name": "Mondim de Basto",
+      "distrito": "Vila Real",
+      "nuts3": "Ave",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.3887,
+        "lon": -7.8951
+      }
+    },
+    {
+      "code": "1706",
+      "slug": "montalegre",
+      "name": "Montalegre",
+      "distrito": "Vila Real",
+      "nuts3": "Alto Tâmega e Barroso",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.7756,
+        "lon": -7.8514
+      }
+    },
+    {
+      "code": "1707",
+      "slug": "murca",
+      "name": "Murça",
+      "distrito": "Vila Real",
+      "nuts3": "Douro",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.4224,
+        "lon": -7.4407
+      }
+    },
+    {
+      "code": "1708",
+      "slug": "peso-da-regua",
+      "name": "Peso da Régua",
+      "distrito": "Vila Real",
+      "nuts3": "Douro",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.1833,
+        "lon": -7.7688
+      }
+    },
+    {
+      "code": "1709",
+      "slug": "ribeira-de-pena",
+      "name": "Ribeira de Pena",
+      "distrito": "Vila Real",
+      "nuts3": "Alto Tâmega e Barroso",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.5089,
+        "lon": -7.797
+      }
+    },
+    {
+      "code": "1710",
+      "slug": "sabrosa",
+      "name": "Sabrosa",
+      "distrito": "Vila Real",
+      "nuts3": "Douro",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.2524,
+        "lon": -7.5986
+      }
+    },
+    {
+      "code": "1711",
+      "slug": "santa-marta-de-penaguiao",
+      "name": "Santa Marta de Penaguião",
+      "distrito": "Vila Real",
+      "nuts3": "Douro",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.2281,
+        "lon": -7.8023
+      }
+    },
+    {
+      "code": "1712",
+      "slug": "valpacos",
+      "name": "Valpaços",
+      "distrito": "Vila Real",
+      "nuts3": "Alto Tâmega e Barroso",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.6118,
+        "lon": -7.3413
+      }
+    },
+    {
+      "code": "1713",
+      "slug": "vila-pouca-de-aguiar",
+      "name": "Vila Pouca de Aguiar",
+      "distrito": "Vila Real",
+      "nuts3": "Alto Tâmega e Barroso",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.511,
+        "lon": -7.6233
+      }
+    },
+    {
+      "code": "1714",
+      "slug": "vila-real",
+      "name": "Vila Real",
+      "distrito": "Vila Real",
+      "nuts3": "Douro",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.3117,
+        "lon": -7.7386
+      }
+    },
+    {
+      "code": "1801",
+      "slug": "armamar",
+      "name": "Armamar",
+      "distrito": "Viseu",
+      "nuts3": "Douro",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.0949,
+        "lon": -7.6776
+      }
+    },
+    {
+      "code": "1802",
+      "slug": "carregal-do-sal",
+      "name": "Carregal do Sal",
+      "distrito": "Viseu",
+      "nuts3": "Viseu Dão Lafões",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.4498,
+        "lon": -7.988
+      }
+    },
+    {
+      "code": "1803",
+      "slug": "castro-daire",
+      "name": "Castro Daire",
+      "distrito": "Viseu",
+      "nuts3": "Viseu Dão Lafões",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.9129,
+        "lon": -7.9329
+      }
+    },
+    {
+      "code": "1804",
+      "slug": "cinfaes",
+      "name": "Cinfães",
+      "distrito": "Viseu",
+      "nuts3": "Tâmega e Sousa",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.0352,
+        "lon": -8.1026
+      }
+    },
+    {
+      "code": "1805",
+      "slug": "lamego",
+      "name": "Lamego",
+      "distrito": "Viseu",
+      "nuts3": "Douro",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.0807,
+        "lon": -7.8225
+      }
+    },
+    {
+      "code": "1806",
+      "slug": "mangualde",
+      "name": "Mangualde",
+      "distrito": "Viseu",
+      "nuts3": "Viseu Dão Lafões",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.5949,
+        "lon": -7.7201
+      }
+    },
+    {
+      "code": "1807",
+      "slug": "moimenta-da-beira",
+      "name": "Moimenta da Beira",
+      "distrito": "Viseu",
+      "nuts3": "Douro",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.9643,
+        "lon": -7.6386
+      }
+    },
+    {
+      "code": "1808",
+      "slug": "mortagua",
+      "name": "Mortágua",
+      "distrito": "Viseu",
+      "nuts3": "Região de Coimbra",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.4195,
+        "lon": -8.2532
+      }
+    },
+    {
+      "code": "1809",
+      "slug": "nelas",
+      "name": "Nelas",
+      "distrito": "Viseu",
+      "nuts3": "Viseu Dão Lafões",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.5269,
+        "lon": -7.8652
+      }
+    },
+    {
+      "code": "1810",
+      "slug": "oliveira-de-frades",
+      "name": "Oliveira de Frades",
+      "distrito": "Viseu",
+      "nuts3": "Viseu Dão Lafões",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.7037,
+        "lon": -8.2384
+      }
+    },
+    {
+      "code": "1811",
+      "slug": "penalva-do-castelo",
+      "name": "Penalva do Castelo",
+      "distrito": "Viseu",
+      "nuts3": "Viseu Dão Lafões",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.6713,
+        "lon": -7.6559
+      }
+    },
+    {
+      "code": "1812",
+      "slug": "penedono",
+      "name": "Penedono",
+      "distrito": "Viseu",
+      "nuts3": "Douro",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.9912,
+        "lon": -7.3951
+      }
+    },
+    {
+      "code": "1813",
+      "slug": "resende",
+      "name": "Resende",
+      "distrito": "Viseu",
+      "nuts3": "Tâmega e Sousa",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.0762,
+        "lon": -7.9398
+      }
+    },
+    {
+      "code": "1814",
+      "slug": "santa-comba-dao",
+      "name": "Santa Comba Dão",
+      "distrito": "Viseu",
+      "nuts3": "Viseu Dão Lafões",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.4006,
+        "lon": -8.1156
+      }
+    },
+    {
+      "code": "1815",
+      "slug": "sao-joao-da-pesqueira",
+      "name": "São João da Pesqueira",
+      "distrito": "Viseu",
+      "nuts3": "Douro",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.1185,
+        "lon": -7.438
+      }
+    },
+    {
+      "code": "1816",
+      "slug": "sao-pedro-do-sul",
+      "name": "São Pedro do Sul",
+      "distrito": "Viseu",
+      "nuts3": "Viseu Dão Lafões",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.8164,
+        "lon": -8.0946
+      }
+    },
+    {
+      "code": "1817",
+      "slug": "satao",
+      "name": "Sátão",
+      "distrito": "Viseu",
+      "nuts3": "Viseu Dão Lafões",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.7703,
+        "lon": -7.674
+      }
+    },
+    {
+      "code": "1818",
+      "slug": "sernancelhe",
+      "name": "Sernancelhe",
+      "distrito": "Viseu",
+      "nuts3": "Douro",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.91,
+        "lon": -7.5071
+      }
+    },
+    {
+      "code": "1819",
+      "slug": "tabuaco",
+      "name": "Tabuaço",
+      "distrito": "Viseu",
+      "nuts3": "Douro",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.0943,
+        "lon": -7.5656
+      }
+    },
+    {
+      "code": "1820",
+      "slug": "tarouca",
+      "name": "Tarouca",
+      "distrito": "Viseu",
+      "nuts3": "Douro",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 41.0139,
+        "lon": -7.7621
+      }
+    },
+    {
+      "code": "1821",
+      "slug": "tondela",
+      "name": "Tondela",
+      "distrito": "Viseu",
+      "nuts3": "Viseu Dão Lafões",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.5434,
+        "lon": -8.1227
+      }
+    },
+    {
+      "code": "1822",
+      "slug": "vila-nova-de-paiva",
+      "name": "Vila Nova de Paiva",
+      "distrito": "Viseu",
+      "nuts3": "Viseu Dão Lafões",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.8723,
+        "lon": -7.7634
+      }
+    },
+    {
+      "code": "1823",
+      "slug": "viseu",
+      "name": "Viseu",
+      "distrito": "Viseu",
+      "nuts3": "Viseu Dão Lafões",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.688,
+        "lon": -7.9056
+      }
+    },
+    {
+      "code": "1824",
+      "slug": "vouzela",
+      "name": "Vouzela",
+      "distrito": "Viseu",
+      "nuts3": "Viseu Dão Lafões",
+      "region": "continente",
+      "timezone": "Europe/Lisbon",
+      "centroid": {
+        "lat": 40.675,
+        "lon": -8.1392
+      }
+    },
+    {
+      "code": "3101",
+      "slug": "calheta",
+      "name": "Calheta",
+      "distrito": "Ilha da Madeira",
+      "nuts3": "Região Autónoma da Madeira",
+      "region": "madeira",
+      "timezone": "Atlantic/Madeira",
+      "centroid": {
+        "lat": 32.7703,
+        "lon": -17.1823
+      }
+    },
+    {
+      "code": "3102",
+      "slug": "camara-de-lobos",
+      "name": "Câmara de Lobos",
+      "distrito": "Ilha da Madeira",
+      "nuts3": "Região Autónoma da Madeira",
+      "region": "madeira",
+      "timezone": "Atlantic/Madeira",
+      "centroid": {
+        "lat": 32.7023,
+        "lon": -16.9767
+      }
+    },
+    {
+      "code": "3103",
+      "slug": "funchal",
+      "name": "Funchal",
+      "distrito": "Ilha da Madeira",
+      "nuts3": "Região Autónoma da Madeira",
+      "region": "madeira",
+      "timezone": "Atlantic/Madeira",
+      "centroid": {
+        "lat": 32.5886,
+        "lon": -16.883
+      }
+    },
+    {
+      "code": "3104",
+      "slug": "machico",
+      "name": "Machico",
+      "distrito": "Ilha da Madeira",
+      "nuts3": "Região Autónoma da Madeira",
+      "region": "madeira",
+      "timezone": "Atlantic/Madeira",
+      "centroid": {
+        "lat": 32.7408,
+        "lon": -16.8023
+      }
+    },
+    {
+      "code": "3105",
+      "slug": "ponta-do-sol",
+      "name": "Ponta do Sol",
+      "distrito": "Ilha da Madeira",
+      "nuts3": "Região Autónoma da Madeira",
+      "region": "madeira",
+      "timezone": "Atlantic/Madeira",
+      "centroid": {
+        "lat": 32.7227,
+        "lon": -17.0939
+      }
+    },
+    {
+      "code": "3106",
+      "slug": "porto-moniz",
+      "name": "Porto Moniz",
+      "distrito": "Ilha da Madeira",
+      "nuts3": "Região Autónoma da Madeira",
+      "region": "madeira",
+      "timezone": "Atlantic/Madeira",
+      "centroid": {
+        "lat": 32.817,
+        "lon": -17.1467
+      }
+    },
+    {
+      "code": "3107",
+      "slug": "ribeira-brava",
+      "name": "Ribeira Brava",
+      "distrito": "Ilha da Madeira",
+      "nuts3": "Região Autónoma da Madeira",
+      "region": "madeira",
+      "timezone": "Atlantic/Madeira",
+      "centroid": {
+        "lat": 32.709,
+        "lon": -17.0325
+      }
+    },
+    {
+      "code": "3108",
+      "slug": "santa-cruz",
+      "name": "Santa Cruz",
+      "distrito": "Ilha da Madeira",
+      "nuts3": "Região Autónoma da Madeira",
+      "region": "madeira",
+      "timezone": "Atlantic/Madeira",
+      "centroid": {
+        "lat": 32.6591,
+        "lon": -16.7802
+      }
+    },
+    {
+      "code": "3109",
+      "slug": "santana",
+      "name": "Santana",
+      "distrito": "Ilha da Madeira",
+      "nuts3": "Região Autónoma da Madeira",
+      "region": "madeira",
+      "timezone": "Atlantic/Madeira",
+      "centroid": {
+        "lat": 32.7813,
+        "lon": -16.9051
+      }
+    },
+    {
+      "code": "3110",
+      "slug": "sao-vicente",
+      "name": "São Vicente",
+      "distrito": "Ilha da Madeira",
+      "nuts3": "Região Autónoma da Madeira",
+      "region": "madeira",
+      "timezone": "Atlantic/Madeira",
+      "centroid": {
+        "lat": 32.7871,
+        "lon": -17.0109
+      }
+    },
+    {
+      "code": "3201",
+      "slug": "porto-santo",
+      "name": "Porto Santo",
+      "distrito": "Ilha de Porto Santo",
+      "nuts3": "Região Autónoma da Madeira",
+      "region": "madeira",
+      "timezone": "Atlantic/Madeira",
+      "centroid": {
+        "lat": 33.0666,
+        "lon": -16.3438
+      }
+    },
+    {
+      "code": "4101",
+      "slug": "vila-do-porto",
+      "name": "Vila do Porto",
+      "distrito": "Ilha de Santa Maria",
+      "nuts3": "Região Autónoma dos Açores",
+      "region": "acores",
+      "timezone": "Atlantic/Azores",
+      "centroid": {
+        "lat": 36.9723,
+        "lon": -25.0994
+      }
+    },
+    {
+      "code": "4201",
+      "slug": "lagoa-ilha-de-sao-miguel",
+      "name": "Lagoa",
+      "distrito": "Ilha de São Miguel",
+      "nuts3": "Região Autónoma dos Açores",
+      "region": "acores",
+      "timezone": "Atlantic/Azores",
+      "centroid": {
+        "lat": 37.7459,
+        "lon": -25.5358
+      }
+    },
+    {
+      "code": "4202",
+      "slug": "nordeste",
+      "name": "Nordeste",
+      "distrito": "Ilha de São Miguel",
+      "nuts3": "Região Autónoma dos Açores",
+      "region": "acores",
+      "timezone": "Atlantic/Azores",
+      "centroid": {
+        "lat": 37.8235,
+        "lon": -25.2169
+      }
+    },
+    {
+      "code": "4203",
+      "slug": "ponta-delgada",
+      "name": "Ponta Delgada",
+      "distrito": "Ilha de São Miguel",
+      "nuts3": "Região Autónoma dos Açores",
+      "region": "acores",
+      "timezone": "Atlantic/Azores",
+      "centroid": {
+        "lat": 37.8194,
+        "lon": -25.7287
+      }
+    },
+    {
+      "code": "4204",
+      "slug": "povoacao",
+      "name": "Povoação",
+      "distrito": "Ilha de São Miguel",
+      "nuts3": "Região Autónoma dos Açores",
+      "region": "acores",
+      "timezone": "Atlantic/Azores",
+      "centroid": {
+        "lat": 37.766,
+        "lon": -25.2602
+      }
+    },
+    {
+      "code": "4205",
+      "slug": "ribeira-grande",
+      "name": "Ribeira Grande",
+      "distrito": "Ilha de São Miguel",
+      "nuts3": "Região Autónoma dos Açores",
+      "region": "acores",
+      "timezone": "Atlantic/Azores",
+      "centroid": {
+        "lat": 37.8043,
+        "lon": -25.455
+      }
+    },
+    {
+      "code": "4206",
+      "slug": "vila-franca-do-campo",
+      "name": "Vila Franca do Campo",
+      "distrito": "Ilha de São Miguel",
+      "nuts3": "Região Autónoma dos Açores",
+      "region": "acores",
+      "timezone": "Atlantic/Azores",
+      "centroid": {
+        "lat": 37.7445,
+        "lon": -25.4178
+      }
+    },
+    {
+      "code": "4301",
+      "slug": "angra-do-heroismo",
+      "name": "Angra do Heroísmo",
+      "distrito": "Ilha Terceira",
+      "nuts3": "Região Autónoma dos Açores",
+      "region": "acores",
+      "timezone": "Atlantic/Azores",
+      "centroid": {
+        "lat": 38.7082,
+        "lon": -27.2489
+      }
+    },
+    {
+      "code": "4302",
+      "slug": "praia-da-vitoria",
+      "name": "Praia da Vitória",
+      "distrito": "Ilha Terceira",
+      "nuts3": "Região Autónoma dos Açores",
+      "region": "acores",
+      "timezone": "Atlantic/Azores",
+      "centroid": {
+        "lat": 38.7469,
+        "lon": -27.1553
+      }
+    },
+    {
+      "code": "4401",
+      "slug": "santa-cruz-da-graciosa",
+      "name": "Santa Cruz da Graciosa",
+      "distrito": "Ilha da Graciosa",
+      "nuts3": "Região Autónoma dos Açores",
+      "region": "acores",
+      "timezone": "Atlantic/Azores",
+      "centroid": {
+        "lat": 39.0522,
+        "lon": -28.0102
+      }
+    },
+    {
+      "code": "4501",
+      "slug": "calheta-de-sao-jorge",
+      "name": "Calheta de São Jorge",
+      "distrito": "Ilha de São Jorge",
+      "nuts3": "Região Autónoma dos Açores",
+      "region": "acores",
+      "timezone": "Atlantic/Azores",
+      "centroid": {
+        "lat": 38.5942,
+        "lon": -27.9142
+      }
+    },
+    {
+      "code": "4502",
+      "slug": "velas",
+      "name": "Velas",
+      "distrito": "Ilha de São Jorge",
+      "nuts3": "Região Autónoma dos Açores",
+      "region": "acores",
+      "timezone": "Atlantic/Azores",
+      "centroid": {
+        "lat": 38.6832,
+        "lon": -28.1505
+      }
+    },
+    {
+      "code": "4601",
+      "slug": "lajes-do-pico",
+      "name": "Lajes do Pico",
+      "distrito": "Ilha do Pico",
+      "nuts3": "Região Autónoma dos Açores",
+      "region": "acores",
+      "timezone": "Atlantic/Azores",
+      "centroid": {
+        "lat": 38.43,
+        "lon": -28.2239
+      }
+    },
+    {
+      "code": "4602",
+      "slug": "madalena",
+      "name": "Madalena",
+      "distrito": "Ilha do Pico",
+      "nuts3": "Região Autónoma dos Açores",
+      "region": "acores",
+      "timezone": "Atlantic/Azores",
+      "centroid": {
+        "lat": 38.4858,
+        "lon": -28.4626
+      }
+    },
+    {
+      "code": "4603",
+      "slug": "sao-roque-do-pico",
+      "name": "São Roque do Pico",
+      "distrito": "Ilha do Pico",
+      "nuts3": "Região Autónoma dos Açores",
+      "region": "acores",
+      "timezone": "Atlantic/Azores",
+      "centroid": {
+        "lat": 38.4954,
+        "lon": -28.3163
+      }
+    },
+    {
+      "code": "4701",
+      "slug": "horta",
+      "name": "Horta",
+      "distrito": "Ilha do Faial",
+      "nuts3": "Região Autónoma dos Açores",
+      "region": "acores",
+      "timezone": "Atlantic/Azores",
+      "centroid": {
+        "lat": 38.5781,
+        "lon": -28.7002
+      }
+    },
+    {
+      "code": "4801",
+      "slug": "lajes-das-flores",
+      "name": "Lajes das Flores",
+      "distrito": "Ilha das Flores",
+      "nuts3": "Região Autónoma dos Açores",
+      "region": "acores",
+      "timezone": "Atlantic/Azores",
+      "centroid": {
+        "lat": 39.4137,
+        "lon": -31.2142
+      }
+    },
+    {
+      "code": "4802",
+      "slug": "santa-cruz-das-flores",
+      "name": "Santa Cruz das Flores",
+      "distrito": "Ilha das Flores",
+      "nuts3": "Região Autónoma dos Açores",
+      "region": "acores",
+      "timezone": "Atlantic/Azores",
+      "centroid": {
+        "lat": 39.4715,
+        "lon": -31.1922
+      }
+    },
+    {
+      "code": "4901",
+      "slug": "corvo",
+      "name": "Corvo",
+      "distrito": "Ilha do Corvo",
+      "nuts3": "Região Autónoma dos Açores",
+      "region": "acores",
+      "timezone": "Atlantic/Azores",
+      "centroid": {
+        "lat": 39.6999,
+        "lon": -31.1059
+      }
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "source": "https://www.gov.pt/linhas-uteis",
+  "accessedAt": "2026-12-12",
+  "note": "Snapshot of the official listing, kept as verification evidence. Not published.",
+  "items": [
+    {
+      "name": "Centro de Contacto Empresas",
+      "phoneNumber": "210 489 011",
+      "time": ["Dias úteis das 9h às 18h."],
+      "entity": "Agência para a Reforma Tecnológica do Estado, IP"
+    },
+    {
+      "name": "Linha Registos",
+      "phoneNumber": "211 950 500",
+      "time": [
+        "Para atendimentos do Cartão de Cidadão, disponível 24h por dia, todos os dias.",
+        "Para os restantes serviços, dias úteis das 9h às 17h."
+      ],
+      "entity": "Instituto dos Registos e do Notariado",
+      "description": "Os serviços da Linha Registos são dinâmicos e acompanham as necessidades dos cidadãos e empresas no relacionamento com os serviços de registo."
+    },
+    {
+      "name": "Emergência médica",
+      "phoneNumber": "112",
+      "time": ["Disponível 24h por dia, todos os dias."],
+      "entity": "Secretaria-Geral do Ministério da Administração Interna",
+      "description": "O **112** é o número de telefone de emergência único europeu, disponível em toda a União Europeia.\n\nAs chamadas são gratuitas."
+    },
+    {
+      "name": "Linha SOS Ambiente e Território",
+      "phoneNumber": "808 200 520",
+      "time": ["Disponível 24h por dia, todos os dias."],
+      "entity": "Guarda Nacional Republicana",
+      "description": "Através da Linha SOS Ambiente e Território poderá expor situações que possam violar a legislação ambiental e os instrumentos de ordenamento do território."
+    },
+    {
+      "name": "Linha da Autoridade para as Condições de Trabalho",
+      "phoneNumber": "300 069 300",
+      "time": ["Dias úteis das 9h30 às 12h e das 14h às 17h."],
+      "entity": "Autoridade para as Condições do Trabalho",
+      "description": "Através da Linha da Autoridade para as Condições de Trabalho pode obter atendimento informativo telefónico.\n\nO valor da chamada é o de uma chamada para a rede fixa."
+    },
+    {
+      "name": "Linha do Cidadão com Deficiência",
+      "phoneNumber": "800 208 462",
+      "time": ["Dias úteis das 9h30 às 17h30."],
+      "entity": "Provedoria de Justiça",
+      "description": "A Linha do Cidadão com Deficiência presta informações sobre os direitos e apoios que assistem a cidadãos com algum tipo de deficiência, nomeadamente em áreas como a saúde, segurança social, habitação, equipamentos e serviços.\n\nAs chamadas são gratuitas."
+    },
+    {
+      "name": "Linha do Cidadão Idoso",
+      "phoneNumber": "800 20 35 31",
+      "time": ["Dias úteis das 9h30 às 17h30."],
+      "entity": "Provedoria de Justiça",
+      "description": "A Linha do Cidadão Idoso presta informações sobre os direitos e apoios que assistem aos problemas da população com uma idade mais avançada, nomeadamente em áreas como a saúde, segurança social, habitação, equipamentos e serviços.\n\nAs chamadas são gratuitas."
+    },
+    {
+      "name": "Centro de Contacto do IEFP",
+      "phoneNumber": "215 803 555",
+      "time": ["Dias úteis das 9h às 19h."],
+      "entity": "Instituto do Emprego e Formação Profissional",
+      "description": "O Centro de Contacto do IEFP presta informações para questões relacionadas com o emprego.\n\nO valor da chamada é o de uma chamada para a rede fixa."
+    },
+    {
+      "name": "Linha Nacional de Emergência Social",
+      "phoneNumber": "144",
+      "time": ["Disponível 24h por dia, todos os dias."],
+      "entity": "Instituto da Segurança Social",
+      "description": "A Linha Nacional de Emergência Social garante resposta imediata a situações que necessitem de atuação emergente e urgente no âmbito da proteção social, bem como um posterior encaminhamento/acompanhamento social, numa perspetiva de inserção e autonomia.\n\nAs chamadas são gratuitas."
+    },
+    {
+      "name": "Linha Segurança Social",
+      "phoneNumber": "210 545 400 / 300 502 502",
+      "time": ["Dias úteis das 9h às 18h."],
+      "entity": "Instituto da Segurança Social",
+      "description": "A Linha Segurança Social presta informações sobre os serviços da Segurança Social como subsídios, prestações ou pensões, entre outros.\n\nO valor da chamada é o de uma chamada para a rede fixa."
+    },
+    {
+      "name": "Linha de atendimento da Autoridade Tributária e Aduaneira",
+      "phoneNumber": "217 206 707",
+      "time": ["Dias úteis das 9h às 19h."],
+      "entity": "Autoridade Tributária e Aduaneira",
+      "description": "A Linha de atendimento da Autoridade Tributária e Aduaneira esclarece dúvidas de natureza tributária e aduaneira e presta apoio no acesso à informação e aos serviços disponibilizados no Portal das Finanças.\n\nO valor da chamada é o de uma chamada para a rede fixa"
+    },
+    {
+      "name": "Linha da Juventude",
+      "phoneNumber": "800 20 30 50",
+      "time": [
+        "Para \"Juventude\", dias úteis das 9h às 18h.",
+        "Para \"Pousadas de Juventude\" e \"Cartão Jovem\", todos os dias, das 9h às 24h."
+      ],
+      "entity": "Instituto Português do Desporto e Juventude",
+      "description": "A Linha da Juventude presta informações/esclarecimentos sobre os programas do Estado vocacionados para a Juventude.\n\nAs chamadas são gratuitas."
+    },
+    {
+      "name": "Número Verde - ANACOM",
+      "phoneNumber": "800 206 665",
+      "time": ["Dias úteis das 9h às 13h."],
+      "entity": "ANACOM - Autoridade Nacional de Comunicações",
+      "description": "O Número Verde da ANACOM presta informações sobre os serviços prestados pela entidade.\n\nAs chamadas são gratuitas."
+    },
+    {
+      "name": "Centro de Informação Antivenenos",
+      "phoneNumber": "800 250 250",
+      "time": ["Disponível 24h por dia, todos os dias."],
+      "entity": "Instituto Nacional de Emergência Médica",
+      "description": "O Centro de Informação Antivenenos (CIAV) é um centro médico de consulta telefónica na área da toxicologia, responsável pela prestação, em tempo útil, das informações necessárias e adequadas visando uma abordagem correta e eficaz a vítimas de intoxicação.\n\nAs chamadas são gratuitas."
+    },
+    {
+      "name": "Linha Saúde 24",
+      "phoneNumber": "808 24 24 24",
+      "time": [
+        "Para contacto clínico, disponível 24h por dia, todos os dias.",
+        "Para contacto administrativo (não clínico), das 8h às 22h, todos os dias."
+      ],
+      "entity": "Secretaria-Geral do Ministério da Administração Interna",
+      "description": "A Linha Saúde 24 assegura triagem, aconselhamento e encaminhamento em situações de doença.\n\nO valor da chamada é o de uma chamada para a rede fixa."
+    },
+    {
+      "name": "Linha Saúde Pública",
+      "phoneNumber": "808 211 311",
+      "time": ["Todos os dias, das 8h às 24h."],
+      "entity": "Direção-Geral da Saúde",
+      "description": "A Linha Saúde Pública assegura um conjunto de cuidados de saúde através de triagem, de aconselhamento e de encaminhamento orientados para a doença, incluindo as situações de urgência ou de emergência.\n\nO valor da chamada é o de uma chamada para a rede fixa."
+    },
+    {
+      "name": "Linha SOS Grávida",
+      "phoneNumber": "808 201 139",
+      "time": ["Dias úteis das 10h às 18h."],
+      "entity": "Secretaria-Geral do Ministério da Administração Interna",
+      "description": "A Linha SOS Grávida permite esclarecer dúvidas durante e após a gravidez bem como promover a educação para a saúde e formação para a maternidade."
+    },
+    {
+      "name": "Linha SOS Droga",
+      "phoneNumber": "1414",
+      "time": ["Dias úteis das 10h às 20h."],
+      "entity": "Secretaria-Geral do Ministério da Administração Interna",
+      "description": "A Linha SOS Droga tem como objetivo de criar um acesso rápido à informação e de proporcionar aconselhamento e encaminhamentos na área da toxicodependência.\n\nAs chamadas são gratuitas."
+    },
+    {
+      "name": "Serviço de Informação às Vítimas de Violência Doméstica",
+      "phoneNumber": "808 202 148",
+      "time": ["Disponível 24h por dia, todos os dias."],
+      "entity": "Comissão para a Cidadania e a Igualdade de Género",
+      "description": "O Serviço de Informação às Vítimas de Violência Doméstica presta informação sobre os direitos das vítimas e sobre os recursos existentes em todo o território nacional e onde pode ser obtido apoio psicológico, social e informação jurídica.\n\nAs chamadas são gratuitas."
+    },
+    {
+      "name": "Linha da Criança",
+      "phoneNumber": "800 20 66 56",
+      "time": ["Dias úteis das 9h30 às 17h30."],
+      "entity": "Provedoria de Justiça",
+      "description": "A Linha da Criança é vocacionada para os problemas de crianças e jovens que se encontrem em situações de risco ou perigo, como sejam os casos de maus tratos, negligência, carências familiares (económicas mas não só), abandono e outras dificuldades escolares.\n\nAs chamadas são gratuitas."
+    },
+    {
+      "name": "Sexualidade em Linha",
+      "phoneNumber": "800 222 003",
+      "time": ["Dias úteis das 11h às 19h e sábados das 10h às 17h."],
+      "entity": "Instituto Português do Desporto e Juventude",
+      "description": "Através da Sexualidade em Linha são prestadas informações, esclarecimentos, orientação e encaminhamento na área da saúde sexual e reprodutiva.\n\nAs chamadas são gratuitas."
+    },
+    {
+      "name": "Linha Verde de Medicamentos e Gravidez",
+      "phoneNumber": "800 202 844",
+      "time": ["Todos os dias das 9h às 13h30 e das 14h30 às 17h."],
+      "entity": "Secretaria-Geral do Ministério da Administração Interna",
+      "description": "A Linha Verde de Medicamentos e Gravidez tem como objetivo a disponibilização e divulgação de informação fidedigna quanto às questões específicas da utilização de medicamentos e meios de diagnóstico, em função da gravidez e aleitamento."
+    },
+    {
+      "name": "Linha SOS – Deixar de fumar",
+      "phoneNumber": "808 208 888",
+      "time": ["Dias úteis das 13h às 21h."],
+      "entity": "Secretaria-Geral do Ministério da Administração Interna",
+      "description": "A Linha SOS – Deixar de Fumar procura informar o público em geral sobre o tabagismo e os seus malefícios bem como aconselhar e apoiar os fumadores que querem deixar de fumar."
+    },
+    {
+      "name": "Linha Cidadão",
+      "phoneNumber": "210 489 010",
+      "time": ["Dias úteis das 9h às 18h."],
+      "entity": "Agência para a Reforma Tecnológica do Estado, IP",
+      "description": "Informações sobre os serviços disponíveis no portal gov.pt, Chave Móvel Digital (CMD), Lojas de Cidadão e Espaços Cidadão. Em Portugal tem o custo de uma chamada para a rede fixa, de acordo com a operadora, no estrangeiro o custo é determinado pelo operador."
+    },
+    {
+      "name": "Linha Cartão de Cidadão",
+      "phoneNumber": "210 990 111",
+      "time": [
+        "Dias úteis das 9h às 18h. Para cancelamentos do Cartão de Cidadão, a linha está disponível 24 horas por dia, todos os dias."
+      ],
+      "entity": "Instituto dos Registos e do Notariado",
+      "description": "Linha exclusiva para assuntos relacionados com o Cartão de Cidadão."
+    },
+    {
+      "name": "Linha telefónica - Apoio técnico de Segurança Contra Incêndio em Edifícios (SCIE)",
+      "phoneNumber": "800 203 203",
+      "time": [
+        "Dúvidas gerais de SCIE - Segunda-feira das 10h às 12h30 e das 14h30 às 17h\n\nDúvidas sobre entidades registadas ao abrigo da Portaria n.º 773/2009 - Segunda-feira das 10h às 12h30"
+      ],
+      "entity": "Autoridade Nacional de Emergência e Proteção Civil",
+      "description": "As chamadas são gratuitas.\n\nA linha verde da Autoridade Nacional de Emergência e Proteção Civil (ANEPC) tem como objetivo esclarecer a/o cidadã/ão sobre dúvidas gerais relativas à segurança contra incêndio em edifícios, bem como a entidades registadas para comercialização, instalação ou manutenção de equipamentos e sistemas de SCIE."
+    },
+    {
+      "name": "Linha Nacional de Prevenção do Suicídio e Apoio Psicológico",
+      "phoneNumber": "1411",
+      "time": ["Disponível 24h por dia, todos os dias."],
+      "entity": "Serviços Partilhados do Ministério da Saúde, E.P.E.",
+      "description": "É uma linha dedicada ao apoio em situações de risco, assegurado por psicólogos e enfermeiros especialistas em saúde mental e psiquiatria."
+    },
+    {
+      "name": "Apoio email Participa.gov",
+      "phoneNumber": "800 202 844",
+      "time": ["Todos os dias das 9h às 13h30 e das 14h30 às 17h."],
+      "entity": "Agência para a Reforma Tecnológica do Estado, IP",
+      "description": "Envie as suas dúvidas para: participa@participa.gov.pt"
+    }
+  ]
+}

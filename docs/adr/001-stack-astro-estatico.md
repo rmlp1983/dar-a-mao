@@ -13,7 +13,7 @@ O site tem de ser gratuito, ultrarrápido em telemóveis de gama baixa com 3G, f
 | ------------------ | ---------------------------------------------------------------------------------------------------------- |
 | Gerador            | **Astro 7**, `output: 'static'`                                                                            |
 | Linguagem          | **TypeScript** em modo `strict`                                                                            |
-| Validação de dados | Content Collections do Astro com esquemas **Zod**                                                          |
+| Validação de dados | Esquemas **Zod** e regras próprias em `src/lib/data`                                                       |
 | Interatividade     | TypeScript puro, módulos pequenos por página. **Sem Preact/React.**                                        |
 | CSS                | CSS próprio com design tokens (custom properties), ficheiros externos (`build.inlineStylesheets: 'never'`) |
 | Pesquisa           | **Pagefind** (índice estático gerado no build, JS carregado só em `/pesquisa`)                             |
@@ -26,7 +26,7 @@ O site tem de ser gratuito, ultrarrápido em telemóveis de gama baixa com 3G, f
 ## Justificação
 
 - O Astro não envia JavaScript por defeito e pré-gera todas as páginas: cumpre o princípio "funciona sem JS" e os orçamentos de 30 KB.
-- As Content Collections dão validação Zod no build sem ferramentas extra: o build falha com dados inválidos ou `por-verificar`.
+- Validação dos dados com esquemas Zod e um carregador próprio (`src/lib/data`), corrido no início do build: o build falha com dados inválidos ou `por-verificar`. Escolhido em vez das Content Collections do Astro (Fase 2) porque as regras entre ficheiros (IDs únicos, categorias e concelhos existentes, regras de publicação) ficam numa função pura, testada com Vitest e reutilizada pelo relatório de verificação.
 - Sem framework de UI: o pouco que é interativo (questionário, filtros, saída rápida, partilha) cabe em TypeScript puro com poucos KB.
 - Estilos e scripts em ficheiros externos permitem uma CSP sem `unsafe-inline` (ver ADR 005).
 

@@ -1,0 +1,199 @@
+import { describe, expect, it } from 'vitest';
+import { loadConcelhos, loadTaxonomy } from '../../src/lib/data/load';
+import { phoneNumber } from '../../src/lib/data/schema';
+import { validateDataset, type RawFile } from '../../src/lib/data/validate';
+
+const taxonomy = loadTaxonomy();
+const concelhos = loadConcelhos().concelhos;
+const TODAY = '2026-12-12';
+
+/** A minimal valid, verified national resource. */
+function resource(overrides: Record<string, unknown> = {}) {
+  return {
+    id: 'linha-teste',
+    name: 'Linha de teste',
+    shortDescription: 'Uma linha usada apenas nos testes.',
+    provider: { name: 'Entidade', type: 'publico' },
+    categories: ['saude'],
+    scope: 'nacional',
+    channels: [{ type: 'phone', number: '144', free: true, hours: '24h' }],
+    cost: 'gratuito',
+    emergency: false,
+    available24h: true,
+    sources: [
+      { url: 'https://www.gov.pt/linhas-uteis', title: 'Linhas úteis', accessedAt: '2026-12-01' },
+    ],
+    verification: {
+      status: 'verificado',
+      verifiedAt: '2026-12-01',
+      verifiedBy: 'curador',
+      method: 'site-oficial',
+    },
+    ...overrides,
+  };
+}
+
+function run(resources: unknown[], today = TODAY) {
+  const files: RawFile[] = resources.map((data, i) => ({
+    file: `data/resources/r${i}.yaml`,
+    expectedId: (data as { id: string }).id,
+    data,
+  }));
+  return validateDataset({
+    resources: files,
+    benefits: [],
+    documents: [],
+    taxonomy,
+    concelhos,
+    today,
+  });
+}
+
+describe('reference data', () => {
+  it('has the 308 municipalities with unique codes and slugs', () => {
+    expect(concelhos).toHaveLength(308);
+    expect(new Set(concelhos.map((c) => c.code)).size).toBe(308);
+    expect(new Set(concelhos.map((c) => c.slug)).size).toBe(308);
+    expect(concelhos.find((c) => c.code === '1317')?.name).toBe('Vila Nova de Gaia');
+  });
+
+  it('marks the violence category as sensitive with a neutral slug', () => {
+    const cat = taxonomy.categories.find((c) => c.id === 'protecao')!;
+    expect(cat.sensitive).toBe(true);
+    expect(cat.slug).not.toMatch(/viol/);
+  });
+});
+
+describe('phone numbers', () => {
+  it.each([
+    '112',
+    '144',
+    '116006',
+    '116111',
+    '1411',
+    '3060',
+    '800202148',
+    '808242424',
+    '213544545',
+    '912802669',
+  ])('accepts %s', (n) => expect(phoneNumber.safeParse(n).success).toBe(true));
+  it.each(['800 202 148', '12345', '1234567890', '600123456', '+351912802669', '116'])(
+    'rejects %s',
+    (n) => expect(phoneNumber.safeParse(n).success).toBe(false),
+  );
+});
+
+describe('validateDataset', () => {
+  it('publishes a valid verified resource', () => {
+    const r = run([resource()]);
+    expect(r.errors).toEqual([]);
+    expect(r.published.resources).toHaveLength(1);
+  });
+
+  it('fails on status por-verificar', () => {
+    const r = run([resource({ verification: { status: 'por-verificar' } })]);
+    expect(r.errors.join()).toMatch(/por-verificar/);
+    expect(r.published.resources).toHaveLength(0);
+  });
+
+  it('fails on a verified resource without sources or verifiedAt', () => {
+    const r = run([resource({ sources: [], verification: { status: 'verificado' } })]);
+    expect(r.errors.join('\n')).toMatch(/at least one source/);
+    expect(r.errors.join('\n')).toMatch(/verifiedAt/);
+  });
+
+  it('fails on http URLs', () => {
+    const r = run([
+      resource({
+        sources: [{ url: 'http://example.pt', title: 'Fonte', accessedAt: '2026-12-01' }],
+      }),
+    ]);
+    expect(r.errors.join()).toMatch(/https/);
+  });
+
+  it('fails on invalid phone numbers', () => {
+    const r = run([
+      resource({ channels: [{ type: 'phone', number: '800 202 148', free: true, hours: '24h' }] }),
+    ]);
+    expect(r.errors.join()).toMatch(/digits only/);
+  });
+
+  it('fails on unknown categories, audiences and municipalities', () => {
+    const r = run([
+      resource({
+        categories: ['inventada'],
+        audiences: ['ninguem'],
+        scope: 'concelhio',
+        locations: [{ concelho: '9999' }],
+      }),
+    ]);
+    const all = r.errors.join('\n');
+    expect(all).toMatch(/unknown category "inventada"/);
+    expect(all).toMatch(/unknown audience "ninguem"/);
+    expect(all).toMatch(/unknown municipality code "9999"/);
+  });
+
+  it('fails on duplicate ids and ids that do not match the file name', () => {
+    const files: RawFile[] = [
+      { file: 'data/resources/a.yaml', expectedId: 'linha-teste', data: resource() },
+      { file: 'data/resources/b.yaml', expectedId: 'outro-nome', data: resource() },
+    ];
+    const r = validateDataset({
+      resources: files,
+      benefits: [],
+      documents: [],
+      taxonomy,
+      concelhos,
+      today: TODAY,
+    });
+    expect(r.errors.join('\n')).toMatch(/duplicate id/);
+    expect(r.errors.join('\n')).toMatch(/must match the file name/);
+  });
+
+  it('requires locations for local resources', () => {
+    const r = run([resource({ scope: 'concelhio' })]);
+    expect(r.errors.join()).toMatch(/needs locations/);
+  });
+
+  it('does not allow the quiz-only "outra" category on records', () => {
+    expect(run([resource({ categories: ['outra'] })]).errors.join()).toMatch(/cannot be assigned/);
+  });
+
+  it('warns after 6 months and still publishes', () => {
+    const r = run([resource()], '2027-07-01');
+    expect(r.warnings.join()).toMatch(/> 6 months/);
+    expect(r.published.resources).toHaveLength(1);
+  });
+
+  it('warns about emergency lines after 3 months', () => {
+    const r = run([resource({ emergency: true })], '2027-03-15');
+    expect(r.warnings.join()).toMatch(/every 3 months/);
+  });
+
+  it('unpublishes automatically after 12 months', () => {
+    const r = run([resource()], '2027-12-15');
+    expect(r.errors).toEqual([]);
+    expect(r.published.resources).toHaveLength(0);
+    expect(r.warnings.join()).toMatch(/unpublished automatically/);
+  });
+
+  it('keeps desatualizado and arquivado records out of the site without failing', () => {
+    const r = run([
+      resource({ id: 'a', verification: { status: 'desatualizado' } }),
+      resource({ id: 'b', verification: { status: 'arquivado' } }),
+    ]);
+    expect(r.errors).toEqual([]);
+    expect(r.published.resources).toHaveLength(0);
+  });
+
+  it('rejects verification dates in the future', () => {
+    const r = run([
+      resource({ verification: { ...resource().verification, verifiedAt: '2027-01-01' } }),
+    ]);
+    expect(r.errors.join()).toMatch(/in the future/);
+  });
+
+  it('rejects unknown fields (typos)', () => {
+    expect(run([resource({ telefone: '144' })]).errors.join()).toMatch(/telefone|Unrecognized/i);
+  });
+});

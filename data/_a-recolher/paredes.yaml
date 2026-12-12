@@ -1,0 +1,430 @@
+# Ficheiro de recolha — Paredes (Porto), código CAOP 1310
+# Criado em 2026-12-12. Rascunho: NÃO é publicado.
+#
+# Como usar (ver CONTRIBUTING-conteudos.md quando existir):
+# 1. Preenche um bloco por serviço. Usa apenas fontes oficiais (site da câmara, da entidade,
+#    Rede Social/CLAS). Nunca inventes telefones, moradas ou horários.
+# 2. Quando um recurso estiver confirmado (site oficial ou telefonema), copia-o para
+#    data/resources/<id>.yaml, preenche sources e verification (verificado, data, pseudónimo,
+#    método) e abre um pull request. O build recusa recursos sem fonte ou por verificar.
+# 3. Se um tipo não existir neste concelho, apaga o bloco ou escreve isso em notes.
+
+concelho: { code: '1310', slug: paredes, name: Paredes }
+recursos:
+  # ── Atendimento social da Câmara Municipal
+  - id: '' # slug único, ex.: paredes-cantina-social-x
+    name: ''
+    shortDescription: '' # 1 frase, até 140 caracteres, linguagem simples
+    provider: { name: '', type: autarquia, url: '' }
+    categories: [dinheiro, habitacao]
+    scope: concelhio
+    locations: [{ concelho: '1310' }]
+    channels:
+      # - { type: phone, number: '', free: desconhecido, hours: desconhecido }
+      # - type: presencial
+      #   address: ''
+      #   postalCode: ''        # NNNN-NNN
+      #   hours: desconhecido
+      #   requiresAppointment: desconhecido
+    cost: desconhecido
+    emergency: false
+    available24h: false
+    sources: [] # [{ url: 'https://…', title: '', accessedAt: 'AAAA-MM-DD' }]
+    verification: { status: por-verificar }
+    notes: ''
+
+  # ── Atendimento social das Juntas de Freguesia (uma entrada por junta)
+  - id: '' # slug único, ex.: paredes-cantina-social-x
+    name: ''
+    shortDescription: '' # 1 frase, até 140 caracteres, linguagem simples
+    provider: { name: '', type: autarquia, url: '' }
+    categories: [dinheiro]
+    scope: concelhio
+    locations: [{ concelho: '1310' }]
+    channels:
+      # - { type: phone, number: '', free: desconhecido, hours: desconhecido }
+      # - type: presencial
+      #   address: ''
+      #   postalCode: ''        # NNNN-NNN
+      #   hours: desconhecido
+      #   requiresAppointment: desconhecido
+    cost: desconhecido
+    emergency: false
+    available24h: false
+    sources: [] # [{ url: 'https://…', title: '', accessedAt: 'AAAA-MM-DD' }]
+    verification: { status: por-verificar }
+    notes: ''
+
+  # ── Fundo de emergência social municipal
+  - id: '' # slug único, ex.: paredes-cantina-social-x
+    name: ''
+    shortDescription: '' # 1 frase, até 140 caracteres, linguagem simples
+    provider: { name: '', type: autarquia, url: '' }
+    categories: [dinheiro]
+    scope: concelhio
+    locations: [{ concelho: '1310' }]
+    channels:
+      # - { type: phone, number: '', free: desconhecido, hours: desconhecido }
+      # - type: presencial
+      #   address: ''
+      #   postalCode: ''        # NNNN-NNN
+      #   hours: desconhecido
+      #   requiresAppointment: desconhecido
+    cost: desconhecido
+    emergency: false
+    available24h: false
+    sources: [] # [{ url: 'https://…', title: '', accessedAt: 'AAAA-MM-DD' }]
+    verification: { status: por-verificar }
+    notes: ''
+
+  # ── Habitação municipal / apoio à renda da Câmara
+  - id: '' # slug único, ex.: paredes-cantina-social-x
+    name: ''
+    shortDescription: '' # 1 frase, até 140 caracteres, linguagem simples
+    provider: { name: '', type: autarquia, url: '' }
+    categories: [habitacao]
+    scope: concelhio
+    locations: [{ concelho: '1310' }]
+    channels:
+      # - { type: phone, number: '', free: desconhecido, hours: desconhecido }
+      # - type: presencial
+      #   address: ''
+      #   postalCode: ''        # NNNN-NNN
+      #   hours: desconhecido
+      #   requiresAppointment: desconhecido
+    cost: desconhecido
+    emergency: false
+    available24h: false
+    sources: [] # [{ url: 'https://…', title: '', accessedAt: 'AAAA-MM-DD' }]
+    verification: { status: por-verificar }
+    notes: ''
+
+  # ── Cantinas sociais e refeições
+  - id: '' # slug único, ex.: paredes-cantina-social-x
+    name: ''
+    shortDescription: '' # 1 frase, até 140 caracteres, linguagem simples
+    provider: { name: '', type: ipss, url: '' }
+    categories: [alimentacao]
+    scope: concelhio
+    locations: [{ concelho: '1310' }]
+    channels:
+      # - { type: phone, number: '', free: desconhecido, hours: desconhecido }
+      # - type: presencial
+      #   address: ''
+      #   postalCode: ''        # NNNN-NNN
+      #   hours: desconhecido
+      #   requiresAppointment: desconhecido
+    cost: desconhecido
+    emergency: false
+    available24h: false
+    sources: [] # [{ url: 'https://…', title: '', accessedAt: 'AAAA-MM-DD' }]
+    verification: { status: por-verificar }
+    notes: ''
+
+  # ── Banco Alimentar Contra a Fome (entidades parceiras locais)
+  - id: '' # slug único, ex.: paredes-cantina-social-x
+    name: ''
+    shortDescription: '' # 1 frase, até 140 caracteres, linguagem simples
+    provider: { name: '', type: ipss, url: '' }
+    categories: [alimentacao]
+    scope: concelhio
+    locations: [{ concelho: '1310' }]
+    channels:
+      # - { type: phone, number: '', free: desconhecido, hours: desconhecido }
+      # - type: presencial
+      #   address: ''
+      #   postalCode: ''        # NNNN-NNN
+      #   hours: desconhecido
+      #   requiresAppointment: desconhecido
+    cost: desconhecido
+    emergency: false
+    available24h: false
+    sources: [] # [{ url: 'https://…', title: '', accessedAt: 'AAAA-MM-DD' }]
+    verification: { status: por-verificar }
+    notes: ''
+
+  # ── Mercearias e lojas sociais
+  - id: '' # slug único, ex.: paredes-cantina-social-x
+    name: ''
+    shortDescription: '' # 1 frase, até 140 caracteres, linguagem simples
+    provider: { name: '', type: ipss, url: '' }
+    categories: [alimentacao]
+    scope: concelhio
+    locations: [{ concelho: '1310' }]
+    channels:
+      # - { type: phone, number: '', free: desconhecido, hours: desconhecido }
+      # - type: presencial
+      #   address: ''
+      #   postalCode: ''        # NNNN-NNN
+      #   hours: desconhecido
+      #   requiresAppointment: desconhecido
+    cost: desconhecido
+    emergency: false
+    available24h: false
+    sources: [] # [{ url: 'https://…', title: '', accessedAt: 'AAAA-MM-DD' }]
+    verification: { status: por-verificar }
+    notes: ''
+
+  # ── Cruz Vermelha Portuguesa — delegação local
+  - id: '' # slug único, ex.: paredes-cantina-social-x
+    name: ''
+    shortDescription: '' # 1 frase, até 140 caracteres, linguagem simples
+    provider: { name: '', type: ong, url: '' }
+    categories: [alimentacao, saude]
+    scope: concelhio
+    locations: [{ concelho: '1310' }]
+    channels:
+      # - { type: phone, number: '', free: desconhecido, hours: desconhecido }
+      # - type: presencial
+      #   address: ''
+      #   postalCode: ''        # NNNN-NNN
+      #   hours: desconhecido
+      #   requiresAppointment: desconhecido
+    cost: desconhecido
+    emergency: false
+    available24h: false
+    sources: [] # [{ url: 'https://…', title: '', accessedAt: 'AAAA-MM-DD' }]
+    verification: { status: por-verificar }
+    notes: ''
+
+  # ── Santa Casa da Misericórdia
+  - id: '' # slug único, ex.: paredes-cantina-social-x
+    name: ''
+    shortDescription: '' # 1 frase, até 140 caracteres, linguagem simples
+    provider: { name: '', type: misericordia, url: '' }
+    categories: [idosos, alimentacao]
+    scope: concelhio
+    locations: [{ concelho: '1310' }]
+    channels:
+      # - { type: phone, number: '', free: desconhecido, hours: desconhecido }
+      # - type: presencial
+      #   address: ''
+      #   postalCode: ''        # NNNN-NNN
+      #   hours: desconhecido
+      #   requiresAppointment: desconhecido
+    cost: desconhecido
+    emergency: false
+    available24h: false
+    sources: [] # [{ url: 'https://…', title: '', accessedAt: 'AAAA-MM-DD' }]
+    verification: { status: por-verificar }
+    notes: ''
+
+  # ── IPSS com apoio social, centros de dia e apoio domiciliário
+  - id: '' # slug único, ex.: paredes-cantina-social-x
+    name: ''
+    shortDescription: '' # 1 frase, até 140 caracteres, linguagem simples
+    provider: { name: '', type: ipss, url: '' }
+    categories: [idosos, familia]
+    scope: concelhio
+    locations: [{ concelho: '1310' }]
+    channels:
+      # - { type: phone, number: '', free: desconhecido, hours: desconhecido }
+      # - type: presencial
+      #   address: ''
+      #   postalCode: ''        # NNNN-NNN
+      #   hours: desconhecido
+      #   requiresAppointment: desconhecido
+    cost: desconhecido
+    emergency: false
+    available24h: false
+    sources: [] # [{ url: 'https://…', title: '', accessedAt: 'AAAA-MM-DD' }]
+    verification: { status: por-verificar }
+    notes: ''
+
+  # ── CLDS — Contrato Local de Desenvolvimento Social
+  - id: '' # slug único, ex.: paredes-cantina-social-x
+    name: ''
+    shortDescription: '' # 1 frase, até 140 caracteres, linguagem simples
+    provider: { name: '', type: outro, url: '' }
+    categories: [trabalho, familia]
+    scope: concelhio
+    locations: [{ concelho: '1310' }]
+    channels:
+      # - { type: phone, number: '', free: desconhecido, hours: desconhecido }
+      # - type: presencial
+      #   address: ''
+      #   postalCode: ''        # NNNN-NNN
+      #   hours: desconhecido
+      #   requiresAppointment: desconhecido
+    cost: desconhecido
+    emergency: false
+    available24h: false
+    sources: [] # [{ url: 'https://…', title: '', accessedAt: 'AAAA-MM-DD' }]
+    verification: { status: por-verificar }
+    notes: ''
+
+  # ── Equipas de rua e respostas para pessoas em situação de sem-abrigo
+  - id: '' # slug único, ex.: paredes-cantina-social-x
+    name: ''
+    shortDescription: '' # 1 frase, até 140 caracteres, linguagem simples
+    provider: { name: '', type: ipss, url: '' }
+    categories: [habitacao]
+    scope: concelhio
+    locations: [{ concelho: '1310' }]
+    channels:
+      # - { type: phone, number: '', free: desconhecido, hours: desconhecido }
+      # - type: presencial
+      #   address: ''
+      #   postalCode: ''        # NNNN-NNN
+      #   hours: desconhecido
+      #   requiresAppointment: desconhecido
+    cost: desconhecido
+    emergency: false
+    available24h: false
+    sources: [] # [{ url: 'https://…', title: '', accessedAt: 'AAAA-MM-DD' }]
+    verification: { status: por-verificar }
+    notes: ''
+
+  # ── Alojamento de emergência e centros de acolhimento
+  - id: '' # slug único, ex.: paredes-cantina-social-x
+    name: ''
+    shortDescription: '' # 1 frase, até 140 caracteres, linguagem simples
+    provider: { name: '', type: ipss, url: '' }
+    categories: [habitacao]
+    scope: concelhio
+    locations: [{ concelho: '1310' }]
+    channels:
+      # - { type: phone, number: '', free: desconhecido, hours: desconhecido }
+      # - type: presencial
+      #   address: ''
+      #   postalCode: ''        # NNNN-NNN
+      #   hours: desconhecido
+      #   requiresAppointment: desconhecido
+    cost: desconhecido
+    emergency: false
+    available24h: false
+    sources: [] # [{ url: 'https://…', title: '', accessedAt: 'AAAA-MM-DD' }]
+    verification: { status: por-verificar }
+    notes: ''
+
+  # ── Gabinetes de apoio à vítima e estruturas de atendimento (violência doméstica)
+  - id: '' # slug único, ex.: paredes-cantina-social-x
+    name: ''
+    shortDescription: '' # 1 frase, até 140 caracteres, linguagem simples
+    provider: { name: '', type: ong, url: '' }
+    categories: [protecao]
+    scope: concelhio
+    locations: [{ concelho: '1310' }]
+    channels:
+      # - { type: phone, number: '', free: desconhecido, hours: desconhecido }
+      # - type: presencial
+      #   address: ''
+      #   postalCode: ''        # NNNN-NNN
+      #   hours: desconhecido
+      #   requiresAppointment: desconhecido
+    cost: desconhecido
+    emergency: false
+    available24h: false
+    sources: [] # [{ url: 'https://…', title: '', accessedAt: 'AAAA-MM-DD' }]
+    verification: { status: por-verificar }
+    notes: ''
+
+  # ── CPCJ — Comissão de Proteção de Crianças e Jovens
+  - id: '' # slug único, ex.: paredes-cantina-social-x
+    name: ''
+    shortDescription: '' # 1 frase, até 140 caracteres, linguagem simples
+    provider: { name: '', type: publico, url: '' }
+    categories: [protecao, familia]
+    scope: concelhio
+    locations: [{ concelho: '1310' }]
+    channels:
+      # - { type: phone, number: '', free: desconhecido, hours: desconhecido }
+      # - type: presencial
+      #   address: ''
+      #   postalCode: ''        # NNNN-NNN
+      #   hours: desconhecido
+      #   requiresAppointment: desconhecido
+    cost: desconhecido
+    emergency: false
+    available24h: false
+    sources: [] # [{ url: 'https://…', title: '', accessedAt: 'AAAA-MM-DD' }]
+    verification: { status: por-verificar }
+    notes: ''
+
+  # ── Centros de saúde (USF/UCSP) e respostas de saúde mental
+  - id: '' # slug único, ex.: paredes-cantina-social-x
+    name: ''
+    shortDescription: '' # 1 frase, até 140 caracteres, linguagem simples
+    provider: { name: '', type: publico, url: '' }
+    categories: [saude]
+    scope: concelhio
+    locations: [{ concelho: '1310' }]
+    channels:
+      # - { type: phone, number: '', free: desconhecido, hours: desconhecido }
+      # - type: presencial
+      #   address: ''
+      #   postalCode: ''        # NNNN-NNN
+      #   hours: desconhecido
+      #   requiresAppointment: desconhecido
+    cost: desconhecido
+    emergency: false
+    available24h: false
+    sources: [] # [{ url: 'https://…', title: '', accessedAt: 'AAAA-MM-DD' }]
+    verification: { status: por-verificar }
+    notes: ''
+
+  # ── Serviço local da Segurança Social
+  - id: '' # slug único, ex.: paredes-cantina-social-x
+    name: ''
+    shortDescription: '' # 1 frase, até 140 caracteres, linguagem simples
+    provider: { name: '', type: publico, url: '' }
+    categories: [dinheiro]
+    scope: concelhio
+    locations: [{ concelho: '1310' }]
+    channels:
+      # - { type: phone, number: '', free: desconhecido, hours: desconhecido }
+      # - type: presencial
+      #   address: ''
+      #   postalCode: ''        # NNNN-NNN
+      #   hours: desconhecido
+      #   requiresAppointment: desconhecido
+    cost: desconhecido
+    emergency: false
+    available24h: false
+    sources: [] # [{ url: 'https://…', title: '', accessedAt: 'AAAA-MM-DD' }]
+    verification: { status: por-verificar }
+    notes: ''
+
+  # ── Serviço / centro de emprego do IEFP
+  - id: '' # slug único, ex.: paredes-cantina-social-x
+    name: ''
+    shortDescription: '' # 1 frase, até 140 caracteres, linguagem simples
+    provider: { name: '', type: publico, url: '' }
+    categories: [trabalho]
+    scope: concelhio
+    locations: [{ concelho: '1310' }]
+    channels:
+      # - { type: phone, number: '', free: desconhecido, hours: desconhecido }
+      # - type: presencial
+      #   address: ''
+      #   postalCode: ''        # NNNN-NNN
+      #   hours: desconhecido
+      #   requiresAppointment: desconhecido
+    cost: desconhecido
+    emergency: false
+    available24h: false
+    sources: [] # [{ url: 'https://…', title: '', accessedAt: 'AAAA-MM-DD' }]
+    verification: { status: por-verificar }
+    notes: ''
+
+  # ── Apoio a migrantes (CLAIM ou equivalente)
+  - id: '' # slug único, ex.: paredes-cantina-social-x
+    name: ''
+    shortDescription: '' # 1 frase, até 140 caracteres, linguagem simples
+    provider: { name: '', type: outro, url: '' }
+    categories: [migrantes]
+    scope: concelhio
+    locations: [{ concelho: '1310' }]
+    channels:
+      # - { type: phone, number: '', free: desconhecido, hours: desconhecido }
+      # - type: presencial
+      #   address: ''
+      #   postalCode: ''        # NNNN-NNN
+      #   hours: desconhecido
+      #   requiresAppointment: desconhecido
+    cost: desconhecido
+    emergency: false
+    available24h: false
+    sources: [] # [{ url: 'https://…', title: '', accessedAt: 'AAAA-MM-DD' }]
+    verification: { status: por-verificar }
+    notes: ''

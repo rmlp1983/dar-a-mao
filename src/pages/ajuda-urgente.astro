@@ -1,10 +1,35 @@
 ---
 /**
- * All 24 h and emergency lines. Pure HTML, no JS.
- * Phase 1 lists only 112 and 144. The other national lines are added in
- * phase 2, once each is confirmed at its official source and approved.
+ * All emergency and helplines. Pure HTML, no JS.
+ * 112 and 144 are always shown (principle 1: never block access to help).
+ * Every other line comes from verified data (data/resources), grouped by need.
  */
 import Base from '../layouts/Base.astro';
+import HelplineCard from '../components/HelplineCard.astro';
+import { getData } from '../lib/data/load';
+import type { Resource } from '../lib/data/schema';
+
+const data = getData();
+const CORE = ['112', '144'];
+const numbersOf = (r: Resource) => r.channels.flatMap((c) => ('number' in c ? [c.number] : []));
+
+const lines = data.published.resources
+  .filter((r) => r.scope === 'nacional' && (r.emergency || r.available24h))
+  .sort(
+    (a, b) =>
+      Number(b.emergency) - Number(a.emergency) ||
+      Number(b.available24h) - Number(a.available24h) ||
+      a.name.localeCompare(b.name, 'pt'),
+  );
+const coreInData = new Set(lines.flatMap(numbersOf).filter((n) => CORE.includes(n)));
+
+// Group by the first category, in taxonomy order.
+const groups = data.taxonomy.categories
+  .map((cat) => ({
+    cat,
+    items: lines.filter((r) => r.categories[0] === cat.id),
+  }))
+  .filter((g) => g.items.length > 0);
 ---
 
 <Base
@@ -15,33 +40,60 @@ import Base from '../layouts/Base.astro';
     <h1>Ajuda urgente</h1>
     <p class="lead">Se tu ou outra pessoa estão em perigo agora, liga 112.</p>
 
-    <ul class="lines" role="list">
-      <li class="line-card">
-        <h2>Número Europeu de Emergência</h2>
-        <p>Para perigo imediato: polícia, bombeiros ou ambulância. 24 horas. Chamada gratuita.</p>
-        <a class="btn btn-emergency" href="tel:112">
-          Ligar 112
-        </a>
-      </li>
-      <li class="line-card">
-        <h2>Linha Nacional de Emergência Social</h2>
-        <p>Para situações de emergência social. 24 horas, todos os dias. Chamada gratuita.</p>
-        <a class="btn btn-emergency" href="tel:144">
-          Ligar 144
-        </a>
-      </li>
-    </ul>
+    {(!coreInData.has('112') || !coreInData.has('144')) && (
+      <ul class="lines" role="list">
+        {!coreInData.has('112') && (
+          <li class="line-card">
+            <h2>Número Europeu de Emergência</h2>
+            <p>
+              Para perigo imediato: polícia, bombeiros ou ambulância. 24 horas. Chamada gratuita.
+            </p>
+            <a class="btn btn-emergency" href="tel:112">
+              Ligar 112
+            </a>
+          </li>
+        )}
+        {!coreInData.has('144') && (
+          <li class="line-card">
+            <h2>Linha Nacional de Emergência Social</h2>
+            <p>Para situações de emergência social. 24 horas, todos os dias. Chamada gratuita.</p>
+            <a class="btn btn-emergency" href="tel:144">
+              Ligar 144
+            </a>
+          </li>
+        )}
+      </ul>
+    )}
 
-    <p class="notice">
-      Estamos a confirmar as outras linhas de ajuda (violência doméstica, apoio psicológico,
-      crianças) nas fontes oficiais. Só as mostramos depois de confirmadas.
-    </p>
+    {groups.map((g) => (
+      <section class="group" aria-labelledby={`g-${g.cat.id}`}>
+        <h2 id={`g-${g.cat.id}`}>{g.cat.name}</h2>
+        <ul class="lines" role="list">
+          {g.items.map((r) => (
+            <li>
+              <HelplineCard resource={r} today={data.today} />
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+
+    {lines.length === 0 && (
+      <p class="notice">
+        Estamos a confirmar as outras linhas de ajuda (violência doméstica, apoio psicológico,
+        crianças) nas fontes oficiais. Só as mostramos depois de confirmadas.
+      </p>
+    )}
   </div>
 </Base>
 
 <style>
   .lead {
     font-size: var(--fs-1);
+  }
+
+  .group {
+    margin-top: var(--sp-7);
   }
 
   .lines {

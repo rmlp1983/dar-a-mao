@@ -1,6 +1,31 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import { unresolvedPlaceholders } from './src/config/site.ts';
+import { loadDataset } from './src/lib/data/load.ts';
+
+/**
+ * Validates everything under data/ before building (secções 6 e 8).
+ * Any error fails the build; warnings are printed for the verification report.
+ */
+function dataGuard() {
+  return {
+    name: 'data-guard',
+    hooks: {
+      'astro:build:start': () => {
+        const data = loadDataset();
+        for (const w of data.warnings) console.warn(`⚠ ${w}`);
+        if (data.errors.length) {
+          throw new Error(
+            `Data validation failed (${data.errors.length} error(s)). Run "npm run data:report".\n- ${data.errors.join('\n- ')}`,
+          );
+        }
+        console.log(
+          `✓ data: ${data.published.resources.length} resource(s) and ${data.published.benefits.length} benefit(s) published`,
+        );
+      },
+    },
+  };
+}
 
 /** Fails production deploys while site settings still hold placeholders (never invent data). */
 function placeholderGuard() {
@@ -40,5 +65,5 @@ export default defineConfig({
   },
   devToolbar: { enabled: false },
   prefetch: false,
-  integrations: [placeholderGuard()],
+  integrations: [placeholderGuard(), dataGuard()],
 });

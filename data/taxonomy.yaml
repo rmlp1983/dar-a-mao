@@ -1,0 +1,247 @@
+# Needs taxonomy (secção 7 do prompt).
+#
+# id:        stable identifier used in data files (never change it).
+# slug:      URL segment. Sensitive categories use a neutral slug (ADR 002).
+# code:      neutral code for no-JS query strings (?c=a3). Never reuse a code.
+# sensitive: true → neutral page title and social previews, no category name in URLs.
+# quizOnly:  shown as a quiz option but no resources are tagged with it.
+# synonyms:  extra words people may type in search (lowercase, without accents is fine).
+
+categories:
+  - id: emergencia
+    slug: emergencia
+    code: a0
+    name: Emergência e perigo imediato
+    quizLabel: Estou em perigo agora
+    synonyms: [perigo, urgente, socorro, ajuda já, emergencia, '112', ameaça]
+
+  - id: alimentacao
+    slug: comida
+    code: a1
+    name: Comida
+    quizLabel: Comida
+    synonyms: [fome, alimentação, refeição, refeições, comer, almoço, jantar, cabaz, cantina]
+    children:
+      - {
+          id: cantinas-sociais,
+          name: Cantinas sociais e refeições,
+          synonyms: [cantina social, refeitório, sopa],
+        }
+      - {
+          id: cabazes,
+          name: Cabazes e bancos alimentares,
+          synonyms: [banco alimentar, cabaz, alimentos],
+        }
+      - {
+          id: mercearias-sociais,
+          name: Mercearias sociais,
+          synonyms: [loja social, mercearia social],
+        }
+      - {
+          id: distribuicao-rua,
+          name: Distribuição de comida na rua,
+          synonyms: [equipa de rua, distribuição noturna],
+        }
+
+  - id: habitacao
+    slug: casa
+    code: a2
+    name: Casa e alojamento
+    quizLabel: Casa ou alojamento
+    synonyms:
+      [casa, habitação, alojamento, despejo, renda, senhorio, dormir, abrigo, sem casa, sem-abrigo]
+    children:
+      - {
+          id: alojamento-emergencia,
+          name: Alojamento de emergência,
+          synonyms: [abrigo, albergue, dormir hoje, centro de acolhimento],
+        }
+      - {
+          id: despejo,
+          name: Despejo e renda em atraso,
+          synonyms: [despejo, ordem de despejo, renda em atraso, senhorio],
+        }
+      - {
+          id: apoio-renda,
+          name: Apoio à renda,
+          synonyms: [subsídio de renda, porta 65, arrendamento],
+        }
+      - {
+          id: habitacao-social,
+          name: Habitação social,
+          synonyms: [habitação municipal, casa da câmara, bairro social],
+        }
+      - {
+          id: sem-abrigo,
+          name: Pessoas em situação de sem-abrigo,
+          synonyms: [sem abrigo, rua, dormir na rua],
+        }
+      - { id: banhos-roupa, name: Banhos e roupa, synonyms: [balneário, duche, lavandaria, roupa] }
+
+  - id: dinheiro
+    slug: dinheiro-e-contas
+    code: a3
+    name: Dinheiro e contas
+    quizLabel: Dinheiro e contas
+    synonyms:
+      [dinheiro, contas, dívidas, luz, água, gás, internet, subsídio, apoio, prestação, rendimento]
+    children:
+      - {
+          id: prestacoes,
+          name: Prestações sociais,
+          synonyms: [subsídio, rsi, rendimento social, abono, pensão],
+        }
+      - {
+          id: dividas,
+          name: Dívidas e sobre-endividamento,
+          synonyms: [dívida, crédito, penhora, sobreendividamento],
+        }
+      - {
+          id: tarifas-sociais,
+          name: Tarifas sociais (energia,
+          água,
+          internet),
+          synonyms: [tarifa social, luz, eletricidade, gás, água, internet],
+        }
+      - {
+          id: fundos-emergencia,
+          name: Fundos de emergência municipais,
+          synonyms: [apoio da câmara, fundo de emergência],
+        }
+
+  - id: protecao
+    slug: contactos-protecao
+    code: a4
+    name: Violência e insegurança
+    quizLabel: Violência ou insegurança
+    sensitive: true
+    synonyms:
+      [violência, agressão, maus-tratos, bater, ameaça, abuso, medo, vítima, violência doméstica]
+    children:
+      - {
+          id: violencia-domestica,
+          name: Violência doméstica,
+          synonyms: [violência doméstica, marido, companheiro, namorado, agressor],
+        }
+      - {
+          id: violencia-sexual,
+          name: Violência sexual,
+          synonyms: [violação, abuso sexual, assédio],
+        }
+      - {
+          id: trafico,
+          name: Tráfico de seres humanos,
+          synonyms: [tráfico, exploração, trabalho forçado],
+        }
+      - {
+          id: criancas-perigo,
+          name: Crianças em perigo,
+          synonyms: [criança em perigo, maus-tratos infantis, cpcj],
+        }
+      - { id: vitimas-crime, name: Vítimas de crime, synonyms: [crime, roubo, assalto, burla] }
+
+  - id: saude
+    slug: saude
+    code: a5
+    name: Saúde e saúde mental
+    quizLabel: Saúde e saúde mental
+    synonyms:
+      [
+        saúde,
+        doença,
+        médico,
+        ansiedade,
+        depressão,
+        tristeza,
+        suicídio,
+        psicólogo,
+        sns,
+        dependência,
+        droga,
+        álcool,
+      ]
+    children:
+      - { id: saude-geral, name: Saúde, synonyms: [médico, centro de saúde, sns 24, enfermeiro] }
+      - {
+          id: saude-mental,
+          name: Apoio psicológico,
+          synonyms: [psicólogo, ansiedade, depressão, falar com alguém],
+        }
+      - {
+          id: prevencao-suicidio,
+          name: Prevenção do suicídio,
+          synonyms: [suicídio, não aguento mais, crise],
+        }
+      - { id: dependencias, name: Dependências, synonyms: [droga, álcool, jogo, adição] }
+
+  - id: trabalho
+    slug: trabalho-e-formacao
+    code: a6
+    name: Trabalho e formação
+    quizLabel: Trabalho e formação
+    synonyms: [trabalho, emprego, desemprego, iefp, formação, curso, despedimento]
+
+  - id: familia
+    slug: criancas-e-familia
+    code: a7
+    name: Crianças e família
+    quizLabel: Crianças e família
+    synonyms: [crianças, filhos, bebé, grávida, gravidez, creche, escola, abono, família]
+
+  - id: idosos
+    slug: pessoas-idosas
+    code: a8
+    name: Pessoas idosas e dependentes
+    quizLabel: Pessoa idosa ou dependente
+    synonyms: [idoso, idosa, reforma, pensão, solidão, cuidador, lar, apoio domiciliário]
+
+  - id: deficiencia
+    slug: deficiencia
+    code: a9
+    name: Deficiência
+    quizLabel: Deficiência
+    synonyms: [deficiência, incapacidade, cadeira de rodas, surdo, cego, autismo]
+
+  - id: migrantes
+    slug: migrantes
+    code: b1
+    name: Migrantes e refugiados
+    quizLabel: Migrantes
+    synonyms:
+      [
+        migrante,
+        imigrante,
+        refugiado,
+        estrangeiro,
+        autorização de residência,
+        aima,
+        língua portuguesa,
+      ]
+
+  - id: direitos
+    slug: documentos-e-direitos
+    code: b2
+    name: Documentos e direitos
+    quizLabel: Documentos e direitos
+    synonyms:
+      [documentos, advogado, tribunal, apoio judiciário, direitos, queixa, provedor, formulário]
+
+  - id: outra
+    slug: outra
+    code: b9
+    name: Outra necessidade
+    quizLabel: Outra
+    quizOnly: true
+    synonyms: []
+
+audiences:
+  - { id: criancas, name: Crianças e jovens }
+  - { id: jovens, name: Jovens }
+  - { id: idosos, name: Pessoas com 65 anos ou mais }
+  - { id: deficiencia, name: Pessoas com deficiência }
+  - { id: migrantes, name: Migrantes }
+  - { id: sem-abrigo, name: Pessoas em situação de sem-abrigo }
+  - { id: mulheres, name: Mulheres }
+  - { id: gravidas, name: Grávidas }
+  - { id: lgbti, name: Pessoas LGBTI }
+  - { id: vitimas, name: Vítimas de crime ou violência }
