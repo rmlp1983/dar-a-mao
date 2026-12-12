@@ -1,0 +1,92 @@
+---
+import '../styles/base.css';
+import '../styles/print.css';
+import EmergencyBar from '../components/EmergencyBar.astro';
+import QuickExit from '../components/QuickExit.astro';
+import { pageTitle, site } from '../config/site';
+import { htmlLang, t, type Locale } from '../i18n';
+
+interface Props {
+  /** Page subject for the tab title, e.g. "Ajuda urgente". Neutral name always comes first. */
+  subject?: string;
+  description: string;
+  locale?: Locale;
+  /**
+   * Sensitive pages (violence, safety) get neutral social previews and
+   * are kept out of search snippets of their subject (ADR 002).
+   */
+  sensitive?: boolean;
+}
+
+const { subject, description, locale = 'pt', sensitive = false } = Astro.props;
+const title = sensitive ? pageTitle('Contactos') : pageTitle(subject);
+const ogDescription = sensitive ? 'Contactos e informação útil.' : description;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+---
+
+<!doctype html>
+<html lang={htmlLang[locale]}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={ogDescription} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#f4f8f7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0f1a19" media="(prefers-color-scheme: dark)" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={ogDescription} />
+    <meta property="og:site_name" content={site.neutralName} />
+    <meta name="referrer" content="no-referrer" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">
+      {t(locale, 'skip.main')}
+    </a>
+    <QuickExit locale={locale} />
+    <header class="site-header">
+      <EmergencyBar locale={locale} />
+    </header>
+    <main id="main" tabindex="-1">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <p>{t(locale, 'footer.privacy')}</p>
+        <p>{t(locale, 'footer.disclaimer')}</p>
+      </div>
+    </footer>
+  </body>
+</html>
+
+<style is:global>
+  @media (min-height: 36em) {
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+
+    html {
+      scroll-padding-top: 7rem;
+    }
+  }
+
+  main {
+    display: block;
+    padding-block: var(--sp-6) var(--sp-7);
+  }
+
+  main:focus {
+    outline: none;
+  }
+
+  .site-footer {
+    padding-block: var(--sp-6);
+    border-top: 1px solid var(--c-border);
+    color: var(--c-ink-muted);
+    font-size: var(--fs--1);
+  }
+</style>

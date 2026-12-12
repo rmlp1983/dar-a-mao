@@ -1,0 +1,104 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../config/site';
+---
+
+<Base
+  subject="Início"
+  description="Diz-nos o que precisas e onde estás. Mostramos-te a quem ligar, onde ir e que documentos levar."
+>
+  <section class="hero container" aria-labelledby="hero-title">
+    <div class="hero-text">
+      <p class="brand">{site.projectName}</p>
+      <h1 id="hero-title">Estamos aqui para ajudar.</h1>
+      <p class="lead">
+        Diz-nos o que precisas e onde estás. Mostramos-te a quem ligar, onde ir e que documentos
+        levar.
+      </p>
+      <p class="notice">
+        Este guia está a ser construído. Por agora, se precisas de ajuda, vê as{' '}
+        <a href="/ajuda-urgente">linhas de ajuda urgente</a>.
+      </p>
+      <p class="actions">
+        <a class="btn btn-primary" href="/ajuda-urgente">
+          Ver linhas de ajuda
+        </a>
+      </p>
+    </div>
+    <svg
+      class="hero-art"
+      aria-hidden="true"
+      viewBox="0 0 240 180"
+      width="240"
+      height="180"
+      focusable="false"
+    >
+      <circle class="art-sun" cx="120" cy="90" r="78"></circle>
+      <path
+        class="art-hand art-hand-a"
+        d="M28 118c26-4 44-18 62-34 9-8 20-9 27-2 6 6 4 15-3 21l-13 11"
+      ></path>
+      <path
+        class="art-hand art-hand-b"
+        d="M212 62c-26 4-44 18-62 34-9 8-20 9-27 2-6-6-4-15 3-21l13-11"
+      ></path>
+    </svg>
+  </section>
+</Base>
+
+<style>
+  .hero {
+    display: grid;
+    gap: var(--sp-5);
+    align-items: center;
+  }
+
+  .brand {
+    margin-bottom: var(--sp-2);
+    color: var(--c-primary);
+    font-weight: 700;
+  }
+
+  h1 {
+    font-size: clamp(var(--fs-3), 7vw, var(--fs-4));
+  }
+
+  .lead {
+    font-size: var(--fs-1);
+  }
+
+  .hero-art {
+    justify-self: center;
+    width: min(240px, 70%);
+  }
+
+  .art-sun {
+    fill: var(--c-accent);
+    opacity: 0.28;
+  }
+
+  .art-hand {
+    fill: none;
+    stroke-width: 9;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .art-hand-a {
+    stroke: var(--c-primary);
+  }
+
+  .art-hand-b {
+    stroke: var(--c-ink);
+  }
+
+  .actions {
+    margin-top: var(--sp-5);
+  }
+
+  @media (min-width: 48rem) {
+    .hero {
+      grid-template-columns: 3fr 2fr;
+    }
+  }
+</style>

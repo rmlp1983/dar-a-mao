@@ -1,0 +1,155 @@
+---
+/**
+ * F1 — Permanent emergency bar. Pure HTML: must never depend on JavaScript.
+ * Numbers here are the two universal lines confirmed in the brief (112 and 144);
+ * every other line comes from verified data (phase 2).
+ *
+ * On narrow screens the description after the number is visually hidden (still read
+ * by screen readers) so the bar stays short. The accessible name always starts with
+ * the visible text (WCAG 2.5.3).
+ */
+import { t, type Locale } from '../i18n';
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const urgentHref = locale === 'en' ? '/en/urgent-help' : '/ajuda-urgente';
+const lines = [
+  { number: '112', label: t(locale, 'emergency.112') },
+  { number: '144', label: t(locale, 'emergency.144') },
+];
+const phonePath =
+  'M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z';
+---
+
+<div class="emergency" role="region" aria-label={t(locale, 'emergency.region')}>
+  <div class="container emergency-inner">
+    <p class="emergency-lead">{t(locale, 'emergency.lead')}</p>
+    <ul class="emergency-lines" role="list">
+      {lines.map(({ number, label }) => (
+        <li>
+          <a class="line" href={`tel:${number}`}>
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20">
+              <path fill="currentColor" d={phonePath} />
+            </svg>
+            <span>
+              {t(locale, 'emergency.call')} {number}
+              <span class="suffix"> — {label}</span>
+            </span>
+          </a>
+        </li>
+      ))}
+      <li>
+        <a class="more" href={urgentHref}>
+          {t(locale, 'emergency.more')}
+        </a>
+      </li>
+    </ul>
+  </div>
+</div>
+
+<style>
+  .emergency {
+    background: var(--c-emergency);
+    color: var(--c-on-emergency);
+  }
+
+  .emergency-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    column-gap: var(--sp-4);
+    padding-block: var(--sp-2);
+  }
+
+  .emergency-lead {
+    flex-basis: 100%;
+    margin: 0;
+    /* Same row as the fixed quick-exit button: leave room for it. */
+    min-height: var(--target-min);
+    padding-inline-end: 10rem;
+    display: flex;
+    align-items: center;
+    font-weight: 700;
+  }
+
+  .emergency-lines {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--sp-2) var(--sp-4);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    max-width: none;
+  }
+
+  .emergency a {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--sp-1);
+    min-height: var(--target-min);
+    color: inherit;
+    font-weight: 700;
+    text-underline-offset: 0.18em;
+  }
+
+  .line {
+    padding-inline: var(--sp-3);
+    border: 2px solid currentColor;
+    border-radius: var(--radius-pill);
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .line svg {
+    flex: none;
+  }
+
+  .line:hover {
+    text-decoration: underline;
+  }
+
+  .more {
+    font-size: var(--fs--1);
+  }
+
+  .emergency :focus-visible {
+    outline-color: var(--c-on-emergency);
+  }
+
+  /* Below wide desktop: hide the description visually, keep it for screen readers. */
+  @media (max-width: 71.99rem) {
+    .suffix {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+  }
+
+  /* One single row once the short labels fit next to the quick-exit button. */
+  @media (min-width: 52rem) {
+    .emergency-inner {
+      flex-wrap: nowrap;
+      padding-inline-end: 10rem;
+    }
+
+    .emergency-lead {
+      flex-basis: auto;
+      flex: none;
+      padding-inline-end: 0;
+    }
+
+    .emergency-lines {
+      flex-wrap: nowrap;
+    }
+
+    .more {
+      white-space: nowrap;
+    }
+  }
+</style>

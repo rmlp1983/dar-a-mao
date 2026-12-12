@@ -1,0 +1,67 @@
+---
+/**
+ * F7 — Quick exit. Works without JS (plain link to the neutral site).
+ * With JS: clears session state and uses location.replace (no Back return),
+ * also triggered by pressing Escape twice.
+ */
+import { site } from '../config/site';
+import { t, type Locale } from '../i18n';
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+---
+
+<a
+  class="quick-exit"
+  href={site.quickExitUrl}
+  rel="noopener noreferrer"
+  data-quick-exit
+  aria-describedby="quick-exit-hint"
+>
+  <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20">
+    <path
+      fill="currentColor"
+      d="M10 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h5v-2H5V5h5zm6.6 4.4-1.4 1.4 2.2 2.2H9v2h8.4l-2.2 2.2 1.4 1.4L21.2 12z"
+    ></path>
+  </svg>
+  <span>{t(locale, 'quickExit.label')}</span>
+</a>
+<span id="quick-exit-hint" class="visually-hidden">
+  {t(locale, 'quickExit.hint')}
+</span>
+
+<script>
+  import { initQuickExit } from '../lib/quick-exit-init';
+  initQuickExit();
+</script>
+
+<style>
+  .quick-exit {
+    position: fixed;
+    top: var(--sp-2);
+    right: var(--sp-2);
+    z-index: 50;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--sp-2);
+    min-height: var(--target-min);
+    padding: var(--sp-2) var(--sp-4);
+    background: var(--c-exit);
+    color: var(--c-on-exit);
+    border: 2px solid var(--c-on-emergency);
+    border-radius: var(--radius-pill);
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: var(--shadow-1);
+  }
+
+  .quick-exit:hover {
+    text-decoration: underline;
+  }
+
+  .quick-exit:focus-visible {
+    outline-color: var(--c-accent);
+  }
+</style>
