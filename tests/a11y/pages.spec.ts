@@ -17,6 +17,8 @@ const PAGES = [
   '/apoios',
   '/documentos',
   '/pesquisa',
+  '/para-tecnicos',
+  '/sem-ligacao',
 ];
 const SCHEMES = ['light', 'dark'] as const;
 
