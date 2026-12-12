@@ -205,6 +205,8 @@ export const taxonomy = z
           code: z.string().regex(/^[a-z]\d$/),
           name: z.string(),
           quizLabel: z.string(),
+          /** F11 — English labels for the interface (the questionnaire and results). */
+          en: z.strictObject({ name: z.string().min(2), quizLabel: z.string().min(2) }),
           sensitive: z.boolean().default(false),
           quizOnly: z.boolean().default(false),
           synonyms: z.array(z.string()).default([]),

@@ -7,45 +7,93 @@ export function formatPhone(number: string): string {
   return number;
 }
 
-const DAY_NAMES: Record<string, string> = {
-  mo: 'segunda',
-  tu: 'terça',
-  we: 'quarta',
-  th: 'quinta',
-  fr: 'sexta',
-  sa: 'sábado',
-  su: 'domingo',
-  ph: 'feriados',
+type Lang = 'pt' | 'en';
+
+const DAY_NAMES: Record<Lang, Record<string, string>> = {
+  pt: {
+    mo: 'segunda',
+    tu: 'terça',
+    we: 'quarta',
+    th: 'quinta',
+    fr: 'sexta',
+    sa: 'sábado',
+    su: 'domingo',
+    ph: 'feriados',
+  },
+  en: {
+    mo: 'Monday',
+    tu: 'Tuesday',
+    we: 'Wednesday',
+    th: 'Thursday',
+    fr: 'Friday',
+    sa: 'Saturday',
+    su: 'Sunday',
+    ph: 'public holidays',
+  },
 };
+const WORDS = {
+  pt: {
+    every: 'Todos os dias',
+    everyPh: 'Todos os dias, incluindo feriados',
+    weekdays: 'Dias úteis',
+    and: 'e',
+    range: (d: string, a: string, b: string) => `${d}, das ${a} às ${b}`,
+    always: '24 horas, todos os dias',
+    unknown: 'Horário por confirmar',
+  },
+  en: {
+    every: 'Every day',
+    everyPh: 'Every day, including public holidays',
+    weekdays: 'Weekdays',
+    and: 'and',
+    range: (d: string, a: string, b: string) => `${d}, ${a} to ${b}`,
+    always: '24 hours, every day',
+    unknown: 'Hours to be confirmed',
+  },
+} as const;
 const WEEKDAYS = ['mo', 'tu', 'we', 'th', 'fr'];
 const ALL_DAYS = [...WEEKDAYS, 'sa', 'su'];
 
-function describeDays(days: string[]): string {
+function describeDays(days: string[], lang: Lang): string {
+  const w = WORDS[lang];
   const set = new Set(days);
   const has = (list: string[]) => list.every((d) => set.has(d));
-  if (has(ALL_DAYS)) return set.has('ph') ? 'Todos os dias, incluindo feriados' : 'Todos os dias';
-  if (has(WEEKDAYS) && set.size === 5) return 'Dias úteis';
-  const names = days.map((d) => DAY_NAMES[d] ?? d);
-  const text = names.length > 1 ? `${names.slice(0, -1).join(', ')} e ${names.at(-1)}` : names[0]!;
+  if (has(ALL_DAYS)) return set.has('ph') ? w.everyPh : w.every;
+  if (has(WEEKDAYS) && set.size === 5) return w.weekdays;
+  const names = days.map((d) => DAY_NAMES[lang][d] ?? d);
+  const text =
+    names.length > 1 ? `${names.slice(0, -1).join(', ')} ${w.and} ${names.at(-1)}` : names[0]!;
   return text.charAt(0).toUpperCase() + text.slice(1);
 }
 
-const hhmm = (t: string) => t.replace(/^0/, '').replace(':00', 'h').replace(':', 'h');
+/** "09:00" → "9h" (pt) or "9:00" (en). */
+export const clock = (t: string, lang: Lang = 'pt') =>
+  lang === 'en'
+    ? t.replace(/^0(?=\d)/, '')
+    : t
+        .replace(/^0(?=\d)/, '')
+        .replace(':00', 'h')
+        .replace(':', 'h');
 
-/** Plain-language opening hours, e.g. "Dias úteis, das 9h às 18h". */
-export function describeHours(hours: OpeningHours): string {
-  if (hours === '24h') return '24 horas, todos os dias';
-  if (hours === 'desconhecido') return 'Horário por confirmar';
-  const parts = hours.periods.map(
-    (p) => `${describeDays(p.days)}, das ${hhmm(p.opens)} às ${hhmm(p.closes)}`,
+/** Plain-language opening hours, e.g. "Dias úteis, das 9h às 18h". Notes stay as written. */
+export function describeHours(hours: OpeningHours, lang: Lang = 'pt'): string {
+  const w = WORDS[lang];
+  if (hours === '24h') return w.always;
+  if (hours === 'desconhecido') return w.unknown;
+  const parts = hours.periods.map((p) =>
+    w.range(describeDays(p.days, lang), clock(p.opens, lang), clock(p.closes, lang)),
   );
   return [parts.join('; '), hours.note].filter(Boolean).join('. ');
 }
 
-const MONTHS = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+const MONTHS: Record<Lang, string[]> = {
+  pt: ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'],
+  en: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
+};
 
-/** "2026-12-12" → "dez/2026" (secção F3: "Verificado em mmm/aaaa"). */
-export function monthYear(iso: string): string {
+/** "2026-12-12" → "dez/2026" (secção F3: "Verificado em mmm/aaaa") or "Dec 2026". */
+export function monthYear(iso: string, lang: Lang = 'pt'): string {
   const [y, m] = iso.split('-');
-  return `${MONTHS[Number(m) - 1]}/${y}`;
+  const month = MONTHS[lang][Number(m) - 1];
+  return lang === 'en' ? `${month} ${y}` : `${month}/${y}`;
 }

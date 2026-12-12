@@ -1,4 +1,5 @@
 /** F8 — Share and print buttons (see src/components/ShareTools.astro). */
+import { clientLocale, ct } from '../i18n/client';
 import { shareText, type ShareItem } from '../lib/share-text';
 
 function visibleItems(root: Document): ShareItem[] {
@@ -23,7 +24,7 @@ export function initShareTools(root: Document = document) {
 
     print.addEventListener('click', () => window.print());
     share.addEventListener('click', async () => {
-      const text = shareText(visibleItems(root));
+      const text = shareText(visibleItems(root), clientLocale(root));
       status.textContent = '';
       if (navigator.share) {
         try {
@@ -35,7 +36,7 @@ export function initShareTools(root: Document = document) {
       }
       try {
         await navigator.clipboard.writeText(text);
-        status.textContent = 'Mensagem copiada. Cola-a no WhatsApp, num SMS ou num email.';
+        status.textContent = ct('share.copied');
       } catch {
         area.value = text;
         fallback.hidden = false;

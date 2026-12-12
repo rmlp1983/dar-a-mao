@@ -309,3 +309,38 @@ test.describe('share (F8)', () => {
     );
   });
 });
+
+test.describe('English and error reports (F10, F11)', () => {
+  test('English results: interface in English, service content marked as Portuguese', async ({
+    page,
+  }) => {
+    await page.goto('/en/r/1317/a1');
+    const card = page.locator('article.resource').first();
+    await expect(card.getByRole('heading', { name: 'Cantina Exemplo de Gaia' })).toHaveAttribute(
+      'lang',
+      'pt-PT',
+    );
+    await expect(card.locator('.resource-what')).toHaveAttribute('lang', 'pt-PT');
+    await expect(card.getByRole('link', { name: 'Call 220 000 001' })).toBeVisible();
+    await expect(card).toContainText('Weekdays, 9:00 to 17:00');
+    await expect(card).toContainText('Checked in Nov 2026');
+    await expect(card.getByRole('link', { name: /More details/ })).toHaveAttribute(
+      'hreflang',
+      'pt-PT',
+    );
+    await expect(page.getByRole('main')).toContainText('only available in Portuguese');
+  });
+
+  test('the Portuguese results do not mark content with another language', async ({ page }) => {
+    await page.goto('/r/1317/a1');
+    await expect(page.locator('article.resource [lang]')).toHaveCount(0);
+  });
+
+  test('reporting an error opens the GitHub form with the page filled in', async ({ page }) => {
+    await page.goto('/recurso/cantina-exemplo-gaia');
+    const href = await page.getByRole('link', { name: /Reportar no GitHub/ }).getAttribute('href');
+    const url = new URL(href!);
+    expect(url.searchParams.get('template')).toBe('informacao-errada.yml');
+    expect(url.searchParams.get('pagina')).toBe('/recurso/cantina-exemplo-gaia');
+  });
+});

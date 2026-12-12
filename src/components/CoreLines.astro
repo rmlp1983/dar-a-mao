@@ -3,12 +3,16 @@
  * 112 and 144: shown whenever the data on a page does not already include them
  * (principle 2: never a screen without a way to get help). Pure HTML.
  */
+import { t, type Locale } from '../i18n';
+
 interface Props {
+  locale?: Locale;
   show112?: boolean;
   show144?: boolean;
   headingLevel?: 2 | 3;
 }
-const { show112 = true, show144 = true, headingLevel = 2 } = Astro.props;
+const { show112 = true, show144 = true, headingLevel = 2, locale = 'pt' } = Astro.props;
+const call = t(locale, 'emergency.call');
 const Heading = `h${headingLevel}` as 'h2' | 'h3';
 ---
 
@@ -16,19 +20,19 @@ const Heading = `h${headingLevel}` as 'h2' | 'h3';
   <ul class="core-lines" role="list" data-core>
     {show112 && (
       <li class="core-card" data-number="112">
-        <Heading>Número Europeu de Emergência</Heading>
-        <p>Para perigo imediato: polícia, bombeiros ou ambulância. 24 horas. Chamada gratuita.</p>
+        <Heading>{t(locale, 'core.112.title')}</Heading>
+        <p>{t(locale, 'core.112.text')}</p>
         <a class="btn btn-emergency" href="tel:112">
-          Ligar 112
+          {call} 112
         </a>
       </li>
     )}
     {show144 && (
       <li class="core-card" data-number="144">
-        <Heading>Linha Nacional de Emergência Social</Heading>
-        <p>Para situações de emergência social. 24 horas, todos os dias. Chamada gratuita.</p>
+        <Heading>{t(locale, 'core.144.title')}</Heading>
+        <p>{t(locale, 'core.144.text')}</p>
         <a class="btn btn-emergency" href="tel:144">
-          Ligar 144
+          {call} 144
         </a>
       </li>
     )}

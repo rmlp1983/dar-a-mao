@@ -16,6 +16,7 @@ import '../styles/resource-card.css';
 import { cardFacts, type Group } from '../lib/results';
 import { getData } from '../lib/data/load';
 import { paths } from '../lib/paths';
+import { t, type Locale } from '../i18n';
 
 interface Props {
   resource: Resource;
@@ -25,6 +26,7 @@ interface Props {
   headingLevel?: 2 | 3;
   /** Link to the full page (F4). Off on that page itself. */
   showDetails?: boolean;
+  locale?: Locale;
 }
 const {
   resource: r,
@@ -33,6 +35,7 @@ const {
   timeZone = 'Europe/Lisbon',
   headingLevel = 3,
   showDetails = true,
+  locale = 'pt',
 } = Astro.props;
 const detailsHref = paths.resource(r, getData().taxonomy.categories);
 const firstPhone = r.channels.find((c) => c.type === 'phone');
@@ -41,14 +44,9 @@ const verifiedAt = r.verification.verifiedAt!;
 const stale = daysBetween(verifiedAt, today) > STALE_DAYS;
 const facts = cardFacts(r);
 
-const TYPE_LABEL: Record<Resource['provider']['type'], string> = {
-  publico: 'Serviço público',
-  autarquia: 'Câmara ou junta de freguesia',
-  ipss: 'Instituição de solidariedade',
-  misericordia: 'Misericórdia',
-  ong: 'Associação',
-  outro: 'Outra entidade',
-};
+const typeLabel = t(locale, `card.type.${r.provider.type}`);
+/** Content from the data files is in Portuguese: say so on English pages (WCAG 3.1.2). */
+const contentLang = locale === 'pt' ? undefined : 'pt-PT';
 ---
 
 <article
@@ -72,29 +70,31 @@ const TYPE_LABEL: Record<Resource['provider']['type'], string> = {
   data-now={r.emergency || r.available24h ? '1' : '0'}
   data-emergency={r.emergency ? '1' : '0'}
 >
-  <Heading class="resource-name">{r.name}</Heading>
+  <Heading class="resource-name" lang={contentLang}>
+    {r.name}
+  </Heading>
   <p class="resource-kind">
-    <span class="resource-badge">{TYPE_LABEL[r.provider.type]}</span> {r.provider.name}
+    <span class="resource-badge">{typeLabel}</span>{' '}
+    <span lang={contentLang}>{r.provider.name}</span>
   </p>
   <p class="resource-match" hidden>
-    Indicado para a tua situação
+    {t(locale, 'card.match')}
   </p>
-  <p class="resource-what">{r.shortDescription}</p>
-  <ChannelList channels={r.channels} timeZone={timeZone} />
+  <p class="resource-what" lang={contentLang}>
+    {r.shortDescription}
+  </p>
+  <ChannelList channels={r.channels} timeZone={timeZone} locale={locale} />
   {showDetails && (
     <p class="resource-details">
-      <a href={detailsHref}>
-        Ver detalhes<span class="visually-hidden"> de {r.name}</span>
+      <a href={detailsHref} hreflang={locale === 'pt' ? undefined : 'pt-PT'}>
+        {t(locale, 'card.details')}
+        <span class="visually-hidden">{t(locale, 'card.detailsOf', { name: r.name })}</span>
       </a>
     </p>
   )}
-  {stale && (
-    <p class="resource-stale">
-      Esta informação foi verificada há mais de 6 meses. Confirma antes de te deslocares.
-    </p>
-  )}
+  {stale && <p class="resource-stale">{t(locale, 'card.stale')}</p>}
   <p class="resource-provenance">
-    Verificado em {monthYear(verifiedAt)}. Fonte:{' '}
+    {t(locale, 'card.verified', { date: monthYear(verifiedAt, locale) })}{' '}
     {r.sources.map((s, i) => (
       <>
         {i > 0 && ', '}

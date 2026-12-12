@@ -2,9 +2,11 @@
  * Progressive enhancement: adds "Aberto agora · fecha às 18h" under each channel
  * that has opening hours. Computed on the device; nothing is sent anywhere.
  */
+import { clientLocale } from '../i18n/client';
 import { openStatus, statusLabel, type Hours, type TimeZone } from '../lib/opening-hours';
 
 export function annotateOpenNow(root: ParentNode, now: Date = new Date()): void {
+  const locale = clientLocale();
   for (const el of root.querySelectorAll<HTMLElement>('[data-hours]')) {
     let hours: Hours;
     try {
@@ -21,7 +23,7 @@ export function annotateOpenNow(root: ParentNode, now: Date = new Date()): void 
       el.append(badge);
     }
     badge.dataset.kind = status.kind;
-    badge.textContent = statusLabel(status);
+    badge.textContent = statusLabel(status, locale);
     el.dataset.open = status.kind === 'open' ? '1' : '0';
   }
 }

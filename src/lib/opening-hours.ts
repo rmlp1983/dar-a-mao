@@ -6,6 +6,8 @@
  * - On a public holiday only periods listing "ph" apply. If no period mentions "ph",
  *   we do not guess: the status is "holiday-unknown" ("O horário pode variar").
  */
+import { ct, type ClientLocale } from '../i18n/client';
+import { clock } from './format';
 import { addDays, isHoliday } from './holidays-pt';
 
 export type Day = 'mo' | 'tu' | 'we' | 'th' | 'fr' | 'sa' | 'su' | 'ph';
@@ -105,24 +107,25 @@ export function openStatus(
   return { kind: 'closed' };
 }
 
-const hhmm = (t: string) =>
-  t
-    .replace(/^0(?=\d)/, '')
-    .replace(':00', 'h')
-    .replace(':', 'h');
-
-/** Short plain-language label for a status (pt-PT). */
-export function statusLabel(s: Status): string {
+/** Short plain-language label for a status, in the page language. */
+export function statusLabel(s: Status, locale: ClientLocale = 'pt'): string {
+  const time = (t: string) => clock(t, locale);
   switch (s.kind) {
     case 'open':
-      if (s.always) return 'Aberto agora · 24 horas';
-      return s.closesAt ? `Aberto agora · fecha às ${hhmm(s.closesAt)}` : 'Aberto agora';
+      if (s.always) return ct('open.always', {}, locale);
+      return s.closesAt
+        ? ct('open.closes', { time: time(s.closesAt) }, locale)
+        : ct('open.open', {}, locale);
     case 'closed':
-      if (!s.opensAt) return 'Fechado agora';
-      return `Fechado agora · abre ${s.opensDay === 'tomorrow' ? 'amanhã' : 'hoje'} às ${hhmm(s.opensAt)}`;
+      if (!s.opensAt) return ct('closed.closed', {}, locale);
+      return ct(
+        s.opensDay === 'tomorrow' ? 'closed.tomorrow' : 'closed.today',
+        { time: time(s.opensAt) },
+        locale,
+      );
     case 'holiday-unknown':
-      return 'Hoje é feriado · o horário pode variar';
+      return ct('holiday', {}, locale);
     default:
-      return 'Horário por confirmar';
+      return ct('hours.unknown', {}, locale);
   }
 }

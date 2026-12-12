@@ -1,0 +1,74 @@
+---
+import InfoPage from '../views/InfoPage.astro';
+import { site } from '../config/site';
+---
+
+<InfoPage
+  title="Acessibilidade"
+  description="Declaração de acessibilidade: o que fazemos, o que ainda falta e como nos avisar."
+  updated="2026-12-12"
+>
+  <p class="lead">
+    Queremos que o guia possa ser usado por toda a gente, incluindo pessoas com deficiência, pessoas
+    mais velhas, com telemóveis antigos ou com pouca rede.
+  </p>
+  <p>
+    Esta é uma declaração voluntária: o projeto não é uma entidade pública. Segue a estrutura do
+    modelo publicado em
+    <a href="https://www.acessibilidade.gov.pt/" rel="noopener noreferrer">
+      acessibilidade.gov.pt
+    </a>
+    .
+  </p>
+
+  <h2>Norma e estado de conformidade</h2>
+  <p>
+    Norma de referência: <strong>WCAG 2.2, nível AA</strong> (e a norma europeia EN 301 549).
+  </p>
+  <p>
+    Estado: <strong>parcialmente conforme</strong>. Ainda não foi feita uma auditoria completa com
+    pessoas que usam leitores de ecrã. Essa auditoria está prevista antes do lançamento.
+  </p>
+
+  <h2>O que fazemos</h2>
+  <ul>
+    <li>
+      As páginas principais funcionam só com teclado e sem JavaScript. Sem JavaScript, só ficam de
+      fora extras como partilhar e o gerador de cartazes.
+    </li>
+    <li>Contraste de cores verificado nos modos claro e escuro e no modo de alto contraste.</li>
+    <li>
+      Texto grande por omissão, que aumenta até 200% sem perder conteúdo, e páginas que se adaptam a
+      ecrãs de 320 píxeis.
+    </li>
+    <li>Linguagem simples, frases curtas e botões com o que fazem («Ligar 144»).</li>
+    <li>Respeitamos a preferência por menos movimento.</li>
+    <li>Testes automáticos de acessibilidade (axe) a cada alteração do site.</li>
+  </ul>
+
+  <h2>Limitações conhecidas</h2>
+  <ul>
+    <li>
+      Os mapas abrem no OpenStreetMap, um site externo que não controlamos. A morada aparece sempre
+      em texto na nossa página.
+    </li>
+    <li>
+      Em inglês só existem as páginas essenciais (ajuda urgente, questionário e resultados). Os
+      nomes e descrições dos serviços estão só em português.
+    </li>
+  </ul>
+
+  <h2>Avaliação</h2>
+  <p>
+    Método: testes automáticos (axe) e verificação manual com teclado, zoom e leitura em ecrãs
+    pequenos.
+  </p>
+
+  <h2>Encontraste uma barreira?</h2>
+  <p>
+    Diz-nos o que aconteceu e em que página:
+    <a href={`mailto:${site.contactEmail}?subject=Acessibilidade`}>{site.contactEmail}</a>. Se
+    precisares da informação noutro formato, também te ajudamos. Em perigo, liga 112. Para
+    emergência social, liga 144.
+  </p>
+</InfoPage>

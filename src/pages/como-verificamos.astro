@@ -1,0 +1,69 @@
+---
+import InfoPage from '../views/InfoPage.astro';
+import { site } from '../config/site';
+import { paths } from '../lib/paths';
+---
+
+<InfoPage
+  title="Como verificamos"
+  description="Como escolhemos, confirmamos e atualizamos a informação do guia."
+  updated="2026-12-12"
+>
+  <p class="lead">
+    Um número errado pode fazer alguém perder tempo que não tem. Por isso, só publicamos o que
+    confirmámos numa fonte oficial.
+  </p>
+
+  <h2>As regras</h2>
+  <ol>
+    <li>
+      <strong>Só fontes oficiais.</strong> O site da própria entidade, de câmaras e juntas de
+      freguesia, da Segurança Social, do Diário da República, da Carta Social e de outros organismos
+      públicos. Não usamos redes sociais, fóruns nem listas copiadas de outros sites.
+    </li>
+    <li>
+      <strong>Nunca inventamos dados.</strong> Se um telefone, horário, morada ou regra não está
+      confirmado, o serviço fica marcado como «por verificar» e <strong>não aparece no site</strong>
+      . O próprio site recusa ser publicado com dados por confirmar.
+    </li>
+    <li>
+      <strong>Cada serviço mostra a fonte e a data</strong> em que foi confirmado («Verificado em
+      mês/ano»).
+    </li>
+    <li>
+      <strong>Uma pessoa revê cada alteração</strong> antes de ser publicada. Todas as alterações
+      ficam registadas no{' '}
+      <a href={site.repoUrl} rel="noopener noreferrer">
+        repositório público
+      </a>
+      .
+    </li>
+    <li>
+      <strong>Informação com mais de 6 meses</strong> sem nova confirmação aparece com um aviso:
+      «Confirma antes de te deslocares».
+    </li>
+    <li>
+      <strong>Apoios sociais:</strong> mostramos um resumo das regras e ligamos sempre à fonte
+      oficial. Não prometemos valores, porque mudam.
+    </li>
+  </ol>
+
+  <h2>Quando alguém avisa de um erro</h2>
+  <p>
+    Em cada ficha há «Encontraste um erro?». Confirmamos a correção na fonte oficial e só depois
+    mudamos o site. Se não for possível confirmar, o serviço sai do site até ser confirmado.
+  </p>
+
+  <h2>O que o guia não faz</h2>
+  <ul>
+    <li>Não dá apoios nem decide quem tem direito a eles. Indica onde pedir.</li>
+    <li>Não substitui o atendimento de um técnico ou dos serviços oficiais.</li>
+    <li>
+      Não garante que um serviço tem vaga ou está aberto num dia concreto. Liga antes, se puderes.
+    </li>
+  </ul>
+
+  <p>
+    Conheces um serviço que falta? <a href={paths.suggest}>Sugere-o aqui</a>.
+  </p>
+</InfoPage>

@@ -1,0 +1,509 @@
+---
+/**
+ * F2 — Questionnaire. One page, so it leaves the fewest entries in the history (ADR 002).
+ *
+ * Without JS: question 2 is a list of links to /encontrar-ajuda/<code> (question 3),
+ * which submits a GET form to /resultados?c=<code>&l=<code> (neutral codes).
+ * With JS (src/scripts/quiz.ts): every step and the results appear on this page;
+ * answers stay in memory and sessionStorage, never in the URL or on the network.
+ */
+import '../styles/resource-card.css';
+import Base from '../layouts/Base.astro';
+import CoreLines from '../components/CoreLines.astro';
+import ShareTools from '../components/ShareTools.astro';
+import NeedIcon from '../components/NeedIcon.astro';
+import { getData } from '../lib/data/load';
+import { needLabel, quizCategories, situationLabel, SITUATIONS } from '../lib/quiz';
+import { t, type Locale, type UiKey } from '../i18n';
+import { alternatesFor, cardsFile, localized, quizStep } from '../i18n/routes';
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const L = (key: UiKey, vars?: Record<string, string | number>) => t(locale, key, vars);
+
+const data = getData();
+const options = quizCategories(data.taxonomy.categories);
+/** [code, id, label] for the browser script. */
+const categoryMap = JSON.stringify(options.map((c) => [c.code, c.id, needLabel(c, locale)]));
+const situationMap = JSON.stringify(SITUATIONS.map((s) => [s.id, s.audiences]));
+---
+
+<Base
+  subject={L('quiz.subject')}
+  description={L('quiz.description')}
+  locale={locale}
+  alternates={alternatesFor('quiz')}
+>
+  <div
+    class="container quiz"
+    id="quiz"
+    data-categories={categoryMap}
+    data-situations={situationMap}
+    data-cards={cardsFile[locale]}
+  >
+    <!-- Question 2 -->
+    <section class="step" data-step="need" aria-labelledby="q-need">
+      <p class="progress">
+        <span>{L('quiz.step', { n: 2 })}</span>
+        <span class="bar" aria-hidden="true">
+          <span class="fill fill-2"></span>
+        </span>
+      </p>
+      <h1 id="q-need" tabindex="-1">
+        {L('quiz.need.title')}
+      </h1>
+      <p class="hint" data-hint-single>
+        {L('quiz.need.hint')}
+      </p>
+
+      <ul class="options" role="list" data-single>
+        {options.map((c) => (
+          <li>
+            <a class="option" href={quizStep(locale, c.code)} data-cat={c.code}>
+              <NeedIcon id={c.id} />
+              <span>{needLabel(c, locale)}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+
+      <form class="multi" data-multi hidden>
+        <fieldset>
+          <legend>{L('quiz.need.multiLegend')}</legend>
+          <ul class="options" role="list">
+            {options.map((c) => (
+              <li>
+                <label class="option option-check">
+                  <input type="checkbox" name="c" value={c.code} />
+                  <NeedIcon id={c.id} />
+                  <span>{needLabel(c, locale)}</span>
+                </label>
+              </li>
+            ))}
+          </ul>
+        </fieldset>
+        <p class="form-error" data-multi-error hidden role="alert">
+          {L('quiz.need.multiError')}
+        </p>
+        <button class="btn btn-primary" type="submit">
+          {L('quiz.continue')}
+        </button>
+      </form>
+
+      <p class="secondary-actions" data-js-only hidden>
+        <button class="btn-link" type="button" data-toggle-multi aria-pressed="false">
+          {L('quiz.need.toggleMulti')}
+        </button>
+      </p>
+      <p class="urgent-note">
+        {L('quiz.urgentNote')} <a href={localized.urgent[locale]}>{L('quiz.urgentLink')}</a>.
+      </p>
+    </section>
+
+    <!-- Question 3 (JS). Without JS, /encontrar-ajuda/<code> asks this question. -->
+    <section class="step" data-step="place" aria-labelledby="q-place" hidden>
+      <p class="progress">
+        <span>{L('quiz.step', { n: 3 })}</span>
+        <span class="bar" aria-hidden="true">
+          <span class="fill fill-3"></span>
+        </span>
+      </p>
+      <h2 id="q-place" class="step-title" tabindex="-1">
+        {L('quiz.place.title')}
+      </h2>
+      <form data-place-form>
+        <label for="place-input">{L('quiz.place.label')}</label>
+        <p class="hint" id="place-hint">
+          {L('quiz.place.hint')}
+        </p>
+        <div class="combo">
+          <input
+            id="place-input"
+            type="text"
+            role="combobox"
+            autocomplete="off"
+            autocapitalize="off"
+            spellcheck="false"
+            aria-autocomplete="list"
+            aria-expanded="false"
+            aria-controls="place-list"
+            aria-describedby="place-hint"
+          />
+          <ul id="place-list" role="listbox" aria-label={L('quiz.place.listLabel')} hidden></ul>
+        </div>
+        <p class="sr-status visually-hidden" role="status" data-place-status></p>
+        <p class="form-error" data-place-error hidden role="alert">
+          {L('quiz.place.error')}
+        </p>
+        <p class="geo-result" data-geo-result hidden role="status"></p>
+        <div class="place-actions">
+          <button class="btn btn-primary" type="submit">
+            {L('quiz.place.submit')}
+          </button>
+          <button class="btn btn-secondary" type="button" data-geo hidden>
+            {L('quiz.place.geo')}
+          </button>
+          <button class="btn btn-secondary" type="button" data-no-place>
+            {L('quiz.place.none')}
+          </button>
+        </div>
+        <p class="privacy-note">{L('quiz.place.privacy')}</p>
+      </form>
+      <p>
+        <button class="btn-link" type="button" data-back>
+          {L('quiz.back')}
+        </button>
+      </p>
+    </section>
+
+    <!-- Results (JS). Without JS, /resultados shows pre-built pages. -->
+    <section class="step" data-step="results" aria-labelledby="q-results" hidden>
+      <h2 id="q-results" class="step-title" tabindex="-1">
+        {L('results.title')}
+      </h2>
+      <p class="summary">
+        <span data-summary></span>
+        <button class="btn-link" type="button" data-restart>
+          {L('results.change')}
+        </button>
+      </p>
+
+      <details class="refine">
+        <summary>{L('quiz.refine.summary')}</summary>
+        <p class="hint">{L('quiz.refine.hint')}</p>
+        <fieldset>
+          <legend class="visually-hidden">{L('quiz.refine.legend')}</legend>
+          {SITUATIONS.map((s) => (
+            <label class="check">
+              <input type="checkbox" name="s" value={s.id} data-situation />
+              <span>{situationLabel(s.id, locale)}</span>
+            </label>
+          ))}
+        </fieldset>
+      </details>
+
+      <div class="chips" role="group" aria-label={L('quiz.filters')}>
+        <button class="chip" type="button" aria-pressed="false" data-filter="open">
+          {L('quiz.filter.open')}
+        </button>
+        <button class="chip" type="button" aria-pressed="false" data-filter="noappt">
+          {L('quiz.filter.noappt')}
+        </button>
+        <button class="chip" type="button" aria-pressed="false" data-filter="phone">
+          {L('quiz.filter.phone')}
+        </button>
+      </div>
+      <p class="count" role="status" data-count></p>
+
+      <p class="notice" data-empty-local hidden></p>
+      <p class="notice" data-filtered-out hidden>
+        {L('quiz.filteredOut')}
+        <button class="btn-link" type="button" data-clear-filters>
+          {L('quiz.clearFilters')}
+        </button>
+      </p>
+      {locale === 'en' && <p class="hint">{L('content.ptOnly')}</p>}
+      <div data-groups></div>
+      <ShareTools locale={locale} />
+
+      <section class="group" aria-labelledby="core-title">
+        <h3 id="core-title">{L('results.urgent')}</h3>
+        <div data-core-slot>
+          <CoreLines headingLevel={3} locale={locale} />
+        </div>
+        <p>
+          <a href={localized.urgent[locale]}>{L('results.allLines')}</a>
+        </p>
+      </section>
+      <p class="load-error notice" data-load-error hidden role="alert">
+        {L('quiz.loadError')}
+      </p>
+    </section>
+  </div>
+</Base>
+
+<script>
+  import { initQuiz } from '../scripts/quiz';
+  initQuiz();
+</script>
+
+<style>
+  .quiz {
+    max-width: 44rem;
+  }
+
+  .progress {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-3);
+    color: var(--c-ink-muted);
+    font-weight: 600;
+  }
+
+  .bar {
+    flex: 1;
+    max-width: 12rem;
+    height: 0.5rem;
+    background: var(--c-surface);
+    border: 1px solid var(--c-border);
+    border-radius: var(--radius-pill);
+    overflow: hidden;
+  }
+
+  .fill {
+    display: block;
+    height: 100%;
+    background: var(--c-primary);
+  }
+
+  .fill-2 {
+    width: 66%;
+  }
+
+  .fill-3 {
+    width: 100%;
+  }
+
+  .hint {
+    color: var(--c-ink-muted);
+  }
+
+  .options {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
+    gap: var(--sp-3);
+    margin: var(--sp-5) 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .options > li {
+    display: flex;
+  }
+
+  .option {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-3);
+    flex: 1;
+    min-height: calc(var(--target-min) + var(--sp-3));
+    padding: var(--sp-3) var(--sp-4);
+    background: var(--c-surface);
+    border: 2px solid var(--c-border);
+    border-radius: var(--radius-m);
+    color: var(--c-ink);
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+  }
+
+  .option:hover,
+  .option:has(input:checked) {
+    border-color: var(--c-primary);
+  }
+
+  .option:has(input:checked) {
+    background: color-mix(in srgb, var(--c-primary) 10%, var(--c-surface));
+  }
+
+  .option-check input {
+    width: 1.5rem;
+    height: 1.5rem;
+    accent-color: var(--c-primary);
+    flex: none;
+  }
+
+  .option :global(.need-icon) {
+    color: var(--c-primary);
+  }
+
+  .multi fieldset,
+  .refine fieldset {
+    min-width: 0; /* fieldsets default to min-content and would overflow at 320 px */
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  .multi legend {
+    font-weight: 600;
+  }
+
+  .btn-link {
+    min-height: var(--target-min);
+    padding: 0;
+    background: none;
+    border: 0;
+    color: var(--c-primary);
+    font: inherit;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+
+  .urgent-note,
+  .privacy-note {
+    color: var(--c-ink-muted);
+  }
+
+  .step-title {
+    font-size: var(--fs-3);
+  }
+
+  .combo {
+    position: relative;
+    max-width: 28rem;
+  }
+
+  #place-input {
+    width: 100%;
+    min-height: var(--target-min);
+    padding: var(--sp-2) var(--sp-3);
+    border: 2px solid var(--c-border);
+    border-radius: var(--radius-s);
+    background: var(--c-surface);
+    color: var(--c-ink);
+    font: inherit;
+  }
+
+  #place-input[aria-invalid='true'] {
+    border-color: var(--c-emergency);
+  }
+
+  #place-list {
+    margin: var(--sp-1) 0 0;
+    padding: var(--sp-1);
+    list-style: none;
+    background: var(--c-surface);
+    border: 1px solid var(--c-border);
+    border-radius: var(--radius-s);
+  }
+
+  #place-list :global([role='option']) {
+    display: flex;
+    align-items: center;
+    min-height: var(--target-min);
+    padding: var(--sp-2) var(--sp-3);
+    border-radius: var(--radius-s);
+    cursor: pointer;
+  }
+
+  #place-list :global([role='option'][aria-selected='true']),
+  #place-list :global([role='option']:hover) {
+    background: var(--c-primary);
+    color: var(--c-on-primary);
+  }
+
+  #place-list :global(.place-district) {
+    margin-left: var(--sp-2);
+    font-size: var(--fs--1);
+    opacity: 0.85;
+  }
+
+  .place-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--sp-3);
+    margin: var(--sp-5) 0 var(--sp-4);
+  }
+
+  .form-error {
+    color: var(--c-emergency);
+    font-weight: 700;
+  }
+
+  .summary {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--sp-3);
+    align-items: center;
+    font-size: var(--fs-1);
+  }
+
+  .refine {
+    margin: var(--sp-4) 0;
+    padding: var(--sp-3) var(--sp-4);
+    background: var(--c-surface);
+    border: 1px solid var(--c-border);
+    border-radius: var(--radius-m);
+  }
+
+  .refine summary {
+    min-height: var(--target-min);
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .check {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-3);
+    min-height: var(--target-min);
+  }
+
+  .check input {
+    width: 1.5rem;
+    height: 1.5rem;
+    accent-color: var(--c-primary);
+  }
+
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--sp-2);
+    margin: var(--sp-4) 0 var(--sp-2);
+  }
+
+  .chip {
+    min-height: var(--target-min);
+    padding: var(--sp-2) var(--sp-4);
+    background: var(--c-surface);
+    border: 2px solid var(--c-border);
+    border-radius: var(--radius-pill);
+    color: var(--c-ink);
+    font: inherit;
+    cursor: pointer;
+  }
+
+  .chip[aria-pressed='true'] {
+    background: var(--c-primary);
+    border-color: var(--c-primary);
+    color: var(--c-on-primary);
+  }
+
+  .chip[aria-pressed='true']::before {
+    content: '✓ ';
+  }
+
+  .count {
+    color: var(--c-ink-muted);
+  }
+
+  .group {
+    margin-top: var(--sp-6);
+  }
+
+  [data-groups] :global(.cards) {
+    display: grid;
+    gap: var(--sp-4);
+    margin: var(--sp-4) 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .step:not([hidden]) {
+      animation: step-in var(--dur-med) ease-out;
+    }
+
+    @keyframes step-in {
+      from {
+        opacity: 0;
+        transform: translateY(0.5rem);
+      }
+    }
+  }
+</style>

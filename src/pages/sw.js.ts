@@ -7,6 +7,7 @@ import source from '../sw/sw.js?raw';
 import { getData } from '../lib/data/load';
 import { benefitPath, listedCategories } from '../lib/catalog';
 import { paths } from '../lib/paths';
+import { cardsFile, localized } from '../i18n/routes';
 
 const CONFIG_LINE = "const CONFIG = { version: 'dev', precache: ['/'] };";
 
@@ -28,6 +29,11 @@ export function precacheList(): string[] {
     ...data.published.documents.map((d) => paths.document(d)),
     '/d/concelhos.json',
     '/d/cartoes',
+    // F11 — the English pages that exist, so they also work offline.
+    localized.home.en,
+    localized.urgent.en,
+    localized.quiz.en,
+    cardsFile.en,
     '/d/pesquisa.json',
     '/manifest.webmanifest',
     '/favicon.svg',

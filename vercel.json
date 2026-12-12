@@ -21,6 +21,22 @@
         }
       ],
       "destination": "/r/:l/:c.html"
+    },
+    {
+      "source": "/en/results",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "^(?<c>[ab][0-9])$"
+        },
+        {
+          "type": "query",
+          "key": "l",
+          "value": "^(?<l>0|[0-9]{4})$"
+        }
+      ],
+      "destination": "/en/r/:l/:c.html"
     }
   ],
   "headers": [

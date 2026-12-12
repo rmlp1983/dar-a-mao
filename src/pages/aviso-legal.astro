@@ -1,0 +1,59 @@
+---
+import InfoPage from '../views/InfoPage.astro';
+import { site } from '../config/site';
+import { paths } from '../lib/paths';
+---
+
+<InfoPage
+  title="Aviso legal"
+  description="O guia é informativo, não substitui os serviços oficiais e não tem ligação a entidades públicas."
+  updated="2026-12-12"
+>
+  <h2>Um guia informativo</h2>
+  <p>
+    O {site.projectName} reúne informação pública sobre serviços de apoio, para ajudar as pessoas a
+    saber onde pedir ajuda. <strong>Não substitui os serviços oficiais</strong>, nem o atendimento
+    de um técnico, de um médico ou de um advogado.
+  </p>
+  <p>Em perigo, liga 112. Para emergência social, liga 144.</p>
+
+  <h2>Sem ligação a entidades</h2>
+  <p>
+    O projeto é independente. Não representa nem tem ligação a nenhuma entidade pública ou privada
+    referida no site. Os nomes das entidades aparecem só para indicar onde pedir ajuda. Não usamos
+    logótipos.
+  </p>
+
+  <h2>A informação pode mudar</h2>
+  <p>
+    Confirmamos cada serviço numa fonte oficial e mostramos a data dessa confirmação (lê
+    <a href={paths.howWeVerify}>Como verificamos</a>). Mesmo assim, horários, contactos e regras
+    podem mudar sem aviso. Antes de te deslocares ou de tomares uma decisão, confirma na fonte
+    oficial ou no atendimento.
+  </p>
+  <p>
+    Os resumos de apoios sociais não são uma decisão sobre o teu caso. Só a entidade responsável
+    pode dizer se tens direito a um apoio e em que condições.
+  </p>
+
+  <h2>Ligações para outros sites</h2>
+  <p>
+    O guia tem ligações para sites oficiais e para o OpenStreetMap. Não somos responsáveis pelo
+    conteúdo nem pelas regras de privacidade desses sites.
+  </p>
+
+  <h2>Utilização do conteúdo</h2>
+  <p>
+    O código e os dados estão no{' '}
+    <a href={site.repoUrl} rel="noopener noreferrer">
+      repositório público
+    </a>
+    , com as licenças indicadas lá. Podes partilhar e imprimir as páginas livremente para ajudar
+    outras pessoas.
+  </p>
+
+  <h2>Contacto</h2>
+  <p>
+    <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>
+  </p>
+</InfoPage>

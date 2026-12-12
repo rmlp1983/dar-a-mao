@@ -1,0 +1,35 @@
+---
+/**
+ * /resultados without valid answers (the host rewrites valid ones to /r/<l>/<c>).
+ * Never a dead end: start the questionnaire, or call for help now.
+ */
+import Base from '../layouts/Base.astro';
+import CoreLines from '../components/CoreLines.astro';
+import { t, type Locale } from '../i18n';
+import { alternatesFor, localized } from '../i18n/routes';
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+---
+
+<Base
+  subject={t(locale, 'results.subject')}
+  description={t(locale, 'results.none.description')}
+  locale={locale}
+  alternates={alternatesFor('results')}
+  noindex
+>
+  <div class="container">
+    <h1>{t(locale, 'results.none.title')}</h1>
+    <p>{t(locale, 'results.none.text')}</p>
+    <p>
+      <a class="btn btn-primary" href={localized.quiz[locale]}>
+        {t(locale, 'nav.quiz')}
+      </a>
+    </p>
+    <h2>{t(locale, 'results.urgent')}</h2>
+    <CoreLines headingLevel={3} locale={locale} />
+  </div>
+</Base>

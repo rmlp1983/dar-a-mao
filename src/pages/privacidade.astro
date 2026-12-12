@@ -1,0 +1,81 @@
+---
+import InfoPage from '../views/InfoPage.astro';
+import { site } from '../config/site';
+import { paths } from '../lib/paths';
+---
+
+<InfoPage
+  title="Privacidade"
+  description="Não recolhemos dados sobre ti. Explicamos o que fica no teu dispositivo e o que não fica."
+  updated="2026-12-12"
+>
+  <p class="lead">
+    <strong>Não recolhemos dados sobre ti.</strong> Não há contas, cookies, publicidade,
+    estatísticas de visitas nem rastreadores, e não usamos serviços de outras empresas dentro das
+    páginas.
+  </p>
+
+  <h2>As tuas respostas</h2>
+  <ul>
+    <li>
+      O que respondes no questionário (o que precisas e onde estás) fica só neste separador do
+      navegador, enquanto ele estiver aberto. Nunca vai para a internet nem aparece no endereço da
+      página.
+    </li>
+    <li>
+      O que escreves na pesquisa também fica só no teu dispositivo: a pesquisa é feita no próprio
+      navegador.
+    </li>
+    <li>
+      O botão <strong>Sair rápido</strong> (ou a tecla Esc duas vezes) apaga as respostas e troca a
+      página por um site de meteorologia.
+    </li>
+    <li>
+      Se usares «Usar a minha localização», a posição é usada só no teu dispositivo para encontrar o
+      concelho mais próximo, e é logo esquecida. Nunca a enviamos.
+    </li>
+  </ul>
+
+  <h2>O que fica guardado no teu dispositivo</h2>
+  <ul>
+    <li>
+      Para funcionar sem internet, o navegador guarda uma cópia das páginas principais (as mesmas
+      para toda a gente) e das páginas que visitaste. As páginas sobre violência só ficam guardadas
+      se forem iguais para toda a gente.
+    </li>
+    <li>
+      Quem tiver acesso ao teu telemóvel ou computador pode ver o histórico do navegador. Vê como
+      reduzir este risco em <a href={paths.safety}>Segurança online</a>.
+    </li>
+  </ul>
+
+  <h2>O alojamento do site</h2>
+  <p>
+    O site está alojado na Vercel. Como em qualquer site, o servidor recebe dados técnicos de cada
+    pedido (por exemplo o endereço IP e o tipo de navegador) para entregar as páginas e proteger o
+    serviço. Não usamos esses dados para saber quem visita o site. A Vercel trata-os segundo a
+    <a href="https://vercel.com/legal/privacy-policy" rel="noopener noreferrer">
+      política de privacidade da Vercel
+    </a>
+    .
+  </p>
+
+  <h2>Quando nos contactas</h2>
+  <ul>
+    <li>
+      Se nos enviares um email, usamos o teu endereço só para responder, e apagamos a conversa
+      quando já não for precisa.
+    </li>
+    <li>
+      Os pedidos feitos no GitHub (reportar um erro ou sugerir um serviço) são públicos. Não
+      escrevas lá dados pessoais.
+    </li>
+  </ul>
+
+  <h2>Os teus direitos</h2>
+  <p>
+    Podes pedir para ver ou apagar qualquer mensagem que nos tenhas enviado, através de
+    <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>. Também podes apresentar queixa
+    à Comissão Nacional de Proteção de Dados (CNPD).
+  </p>
+</InfoPage>

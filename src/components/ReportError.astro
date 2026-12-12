@@ -26,7 +26,10 @@ const body = encodeURIComponent(
       </a>
     </li>
     <li>
-      <a href={`${site.repoUrl}/issues/new?title=${subject}`} rel="noopener noreferrer">
+      <a
+        href={`${site.repoUrl}/issues/new?template=informacao-errada.yml&title=${subject}&pagina=${encodeURIComponent(path)}`}
+        rel="noopener noreferrer"
+      >
         Reportar no GitHub (precisa de conta)
       </a>
     </li>

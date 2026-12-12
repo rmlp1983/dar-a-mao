@@ -47,6 +47,14 @@ export const paths = {
   documents: '/documentos',
   places: '/concelhos',
   suggest: '/sugerir-recurso',
+  partners: '/para-tecnicos',
+  about: '/sobre',
+  howWeVerify: '/como-verificamos',
+  privacy: '/privacidade',
+  accessibility: '/acessibilidade',
+  legal: '/aviso-legal',
+  safety: '/seguranca-online',
+  contribute: '/contribuir',
   /** Emergencies have their own page; every other need gets /ajuda/<slug>. */
   category: (c: Pick<Category, 'id' | 'slug'>) =>
     c.id === 'emergencia' ? '/ajuda-urgente' : `/ajuda/${c.slug}`,

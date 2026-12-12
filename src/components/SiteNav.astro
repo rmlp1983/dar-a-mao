@@ -1,25 +1,41 @@
 ---
 /**
  * Main navigation: a short row of links under the sticky header (never inside it, so the
- * emergency bar stays small). Pure HTML; wraps on narrow screens.
+ * emergency bar stays small). Pure HTML; wraps on narrow screens. Ends with the link to
+ * the same page in the other language (F11).
  */
+import { t, type Locale } from '../i18n';
+import { localized } from '../i18n/routes';
 import { cleanPath, paths } from '../lib/paths';
 
-const LINKS = [
-  { href: paths.quiz, label: 'Encontrar ajuda' },
-  { href: paths.benefits, label: 'Apoios' },
-  { href: paths.places, label: 'Concelhos' },
-  { href: paths.search, label: 'Pesquisar' },
-];
+interface Props {
+  locale: Locale;
+  languageLink: { href: string; text: string; label?: string | undefined; lang: string };
+}
+const { locale, languageLink } = Astro.props;
+
+const LINKS =
+  locale === 'pt'
+    ? [
+        { href: paths.quiz, label: t(locale, 'nav.quiz') },
+        { href: paths.benefits, label: t(locale, 'nav.benefits') },
+        { href: paths.places, label: t(locale, 'nav.places') },
+        { href: paths.search, label: t(locale, 'nav.search') },
+      ]
+    : [
+        { href: localized.quiz.en, label: t(locale, 'nav.quiz') },
+        { href: localized.urgent.en, label: t(locale, 'emergency.more') },
+      ];
+const home = localized.home[locale];
 const current = cleanPath(Astro.url.pathname);
 const isCurrent = (href: string) => current === href || current.startsWith(`${href}/`);
 ---
 
-<nav class="site-nav" aria-label="Principal">
+<nav class="site-nav" aria-label={t(locale, 'nav.label')}>
   <ul class="container" role="list">
     <li>
-      <a href="/" aria-current={current === '/' ? 'page' : undefined}>
-        Início
+      <a href={home} aria-current={current === home ? 'page' : undefined}>
+        {t(locale, 'nav.home')}
       </a>
     </li>
     {LINKS.map((l) => (
@@ -29,6 +45,16 @@ const isCurrent = (href: string) => current === href || current.startsWith(`${hr
         </a>
       </li>
     ))}
+    <li class="lang">
+      <a
+        href={languageLink.href}
+        hreflang={languageLink.lang}
+        lang={languageLink.lang}
+        aria-label={languageLink.label}
+      >
+        {languageLink.text}
+      </a>
+    </li>
   </ul>
 </nav>
 
@@ -51,6 +77,10 @@ const isCurrent = (href: string) => current === href || current.startsWith(`${hr
     align-items: center;
     min-height: var(--target-min);
     font-weight: 600;
+  }
+
+  .site-nav .lang {
+    margin-inline-start: auto;
   }
 
   .site-nav a[aria-current='page'] {

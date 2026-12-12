@@ -5,18 +5,24 @@
  * marked data-share-item that are visible on the page. Needs JavaScript, so the
  * buttons stay hidden without it (printing still works from the browser menu).
  */
+import { t, type Locale } from '../i18n';
+
+interface Props {
+  locale?: Locale;
+}
+const { locale = 'pt' } = Astro.props;
 ---
 
 <div class="share-tools no-print" data-share-tools hidden>
   <button class="btn btn-secondary" type="button" data-share>
-    Partilhar estes contactos
+    {t(locale, 'share.button')}
   </button>
   <button class="btn btn-secondary" type="button" data-print>
-    Imprimir ou guardar PDF
+    {t(locale, 'share.print')}
   </button>
   <p class="share-status" role="status" data-share-status></p>
   <div data-share-fallback hidden>
-    <label for="share-text">Copia esta mensagem:</label>
+    <label for="share-text">{t(locale, 'share.copyLabel')}</label>
     <textarea id="share-text" rows="8" readonly data-share-text></textarea>
   </div>
 </div>

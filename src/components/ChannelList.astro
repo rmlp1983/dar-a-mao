@@ -8,19 +8,24 @@ import type { Channel } from '../lib/data/schema';
 import { describeHours, formatPhone } from '../lib/format';
 import type { TimeZone } from '../lib/opening-hours';
 import '../styles/resource-card.css';
+import { t, type Locale, type UiKey } from '../i18n';
 
 interface Props {
   channels: Channel[];
   timeZone: TimeZone;
   /** Full page (F4): also shows accessibility notes and direct map links. */
   detailed?: boolean;
+  locale?: Locale;
 }
-const { channels, timeZone, detailed = false } = Astro.props;
+const { channels, timeZone, detailed = false, locale = 'pt' } = Astro.props;
 
+const contentLang = locale === 'pt' ? undefined : 'pt-PT';
+const L = (key: UiKey, vars?: Record<string, string>) => t(locale, key, vars);
+const hoursText = (h: Parameters<typeof describeHours>[0]) => describeHours(h, locale);
 const costText = (free: boolean | 'desconhecido') =>
-  free === true ? 'Gratuito.' : free === false ? 'Tem custo de chamada.' : 'Custo por confirmar.';
+  L(free === true ? 'cost.free' : free === false ? 'cost.paid' : 'cost.unknown');
 const appointmentText = (a: boolean | 'desconhecido') =>
-  a === true ? 'Precisa de marcação.' : a === false ? 'Sem marcação.' : 'Marcação: por confirmar.';
+  L(a === true ? 'appointment.yes' : a === false ? 'appointment.no' : 'appointment.unknown');
 const hoursAttr = (h: unknown) => JSON.stringify(h);
 const mapSearch = (address: string, postalCode: string) =>
   `https://www.openstreetmap.org/search?query=${encodeURIComponent(`${address}, ${postalCode}`)}`;
@@ -38,21 +43,21 @@ const mapPoint = (g: { lat: number; lon: number }) =>
       {c.type === 'phone' && (
         <>
           <a class="btn btn-call" href={`tel:${c.number}`}>
-            Ligar {formatPhone(c.number)}
+            {L('channel.call', { number: formatPhone(c.number) })}
           </a>
           <p class="resource-meta">
-            {c.label && <span>{c.label}. </span>}
-            {describeHours(c.hours)}. {costText(c.free)}
+            {c.label && <span lang={contentLang}>{c.label}. </span>}
+            {hoursText(c.hours)}. {costText(c.free)}
           </p>
         </>
       )}
       {c.type === 'sms' && (
         <>
           <a class="btn btn-secondary" href={`sms:${c.number}`}>
-            Enviar SMS para {formatPhone(c.number)}
+            {L('channel.sms', { number: formatPhone(c.number) })}
           </a>
           <p class="resource-meta">
-            {describeHours(c.hours)}. {costText(c.free)}
+            {hoursText(c.hours)}. {costText(c.free)}
           </p>
         </>
       )}
@@ -63,24 +68,24 @@ const mapPoint = (g: { lat: number; lon: number }) =>
             href={`https://wa.me/351${c.number}`}
             rel="noopener noreferrer"
           >
-            Escrever no WhatsApp ({formatPhone(c.number)})
+            {L('channel.whatsapp', { number: formatPhone(c.number) })}
           </a>
-          <p class="resource-meta">{describeHours(c.hours)}.</p>
+          <p class="resource-meta">{hoursText(c.hours)}.</p>
         </>
       )}
       {c.type === 'email' && (
         <a class="btn btn-secondary" href={`mailto:${c.address}`}>
-          Enviar email para {c.address}
+          {L('channel.email', { address: c.address })}
         </a>
       )}
       {c.type === 'web' && (
         <a href={c.url} rel="noopener noreferrer">
-          {c.label ?? 'Site oficial'}
+          {c.label ?? L('channel.web')}
         </a>
       )}
       {c.type === 'presencial' && (
         <>
-          <p class="resource-address">
+          <p class="resource-address" lang={contentLang}>
             {c.address}, {c.postalCode}
           </p>
           <a
@@ -88,22 +93,26 @@ const mapPoint = (g: { lat: number; lon: number }) =>
             href={detailed && c.geo ? mapPoint(c.geo) : mapSearch(c.address, c.postalCode)}
             rel="noopener noreferrer"
           >
-            {detailed ? 'Abrir no mapa' : 'Ver morada no mapa'}
+            {L(detailed ? 'channel.mapOpen' : 'channel.mapSee')}
           </a>
           {detailed && c.geo && (
             <p class="resource-meta no-print">
-              <a href={`geo:${c.geo.lat},${c.geo.lon}`}>Abrir na app de mapas do telemóvel</a>
+              <a href={`geo:${c.geo.lat},${c.geo.lon}`}>{L('channel.geo')}</a>
             </p>
           )}
           <p class="resource-meta">
-            {describeHours(c.hours)}. {appointmentText(c.requiresAppointment)}
+            {hoursText(c.hours)}. {appointmentText(c.requiresAppointment)}
           </p>
           {detailed && c.accessibility && (
-            <p class="resource-meta">Acessibilidade: {c.accessibility}</p>
+            <p class="resource-meta">{L('channel.accessibility', { text: c.accessibility })}</p>
           )}
         </>
       )}
-      {'note' in c && c.note && <p class="resource-meta">{c.note}</p>}
+      {'note' in c && c.note && (
+        <p class="resource-meta" lang={contentLang}>
+          {c.note}
+        </p>
+      )}
     </li>
   ))}
 </ul>

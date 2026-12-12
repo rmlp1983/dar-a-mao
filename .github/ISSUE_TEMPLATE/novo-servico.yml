@@ -1,0 +1,47 @@
+name: Sugerir um serviço
+description: Um serviço de apoio que falta no site (cantina, banco alimentar, linha de apoio, gabinete…).
+title: 'Novo serviço: '
+labels: [dados, sugestao]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Este pedido é público.** Não escrevas dados pessoais de ninguém: só dados públicos do serviço.
+        Só publicamos depois de confirmar numa fonte oficial (site da entidade, câmara, Segurança Social, Carta Social…).
+  - type: input
+    id: nome
+    attributes:
+      label: Nome do serviço
+    validations:
+      required: true
+  - type: input
+    id: entidade
+    attributes:
+      label: Entidade responsável
+      description: Por exemplo a IPSS, a junta de freguesia ou a câmara municipal.
+    validations:
+      required: true
+  - type: input
+    id: concelho
+    attributes:
+      label: Concelho (ou "nacional")
+    validations:
+      required: true
+  - type: textarea
+    id: oferece
+    attributes:
+      label: O que oferece e a quem
+    validations:
+      required: true
+  - type: textarea
+    id: contactos
+    attributes:
+      label: Contactos públicos e horário
+      description: Telefone, morada, email ou site, tal como aparecem na fonte oficial.
+  - type: input
+    id: fonte
+    attributes:
+      label: Fonte oficial
+      description: Link onde estes dados aparecem publicados.
+    validations:
+      required: true

@@ -8,8 +8,9 @@
  */
 import { annotateOpenNow } from './open-now';
 import { GROUP_ORDER, compareRanked, groupOf, type GeoPlace, type Group } from '../lib/results';
-import { NO_PLACE } from '../lib/quiz';
+import { NO_PLACE } from '../lib/quiz-codes';
 import { nearestPlace, normalize, searchPlaces } from '../lib/search-concelho';
+import { ct } from '../i18n/client';
 
 type Step = 'need' | 'place' | 'results';
 interface State {
@@ -26,10 +27,10 @@ interface Place extends GeoPlace {
 }
 
 const STORE_KEY = 'gu.q';
-const TITLES: Record<Step, string> = {
-  need: 'Encontrar ajuda',
-  place: 'Encontrar ajuda',
-  results: 'Resultados',
+const TITLES: Record<Step, () => string> = {
+  need: () => ct('title.need'),
+  place: () => ct('title.need'),
+  results: () => ct('title.results'),
 };
 
 const $ = <T extends Element = HTMLElement>(root: ParentNode, sel: string) =>
@@ -63,8 +64,9 @@ function loadPlaces(): Promise<Place[]> {
 }
 
 let cardsPromise: Promise<HTMLElement[]> | undefined;
-function loadCards(): Promise<HTMLElement[]> {
-  cardsPromise ??= fetch('/d/cartoes')
+/** The cards in the page language (data-cards on #quiz); same file for everyone. */
+function loadCards(url: string): Promise<HTMLElement[]> {
+  cardsPromise ??= fetch(url)
     .then((r) => {
       if (!r.ok) throw new Error(String(r.status));
       return r.text();
@@ -105,6 +107,7 @@ export function initQuiz(): void {
   if (!found) return;
   const root: HTMLElement = found;
 
+  const cardsUrl = root.dataset.cards ?? '/d/cartoes';
   const categories = JSON.parse(root.dataset.categories ?? '[]') as Array<[string, string, string]>;
   const catId = new Map(categories.map(([code, id]) => [code, id]));
   const catLabel = new Map(categories.map(([code, , label]) => [code, label]));
@@ -125,7 +128,7 @@ export function initQuiz(): void {
   // Warm the caches while the person reads the first question (results then appear at once).
   setTimeout(() => {
     loadPlaces().catch(() => undefined);
-    loadCards().catch(() => undefined);
+    loadCards(cardsUrl).catch(() => undefined);
   }, 300);
 
   /* ----- navigation between steps (same URL, so nothing revealing in the history) ----- */
@@ -133,7 +136,7 @@ export function initQuiz(): void {
   function show(step: Step, focus: boolean): void {
     const apply = () => {
       for (const [name, el] of sections) el.hidden = name !== step;
-      document.title = document.title.replace(/—.*$/, `— ${TITLES[step]}`);
+      document.title = document.title.replace(/—.*$/, `— ${TITLES[step]()}`);
       if (step === 'results') void renderResults();
       if (step === 'place') void preparePlace();
       if (focus) $<HTMLElement>(sections.get(step)!, '[tabindex="-1"]').focus();
@@ -174,12 +177,12 @@ export function initQuiz(): void {
   toggle.addEventListener('click', () => {
     const on = toggle.getAttribute('aria-pressed') !== 'true';
     toggle.setAttribute('aria-pressed', String(on));
-    toggle.textContent = on ? 'Escolher só uma opção' : 'Preciso de ajuda com várias coisas';
+    toggle.textContent = ct(on ? 'multi.on' : 'multi.off');
     multi.hidden = !on;
     single.hidden = on;
-    $<HTMLElement>(root, '[data-hint-single]').textContent = on
-      ? 'Podes escolher mais do que uma opção.'
-      : 'Escolhe o que é mais importante agora.';
+    $<HTMLElement>(root, '[data-hint-single]').textContent = ct(
+      on ? 'multi.hintOn' : 'multi.hintOff',
+    );
     if (on) $<HTMLInputElement>(multi, 'input').focus();
   });
   multi.addEventListener('submit', (e) => {
@@ -213,7 +216,7 @@ export function initQuiz(): void {
     try {
       places = await loadPlaces();
     } catch {
-      status.textContent = 'Não foi possível carregar a lista de concelhos. Verifica a ligação.';
+      status.textContent = ct('place.loadError');
       return;
     }
     const current = places.find((p) => p.code === state.place);
@@ -243,7 +246,7 @@ export function initQuiz(): void {
     input.removeAttribute('aria-invalid');
     placeError.hidden = true;
     closeList();
-    status.textContent = `Escolheste ${labelOf(p)}.`;
+    status.textContent = ct('place.chosen', { place: labelOf(p) });
   }
 
   input.addEventListener('input', () => {
@@ -274,8 +277,10 @@ export function initQuiz(): void {
     input.removeAttribute('aria-activedescendant');
     status.textContent = input.value.trim()
       ? open
-        ? `${items.length} ${items.length === 1 ? 'sugestão' : 'sugestões'}. Usa as setas para escolher.`
-        : 'Nenhum concelho encontrado. Verifica o nome.'
+        ? items.length === 1
+          ? ct('place.suggestions1')
+          : ct('place.suggestionsN', { n: items.length })
+        : ct('place.noMatch')
       : '';
   });
 
@@ -322,7 +327,7 @@ export function initQuiz(): void {
     geoBtn.hidden = false;
     geoBtn.addEventListener('click', () => {
       geoResult.hidden = false;
-      geoResult.textContent = 'A procurar o concelho mais próximo…';
+      geoResult.textContent = ct('geo.searching');
       navigator.geolocation.getCurrentPosition(
         async (pos) => {
           places = await loadPlaces();
@@ -330,11 +335,10 @@ export function initQuiz(): void {
           // The coordinates go out of scope here: never stored, never sent.
           if (!p) return;
           choose(p);
-          geoResult.textContent = `Parece que estás em ${labelOf(p)}. Se não for, escreve o nome do concelho.`;
+          geoResult.textContent = ct('geo.found', { place: labelOf(p) });
         },
         () => {
-          geoResult.textContent =
-            'Não foi possível saber a localização. Escreve o nome do concelho.';
+          geoResult.textContent = ct('geo.error');
           input.focus();
         },
         { enableHighAccuracy: false, timeout: 10000, maximumAge: 600000 },
@@ -359,7 +363,7 @@ export function initQuiz(): void {
     loadError.hidden = true;
     let cards: HTMLElement[];
     try {
-      [places, cards] = await Promise.all([loadPlaces(), loadCards()]);
+      [places, cards] = await Promise.all([loadPlaces(), loadCards(cardsUrl)]);
     } catch {
       loadError.hidden = false;
       return;
@@ -387,10 +391,10 @@ export function initQuiz(): void {
       .sort(compareRanked);
 
     const titles: Record<Group, string> = {
-      now: 'Agora mesmo, 24 horas',
-      local: place ? `Em ${place.name}` : 'Perto de ti',
-      regional: 'Na tua região',
-      national: 'Em todo o país',
+      now: ct('group.now'),
+      local: place ? ct('group.local', { place: place.name }) : ct('group.near'),
+      regional: ct('group.regional'),
+      national: ct('group.national'),
     };
     const sectionsEls = GROUP_ORDER.flatMap((g) => {
       const items = ranked.filter((x) => x.group === g);
@@ -427,12 +431,8 @@ export function initQuiz(): void {
     if (noLocal && place) {
       const a = document.createElement('a');
       a.href = '/sugerir-recurso';
-      a.textContent = 'Sugere-o aqui';
-      emptyLocal.replaceChildren(
-        `Ainda não temos recursos confirmados em ${place.name}. Estes serviços nacionais podem ajudar-te já. Conheces um serviço local? `,
-        a,
-        '.',
-      );
+      a.textContent = ct('empty.suggest');
+      emptyLocal.replaceChildren(ct('empty.local', { place: place.name }), a, '.');
     }
 
     // 112 and 144 appear once: hide the fallback card when the data already lists the line.
@@ -443,9 +443,11 @@ export function initQuiz(): void {
     const labels = state.cats.map((c) => catLabel.get(c) ?? '').filter(Boolean);
     const what =
       labels.length > 1
-        ? `${labels.slice(0, -1).join(', ')} e ${labels.at(-1)}`
-        : (labels[0] ?? 'Ajuda');
-    summary.textContent = `${what}, ${place ? `em ${place.name}` : 'em todo o país'}.`;
+        ? `${labels.slice(0, -1).join(', ')} ${ct('and')} ${labels.at(-1)}`
+        : (labels[0] ?? ct('summary.help'));
+    summary.textContent = place
+      ? ct('summary.in', { what, place: place.name })
+      : ct('summary.everywhere', { what });
 
     applyRefinements();
   }
@@ -494,8 +496,10 @@ export function initQuiz(): void {
     filteredOut.hidden = !(total > 0 && visible === 0);
     countEl.textContent =
       total === 0
-        ? 'Ainda não há serviços confirmados para esta escolha. Os números de emergência estão abaixo.'
-        : `${visible} ${visible === 1 ? 'resultado' : 'resultados'}${f.size ? ' com estes filtros' : ''}.`;
+        ? ct('count.none')
+        : visible === 1
+          ? ct(f.size ? 'count.oneFiltered' : 'count.one')
+          : ct(f.size ? 'count.manyFiltered' : 'count.many', { n: visible });
   }
 
   for (const box of situationBoxes) {

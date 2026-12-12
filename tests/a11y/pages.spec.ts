@@ -19,6 +19,19 @@ const PAGES = [
   '/pesquisa',
   '/para-tecnicos',
   '/sem-ligacao',
+  '/en',
+  '/en/urgent-help',
+  '/en/find-help',
+  '/en/find-help/a1',
+  '/en/results?c=a1&l=1317',
+  '/en/results',
+  '/sobre',
+  '/como-verificamos',
+  '/privacidade',
+  '/acessibilidade',
+  '/aviso-legal',
+  '/contribuir',
+  '/seguranca-online',
 ];
 const SCHEMES = ['light', 'dark'] as const;
 

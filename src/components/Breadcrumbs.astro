@@ -3,16 +3,20 @@
  * "Estás aqui" trail (WCAG 2.4.8 / 2.4.5 multiple ways). The current page is the last
  * item, without a link and with aria-current.
  */
+import { t, type Locale } from '../i18n';
+import { localized } from '../i18n/routes';
+
 interface Props {
   items: { label: string; href?: string }[];
+  locale?: Locale;
 }
-const { items } = Astro.props;
+const { items, locale = 'pt' } = Astro.props;
 ---
 
-<nav class="breadcrumbs" aria-label="Estás aqui">
+<nav class="breadcrumbs" aria-label={t(locale, 'breadcrumbs.label')}>
   <ol>
     <li>
-      <a href="/">Início</a>
+      <a href={localized.home[locale]}>{t(locale, 'nav.home')}</a>
     </li>
     {items.map((item, i) =>
       item.href && i < items.length - 1 ? (
