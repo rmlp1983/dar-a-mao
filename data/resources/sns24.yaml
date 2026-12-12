@@ -1,0 +1,38 @@
+id: sns24
+name: Linha SNS 24
+shortDescription: Aconselhamento de saúde por telefone. Dizem-te se precisas de ir a uma unidade de saúde e a qual.
+provider: { name: Serviço Nacional de Saúde, type: publico, url: 'https://www.sns24.gov.pt/' }
+categories: [saude]
+topics: [saude-geral]
+scope: nacional
+channels:
+  - {
+      type: phone,
+      number: '808242424',
+      label: Contacto clínico,
+      free: false,
+      hours: 24h,
+      note: O valor da chamada é o de uma chamada para a rede fixa.,
+    }
+cost: custo-chamada
+emergency: false
+available24h: true
+sources:
+  - { url: 'https://www.sns24.gov.pt/', title: SNS 24, accessedAt: '2026-12-12' }
+  - {
+      url: 'https://www.gov.pt/linhas-uteis',
+      title: 'gov.pt — Linhas úteis da Administração Pública',
+      accessedAt: '2026-12-12',
+    }
+verification:
+  {
+    status: por-verificar,
+    verifiedAt: '2026-12-12',
+    method: site-oficial,
+    nextReviewBy: '2027-03-12',
+  }
+notes: >-
+  gov.pt: clinical contact 24h every day; administrative contact 8h–22h every day; fixed-line call
+  cost. gov.pt names the responsible entity as "Secretaria-Geral do MAI" (looks odd; provider set to
+  SNS). NOT included: "option 4 = psychological counselling, also in English" — no official page
+  confirming it was found.

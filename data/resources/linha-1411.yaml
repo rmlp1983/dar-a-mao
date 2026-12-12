@@ -1,0 +1,28 @@
+id: linha-1411
+name: Linha Nacional de Prevenção do Suicídio e Apoio Psicológico
+shortDescription: Apoio psicológico em situações de risco, com psicólogos e enfermeiros de saúde mental. 24 horas.
+provider: { name: Serviços Partilhados do Ministério da Saúde, type: publico }
+categories: [saude]
+topics: [prevencao-suicidio, saude-mental]
+scope: nacional
+channels:
+  - { type: phone, number: '1411', free: desconhecido, hours: 24h }
+cost: desconhecido
+emergency: true
+available24h: true
+sources:
+  - {
+      url: 'https://www.gov.pt/linhas-uteis',
+      title: 'gov.pt — Linhas úteis da Administração Pública',
+      accessedAt: '2026-12-12',
+    }
+verification:
+  {
+    status: por-verificar,
+    verifiedAt: '2026-12-12',
+    method: site-oficial,
+    nextReviewBy: '2027-03-12',
+  }
+notes: >-
+  gov.pt: "Disponível 24h por dia, todos os dias"; "assegurado por psicólogos e enfermeiros
+  especialistas em saúde mental e psiquiatria". Call cost not stated on gov.pt, so "desconhecido".

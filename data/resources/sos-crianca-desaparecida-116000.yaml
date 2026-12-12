@@ -1,0 +1,30 @@
+id: sos-crianca-desaparecida-116000
+name: Linha SOS Criança Desaparecida
+shortDescription: Para comunicar o desaparecimento de uma criança. Linha europeia gratuita, anónima e confidencial.
+provider: { name: Instituto de Apoio à Criança (IAC), type: ipss, url: 'https://iacrianca.pt/' }
+categories: [protecao, familia]
+topics: [criancas-perigo]
+audiences: [criancas]
+scope: nacional
+channels:
+  - type: phone
+    number: '116000'
+    free: true
+    hours: 24h
+    note: Aos fins de semana, feriados e à noite, as chamadas seguem automaticamente para a Polícia Judiciária.
+cost: gratuito
+emergency: true
+available24h: true
+sources:
+  - {
+      url: 'https://iacrianca.pt/linha-sos-crianca-desaparecida-116-000/',
+      title: IAC — Linha SOS Criança Desaparecida 116 000,
+      accessedAt: '2026-12-12',
+    }
+verification:
+  {
+    status: por-verificar,
+    verifiedAt: '2026-12-12',
+    method: site-oficial,
+    nextReviewBy: '2027-03-12',
+  }

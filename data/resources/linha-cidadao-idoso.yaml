@@ -1,0 +1,30 @@
+id: linha-cidadao-idoso
+name: Linha do Cidadão Idoso
+shortDescription: Linha gratuita do Provedor de Justiça para pessoas idosas. Dias úteis.
+provider: { name: Provedoria de Justiça, type: publico }
+categories: [idosos, direitos]
+audiences: [idosos]
+scope: nacional
+channels:
+  - {
+      type: phone,
+      number: '800203531',
+      free: true,
+      hours: { periods: [{ days: [mo, tu, we, th, fr], opens: '09:30', closes: '17:30' }] },
+    }
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - {
+      url: 'https://www.gov.pt/linhas-uteis',
+      title: 'gov.pt — Linhas úteis da Administração Pública',
+      accessedAt: '2026-12-12',
+    }
+verification:
+  {
+    status: por-verificar,
+    verifiedAt: '2026-12-12',
+    method: site-oficial,
+    nextReviewBy: '2027-06-12',
+  }

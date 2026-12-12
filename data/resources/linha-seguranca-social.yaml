@@ -1,0 +1,38 @@
+id: linha-seguranca-social
+name: Linha Segurança Social
+shortDescription: Informações sobre subsídios, prestações, pensões e outros serviços da Segurança Social.
+provider: { name: Instituto da Segurança Social, type: publico }
+categories: [dinheiro]
+topics: [prestacoes]
+scope: nacional
+channels:
+  - {
+      type: phone,
+      number: '300502502',
+      free: false,
+      hours: { periods: [{ days: [mo, tu, we, th, fr], opens: '09:00', closes: '18:00' }] },
+      note: O valor da chamada é o de uma chamada para a rede fixa.,
+    }
+  - {
+      type: phone,
+      number: '210545400',
+      free: false,
+      hours: { periods: [{ days: [mo, tu, we, th, fr], opens: '09:00', closes: '18:00' }] },
+      note: O valor da chamada é o de uma chamada para a rede fixa.,
+    }
+cost: custo-chamada
+emergency: false
+available24h: false
+sources:
+  - {
+      url: 'https://www.gov.pt/linhas-uteis',
+      title: 'gov.pt — Linhas úteis da Administração Pública',
+      accessedAt: '2026-12-12',
+    }
+verification:
+  {
+    status: por-verificar,
+    verifiedAt: '2026-12-12',
+    method: site-oficial,
+    nextReviewBy: '2027-06-12',
+  }

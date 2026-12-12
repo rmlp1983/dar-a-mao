@@ -1,0 +1,41 @@
+# Linhas nacionais ainda por confirmar (rascunho, NÃO é publicado).
+# Verificação feita em 2026-12-12. Cada entrada diz o que falta e porquê.
+
+pendentes:
+  - nome: APAV — Linha de Apoio à Vítima
+    numero: '116006'
+    falta: número, custo e horário (as fontes divergem)
+    porque: >-
+      O site oficial (apav.pt) tinha o certificado HTTPS expirado em 2026-12-12 e não foi lido.
+      Confirmar por telefone ou quando o site estiver corrigido.
+
+  - nome: SNS 24 — opção de aconselhamento psicológico
+    numero: '808242424'
+    falta: confirmar que a opção 4 é aconselhamento psicológico e se existe em inglês
+    porque: Nenhuma página oficial lida o confirma. Não foi incluído na ficha da Linha SNS 24.
+
+  - nome: SOS Criança 116 111 — horário
+    numero: '116111'
+    falta: horário (o prompt diz 24 h segundo o gov.pt, mas a listagem do gov.pt não inclui esta linha)
+    porque: As páginas do IAC lidas não indicam horário.
+
+  - nome: CIG — conflito de número
+    numero: '800202148'
+    falta: confirmar o número correto
+    porque: >-
+      O site da CIG indica 800 202 148; a listagem gov.pt/linhas-uteis indica 808 202 148.
+      A ficha proposta usa o número da CIG.
+
+  - nome: Linha de Apoio ao Migrante
+    falta: tudo
+    porque: Não foi encontrada numa fonte oficial lida (procurar em aima.gov.pt).
+
+  - nome: Linha Vida (ICAD)
+    falta: tudo
+    porque: >-
+      Não foi encontrada. O gov.pt lista uma "Linha SOS Droga" (1414, dias úteis 10h–20h): confirmar
+      se é a mesma resposta ou outra.
+
+  - nome: Linha de apoio a vítimas de tráfico de seres humanos
+    falta: tudo
+    porque: A página da CIG sobre tráfico não indica telefone nem email.

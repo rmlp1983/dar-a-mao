@@ -1,0 +1,55 @@
+id: sos-voz-amiga
+name: SOS Voz Amiga
+shortDescription: Linha de escuta para quem se sente só, triste ou em sofrimento. Todos os dias, à tarde e à noite.
+provider: { name: SOS Voz Amiga, type: ipss, url: 'https://www.sosvozamiga.org/' }
+categories: [saude]
+topics: [saude-mental]
+scope: nacional
+channels:
+  - {
+      type: phone,
+      number: '213544545',
+      label: Rede fixa,
+      free: false,
+      hours: { periods: [{ days: [mo, tu, we, th, fr, sa, su], opens: '15:30', closes: '00:30' }] },
+    }
+  - {
+      type: phone,
+      number: '912802669',
+      label: Rede móvel,
+      free: false,
+      hours: { periods: [{ days: [mo, tu, we, th, fr, sa, su], opens: '15:30', closes: '00:30' }] },
+    }
+  - {
+      type: phone,
+      number: '963524660',
+      label: Rede móvel,
+      free: false,
+      hours: { periods: [{ days: [mo, tu, we, th, fr, sa, su], opens: '15:30', closes: '00:30' }] },
+    }
+  - {
+      type: phone,
+      number: '930712500',
+      label: Rede móvel,
+      free: false,
+      hours: { periods: [{ days: [mo, tu, we, th, fr, sa, su], opens: '15:30', closes: '00:30' }] },
+    }
+cost: custo-chamada
+emergency: false
+available24h: false
+sources:
+  - {
+      url: 'https://www.sosvozamiga.org/contactos',
+      title: SOS Voz Amiga — Contactos,
+      accessedAt: '2026-12-12',
+    }
+verification:
+  {
+    status: por-verificar,
+    verifiedAt: '2026-12-12',
+    method: site-oficial,
+    nextReviewBy: '2027-06-12',
+  }
+notes: >-
+  Site: "Diariamente das 15h30 às 00h30". 930 712 500 is a 4th number not in the brief. No toll-free
+  number shown. Legal form "ipss" is an assumption: please confirm.
