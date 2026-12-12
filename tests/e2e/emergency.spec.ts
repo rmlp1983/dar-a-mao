@@ -47,36 +47,51 @@ test('the emergency bar stays in view when scrolling on a tall screen', async ({
   await expect(page.getByRole('link', { name: 'Ligar 112 — Emergência' })).toBeInViewport();
 });
 
-for (const width of [320, 600, 768, 834, 1024, 1152, 1280]) {
-  test(`no horizontal overflow at ${width} px (reflow, WCAG 1.4.10)`, async ({ page }) => {
-    await page.setViewportSize({ width, height: 800 });
-    for (const path of PAGES) {
-      await page.goto(path);
-      const overflow = await page.evaluate(() => {
-        const inner = document.querySelector('.emergency-inner')!;
-        return Math.max(
-          document.documentElement.scrollWidth - document.documentElement.clientWidth,
-          inner.scrollWidth - inner.clientWidth,
-        );
+const WIDTHS = [320, 600, 768, 834, 1024, 1152, 1280];
+// 100 %: default; 125 %: large text setting (also stands in for wider system fonts).
+const TEXT_SIZES = ['100%', '125%'];
+
+for (const textSize of TEXT_SIZES)
+  for (const width of WIDTHS) {
+    test(`no horizontal overflow at ${width} px, text ${textSize} (reflow, WCAG 1.4.10)`, async ({
+      page,
+    }) => {
+      await page.setViewportSize({ width, height: 800 });
+      for (const path of PAGES) {
+        await page.goto(path);
+        await page.addStyleTag({ content: `html { font-size: ${textSize} !important; }` });
+        const overflow = await page.evaluate(() => {
+          const inner = document.querySelector('.emergency-inner')!;
+          return Math.max(
+            document.documentElement.scrollWidth - document.documentElement.clientWidth,
+            inner.scrollWidth - inner.clientWidth,
+          );
+        });
+        expect(overflow, path).toBeLessThanOrEqual(0);
+      }
+    });
+  }
+
+for (const textSize of TEXT_SIZES)
+  test(`the quick exit never covers the emergency links, text ${textSize}`, async ({ page }) => {
+    for (const width of WIDTHS) {
+      await page.setViewportSize({ width, height: 800 });
+      await page.goto('/');
+      await page.addStyleTag({ content: `html { font-size: ${textSize} !important; }` });
+      const covered = await page.evaluate(() => {
+        const exit = document.querySelector('.quick-exit')!.getBoundingClientRect();
+        return [...document.querySelectorAll<HTMLElement>('.emergency a')]
+          .filter((a) => {
+            const r = a.getBoundingClientRect();
+            return (
+              r.left < exit.right &&
+              r.right > exit.left &&
+              r.top < exit.bottom &&
+              r.bottom > exit.top
+            );
+          })
+          .map((a) => a.textContent?.trim());
       });
-      expect(overflow, path).toBeLessThanOrEqual(0);
+      expect.soft(covered, `width ${width}`).toEqual([]);
     }
   });
-}
-
-test('the quick exit never covers the emergency links', async ({ page }) => {
-  for (const width of [320, 768, 1024, 1280]) {
-    await page.setViewportSize({ width, height: 800 });
-    await page.goto('/');
-    const overlaps = await page.evaluate(() => {
-      const exit = document.querySelector('.quick-exit')!.getBoundingClientRect();
-      return [...document.querySelectorAll('.emergency a')].some((a) => {
-        const r = a.getBoundingClientRect();
-        return (
-          r.left < exit.right && r.right > exit.left && r.top < exit.bottom && r.bottom > exit.top
-        );
-      });
-    });
-    expect(overlaps, `width ${width}`).toBe(false);
-  }
-});

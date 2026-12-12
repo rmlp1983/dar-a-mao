@@ -25,7 +25,9 @@ const phonePath =
 
 <div class="emergency" role="region" aria-label={t(locale, 'emergency.region')}>
   <div class="container emergency-inner">
-    <p class="emergency-lead">{t(locale, 'emergency.lead')}</p>
+    <p class="emergency-lead">
+      <span class="lead-text">{t(locale, 'emergency.lead')}</span>
+    </p>
     <ul class="emergency-lines" role="list">
       {lines.map(({ number, label }) => (
         <li>
@@ -51,11 +53,16 @@ const phonePath =
 
 <style>
   .emergency {
+    /* Horizontal room kept free for the fixed quick-exit button. Generous on
+       purpose: system fonts differ in width between platforms. */
+    --exit-room: 11rem;
     background: var(--c-emergency);
     color: var(--c-on-emergency);
   }
 
   .emergency-inner {
+    /* em-based container queries follow the text size the person chose. */
+    container: ebar / inline-size;
     display: flex;
     flex-wrap: wrap;
     align-items: center;
@@ -66,9 +73,10 @@ const phonePath =
   .emergency-lead {
     flex-basis: 100%;
     margin: 0;
-    /* Same row as the fixed quick-exit button: leave room for it. */
-    min-height: var(--target-min);
-    padding-inline-end: 10rem;
+    /* Same row as the fixed quick-exit button: leave room for it (button is
+       --target-min tall at top --sp-2, so this row ends below it). */
+    min-height: calc(var(--target-min) + var(--sp-2));
+    padding-inline-end: var(--exit-room);
     display: flex;
     align-items: center;
     font-weight: 700;
@@ -131,25 +139,36 @@ const phonePath =
     }
   }
 
-  /* One single row once the short labels fit next to the quick-exit button. */
+  /* Very narrow screens or very large text: the lead no longer fits beside the
+     quick-exit button. Keep it for screen readers; the call buttons stay visible. */
+  @container ebar (max-width: 15em) {
+    .lead-text {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+  }
+
+  /* Wider screens: lead and links side by side, clear of the quick-exit button.
+     Items still wrap (never overflow) with wider fonts or larger text. */
   @media (min-width: 52rem) {
     .emergency-inner {
-      flex-wrap: nowrap;
-      padding-inline-end: 10rem;
+      padding-inline-end: var(--exit-room);
     }
 
     .emergency-lead {
       flex-basis: auto;
       flex: none;
+      min-height: var(--target-min);
       padding-inline-end: 0;
     }
 
     .emergency-lines {
-      flex-wrap: nowrap;
-    }
-
-    .more {
-      white-space: nowrap;
+      flex: 1 1 0;
+      min-width: 0;
     }
   }
 </style>
