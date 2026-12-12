@@ -17,7 +17,7 @@ export const site = {
    * Dedicated project contact address (error reports, security.txt).
    * ⚠ Never a personal address. Replace before the first production deploy.
    */
-  contactEmail: `${PLACEHOLDER}contacto@exemplo.invalid`,
+  contactEmail: 'rmlpsoftware@gmail.com',
   repoUrl: 'https://github.com/rmlp1983/dar-a-mao',
   defaultLocale: 'pt-PT',
 } as const;
