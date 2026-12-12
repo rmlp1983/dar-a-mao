@@ -1,0 +1,152 @@
+---
+/**
+ * F5 — Search. Runs on the device over /d/pesquisa.json: what people type is never sent
+ * anywhere and never goes into the URL or the history (the field has no name, the form has
+ * no action). Without JavaScript the form stays hidden and the links by need do the job.
+ */
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { getData } from '../lib/data/load';
+import { listedCategories } from '../lib/catalog';
+import { paths } from '../lib/paths';
+
+const data = getData();
+---
+
+<Base subject="Pesquisar" description="Pesquisa serviços, apoios e concelhos.">
+  <div class="container prose">
+    <Breadcrumbs items={[{ label: 'Pesquisar' }]} />
+    <h1>Pesquisar</h1>
+    <form class="search" data-search hidden>
+      <label for="q">O que procuras?</label>
+      <p class="hint" id="q-hint">
+        Por exemplo: comida, renda, Gaia. O que escreves fica só no teu dispositivo.
+      </p>
+      <div class="search-row">
+        <input
+          id="q"
+          type="search"
+          autocomplete="off"
+          spellcheck="false"
+          aria-describedby="q-hint"
+          aria-controls="search-results"
+          enterkeyhint="search"
+        />
+        <button class="btn btn-primary" type="submit">
+          Pesquisar
+        </button>
+      </div>
+    </form>
+    <p class="status" role="status" data-search-status></p>
+    <ol class="results" id="search-results" data-search-results role="list"></ol>
+    <p class="notice" data-search-error hidden>
+      Não foi possível carregar a pesquisa. Escolhe uma necessidade na lista abaixo.
+    </p>
+
+    <section aria-labelledby="needs">
+      <h2 id="needs">Procurar por necessidade</h2>
+      <ul class="columns" role="list">
+        <li>
+          <a href={paths.urgent}>Ajuda urgente</a>
+        </li>
+        {listedCategories(data).map((c) => (
+          <li>
+            <a href={paths.category(c)}>{c.name}</a>
+          </li>
+        ))}
+        <li>
+          <a href={paths.benefits}>Apoios</a>
+        </li>
+        <li>
+          <a href={paths.places}>Concelhos</a>
+        </li>
+      </ul>
+    </section>
+  </div>
+</Base>
+
+<script>
+  import { initSearch } from '../scripts/search';
+  initSearch();
+</script>
+
+<style>
+  .prose {
+    max-width: calc(var(--measure) + 2 * var(--sp-4));
+  }
+
+  .search label {
+    display: block;
+    font-weight: 700;
+    font-size: var(--fs-1);
+  }
+
+  .hint {
+    margin: var(--sp-1) 0 var(--sp-3);
+    color: var(--c-ink-muted);
+  }
+
+  .search-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--sp-3);
+  }
+
+  .search input {
+    flex: 1 1 14rem;
+    min-width: 0;
+    min-height: var(--target-min);
+    padding: var(--sp-2) var(--sp-3);
+    font: inherit;
+    color: var(--c-ink);
+    background: var(--c-surface);
+    border: 2px solid var(--c-border);
+    border-radius: var(--radius-s);
+  }
+
+  .status {
+    min-height: 1.5em;
+    margin-top: var(--sp-4);
+    font-weight: 600;
+  }
+
+  .results {
+    display: grid;
+    gap: var(--sp-4);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .results :global(.hit-kind) {
+    display: block;
+    color: var(--c-ink-muted);
+    font-size: var(--fs--1);
+  }
+
+  .results :global(.hit-title) {
+    font-size: var(--fs-1);
+    font-weight: 700;
+  }
+
+  .results :global(p) {
+    margin: var(--sp-1) 0 0;
+  }
+
+  section {
+    margin-top: var(--sp-7);
+  }
+
+  .columns {
+    columns: 14rem;
+    gap: var(--sp-5);
+    padding: 0;
+    list-style: none;
+  }
+
+  .columns a {
+    display: inline-block;
+    min-height: var(--target-min);
+    padding-block: var(--sp-2);
+  }
+</style>

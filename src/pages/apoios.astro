@@ -1,0 +1,76 @@
+---
+/** F6 — Guides to benefits, by need. */
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { getData } from '../lib/data/load';
+import { benefitPath, benefitsFor, listedCategories } from '../lib/catalog';
+import { paths } from '../lib/paths';
+
+const data = getData();
+const groups = listedCategories(data)
+  .map((cat) => ({
+    cat,
+    items: benefitsFor(data, cat.id).filter((b) => b.categories[0] === cat.id),
+  }))
+  .filter((g) => g.items.length);
+---
+
+<Base
+  subject="Apoios"
+  description="Guias simples para pedir apoios sociais em Portugal: quem pode pedir, documentos e como pedir."
+>
+  <div class="container prose">
+    <Breadcrumbs items={[{ label: 'Apoios' }]} />
+    <h1>Apoios que podes pedir</h1>
+    <p class="lead">
+      Guias curtos sobre apoios do Estado: quem pode pedir, que documentos juntar e como fazer o
+      pedido.
+    </p>
+    {groups.map(({ cat, items }) => (
+      <section aria-labelledby={`c-${cat.id}`}>
+        <h2 id={`c-${cat.id}`}>{cat.name}</h2>
+        <ul class="links">
+          {items.map((b) => (
+            <li>
+              <a href={benefitPath(data, b)}>{b.name}</a>
+              <p>{b.summary}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+    {groups.length === 0 && (
+      <p class="notice">
+        Estamos a confirmar os guias dos apoios nas fontes oficiais (Segurança Social, gov.pt). Só
+        os mostramos depois de confirmados. Para ajuda já, liga para a Linha Nacional de Emergência
+        Social, o 144.
+      </p>
+    )}
+    <p class="more">
+      <a href={paths.documents}>Documentos que costumam pedir</a>
+    </p>
+  </div>
+</Base>
+
+<style>
+  .prose {
+    max-width: calc(var(--measure) + 2 * var(--sp-4));
+  }
+
+  .lead {
+    font-size: var(--fs-1);
+  }
+
+  section,
+  .more {
+    margin-top: var(--sp-6);
+  }
+
+  .links li + li {
+    margin-top: var(--sp-4);
+  }
+
+  .links p {
+    margin: var(--sp-1) 0 0;
+  }
+</style>

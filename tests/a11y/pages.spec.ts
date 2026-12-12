@@ -10,6 +10,13 @@ const PAGES = [
   '/resultados?c=a1&l=1317',
   '/resultados',
   '/sugerir-recurso',
+  '/ajuda/comida',
+  '/ajuda/contactos-protecao',
+  '/concelhos',
+  '/concelho/vila-nova-de-gaia',
+  '/apoios',
+  '/documentos',
+  '/pesquisa',
 ];
 const SCHEMES = ['light', 'dark'] as const;
 

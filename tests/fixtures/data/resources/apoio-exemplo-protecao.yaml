@@ -1,0 +1,26 @@
+id: apoio-exemplo-protecao
+name: Linha Exemplo de Proteção
+shortDescription: Linha fictícia de apoio a vítimas, usada só nos testes automáticos.
+provider:
+  name: Associação Exemplo de Apoio
+  type: ong
+categories: [protecao]
+topics: [violencia-domestica]
+scope: nacional
+channels:
+  - type: phone
+    number: '800000002'
+    free: true
+    hours: 24h
+cost: gratuito
+emergency: false
+available24h: true
+sources:
+  - url: https://example.org/fonte
+    title: Fonte de exemplo
+    accessedAt: 2026-11-01
+verification:
+  status: verificado
+  verifiedAt: 2026-11-01
+  verifiedBy: testes
+  method: site-oficial

@@ -90,3 +90,8 @@
   text-align: center;
   overflow-wrap: anywhere;
 }
+
+.resource-details {
+  margin: 0 0 var(--sp-3);
+  font-weight: 650;
+}

@@ -220,3 +220,80 @@ it('rejects unknown keys inside channels (e.g. an unquoted comma in a YAML flow 
   });
   expect(r.errors.join()).toMatch(/pedidos de apoio|Unrecognized/i);
 });
+
+describe('documents and benefits', () => {
+  const verification = resource().verification;
+  const sources = resource().sources;
+  const doc = (overrides: Record<string, unknown> = {}) => ({
+    id: 'cartao-teste',
+    name: 'Cartão de teste',
+    plainExplanation: 'Um documento usado apenas nos testes.',
+    sources,
+    verification,
+    ...overrides,
+  });
+  const benefit = (overrides: Record<string, unknown> = {}) => ({
+    id: 'apoio-teste',
+    name: 'Apoio de teste',
+    summary: 'Um apoio usado apenas nos testes.',
+    whoCanApply: ['Quem precisar.'],
+    whatYouGet: 'Uma ajuda mensal em dinheiro.',
+    requiredDocuments: [{ doc: 'cartao-teste' }, 'Recibos dos últimos 3 meses'],
+    howToApply: [{ title: 'Pedir online' }],
+    categories: ['dinheiro'],
+    sources,
+    verification,
+    ...overrides,
+  });
+  const runAll = (docs: unknown[], benefits: unknown[], resources: unknown[] = []) =>
+    validateDataset({
+      resources: resources.map((data) => ({
+        file: 'data/resources/r.yaml',
+        expectedId: (data as { id: string }).id,
+        data,
+      })),
+      benefits: benefits.map((data) => ({
+        file: 'data/benefits/b.yaml',
+        expectedId: (data as { id: string }).id,
+        data,
+      })),
+      documents: docs.map((data) => ({
+        file: 'data/documents/d.yaml',
+        expectedId: (data as { id: string }).id,
+        data,
+      })),
+      taxonomy,
+      concelhos,
+      today: TODAY,
+    });
+
+  it('publishes verified documents and benefits that refer to them', () => {
+    const r = runAll([doc()], [benefit()]);
+    expect(r.errors).toEqual([]);
+    expect(r.published.documents).toHaveLength(1);
+    expect(r.published.benefits).toHaveLength(1);
+    expect(r.published.benefits[0]!.automatic).toBe(false);
+  });
+
+  it('applies the same publication rules to documents', () => {
+    const r = runAll([doc({ verification: { status: 'por-verificar' } })], []);
+    expect(r.errors.join()).toMatch(/por-verificar/);
+    expect(r.published.documents).toHaveLength(0);
+  });
+
+  it('fails on references to documents that do not exist', () => {
+    const r = runAll([], [benefit()]);
+    expect(r.errors.join()).toMatch(/unknown document "cartao-teste"/);
+  });
+
+  it('fails on unknown audiences and help resources in benefits', () => {
+    const r = runAll([doc()], [benefit({ audiences: ['ninguem'], whereToGetHelp: ['nada'] })]);
+    expect(r.errors.join('\n')).toMatch(/unknown audience "ninguem"/);
+    expect(r.errors.join('\n')).toMatch(/unknown resource "nada"/);
+  });
+
+  it('allows the same id in different kinds of records', () => {
+    const r = runAll([doc({ id: 'linha-teste' })], [], [resource()]);
+    expect(r.errors).toEqual([]);
+  });
+});

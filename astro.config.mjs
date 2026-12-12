@@ -12,6 +12,11 @@ function dataGuard() {
     name: 'data-guard',
     hooks: {
       'astro:build:start': () => {
+        // Test fixtures must never reach a deploy (they are fake services).
+        if (process.env.DATA_DIR && (process.env.VERCEL || process.env.VERCEL_ENV)) {
+          throw new Error('DATA_DIR is for the E2E fixtures build only and is refused on Vercel.');
+        }
+        if (process.env.DATA_DIR) console.warn(`⚠ Using test records from ${process.env.DATA_DIR}`);
         const data = loadDataset();
         for (const w of data.warnings) console.warn(`⚠ ${w}`);
         if (data.errors.length) {
@@ -20,7 +25,7 @@ function dataGuard() {
           );
         }
         console.log(
-          `✓ data: ${data.published.resources.length} resource(s) and ${data.published.benefits.length} benefit(s) published`,
+          `✓ data: ${data.published.resources.length} resource(s), ${data.published.benefits.length} benefit(s) and ${data.published.documents.length} document(s) published`,
         );
       },
     },
@@ -48,6 +53,8 @@ export default defineConfig({
   // ⚠ Update once the Vercel project URL (or own domain) is known.
   site: 'https://dar-a-mao.vercel.app',
   output: 'static',
+  // dist-fixtures for the E2E build with test records (npm run build:fixtures).
+  outDir: process.env.OUT_DIR || 'dist',
   trailingSlash: 'never',
   build: {
     format: 'file',

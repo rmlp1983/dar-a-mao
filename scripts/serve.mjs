@@ -5,14 +5,14 @@
  * Used by Playwright so E2E tests see the same behaviour (and CSP) as production.
  * It supports only the patterns this project uses; Vercel stays the reference.
  *
- *   node scripts/serve.mjs [port]
+ *   node scripts/serve.mjs [port] [dir]
  */
 import { createReadStream, existsSync, readFileSync, statSync } from 'node:fs';
 import { createServer } from 'node:http';
 import { extname, join, normalize } from 'node:path';
 
-const ROOT = 'dist';
 const PORT = Number(process.argv[2] ?? 4321);
+const ROOT = process.argv[3] ?? 'dist';
 const config = JSON.parse(readFileSync('vercel.json', 'utf8'));
 
 const TYPES = {

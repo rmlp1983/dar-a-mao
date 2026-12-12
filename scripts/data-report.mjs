@@ -22,6 +22,7 @@ const lines = [
   '|---|' + statuses.map(() => '---|').join('') + '---|',
   `| Recursos | ${statuses.map((s) => count(d.all.resources, s)).join(' | ')} | ${d.published.resources.length} |`,
   `| Apoios | ${statuses.map((s) => count(d.all.benefits, s)).join(' | ')} | ${d.published.benefits.length} |`,
+  `| Documentos | ${statuses.map((s) => count(d.all.documents, s)).join(' | ')} | ${d.published.documents.length} |`,
   '',
 ];
 

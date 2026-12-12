@@ -175,7 +175,9 @@ test.describe('questionnaire without JavaScript', () => {
 
   test('/resultados without answers is not a dead end', async ({ page }) => {
     await page.goto('/resultados?c=zz&l=1');
-    await expect(page.getByRole('link', { name: 'Encontrar ajuda' })).toBeVisible();
+    await expect(
+      page.getByRole('main').getByRole('link', { name: 'Encontrar ajuda' }),
+    ).toBeVisible();
     await expect(page.locator('main a[href="tel:112"]')).toBeVisible();
   });
 });

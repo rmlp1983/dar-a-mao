@@ -1,0 +1,60 @@
+---
+/**
+ * Main navigation: a short row of links under the sticky header (never inside it, so the
+ * emergency bar stays small). Pure HTML; wraps on narrow screens.
+ */
+import { cleanPath, paths } from '../lib/paths';
+
+const LINKS = [
+  { href: paths.quiz, label: 'Encontrar ajuda' },
+  { href: paths.benefits, label: 'Apoios' },
+  { href: paths.places, label: 'Concelhos' },
+  { href: paths.search, label: 'Pesquisar' },
+];
+const current = cleanPath(Astro.url.pathname);
+const isCurrent = (href: string) => current === href || current.startsWith(`${href}/`);
+---
+
+<nav class="site-nav" aria-label="Principal">
+  <ul class="container" role="list">
+    <li>
+      <a href="/" aria-current={current === '/' ? 'page' : undefined}>
+        Início
+      </a>
+    </li>
+    {LINKS.map((l) => (
+      <li>
+        <a href={l.href} aria-current={isCurrent(l.href) ? 'page' : undefined}>
+          {l.label}
+        </a>
+      </li>
+    ))}
+  </ul>
+</nav>
+
+<style>
+  .site-nav {
+    border-bottom: 1px solid var(--c-border);
+    background: var(--c-surface);
+  }
+
+  .site-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 var(--sp-5);
+    margin-block: 0;
+    list-style: none;
+  }
+
+  .site-nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--target-min);
+    font-weight: 600;
+  }
+
+  .site-nav a[aria-current='page'] {
+    text-decoration-thickness: 3px;
+    text-underline-offset: 0.3em;
+  }
+</style>

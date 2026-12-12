@@ -6,17 +6,24 @@
  *  - any page has inline <script> (other than JSON-LD), <style>, or style="" attributes;
  *  - any page loads a third-party resource (script, stylesheet, image, iframe, font, manifest).
  * See docs/plano.md (orçamentos) and docs/adr/005.
+ *
+ *   node scripts/check-budgets.mjs [dir] [--skip-missing]
  */
 import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { gzipSync } from 'node:zlib';
 
-const DIST = 'dist';
+const DIST = process.argv[2] ?? 'dist';
+const SKIP_MISSING = process.argv.includes('--skip-missing');
 const KB = 1024;
 const BUDGET = { homeHtmlCss: 30 * KB, homeJs: 30 * KB, homeTotal: 150 * KB };
 
 if (!existsSync(DIST)) {
-  console.error('dist/ not found: run the build first.');
+  if (SKIP_MISSING) {
+    console.log(`${DIST}/ not built: skipped.`);
+    process.exit(0);
+  }
+  console.error(`${DIST}/ not found: run the build first.`);
   process.exit(1);
 }
 
@@ -97,4 +104,6 @@ if (errors.length) {
   console.error(`\n✗ ${errors.length} problem(s):\n- ${errors.join('\n- ')}`);
   process.exit(1);
 }
-console.log(`✓ Budgets met; ${htmlFiles.length} page(s) free of inline code and third parties.`);
+console.log(
+  `✓ ${DIST}: budgets met; ${htmlFiles.length} page(s) free of inline code and third parties.`,
+);

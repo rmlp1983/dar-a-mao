@@ -39,6 +39,8 @@ jobs:
           set -o pipefail
           npm run --silent data:report | tee -a "$GITHUB_STEP_SUMMARY"
       - run: npm run build
+      - name: Build with the fake test records (E2E of pages that need data)
+        run: npm run build:fixtures
       - name: Performance budgets and CSP guards
         run: npm run budgets
       - run: npx playwright install --with-deps chromium

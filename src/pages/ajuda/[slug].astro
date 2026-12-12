@@ -1,0 +1,157 @@
+---
+/**
+ * F5 — One page per need (/ajuda/comida, /ajuda/casa…). National services, benefit guides
+ * and the municipalities that have local services. The protection category has a neutral
+ * slug (/ajuda/contactos-protecao) and a neutral tab title (ADR 002).
+ */
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import CoreLines from '../../components/CoreLines.astro';
+import ResourceCard from '../../components/ResourceCard.astro';
+import { getData } from '../../lib/data/load';
+import {
+  benefitPath,
+  benefitsFor,
+  listedCategories,
+  nationalFor,
+  placeCategoryPairs,
+} from '../../lib/catalog';
+import { paths } from '../../lib/paths';
+
+export function getStaticPaths() {
+  return listedCategories(getData()).map((c) => ({
+    params: { slug: c.slug },
+    props: { id: c.id },
+  }));
+}
+
+const data = getData();
+const cat = data.taxonomy.categories.find((c) => c.id === Astro.props.id)!;
+const national = nationalFor(data, cat.id);
+const benefits = benefitsFor(data, cat.id);
+const places = placeCategoryPairs(data)
+  .filter((p) => p.category.id === cat.id)
+  .map((p) => p.place)
+  .sort((a, b) => a.name.localeCompare(b.name, 'pt'));
+const numbers = new Set(
+  national.flatMap((r) => r.channels.flatMap((c) => ('number' in c ? [c.number] : []))),
+);
+const empty = national.length === 0 && benefits.length === 0 && places.length === 0;
+---
+
+<Base
+  subject={cat.name}
+  description={`Serviços e apoios em Portugal: ${cat.name.toLowerCase()}.`}
+  sensitive={cat.sensitive}
+>
+  <div class="container page">
+    <Breadcrumbs items={[{ label: cat.name }]} />
+    <h1>{cat.name}</h1>
+    {cat.children.length > 0 && (
+      <p class="lead">Inclui: {cat.children.map((c) => c.name.toLowerCase()).join(', ')}.</p>
+    )}
+    <p>
+      <a class="btn btn-primary" href={`/encontrar-ajuda/${cat.code}`}>
+        Procurar ajuda no meu concelho
+      </a>
+    </p>
+
+    {national.length > 0 && (
+      <section aria-labelledby="national">
+        <h2 id="national">Em todo o país</h2>
+        <ul class="cards" role="list">
+          {national.map((r) => (
+            <li>
+              <ResourceCard resource={r} today={data.today} />
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    {benefits.length > 0 && (
+      <section aria-labelledby="benefits">
+        <h2 id="benefits">Apoios que podes pedir</h2>
+        <ul class="links">
+          {benefits.map((b) => (
+            <li>
+              <a href={benefitPath(data, b)}>{b.name}</a>
+              <p>{b.summary}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    {places.length > 0 && (
+      <section aria-labelledby="places">
+        <h2 id="places">Concelhos com serviços locais</h2>
+        <ul class="columns" role="list">
+          {places.map((p) => (
+            <li>
+              <a href={paths.placeCategory(p, cat)}>{p.name}</a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    {empty && (
+      <p class="notice">
+        Ainda estamos a confirmar serviços para esta necessidade nas fontes oficiais. Só os
+        mostramos depois de confirmados. Entretanto, a Linha Nacional de Emergência Social (144)
+        pode ajudar-te. Conheces um serviço? <a href={paths.suggest}>Sugere-o aqui</a>.
+      </p>
+    )}
+
+    <section aria-labelledby="urgent">
+      <h2 id="urgent">Se for urgente</h2>
+      <CoreLines show112={!numbers.has('112')} show144={!numbers.has('144')} headingLevel={3} />
+    </section>
+  </div>
+</Base>
+
+<style>
+  .page section {
+    margin-top: var(--sp-7);
+  }
+
+  .lead {
+    font-size: var(--fs-1);
+    max-width: var(--measure);
+  }
+
+  .cards {
+    display: grid;
+    gap: var(--sp-4);
+    margin: var(--sp-4) 0;
+    padding: 0;
+    list-style: none;
+    max-width: var(--measure);
+  }
+
+  .links {
+    max-width: var(--measure);
+  }
+
+  .links li + li {
+    margin-top: var(--sp-4);
+  }
+
+  .links p {
+    margin: var(--sp-1) 0 0;
+  }
+
+  .columns {
+    columns: 14rem;
+    gap: var(--sp-5);
+    padding: 0;
+    list-style: none;
+  }
+
+  .columns a {
+    display: inline-block;
+    min-height: var(--target-min);
+    padding-block: var(--sp-2);
+  }
+</style>
