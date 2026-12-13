@@ -42,7 +42,7 @@ jobs:
           echo "exit=$?" >> "$GITHUB_OUTPUT"
           cat reviews.md >> "$GITHUB_STEP_SUMMARY"
 
-      # Official sites only. Accepts 403/429: several public bodies refuse automated
+      # Official sites only. Skips template expressions in code (${…}). Accepts 403/429: several public bodies refuse automated
       # requests, and a false "broken" would send curators after working links.
       - name: Links in the data, pages and documentation
         id: lychee
@@ -55,6 +55,7 @@ jobs:
             --accept 200..=299,403,429
             --exclude '^https?://localhost'
             --exclude 'dar-a-mao\.vercel\.app'
+            --exclude '%7B|\$\{'
             --exclude '^https://github\.com/rmlp1983/dar-a-mao/(issues|security)/new'
             --exclude-path data/_a-recolher
             --exclude-path tests

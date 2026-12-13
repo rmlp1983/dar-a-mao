@@ -16,7 +16,7 @@ Site estático, gratuito, rápido e acessível, para pessoas em Portugal em situ
 
 ## Estado
 
-MVP pronto para publicar: falta a revisão dos dados reais e os testes com pessoas ([relatório de qualidade](docs/relatorio-qualidade.md)). Ver [docs/plano.md](docs/plano.md) e as [issues](../../issues).
+MVP pronto para publicar: falta a revisão dos dados reais e os testes com pessoas ([relatório de qualidade](docs/relatorio-qualidade.md)). Ver [docs/plano.md](docs/plano.md) e as [issues](https://github.com/rmlp1983/dar-a-mao/issues).
 
 ## Documentação
 
