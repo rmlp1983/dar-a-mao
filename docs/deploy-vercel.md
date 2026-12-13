@@ -41,7 +41,19 @@ Abre também o site no Chrome com as DevTools e confirma que a consola não most
 
 ## 5. Domínio próprio (opcional, único custo)
 
-Em **Settings → Domains**, adiciona o domínio e segue as instruções de DNS. Depois atualiza `site` no `astro.config.mjs`. Só ativar `preload` no HSTS quando todos os subdomínios servirem HTTPS.
+Um domínio próprio custa cerca de 10 a 20 € por ano. Um `.pt` compra-se num registrador acreditado pela DNS.PT. O endereço `*.vercel.app` funciona e é gratuito.
+
+**Privacidade:** no registo do domínio, pede a ocultação dos dados do titular (WHOIS). Num domínio de um projeto sobre violência e crise, o teu nome e a tua morada não devem ficar públicos.
+
+1. **Escolhe um nome neutro e curto.** Aparece no histórico do browser, por isso deve ser discreto, como o título "Guia Útil" (ver ADR 002).
+2. **Liga o domínio na Vercel:** em **Settings → Domains → Add**, escreve o domínio e segue as instruções de DNS:
+   - domínio raiz: um registo `A` para o IP indicado pela Vercel;
+   - `www`: um `CNAME` para `cname.vercel-dns.com`.
+     Escolhe uma das duas formas como principal; a outra redireciona para ela. A Vercel emite o certificado HTTPS sozinha.
+3. **Atualiza o código num PR.** Muda `site` em [`astro.config.mjs`](../astro.config.mjs) para o domínio novo, e com isso mudam também os URLs canónicos, o `security.txt` e os QR dos cartazes. Atualiza o domínio no [kit de divulgação](divulgacao.md). O workflow semanal deixa de ignorar o domínio antigo quando o retirares de `.github/workflows/weekly.yml`.
+4. **Verifica** os cabeçalhos com o comando da secção 4 e abre `https://<domínio>/.well-known/security.txt`.
+5. **Cartazes já impressos** com o endereço `vercel.app` continuam a funcionar enquanto o projeto existir na Vercel. Não o apagues.
+6. **HSTS `preload`:** só deve ser ativado depois de todos os subdomínios servirem HTTPS. Exige pedido em hstspreload.org e é difícil de desfazer.
 
 ## Limites do plano Hobby
 

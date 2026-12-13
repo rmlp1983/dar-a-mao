@@ -16,13 +16,16 @@ Site estático, gratuito, rápido e acessível, para pessoas em Portugal em situ
 
 ## Estado
 
-🚧 Em construção. Ver [docs/plano.md](docs/plano.md) e as [issues](../../issues).
+MVP pronto para publicar: falta a revisão dos dados reais e os testes com pessoas ([relatório de qualidade](docs/relatorio-qualidade.md)). Ver [docs/plano.md](docs/plano.md) e as [issues](../../issues).
 
 ## Documentação
 
 - [Plano por fases](docs/plano.md)
 - Decisões de arquitetura: [docs/adr](docs/adr)
-- [Publicar na Vercel](docs/deploy-vercel.md)
+- [Publicar na Vercel e ligar um domínio](docs/deploy-vercel.md)
+- [Guia para quem cuida dos dados](CONTRIBUTING-conteudos.md)
+- [Relatório de qualidade](docs/relatorio-qualidade.md) e [testes manuais](docs/testes-manuais.md)
+- [Kit de divulgação](docs/divulgacao.md)
 
 ## Correr localmente
 

@@ -1,0 +1,77 @@
+name: Verificação semanal
+
+# Every Monday: broken links and data reviews that are due, gathered in a single open issue
+# (label "manutencao") that is updated each week and closed when there is nothing to do.
+on:
+  schedule:
+    - cron: '0 7 * * 1' # Monday 07:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: weekly
+  cancel-in-progress: false
+
+jobs:
+  weekly:
+    name: Links and reviews
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      issues: write
+    env:
+      ASTRO_TELEMETRY_DISABLED: 1
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci --ignore-scripts
+
+      - name: Reviews due
+        id: reviews
+        run: |
+          set +e
+          node scripts/review-due.mjs > reviews.md 2> reviews.json
+          echo "exit=$?" >> "$GITHUB_OUTPUT"
+          cat reviews.md >> "$GITHUB_STEP_SUMMARY"
+
+      # Official sites only. Accepts 403/429: several public bodies refuse automated
+      # requests, and a false "broken" would send curators after working links.
+      - name: Links in the data, pages and documentation
+        id: lychee
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          args: >-
+            --no-progress
+            --max-retries 3
+            --timeout 30
+            --accept 200..=299,403,429
+            --exclude '^https?://localhost'
+            --exclude 'dar-a-mao\.vercel\.app'
+            --exclude '^https://github\.com/rmlp1983/dar-a-mao/(issues|security)/new'
+            --exclude-path data/_a-recolher
+            --exclude-path tests
+            'data/**/*.yaml'
+            'src/**/*.astro'
+            'src/**/*.ts'
+            'docs/**/*.md'
+            README.md
+            CONTRIBUTING-conteudos.md
+          output: links.md
+          format: markdown
+          fail: false
+          jobSummary: true
+
+      - name: Open, update or close the weekly issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LINKS_EXIT: ${{ steps.lychee.outputs.exit_code }}
+          REVIEWS_EXIT: ${{ steps.reviews.outputs.exit }}
+        run: node scripts/weekly-issue.mjs
