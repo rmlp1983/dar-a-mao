@@ -159,6 +159,25 @@ describe('validateDataset', () => {
     expect(run([resource({ categories: ['outra'] })]).errors.join()).toMatch(/cannot be assigned/);
   });
 
+  it('refuses an address in a protection category unless the source publishes it', () => {
+    const office = {
+      type: 'presencial',
+      address: 'Rua de Teste, 1',
+      postalCode: '1000-001',
+      hours: 'desconhecido',
+      requiresAppointment: 'desconhecido',
+    };
+    const protection = {
+      categories: ['protecao'],
+      channels: [{ type: 'phone', number: '144', free: true, hours: '24h' }, office],
+    };
+    expect(run([resource(protection)]).errors.join()).toMatch(/addressIsPublic/);
+    expect(run([resource({ ...protection, addressIsPublic: true })]).errors).toEqual([]);
+    // Phone-only protection lines and addresses in other categories are unaffected.
+    expect(run([resource({ categories: ['protecao'] })]).errors).toEqual([]);
+    expect(run([resource({ channels: [office] })]).errors).toEqual([]);
+  });
+
   it('warns after 6 months and still publishes', () => {
     const r = run([resource()], '2027-07-01');
     expect(r.warnings.join()).toMatch(/> 6 months/);

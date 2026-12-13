@@ -212,6 +212,14 @@ export function validateDataset(input: DatasetInput): DatasetResult {
         audiences: r.audiences,
         docs: r.requiredDocuments,
       });
+      const sensitive = r.categories.some((c) => categoryById.get(c)?.sensitive);
+      const withAddress = r.channels.some((ch) => ch.type === 'presencial');
+      if (sensitive && withAddress && r.addressIsPublic !== true) {
+        errors.push(
+          `${file}: an address in a protection category is published only with addressIsPublic: true, ` +
+            'when the official source publishes it (never for shelters, whose address is confidential)',
+        );
+      }
       for (const loc of r.locations ?? []) {
         if (!concelhoCodes.has(loc.concelho)) {
           errors.push(

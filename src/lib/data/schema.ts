@@ -137,6 +137,12 @@ export const resource = z
     available24h: z.boolean(),
     sources: z.array(source),
     verification,
+    /**
+     * Physical safety: in a sensitive category (protection from violence), an address is
+     * published only when this is true, i.e. the official source itself publishes it.
+     * Shelter addresses are confidential by law and must never be added.
+     */
+    addressIsPublic: z.boolean().optional(),
     /** Internal notes, never published. */
     notes: z.string().optional(),
   })
