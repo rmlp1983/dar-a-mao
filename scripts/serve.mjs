@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 /**
  * Local static server that applies the vercel.json rules used by this project:
- * cleanUrls, headers (CSP, HSTS…), query-based rewrites with named captures, and the 404 page.
+ * cleanUrls, headers (CSP, HSTS…), query-based rewrites with named captures, the 404 page and
+ * Brotli/gzip compression of text.
  * Used by Playwright so E2E tests see the same behaviour (and CSP) as production.
  * It supports only the patterns this project uses; Vercel stays the reference.
  *
@@ -10,6 +11,7 @@
 import { createReadStream, existsSync, readFileSync, statSync } from 'node:fs';
 import { createServer } from 'node:http';
 import { extname, join, normalize } from 'node:path';
+import { createBrotliCompress, createGzip } from 'node:zlib';
 
 const PORT = Number(process.argv[2] ?? 4321);
 const ROOT = process.argv[3] ?? 'dist';
@@ -80,13 +82,26 @@ createServer((req, res) => {
   const target = rewrite(pathname, url.searchParams) ?? pathname;
   const file = fileFor(target === '/' ? '/index.html' : target);
   const headers = headersFor(pathname);
-  if (!file) {
-    res.writeHead(404, { ...headers, 'Content-Type': TYPES['.html'] });
-    return createReadStream(join(ROOT, '404.html')).pipe(res);
-  }
-  res.writeHead(200, {
-    ...headers,
-    'Content-Type': TYPES[extname(file)] ?? 'application/octet-stream',
-  });
-  createReadStream(file).pipe(res);
+  // Like Vercel: compress text with Brotli (or gzip) when the browser accepts it.
+  const accept = String(req.headers['accept-encoding'] ?? '');
+  const send = (status, path, type) => {
+    const encoding = /^(text\/|application\/(json|manifest)|image\/svg)/.test(type)
+      ? accept.includes('br')
+        ? 'br'
+        : accept.includes('gzip')
+          ? 'gzip'
+          : undefined
+      : undefined;
+    res.writeHead(status, {
+      ...headers,
+      'Content-Type': type,
+      Vary: 'Accept-Encoding',
+      ...(encoding ? { 'Content-Encoding': encoding } : {}),
+    });
+    const stream = createReadStream(path);
+    if (!encoding) return stream.pipe(res);
+    stream.pipe(encoding === 'br' ? createBrotliCompress() : createGzip()).pipe(res);
+  };
+  if (!file) return send(404, join(ROOT, '404.html'), TYPES['.html']);
+  send(200, file, TYPES[extname(file)] ?? 'application/octet-stream');
 }).listen(PORT, () => console.log(`Serving ${ROOT} on http://localhost:${PORT}`));

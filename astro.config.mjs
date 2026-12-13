@@ -63,7 +63,9 @@ export default defineConfig({
   },
   vite: {
     // Never inline scripts or assets as data: URLs or inline tags (strict CSP).
-    build: { assetsInlineLimit: 0 },
+    // One stylesheet for the whole site (phase 7): every page needs a single CSS request
+    // before the first paint, and later pages reuse it from the cache.
+    build: { assetsInlineLimit: 0, cssCodeSplit: false },
   },
   i18n: {
     locales: ['pt', 'en'],

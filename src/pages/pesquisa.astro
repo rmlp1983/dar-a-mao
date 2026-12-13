@@ -14,10 +14,13 @@ const data = getData();
 ---
 
 <Base subject="Pesquisar" description="Pesquisa serviços, apoios e concelhos.">
+  <noscript slot="head">
+    <link rel="stylesheet" href="/nojs.css" />
+  </noscript>
   <div class="container prose">
     <Breadcrumbs items={[{ label: 'Pesquisar' }]} />
     <h1>Pesquisar</h1>
-    <form class="search" data-search hidden>
+    <form class="search" data-search data-needs-js>
       <label for="q">O que procuras?</label>
       <p class="hint" id="q-hint">
         Por exemplo: comida, renda, Gaia. O que escreves fica só no teu dispositivo.
