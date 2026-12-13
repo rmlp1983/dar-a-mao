@@ -8,6 +8,7 @@ async function startQuiz(page: Page) {
   await page.goto('/');
   await page.getByRole('link', { name: /Preciso de ajuda hoje/ }).click();
   await expect(page).toHaveURL(/\/encontrar-ajuda$/);
+  await page.locator('#quiz[data-ready]').waitFor({ state: 'attached' });
 }
 
 test.describe('questionnaire with JavaScript', () => {
@@ -193,4 +194,21 @@ test('the several-needs layout fits 320 px with large text (WCAG 1.4.10)', async
     () => document.documentElement.scrollWidth - document.documentElement.clientWidth,
   );
   expect(overflow).toBeLessThanOrEqual(0);
+});
+
+test('typing the municipality before the list has loaded still shows suggestions', async ({
+  page,
+}) => {
+  // Hold the municipality list until the person has already typed.
+  let release!: () => void;
+  const held = new Promise<void>((r) => (release = r));
+  await page.route('**/d/concelhos.json', async (route) => {
+    await held;
+    await route.continue();
+  });
+  await startQuiz(page);
+  await page.getByRole('link', { name: 'Comida' }).click();
+  await page.getByRole('combobox', { name: 'Concelho' }).fill('gaia');
+  release();
+  await expect(page.getByRole('option', { name: /Vila Nova de Gaia/ })).toBeVisible();
 });

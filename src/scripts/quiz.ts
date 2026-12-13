@@ -147,6 +147,7 @@ export function initQuiz(): void {
   }
 
   function goTo(step: Step): void {
+    root.dataset.moved = '';
     state.step = step;
     saveState(state);
     history.pushState({ quizStep: step }, '', location.href);
@@ -221,6 +222,8 @@ export function initQuiz(): void {
     }
     const current = places.find((p) => p.code === state.place);
     if (current && !input.value) input.value = labelOf(current);
+    // Typed before the list arrived (fast typing, slow network): show the suggestions now.
+    else if (!state.place && input.value.trim()) input.dispatchEvent(new Event('input'));
   }
 
   function closeList() {
@@ -302,7 +305,13 @@ export function initQuiz(): void {
 
   placeForm.addEventListener('submit', (e) => {
     e.preventDefault();
+    void submitPlace();
+  });
+
+  async function submitPlace() {
     if (!state.place && input.value.trim()) {
+      // Pressed before the list arrived: wait for it rather than reject a valid name.
+      if (!places.length) await preparePlace();
       // Accept a typed name that matches exactly one municipality.
       const exact = places.filter((p) => normalize(p.name) === normalize(input.value));
       if (exact.length === 1) choose(exact[0]!);
@@ -315,7 +324,7 @@ export function initQuiz(): void {
       return;
     }
     goTo('results');
-  });
+  }
 
   $<HTMLButtonElement>(root, '[data-no-place]').addEventListener('click', () => {
     state.place = NO_PLACE;
@@ -548,4 +557,7 @@ export function initQuiz(): void {
   state.step = step;
   history.replaceState({ quizStep: step }, '', location.href);
   if (step !== 'need') show(step, false);
+  // Until now, a tap on a need follows the plain link (the version without JavaScript),
+  // which also works. Tests wait for this mark before using the enhanced questionnaire.
+  root.dataset.ready = '';
 }

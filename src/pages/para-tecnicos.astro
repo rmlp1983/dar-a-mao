@@ -347,12 +347,13 @@ const pairs = placeCategoryPairs(data)
       page: poster-a5;
     }
 
-    /* Only the poster goes to paper on this page. */
+    /* Only the poster goes to paper on this page. The site has a single stylesheet,
+       so every rule here is limited to the posters page. */
     .poster-page > :not(.poster),
-    .site-header,
-    .site-nav,
-    .site-footer,
-    .print-footer {
+    body:has(.poster-page) .site-header,
+    body:has(.poster-page) .site-nav,
+    body:has(.poster-page) .site-footer,
+    body:has(.poster-page) .print-footer {
       display: none !important;
     }
   }
