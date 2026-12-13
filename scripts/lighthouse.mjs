@@ -5,13 +5,13 @@
  * Fails if any category is below 98, or if the Apdex is below 0.94.
  *
  * Usage: node scripts/lighthouse.mjs [dir=dist-fixtures] [--runs=3] [--json=reports/lighthouse.json]
- * Uses the Chromium installed by Playwright; serves the build with scripts/serve.mjs.
+ * Starts the Chromium installed by Playwright (same flags as the E2E tests, so it also runs
+ * on CI runners) and serves the build with scripts/serve.mjs.
  */
 import { spawn } from 'node:child_process';
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { chromium } from '@playwright/test';
-import * as chromeLauncher from 'chrome-launcher';
 import lighthouse from 'lighthouse';
 
 const args = process.argv.slice(2);
@@ -45,10 +45,8 @@ const server = spawn(process.execPath, ['scripts/serve.mjs', String(PORT), dir],
   stdio: 'ignore',
 });
 await new Promise((r) => setTimeout(r, 800));
-const chrome = await chromeLauncher.launch({
-  chromePath: chromium.executablePath(),
-  chromeFlags: ['--headless=new', '--no-first-run'],
-});
+const DEBUG_PORT = 9223;
+const browser = await chromium.launch({ args: [`--remote-debugging-port=${DEBUG_PORT}`] });
 
 const results = [];
 let failed = false;
@@ -58,7 +56,7 @@ try {
     let scores;
     for (let i = 0; i < runs; i++) {
       const { lhr } = await lighthouse(`http://localhost:${PORT}${path}`, {
-        port: chrome.port,
+        port: DEBUG_PORT,
         output: 'json',
         logLevel: 'error',
         onlyCategories: CATEGORIES,
@@ -101,7 +99,7 @@ try {
     );
   }
 } finally {
-  await chrome.kill();
+  await browser.close();
   server.kill();
 }
 
