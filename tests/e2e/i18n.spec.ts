@@ -58,6 +58,7 @@ test('English questionnaire without JavaScript reaches English results', async (
 test('English questionnaire with JavaScript', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/en/find-help');
+  await page.locator('#quiz[data-ready]').waitFor({ state: 'attached' });
   await page.getByRole('link', { name: 'Housing or shelter' }).click();
   await expect(page.getByRole('heading', { name: 'Where are you?' })).toBeFocused();
   await page.getByRole('button', { name: 'I’d rather not say' }).click();

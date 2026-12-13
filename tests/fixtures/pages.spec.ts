@@ -220,6 +220,7 @@ test.describe('questionnaire with data', () => {
   test('shows the local card with its details link', async ({ page }) => {
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.goto('/encontrar-ajuda');
+    await page.locator('#quiz[data-ready]').waitFor({ state: 'attached' });
     await page.getByRole('link', { name: 'Comida' }).click();
     await page.getByRole('combobox', { name: 'Concelho' }).fill('vila nova gaia');
     await page.getByRole('option', { name: /Vila Nova de Gaia/ }).click();

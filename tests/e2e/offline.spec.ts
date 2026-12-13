@@ -38,6 +38,7 @@ test('works offline after the first visit, and says so', async ({ page, context 
   // The questionnaire runs entirely from the saved copy.
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/encontrar-ajuda');
+  await page.locator('#quiz[data-ready]').waitFor({ state: 'attached' });
   await page.getByRole('link', { name: 'Comida' }).click();
   await page.getByRole('combobox', { name: 'Concelho' }).fill('Lisboa');
   await page.keyboard.press('ArrowDown');

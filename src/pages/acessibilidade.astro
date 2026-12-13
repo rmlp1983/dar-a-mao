@@ -26,8 +26,10 @@ import { site } from '../config/site';
     Norma de referência: <strong>WCAG 2.2, nível AA</strong> (e a norma europeia EN 301 549).
   </p>
   <p>
-    Estado: <strong>parcialmente conforme</strong>. Ainda não foi feita uma auditoria completa com
-    pessoas que usam leitores de ecrã. Essa auditoria está prevista antes do lançamento.
+    Estado: <strong>parcialmente conforme</strong>. Os testes automáticos e as verificações com
+    teclado, zoom e alto contraste não encontram problemas. Mas ainda faltam os testes com leitores
+    de ecrã (NVDA, VoiceOver e TalkBack) e com pessoas que os usam. Só depois deles podemos dizer
+    que o site está totalmente conforme.
   </p>
 
   <h2>O que fazemos</h2>
@@ -59,10 +61,16 @@ import { site } from '../config/site';
   </ul>
 
   <h2>Avaliação</h2>
-  <p>
-    Método: testes automáticos (axe) e verificação manual com teclado, zoom e leitura em ecrãs
-    pequenos.
-  </p>
+  <p>Método, a cada alteração do site:</p>
+
+  <ul>
+    <li>testes automáticos com axe em todas as páginas principais, em telemóvel e computador;</li>
+    <li>
+      testes automáticos de zoom a 400%, espaçamento de texto aumentado, alto contraste e uso do
+      questionário só com teclado;
+    </li>
+    <li>Lighthouse: 100 em acessibilidade nas páginas principais.</li>
+  </ul>
 
   <h2>Encontraste uma barreira?</h2>
   <p>

@@ -84,6 +84,7 @@ test.describe('questionnaire steps (with JavaScript)', () => {
     }) => {
       await page.emulateMedia({ colorScheme, reducedMotion: 'reduce' });
       await page.goto('/encontrar-ajuda');
+      await page.locator('#quiz[data-ready]').waitFor({ state: 'attached' });
       await page.getByRole('link', { name: 'Comida' }).click();
       await page.getByRole('combobox', { name: 'Concelho' }).fill('gaia');
       const check = async () => {
