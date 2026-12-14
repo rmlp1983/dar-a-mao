@@ -1,0 +1,39 @@
+id: prestacao-social-unica
+name: Prestação Social Única (PSU)
+summary: Uma prestação mensal em dinheiro para pessoas e famílias sem rendimentos ou com rendimentos muito baixos. A partir de 31 de dezembro de 2026, substitui o RSI e outras 12 prestações.
+whoCanApply:
+  - Pessoas com 18 anos ou mais que vivem em Portugal.
+  - Se não és de um país da União Europeia, precisas de viver em Portugal com autorização de residência válida há pelo menos um ano. Os refugiados e apátridas reconhecidos também podem pedir.
+  - Os rendimentos da casa têm de ser mais baixos do que o valor da PSU. As poupanças e os bens registados (como carros) também não podem passar de um limite.
+  - Se tens entre 18 anos e a idade da reforma e não trabalhas, tens de te inscrever no centro de emprego e estar disponível para emprego, formação e atividades de solidariedade social. Há exceções, por exemplo se estás doente, tens uma deficiência de 80 % ou mais, estudas ou és cuidador informal principal.
+  - Se te despediste sem justa causa, tens de esperar um ano desde o fim do contrato. Esta espera não se aplica a quem tem o estatuto de vítima de violência doméstica.
+whatYouGet: Um valor mensal que completa os rendimentos da casa até ao valor da PSU, que depende de quantos adultos e crianças vivem contigo. Se trabalhas, parte do salário não conta, para que trabalhar compense. Pode haver um acréscimo para quem está desempregado sem subsídio (nos primeiros 6 meses) ou para quem tem um bebé ou adota sem direito ao subsídio parental. Não paga IRS. Dura 12 meses e a Segurança Social renova-a se continuares a cumprir as condições. A tua família combina com a Segurança Social um plano de inserção por escrito.
+requiredDocuments: []
+howToApply:
+  - title: Se já recebes o RSI ou a pensão social de velhice ou de invalidez
+    detail: Não precisas de pedir. Passas automaticamente para a PSU e continuas a receber pelo menos o mesmo valor.
+  - title: Pede online na Segurança Social Direta
+  - title: Ou em qualquer serviço da Segurança Social
+    detail: Se um técnico de ação social já te acompanha, pode ajudar-te a fazer o pedido.
+deadlines: A Segurança Social decide em 30 dias depois de receber o pedido completo, ou em 20 dias se tiveres o estatuto de vítima de violência doméstica ou de vítima especialmente vulnerável.
+whereToGetHelp: [linha-seguranca-social]
+changeNotice: A PSU começa a 31 de dezembro de 2026. Até lá, o RSI e as outras prestações atuais continuam a funcionar como hoje.
+categories: [dinheiro]
+sources:
+  - url: https://files.diariodarepublica.pt/1s/2026/08/15600/0001100041.pdf
+    title: Diário da República — Decreto-Lei n.º 166/2026, de 13 de agosto
+    accessedAt: 2026-12-14
+  - url: https://www.garantiainfancia.gov.pt/-/prestacao-social-unica
+    title: Garantia para a Infância — Prestação Social Única
+    accessedAt: 2026-12-14
+verification:
+  status: por-verificar
+notes: >-
+  Drafted 2026-12-14 from the decree text. Article refs: who can apply 4.º, 8.º, 9.º, 18.º-20.º;
+  amount 24.º-28.º; IRS 29.º; 12 months 30.º; renewal 33.º; insertion plan 21.º n.º 3; where to apply
+  31.º n.º 1-2; decision time 31.º n.º 5; automatic conversion 57.º; effects on 31/12/2026 63.º.
+  Not included: documents (art. 32.º leaves them to a regulation; Portaria 394/2026 could not be read),
+  the prison rule (8.º n.º 1 f), and amounts (the guide never states amounts). Before verifying:
+  check seg-social.pt / gov.pt for a PSU service page and the request channel once it opens, and
+  whether new RSI requests are still accepted before 31/12. After 31/12, set the RSI guide to
+  "desatualizado".
