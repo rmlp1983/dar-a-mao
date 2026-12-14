@@ -43,3 +43,14 @@ Testes: `tests/e2e/offline.spec.ts`. Cobrem o funcionamento sem rede depois da p
 ### Limites conhecidos
 
 - A cache guarda as páginas não sensíveis que a pessoa visitou. Quem tiver acesso ao dispositivo e souber procurar nas ferramentas do browser pode vê-las, tal como no histórico. A saída rápida não apaga esta cache: apagá-la tiraria também o acesso offline. As páginas de violência nunca são guardadas por navegação. A página `/ajuda/contactos-protecao` está no pré-cache de toda a gente, por isso a sua presença não revela nada.
+
+## Cartões locais num ficheiro à parte (2026-12-14)
+
+Com os Espaços Cidadão e as Lojas do Cidadão de todo o país (mais de 1200 serviços), o ficheiro com todos os cartões passou de poucos KB para 150 KB comprimidos por língua. O pré-cache da primeira visita passava o limite de 250 KB.
+
+- **Decisão:** os cartões foram divididos em dois ficheiros, ambos iguais para toda a gente:
+  - `/d/cartoes` tem os serviços nacionais. Continua no pré-cache, por isso o questionário funciona offline depois da primeira visita, como antes.
+  - `/d/cartoes-locais` tem os serviços locais e regionais. É descarregado quando o questionário abre e o service worker guarda-o. Na primeira visita, o worker ainda não controla a página, por isso o questionário pede o ficheiro outra vez quando ele assume o controlo.
+- **Rejeitado:** um ficheiro por concelho (`/d/cartoes/1317`). Seria mais pequeno, mas o pedido revelaria ao servidor o concelho escolhido. Isso quebra o ADR 002: as respostas não saem do dispositivo.
+- **Consequência:** sem rede e sem nunca ter aberto o questionário com rede, os resultados mostram só os serviços nacionais. Aparece um aviso a dizer que os serviços perto de ti surgem quando houver ligação, nunca um falso "não há serviços locais".
+- **A vigiar:** o ficheiro local cresce com os dados. Se passar de cerca de 400 KB comprimidos, rever o formato, por exemplo com cartões em JSON compacto desenhados no dispositivo.

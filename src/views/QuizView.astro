@@ -15,7 +15,7 @@ import NeedIcon from '../components/NeedIcon.astro';
 import { getData } from '../lib/data/load';
 import { needLabel, quizCategories, situationLabel, SITUATIONS } from '../lib/quiz';
 import { t, type Locale, type UiKey } from '../i18n';
-import { alternatesFor, cardsFile, localized, quizStep } from '../i18n/routes';
+import { alternatesFor, cardsFile, localCardsFile, localized, quizStep } from '../i18n/routes';
 
 interface Props {
   /** Page language. */
@@ -46,6 +46,7 @@ const situationMap = JSON.stringify(SITUATIONS.map((s) => [s.id, s.audiences]));
     data-categories={categoryMap}
     data-situations={situationMap}
     data-cards={cardsFile[locale]}
+    data-cards-local={localCardsFile[locale]}
   >
     <!-- Question 2 -->
     <section class="step" data-step="need" aria-labelledby="q-need">
@@ -202,6 +203,9 @@ const situationMap = JSON.stringify(SITUATIONS.map((s) => [s.id, s.audiences]));
       <p class="count" role="status" data-count></p>
 
       <p class="notice" data-empty-local hidden></p>
+      <p class="notice" data-local-unavailable hidden>
+        {L('quiz.localUnavailable')}
+      </p>
       <p class="notice" data-filtered-out hidden>
         {L('quiz.filteredOut')}
         <button class="btn-link" type="button" data-clear-filters>

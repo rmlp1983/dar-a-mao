@@ -1,0 +1,46 @@
+id: loja-cidadao-tavira
+name: Loja de Cidadão de Tavira
+shortDescription: 'Vários serviços públicos no mesmo sítio: Registos e Notariado (Cartão de Cidadão).'
+description: 'Na Loja do Cidadão há balcões de várias entidades públicas. Nesta loja: Registos e Notariado (Cartão de Cidadão).'
+provider:
+  name: Agência para a Reforma Tecnológica do Estado (ARTE)
+  type: publico
+categories:
+  - direitos
+scope: concelhio
+locations:
+  - concelho: '0814'
+channels:
+  - type: presencial
+    address: Centro Comercial Tavira Gran-Plaza, Loja 1.01 - Rua Almirante Cândido dos Reis, n.º 247
+    postalCode: 8800-318
+    geo:
+      lat: 37.12988
+      lon: -7.63839
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '09:00'
+          closes: '16:00'
+    requiresAppointment: desconhecido
+howToAccess:
+  - Alguns serviços pedem marcação. Confirma antes de ir, no gov.pt ou na entidade.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://dados.gov.pt/datasets/pontos-de-atendimento-de-servicos-publicos
+    title: dados.gov.pt — Pontos de Atendimento de Serviços Públicos (AMA/ARTE, dados de 25/11/2026)
+    accessedAt: 2026-12-14
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: 'Generated 2026-12-14 from the AMA/ARTE open dataset (lojas-de-cidadao.xlsx, 25/11/2026, CC BY), status "Aberta". Entities as listed: CLAIM - Centro Local de Apoio à Integração de Migrantes; EC - Espaço Cidadão - (ARTE); Gestão; IRN - Instituto dos Registos e do Notariado, I.P..'

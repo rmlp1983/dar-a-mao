@@ -45,4 +45,12 @@ test('contributions get the same licences, and the municipality data is credited
     'href',
     'https://www.dgterritorio.gov.pt/',
   );
+  // The CC BY dataset of the Lojas and Espaços Cidadão is credited, with its licence.
+  await expect(
+    page.getByRole('link', { name: 'Pontos de Atendimento de Serviços Públicos' }),
+  ).toHaveAttribute(
+    'href',
+    'https://dados.gov.pt/datasets/pontos-de-atendimento-de-servicos-publicos',
+  );
+  await expect(page.getByRole('link', { name: 'CC BY 4.0' })).toBeVisible();
 });

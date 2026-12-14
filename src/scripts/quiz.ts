@@ -72,11 +72,13 @@ function loadPlaces(): Promise<Place[]> {
   return placesPromise;
 }
 
-/** The result cards, loaded once; reset on failure so a retry can work. */
-let cardsPromise: Promise<HTMLElement[]> | undefined;
-/** The cards in the page language (data-cards on #quiz); same file for everyone. */
+/** The result cards by file, each loaded once; reset on failure so a retry can work. */
+const cardsPromises = new Map<string, Promise<HTMLElement[]>>();
+/** The cards of one file (data-cards or data-cards-local on #quiz); same files for everyone. */
 function loadCards(url: string): Promise<HTMLElement[]> {
-  cardsPromise ??= fetch(url)
+  const cached = cardsPromises.get(url);
+  if (cached) return cached;
+  const promise = fetch(url)
     .then((r) => {
       if (!r.ok) throw new Error(String(r.status));
       return r.text();
@@ -86,8 +88,9 @@ function loadCards(url: string): Promise<HTMLElement[]> {
       const doc = new DOMParser().parseFromString(html, 'text/html');
       return $$<HTMLElement>(doc, 'article[data-result]');
     });
-  cardsPromise.catch(() => (cardsPromise = undefined));
-  return cardsPromise;
+  cardsPromises.set(url, promise);
+  promise.catch(() => cardsPromises.delete(url));
+  return promise;
 }
 
 /* ---------- state ---------- */
@@ -122,6 +125,7 @@ export function initQuiz(): void {
 
   // Data attributes written at build time: cards URL, [code, id, label] per need, audiences per situation.
   const cardsUrl = root.dataset.cards ?? '/d/cartoes';
+  const localCardsUrl = root.dataset.cardsLocal ?? '/d/cartoes-locais';
   const categories = JSON.parse(root.dataset.categories ?? '[]') as Array<[string, string, string]>;
   // Neutral code → category id, and code → label for the summary sentence.
   const catId = new Map(categories.map(([code, id]) => [code, id]));
@@ -147,7 +151,17 @@ export function initQuiz(): void {
   setTimeout(() => {
     loadPlaces().catch(() => undefined);
     loadCards(cardsUrl).catch(() => undefined);
+    loadCards(localCardsUrl).catch(() => undefined);
   }, 300);
+  // On the very first visit the worker does not control the page yet, so it cannot keep that
+  // download. Ask once more when it takes over, so local results also work offline later.
+  if ('serviceWorker' in navigator && !navigator.serviceWorker.controller) {
+    navigator.serviceWorker.addEventListener(
+      'controllerchange',
+      () => void fetch(localCardsUrl).catch(() => undefined),
+      { once: true },
+    );
+  }
 
   /* ----- navigation between steps (same URL, so nothing revealing in the history) ----- */
 
@@ -409,6 +423,7 @@ export function initQuiz(): void {
   const emptyLocal = $<HTMLElement>(root, '[data-empty-local]');
   const filteredOut = $<HTMLElement>(root, '[data-filtered-out]');
   const loadError = $<HTMLElement>(root, '[data-load-error]');
+  const localUnavailable = $<HTMLElement>(root, '[data-local-unavailable]');
   const summary = $<HTMLElement>(root, '[data-summary]');
 
   /** Builds the results: picks and groups the cards for the answers, then the summary sentence. */
@@ -424,6 +439,17 @@ export function initQuiz(): void {
     const byCode = new Map(places.map((p) => [p.code, p]));
     // The chosen municipality, or none for "Prefiro não dizer".
     const place = state.place && state.place !== NO_PLACE ? byCode.get(state.place) : undefined;
+    // Local cards only matter with a place. Offline before they were ever saved, the national
+    // results still show, with a note instead of a false "no local services".
+    let localMissing = false;
+    if (place) {
+      try {
+        cards = [...cards, ...(await loadCards(localCardsUrl))];
+      } catch {
+        localMissing = true;
+      }
+    }
+    localUnavailable.hidden = !localMissing;
     // The chosen category ids; "outra" or none means every need.
     const ids = state.cats.map((c) => catId.get(c)).filter((x): x is string => !!x);
     const anything = ids.includes('outra') || ids.length === 0;
@@ -479,6 +505,7 @@ export function initQuiz(): void {
     // Empty state (never a dead end): say so, then national help and the 144 below.
     const noLocal =
       !!place &&
+      !localMissing &&
       !ranked.some(
         (x) =>
           x.group === 'local' ||

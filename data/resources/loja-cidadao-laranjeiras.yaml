@@ -1,0 +1,52 @@
+id: loja-cidadao-laranjeiras
+name: Loja de Cidadão das Laranjeiras
+shortDescription: 'Vários serviços públicos no mesmo sítio: Finanças, IEFP (emprego), Registos e Notariado (Cartão de Cidadão), Segurança Social.'
+description: 'Na Loja do Cidadão há balcões de várias entidades públicas. Nesta loja: Finanças, IEFP (emprego), Registos e Notariado (Cartão de Cidadão), Segurança Social.'
+provider:
+  name: Agência para a Reforma Tecnológica do Estado (ARTE)
+  type: publico
+categories:
+  - direitos
+  - dinheiro
+  - trabalho
+scope: concelhio
+locations:
+  - concelho: '1106'
+channels:
+  - type: presencial
+    address: Rua Abranches Ferrão, n.º 10
+    postalCode: 1600-001
+    geo:
+      lat: 38.75059
+      lon: -9.17144
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '08:30'
+          closes: '19:30'
+        - days:
+            - sa
+          opens: '09:30'
+          closes: '15:00'
+    requiresAppointment: desconhecido
+howToAccess:
+  - Alguns serviços pedem marcação. Confirma antes de ir, no gov.pt ou na entidade.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://dados.gov.pt/datasets/pontos-de-atendimento-de-servicos-publicos
+    title: dados.gov.pt — Pontos de Atendimento de Serviços Públicos (AMA/ARTE, dados de 25/11/2026)
+    accessedAt: 2026-12-14
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: 'Generated 2026-12-14 from the AMA/ARTE open dataset (lojas-de-cidadao.xlsx, 25/11/2026, CC BY), status "Aberta". Entities as listed: AT - Autoridade Tributária e Aduaneira; BPC - Balcão Perdi a Carteira - AMA; CTT - Correios de Portugal, S.A.; DGAJ - Direção Geral de Administração da Justiça; EC - Espaço Cidadão - (ARTE); EDP - Soluções Comerciais, S.A.; EMEL - Empresa Municipal de Estacionamento de Lisboa, E.M., S.A.; ENDESA - Energia, S.A.; EPAL - Empresa Portuguesa de Águas Livres, S.A.; GALP - GDP - Gás de Portugal, S.A.; Gestão; Goldenergy - Goldenergy - Comercializadora de energia, S.A.; IEFP - Instituto de Emprego e Formação Profissional, I.P.; IMPIC - Instituto dos Mercados Públicos, do Imobiliário e da Construção, I.P.; IRN - Instituto dos Registos e do Notariado, I.P.; ISS - Instituto da Segurança Social, I.P.; MEO - Serviços de Comunicações e Multimédia S.A.; SU Eletricidade - EDP - Serviço Universal, S.A..'
