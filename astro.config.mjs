@@ -50,8 +50,8 @@ function placeholderGuard() {
 
 // Static output only: no server, no adapter. See docs/adr/001 and 005.
 export default defineConfig({
-  // ⚠ Update once the Vercel project URL (or own domain) is known.
-  site: 'https://dar-a-mao.vercel.app',
+  // The public address: canonical URLs, security.txt, share links and poster QR codes use it.
+  site: 'https://dar-a-mao.pt',
   output: 'static',
   // dist-fixtures for the E2E build with test records (npm run build:fixtures).
   outDir: process.env.OUT_DIR || 'dist',

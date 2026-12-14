@@ -95,14 +95,13 @@ Usa o tempo de cada toque até à resposta no ecrã, que é a mesma medida do IN
 
 ## 5. Problemas conhecidos
 
-| Problema                                                    | Impacto                                                                 | O que fazer                                                                                              |
-| ----------------------------------------------------------- | ----------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
-| Testes com leitores de ecrã e pessoas por fazer             | Pode haver barreiras que só pessoas encontram                           | Seguir `testes-manuais.md` antes de divulgar                                                             |
-| `css-what` com 4 avisos moderados (vem de `astro` › `svgo`) | Nenhum: só corre no build, sobre SVG nossos, e não vai para o site      | Atualizar quando o Astro trouxer a versão corrigida. O `npm audit fix --force` faria downgrade do Astro. |
-| Build com cerca de 7800 páginas (cerca de 18 s)             | Só o tempo de build                                                     | Aceite (ADR 008)                                                                                         |
-| Os testes E2E dependem do ritmo da máquina                  | Falhas falsas com a máquina sobrecarregada ou em suspensão              | Os testes esperam por `#quiz[data-ready]`. Num PC, não deixar o computador suspender durante o `verify`. |
-| Endereço final (`site`) provisório                          | URLs canónicos, `security.txt` e QR apontam para `dar-a-mao.vercel.app` | Atualizar `astro.config.mjs` quando houver domínio                                                       |
-| Dados reais por verificar                                   | Só os registos `verificado` são publicados                              | Rever os PRs de dados (#22 e #23)                                                                        |
+| Problema                                                    | Impacto                                                            | O que fazer                                                                                              |
+| ----------------------------------------------------------- | ------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------- |
+| Testes com leitores de ecrã e pessoas por fazer             | Pode haver barreiras que só pessoas encontram                      | Seguir `testes-manuais.md` antes de divulgar                                                             |
+| `css-what` com 4 avisos moderados (vem de `astro` › `svgo`) | Nenhum: só corre no build, sobre SVG nossos, e não vai para o site | Atualizar quando o Astro trouxer a versão corrigida. O `npm audit fix --force` faria downgrade do Astro. |
+| Build com cerca de 7800 páginas (cerca de 18 s)             | Só o tempo de build                                                | Aceite (ADR 008)                                                                                         |
+| Os testes E2E dependem do ritmo da máquina                  | Falhas falsas com a máquina sobrecarregada ou em suspensão         | Os testes esperam por `#quiz[data-ready]`. Num PC, não deixar o computador suspender durante o `verify`. |
+| Dados reais por verificar                                   | Só os registos `verificado` são publicados                         | Rever os PRs de dados (#22 e #23)                                                                        |
 
 ## 6. Correções feitas durante a auditoria
 

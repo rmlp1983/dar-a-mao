@@ -29,19 +29,19 @@ Em **Project → Settings**:
 ## 3. Antes do primeiro deploy de produção
 
 - Substituir o email `TODO-` em [`src/config/site.ts`](../src/config/site.ts) por um endereço criado só para o projeto. Enquanto houver um `TODO-`, o build de **produção** falha de propósito. As pré-visualizações só mostram um aviso.
-- Atualizar `site` em [`astro.config.mjs`](../astro.config.mjs) com o URL final (`https://<projeto>.vercel.app` ou o domínio próprio).
+- O `site` em [`astro.config.mjs`](../astro.config.mjs) já é o endereço final, `https://dar-a-mao.pt`. Liga este domínio ao projeto na Vercel (secção 5).
 
 ## 4. Verificar os cabeçalhos
 
 ```sh
-curl -sI https://<projeto>.vercel.app/ | grep -iE "content-security-policy|strict-transport|x-content-type|referrer-policy|permissions-policy|x-frame"
+curl -sI https://dar-a-mao.pt/ | grep -iE "content-security-policy|strict-transport|x-content-type|referrer-policy|permissions-policy|x-frame"
 ```
 
 Abre também o site no Chrome com as DevTools e confirma que a consola não mostra erros de CSP.
 
-## 5. Domínio próprio (opcional, único custo)
+## 5. Domínio próprio: dar-a-mao.pt
 
-Um domínio próprio custa cerca de 10 a 20 € por ano. Um `.pt` compra-se num registrador acreditado pela DNS.PT. O endereço `*.vercel.app` funciona e é gratuito.
+O endereço do projeto é `dar-a-mao.pt`. Um `.pt` compra-se num registrador acreditado pela DNS.PT (cerca de 10 a 20 € por ano). Depois, junta o domínio ao projeto na Vercel (Settings › Domains) e segue as instruções de DNS que ela mostra.
 
 **Privacidade:** no registo do domínio, pede a ocultação dos dados do titular (WHOIS). Num domínio de um projeto sobre violência e crise, o teu nome e a tua morada não devem ficar públicos.
 

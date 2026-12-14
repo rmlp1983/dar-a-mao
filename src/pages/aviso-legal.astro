@@ -8,7 +8,7 @@ import { paths } from '../lib/paths';
 <InfoPage
   title="Aviso legal"
   description="O guia é informativo, não substitui os serviços oficiais e não tem ligação a entidades públicas."
-  updated="2026-12-12"
+  updated="2026-12-14"
 >
   <h2>Um guia informativo</h2>
   <p>
@@ -45,16 +45,21 @@ import { paths } from '../lib/paths';
 
   <h2>Utilização do conteúdo</h2>
   <p>
-    O código e os dados estão no{' '}
+    Os textos e os dados do guia têm a licença{' '}
+    <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pt" rel="noopener noreferrer">
+      Creative Commons Atribuição-CompartilhaIgual 4.0 (CC BY-SA 4.0)
+    </a>
+    : podes copiá-los e adaptá-los, também para fins comerciais, desde que indiques a origem e
+    partilhes com a mesma licença. O código tem a licença MIT. Ambos estão no{' '}
     <a href={site.repoUrl} rel="noopener noreferrer">
       repositório público
     </a>
-    , com as licenças indicadas lá. Podes partilhar e imprimir as páginas livremente para ajudar
-    outras pessoas.
+    . Podes partilhar e imprimir as páginas livremente para ajudar outras pessoas.
   </p>
 
-  <h2>Contacto</h2>
+  <h2>Responsável e contacto</h2>
   <p>
-    <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>
+    Responsável pelo site: {site.owner}. Contacto:{' '}
+    <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>.
   </p>
 </InfoPage>

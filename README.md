@@ -49,4 +49,7 @@ Este site é informativo e não substitui os serviços oficiais. Não tem afilia
 
 ## Licença
 
-Código: [MIT](LICENSE). Conteúdos (pasta `data/` e textos): CC BY-SA 4.0.
+- Código: [MIT](LICENSE).
+- Conteúdos (pasta `data/` e os textos das páginas): [CC BY-SA 4.0](LICENSE-CONTENT) (Creative Commons Atribuição-CompartilhaIgual 4.0 Internacional).
+
+Responsável: Ricardo Pereira (rmlpsoftware@gmail.com).
