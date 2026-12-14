@@ -1,7 +1,7 @@
 id: sos-voz-amiga
 name: SOS Voz Amiga
 shortDescription: Linha de escuta para quem se sente só, triste ou em sofrimento. Todos os dias, à tarde e à noite.
-provider: { name: SOS Voz Amiga, type: ipss, url: 'https://www.sosvozamiga.org/' }
+provider: { name: SOS Voz Amiga, type: outro, url: 'https://www.sosvozamiga.org/' }
 categories: [saude]
 topics: [saude-mental]
 scope: nacional
@@ -45,11 +45,11 @@ sources:
     }
 verification:
   {
-    status: por-verificar,
-    verifiedAt: '2026-12-12',
+    status: verificado,
+    verifiedBy: rmlp,
+    verifiedAt: '2026-12-14',
     method: site-oficial,
-    nextReviewBy: '2027-06-12',
+    nextReviewBy: '2027-06-14',
   }
 notes: >-
-  Site: "Diariamente das 15h30 às 00h30". 930 712 500 is a 4th number not in the brief. No toll-free
-  number shown. Legal form "ipss" is an assumption: please confirm.
+  Four numbers and 15h30-00h30 daily confirmed on sosvozamiga.org and RTP (2025). Legal form not confirmed, so provider type is "outro".

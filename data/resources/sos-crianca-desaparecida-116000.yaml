@@ -21,10 +21,18 @@ sources:
       title: IAC — Linha SOS Criança Desaparecida 116 000,
       accessedAt: '2026-12-12',
     }
+  - {
+      url: 'https://www.gov.pt/guias/contactos-de-emergencia-em-portugal',
+      title: 'gov.pt — Contactos de emergência em Portugal',
+      accessedAt: '2026-12-14',
+    }
 verification:
   {
-    status: por-verificar,
-    verifiedAt: '2026-12-12',
+    status: verificado,
+    verifiedBy: rmlp,
+    verifiedAt: '2026-12-14',
     method: site-oficial,
-    nextReviewBy: '2027-03-12',
+    nextReviewBy: '2027-03-14',
   }
+notes: >-
+  24h every day confirmed on gov.pt (contactos de emergência). The night/weekend routing to the PJ comes from the IAC page read on 2026-12-12.

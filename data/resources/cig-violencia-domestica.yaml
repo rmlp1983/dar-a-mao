@@ -35,13 +35,11 @@ sources:
     accessedAt: '2026-12-12'
 verification:
   {
-    status: por-verificar,
-    verifiedAt: '2026-12-12',
+    status: verificado,
+    verifiedBy: rmlp,
+    verifiedAt: '2026-12-14',
     method: site-oficial,
-    nextReviewBy: '2027-03-12',
+    nextReviewBy: '2027-03-14',
   }
 notes: >-
-  ⚠ CONFLICT: gov.pt/linhas-uteis lists this service as 808 202 148, while the CIG pages (the
-  operator) say 800 202 148 ("gratuito, anónimo e confidencial funciona 24 horas por dia / 365 dias
-  por ano"). Proposed: the CIG number. Please confirm, ideally by phone. SMS 3060 hours are not stated
-  separately, so they are "por confirmar".
+  Number confirmed by the user and on cig.gov.pt on 2026-12-14 (gov.pt/linhas-uteis shows 808, which is wrong). SMS 3060 hours are not published.

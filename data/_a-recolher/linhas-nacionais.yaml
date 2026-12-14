@@ -2,13 +2,6 @@
 # Verificação feita em 2026-12-12. Cada entrada diz o que falta e porquê.
 
 pendentes:
-  - nome: APAV — Linha de Apoio à Vítima
-    numero: '116006'
-    falta: número, custo e horário (as fontes divergem)
-    porque: >-
-      O site oficial (apav.pt) tinha o certificado HTTPS expirado em 2026-12-12 e não foi lido.
-      Confirmar por telefone ou quando o site estiver corrigido.
-
   - nome: SNS 24 — opção de aconselhamento psicológico
     numero: '808242424'
     falta: confirmar que a opção 4 é aconselhamento psicológico e se existe em inglês
@@ -16,15 +9,8 @@ pendentes:
 
   - nome: SOS Criança 116 111 — horário
     numero: '116111'
-    falta: horário (o prompt diz 24 h segundo o gov.pt, mas a listagem do gov.pt não inclui esta linha)
-    porque: As páginas do IAC lidas não indicam horário.
-
-  - nome: CIG — conflito de número
-    numero: '800202148'
-    falta: confirmar o número correto
-    porque: >-
-      O site da CIG indica 800 202 148; a listagem gov.pt/linhas-uteis indica 808 202 148.
-      A ficha proposta usa o número da CIG.
+    falta: horário (o gov.pt diz 24 h; o IAC diz só dias úteis)
+    porque: O número está verificado; o horário fica 'desconhecido' até o IAC o publicar.
 
   - nome: Linha de Apoio ao Migrante
     falta: tudo

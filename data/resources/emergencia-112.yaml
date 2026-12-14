@@ -15,14 +15,16 @@ sources:
       title: 'gov.pt — Linhas úteis da Administração Pública',
       accessedAt: '2026-12-12',
     }
+  - {
+      url: 'https://www.gov.pt/guias/contactos-de-emergencia-em-portugal',
+      title: 'gov.pt — Contactos de emergência em Portugal',
+      accessedAt: '2026-12-14',
+    }
 verification:
   {
-    status: por-verificar,
-    verifiedAt: '2026-12-12',
+    status: verificado,
+    verifiedBy: rmlp,
+    verifiedAt: '2026-12-14',
     method: site-oficial,
-    nextReviewBy: '2027-03-12',
+    nextReviewBy: '2027-03-14',
   }
-notes: >-
-  gov.pt lists this entry as "Emergência médica" but the text describes the single European
-  emergency number (free, 24h, every day). The "polícia, bombeiros ou ambulância" wording is
-  general knowledge of what 112 dispatches; confirm you are happy with it.

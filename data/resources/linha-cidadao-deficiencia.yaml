@@ -21,10 +21,16 @@ sources:
       title: 'gov.pt — Linhas úteis da Administração Pública',
       accessedAt: '2026-12-12',
     }
+  - {
+      url: 'https://www.provedor-jus.pt/en/who-we-are/contacts/',
+      title: 'Provedoria de Justiça — Contacts',
+      accessedAt: '2026-12-14',
+    }
 verification:
   {
-    status: por-verificar,
-    verifiedAt: '2026-12-12',
+    status: verificado,
+    verifiedBy: rmlp,
+    verifiedAt: '2026-12-14',
     method: site-oficial,
-    nextReviewBy: '2027-06-12',
+    nextReviewBy: '2027-06-14',
   }

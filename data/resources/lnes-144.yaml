@@ -15,14 +15,16 @@ sources:
       title: 'gov.pt — Linhas úteis da Administração Pública',
       accessedAt: '2026-12-12',
     }
+  - {
+      url: 'https://www2.gov.pt/pt/guias/cuidador-informal/linha-de-emergencia-social',
+      title: 'gov.pt — Linha de emergência social',
+      accessedAt: '2026-12-14',
+    }
 verification:
   {
-    status: por-verificar,
-    verifiedAt: '2026-12-12',
+    status: verificado,
+    verifiedBy: rmlp,
+    verifiedAt: '2026-12-14',
     method: site-oficial,
-    nextReviewBy: '2027-03-12',
+    nextReviewBy: '2027-03-14',
   }
-notes: >-
-  gov.pt: "garante resposta imediata a situações que necessitem de atuação emergente e urgente no
-  âmbito da proteção social". "como ficar sem casa ou sem apoio" is a plain-language example, check it.
-  seg-social.pt could not be read (page rendered by JavaScript).

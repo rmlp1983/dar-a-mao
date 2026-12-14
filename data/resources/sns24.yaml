@@ -26,13 +26,9 @@ sources:
     }
 verification:
   {
-    status: por-verificar,
-    verifiedAt: '2026-12-12',
+    status: verificado,
+    verifiedBy: rmlp,
+    verifiedAt: '2026-12-14',
     method: site-oficial,
-    nextReviewBy: '2027-03-12',
+    nextReviewBy: '2027-03-14',
   }
-notes: >-
-  gov.pt: clinical contact 24h every day; administrative contact 8h–22h every day; fixed-line call
-  cost. gov.pt names the responsible entity as "Secretaria-Geral do MAI" (looks odd; provider set to
-  SNS). NOT included: "option 4 = psychological counselling, also in English" — no official page
-  confirming it was found.

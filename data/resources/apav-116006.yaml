@@ -1,0 +1,38 @@
+id: apav-116006
+name: APAV — Linha de Apoio à Vítima
+shortDescription: Apoio gratuito e confidencial a vítimas de crime, familiares e amigos. Dias úteis, das 8h às 23h.
+provider:
+  { name: Associação Portuguesa de Apoio à Vítima (APAV), type: outro, url: 'https://apav.pt/' }
+categories: [protecao]
+topics: [vitimas-crime, violencia-domestica]
+audiences: [vitimas]
+scope: nacional
+channels:
+  - {
+      type: phone,
+      number: '116006',
+      free: true,
+      hours: { periods: [{ days: [mo, tu, we, th, fr], opens: '08:00', closes: '23:00' }] },
+    }
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - { url: 'https://apav.pt/', title: APAV, accessedAt: '2026-12-14' }
+  - {
+      url: 'https://apav.pt/linha-de-apoio-a-vitima-horario-alargado',
+      title: 'APAV — Linha de Apoio à Vítima: horário alargado',
+      accessedAt: '2026-12-14',
+    }
+verification:
+  {
+    status: verificado,
+    verifiedAt: '2026-12-14',
+    verifiedBy: rmlp,
+    method: site-oficial,
+    nextReviewBy: '2027-06-14',
+  }
+notes: >-
+  Number confirmed by the user on 2026-12-14. apav.pt: "chamada gratuita · dias úteis, 08h–23h"
+  (older campaign pages say 22h; the "horário alargado" page sets 23h). Legal form not confirmed,
+  so provider type is "outro".

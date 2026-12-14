@@ -31,8 +31,9 @@ sources:
     }
 verification:
   {
-    status: por-verificar,
-    verifiedAt: '2026-12-12',
+    status: verificado,
+    verifiedBy: rmlp,
+    verifiedAt: '2026-12-14',
     method: site-oficial,
-    nextReviewBy: '2027-06-12',
+    nextReviewBy: '2027-06-14',
   }

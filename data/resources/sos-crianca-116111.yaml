@@ -20,12 +20,11 @@ sources:
     }
 verification:
   {
-    status: por-verificar,
-    verifiedAt: '2026-12-12',
+    status: verificado,
+    verifiedBy: rmlp,
+    verifiedAt: '2026-12-14',
     method: site-oficial,
-    nextReviewBy: '2027-03-12',
+    nextReviewBy: '2027-03-14',
   }
 notes: >-
-  IAC: "Linha de Apoio gratuita (confidencial e anónima)". Hours not stated on the IAC pages read
-  (the brief said 24h according to gov.pt, but gov.pt's listing does not include 116 111).
-  available24h=false until confirmed.
+  Number and WhatsApp confirmed in IAC press releases (2025-10, 2026-02). Hours conflict: gov.pt says 24h every day; IAC says working days only (older flyers: 9h-19h). Hours kept unknown until IAC publishes them.

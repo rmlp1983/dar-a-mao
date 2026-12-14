@@ -18,11 +18,11 @@ sources:
     }
 verification:
   {
-    status: por-verificar,
-    verifiedAt: '2026-12-12',
+    status: verificado,
+    verifiedBy: rmlp,
+    verifiedAt: '2026-12-14',
     method: site-oficial,
-    nextReviewBy: '2027-03-12',
+    nextReviewBy: '2027-03-14',
   }
 notes: >-
-  gov.pt: "Disponível 24h por dia, todos os dias"; "assegurado por psicólogos e enfermeiros
-  especialistas em saúde mental e psiquiatria". Call cost not stated on gov.pt, so "desconhecido".
+  24h confirmed on gov.pt and portugal.gov.pt (launched 2025-09-10). Press says calls are free, but no official page read states it, so cost stays "desconhecido".
