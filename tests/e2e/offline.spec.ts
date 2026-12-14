@@ -97,6 +97,24 @@ test('local services work offline once the questionnaire was opened online', asy
   await context.setOffline(false);
 });
 
+test('search works offline on the saved part, and says local services are missing', async ({
+  page,
+  context,
+}) => {
+  await page.goto('/');
+  await waitForPrecache(page);
+  await context.setOffline(true);
+  await page.goto('/pesquisa');
+  const box = page.getByRole('searchbox', { name: 'O que procuras?' });
+  await box.fill('fome');
+  await expect(page.locator('[data-search-results] a').first()).toHaveText('Comida');
+  // The search status, not the offline banner (also a status) at the top of the page.
+  await expect(page.locator('[data-search-status]')).toContainText(
+    'Sem internet, ainda não procurámos nos serviços locais.',
+  );
+  await context.setOffline(false);
+});
+
 test('never stores a page about a sensitive need, whatever its address', async ({ page }) => {
   await page.goto('/');
   await waitForPrecache(page);

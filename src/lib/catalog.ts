@@ -119,10 +119,15 @@ function categoryWords(c: Category): string {
 }
 
 /**
- * The search index (/d/pesquisa.json): the same file for everyone. Records inherit the words
- * of their categories, so a synonym typed by a person finds them too.
+ * The search index: the same files for everyone. Records inherit the words of their
+ * categories, so a synonym typed by a person finds them too. "core" (/d/pesquisa.json, saved
+ * on the first visit) has the pages, national services, benefits, documents and places;
+ * "local" (/d/pesquisa-locais.json, fetched on the first search) has every other service.
  */
-export function buildSearchIndex(data: Dataset): IndexRow[] {
+export function buildSearchIndex(
+  data: Dataset,
+  part: 'core' | 'local' | 'all' = 'all',
+): IndexRow[] {
   // Category names and words for a record, so searching a synonym finds the record.
   const cats = (ids: readonly string[]) =>
     ids
@@ -135,6 +140,18 @@ export function buildSearchIndex(data: Dataset): IndexRow[] {
     (r.locations ?? [])
       .map((l) => data.geo.concelhos.find((c) => c.code === l.concelho)?.name ?? '')
       .join(' ');
+
+  // A service: its provider, categories and places are searchable words too.
+  const resourceRow = (r: Resource): IndexRow => [
+    'recurso',
+    r.name,
+    r.shortDescription,
+    resourcePath(data, r),
+    `${r.provider.name} ${cats(r.categories)} ${placeNames(r)}`,
+  ];
+  // The local part is only the services that are not national.
+  if (part === 'local')
+    return data.published.resources.filter((r) => r.scope !== 'nacional').map(resourceRow);
 
   // The emergency category has no page of its own: its words lead to /ajuda-urgente.
   const emergency = categoryById(data, 'emergencia');
@@ -161,13 +178,9 @@ export function buildSearchIndex(data: Dataset): IndexRow[] {
       benefitPath(data, b),
       cats(b.categories),
     ]),
-    ...data.published.resources.map((r): IndexRow => [
-      'recurso',
-      r.name,
-      r.shortDescription,
-      resourcePath(data, r),
-      `${r.provider.name} ${cats(r.categories)} ${placeNames(r)}`,
-    ]),
+    ...data.published.resources
+      .filter((r) => part === 'all' || r.scope === 'nacional')
+      .map(resourceRow),
     ...data.published.documents.map((d): IndexRow => [
       'documento',
       d.name,
