@@ -11,6 +11,7 @@ howToApply:
   - title: Inscreve-te no centro de emprego (IEFP)
   - title: Pede o subsídio no prazo de 90 dias
     detail: Contados a partir do dia seguinte ao fim do contrato. Podes pedir no centro de emprego ou online. Se pedires depois, o atraso é descontado no tempo do subsídio.
+changeNotice: Se não tens direito a este subsídio, ou se já o recebeste todo, existe o subsídio social de desemprego. Só pode ser pedido até 30 de dezembro de 2026. A partir de 31 de dezembro deixa de existir para novos pedidos e podes pedir a Prestação Social Única. Quem já o recebe mantém-no até ao fim do período.
 categories: [trabalho, dinheiro]
 sources:
   - url: https://www.gov.pt/servicos/requerer-o-subsidio-de-desemprego
@@ -19,6 +20,9 @@ sources:
   - url: https://www.iefp.pt/subsidio-desemprego
     title: IEFP — Subsídio de desemprego
     accessedAt: 2026-12-14
+  - url: https://www.seg-social.pt/ptss/pssd/documento/cmc1zkh2r00kckl2yylki8rf5
+    title: Segurança Social — Guia prático do subsídio social de desemprego (PDF, 16.10.2026)
+    accessedAt: 2026-12-14
 verification:
   status: verificado
   verifiedAt: 2026-12-14
@@ -26,4 +30,4 @@ verification:
   method: site-oficial
   nextReviewBy: 2027-06-14
 notes: >-
-  Verified 2026-12-14: steps and the 90-day rule from iefp.pt; who can apply from gov.pt (updated 19.10.2026). No document list on either page. Stays outside the PSU (only the subsídio SOCIAL de desemprego goes into it).
+  Verified 2026-12-14: steps and the 90-day rule from iefp.pt; who can apply from gov.pt (updated 19.10.2026). No document list on either page. Stays outside the PSU (only the subsídio SOCIAL de desemprego goes into it). changeNotice from the ISS practical guide 6003 v4.54 (16.10.2026), pages 5, 18, 20 and 21: the subsídio social de desemprego, initial or subsequent, can only be requested until 30/12/2026; from 31/12/2026 it ends for new requests, people who miss it may request the PSU, current beneficiaries keep it until the end of the period.
