@@ -1,0 +1,31 @@
+id: nif
+name: Número de contribuinte (NIF)
+plainExplanation: >-
+  É o número que te identifica nas Finanças. Pedem-to para trabalhar, arrendar casa, abrir conta no
+  banco, fazer contratos e pedir muitos apoios. Se tens Cartão de Cidadão, já tens NIF: está no cartão.
+whereToGet: >-
+  Se não tens Cartão de Cidadão, pede o NIF num Serviço de Finanças ou numa Loja do Cidadão, sempre com
+  marcação. Marcas no Portal das Finanças (página de contactos, sem precisar de senha) ou pelo telefone
+  217 206 707, dias úteis das 9h às 19h. Leva um documento de identificação ou o passaporte. Se queres
+  ser residente fiscal, leva também o título de residência (fora da UE) ou o certificado de registo de
+  cidadão da UE (pedido na câmara municipal). Para crianças sem documento, leva a certidão de nascimento.
+alternatives: >-
+  Se vives fora de Portugal e não és residente, também o podes pedir no e-balcão do Portal das Finanças.
+  Se vives fora da UE, tens de indicar um representante fiscal em Portugal.
+cost: Gratuito.
+sources:
+  - url: https://www.gov.pt/servicos/pedir-o-numero-de-identificacao-fiscal-para-pessoa-singular
+    title: gov.pt — Pedir o Número de Identificação Fiscal (NIF) para pessoa singular
+    accessedAt: 2026-12-14
+  - url: https://www.gov.pt/guias/como-pedir-o-nif-e-o-niss-para-pessoas-estrangeiras-em-portugal
+    title: gov.pt — Como pedir o NIF e o NISS para pessoas estrangeiras em Portugal
+    accessedAt: 2026-12-14
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: >-
+  Verified 2026-12-14 on both gov.pt pages: in-person by appointment (Portal das Finanças contacts page
+  or 217 206 707), documents per nationality, e-balcão for non-residents, "O pedido do NIF é gratuito".

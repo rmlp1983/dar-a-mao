@@ -28,7 +28,7 @@ Em **Project → Settings**:
 
 ## 3. Antes do primeiro deploy de produção
 
-- Substituir o email `TODO-` em [`src/config/site.ts`](../src/config/site.ts) por um endereço criado só para o projeto. Enquanto houver um `TODO-`, o build de **produção** falha de propósito. As pré-visualizações só mostram um aviso.
+- O email de contacto em [`src/config/site.ts`](../src/config/site.ts) já é o do projeto. Se algum valor voltar a ter `TODO-`, o build de **produção** falha de propósito. As pré-visualizações só mostram um aviso.
 - O `site` em [`astro.config.mjs`](../astro.config.mjs) já é o endereço final, `https://dar-a-mao.pt`. Liga este domínio ao projeto na Vercel (secção 5).
 
 ## 4. Verificar os cabeçalhos

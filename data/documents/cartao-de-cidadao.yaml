@@ -1,0 +1,32 @@
+id: cartao-de-cidadao
+name: Cartão de Cidadão
+plainExplanation: >-
+  É o documento que prova quem és, se tens nacionalidade portuguesa. Também traz o teu número de
+  contribuinte (NIF), o número da Segurança Social (NISS) e o número de utente do SNS. Quando pedes o
+  primeiro cartão, estes números são dados ao mesmo tempo e não precisas de os pedir à parte.
+whereToGet: >-
+  O primeiro cartão pede-se pessoalmente num balcão do Instituto dos Registos e do Notariado (IRN) ou
+  numa Loja do Cidadão. Podes marcar hora para não esperar. Fora de Portugal, pede-se no consulado. Se
+  não te podes deslocar (por doença, internamento ou prisão), um funcionário do IRN pode ir ter contigo,
+  com um custo extra de 40 €. Para bebés, pede-se online com o registo de nascimento, até 20 dias depois
+  de nascerem. Quando o cartão estiver pronto, recebes uma carta com os códigos (carta PIN) e tens um
+  ano para o levantar.
+alternatives: >-
+  Se tens nacionalidade brasileira e residência ao abrigo do Tratado de Porto Seguro, também o podes
+  pedir. Se és estrangeiro, o teu documento é o passaporte ou a autorização de residência.
+cost: >-
+  Pedido normal: 15 € (validade até 5 anos) ou 18 €. Grátis para bebés até 1 ano. Urgente: 30 € ou 33 €.
+  Em média demora 8 dias úteis (normal) ou 3 (urgente).
+sources:
+  - url: https://www.gov.pt/servicos/pedir-o-cartao-de-cidadao
+    title: gov.pt — Pedir o primeiro Cartão de Cidadão
+    accessedAt: 2026-12-14
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: >-
+  Verified 2026-12-14 on the gov.pt service page (updated 19.10.2026): prices table (Portaria 291/2017),
+  places, waiting times, external service +40 €, one year to collect. Renewal is a separate gov.pt page.
