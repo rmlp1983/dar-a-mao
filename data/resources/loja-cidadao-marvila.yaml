@@ -1,0 +1,51 @@
+id: loja-cidadao-marvila
+name: Loja de Cidadão de Marvila
+shortDescription: 'Vários serviços públicos no mesmo sítio: IMT (carta de condução), Registos e Notariado (Cartão de Cidadão), Segurança Social.'
+description: 'Na Loja do Cidadão há balcões de várias entidades públicas. Nesta loja: IMT (carta de condução), Registos e Notariado (Cartão de Cidadão), Segurança Social.'
+provider:
+  name: Agência para a Reforma Tecnológica do Estado (ARTE)
+  type: publico
+categories:
+  - direitos
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '1106'
+channels:
+  - type: presencial
+    address: Empreendimento Pingo Doce – Avenida Santo Condestável, Loja 34 (Bela Vista)
+    postalCode: 1900-806
+    geo:
+      lat: 38.74958
+      lon: -9.11782
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '09:00'
+          closes: '19:00'
+        - days:
+            - sa
+          opens: '09:00'
+          closes: '13:00'
+    requiresAppointment: desconhecido
+howToAccess:
+  - Alguns serviços pedem marcação. Confirma antes de ir, no gov.pt ou na entidade.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://dados.gov.pt/datasets/pontos-de-atendimento-de-servicos-publicos
+    title: dados.gov.pt — Pontos de Atendimento de Serviços Públicos (AMA/ARTE, dados de 25/11/2026)
+    accessedAt: 2026-12-14
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: 'Generated 2026-12-14 from the AMA/ARTE open dataset (lojas-de-cidadao.xlsx, 25/11/2026, CC BY), status "Aberta". Entities as listed: CM Lisboa - Câmara Municipal de Lisboa; EC - Espaço Cidadão - (ARTE); EDP - Soluções Comerciais, S.A.; Floene - Floene Energias, S.A.; GALP - GDP - Gás de Portugal, S.A.; GEBALIS - Gestão do Arrendamento da Habitação Municipal de Lisboa, E.M., S.A.; Gestão; Iberdrola; IMT - Instituto da Mobilidade e dos Transportes, I.P.; IRN - Instituto dos Registos e do Notariado, I.P.; ISS - Instituto da Segurança Social, I.P..'

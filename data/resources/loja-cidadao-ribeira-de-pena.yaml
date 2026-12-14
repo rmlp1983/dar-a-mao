@@ -1,0 +1,47 @@
+id: loja-cidadao-ribeira-de-pena
+name: Loja de Cidadão de Ribeira de Pena
+shortDescription: 'Vários serviços públicos no mesmo sítio: Finanças, Registos e Notariado (Cartão de Cidadão), Segurança Social.'
+description: 'Na Loja do Cidadão há balcões de várias entidades públicas. Nesta loja: Finanças, Registos e Notariado (Cartão de Cidadão), Segurança Social.'
+provider:
+  name: Câmara Municipal de Ribeira de Pena e Estado
+  type: publico
+categories:
+  - direitos
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '1709'
+channels:
+  - type: presencial
+    address: Praça do Município
+    postalCode: 4870-152
+    geo:
+      lat: 41.5198
+      lon: -7.7936
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '09:00'
+          closes: '17:00'
+    requiresAppointment: desconhecido
+howToAccess:
+  - Alguns serviços pedem marcação. Confirma antes de ir, no gov.pt ou na entidade.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://dados.gov.pt/datasets/pontos-de-atendimento-de-servicos-publicos
+    title: dados.gov.pt — Pontos de Atendimento de Serviços Públicos (AMA/ARTE, dados de 25/11/2026)
+    accessedAt: 2026-12-14
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: 'Generated 2026-12-14 from the AMA/ARTE open dataset (lojas-de-cidadao.xlsx, 25/11/2026, CC BY), status "Aberta". Entities as listed: AT - Autoridade Tributária e Aduaneira; CM Ribeira de Pena - Câmara Municipal de Ribeira de Pena; EC - Espaço Cidadão - (ARTE); Gestão; IRN - Instituto dos Registos e do Notariado, I.P.; ISS - Instituto da Segurança Social, I.P..'

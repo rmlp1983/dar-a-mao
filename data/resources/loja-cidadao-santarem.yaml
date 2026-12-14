@@ -1,0 +1,46 @@
+id: loja-cidadao-santarem
+name: Loja de Cidadão de Santarém
+shortDescription: 'Vários serviços públicos no mesmo sítio: Finanças, IMT (carta de condução).'
+description: 'Na Loja do Cidadão há balcões de várias entidades públicas. Nesta loja: Finanças, IMT (carta de condução).'
+provider:
+  name: Câmara Municipal de Santarém e Estado
+  type: publico
+categories:
+  - direitos
+scope: concelhio
+locations:
+  - concelho: '1416'
+channels:
+  - type: presencial
+    address: Rua Pedro de Santarém, nº151
+    postalCode: 2000-230
+    geo:
+      lat: 39.22979
+      lon: -8.687
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '09:00'
+          closes: '18:00'
+    requiresAppointment: desconhecido
+howToAccess:
+  - Alguns serviços pedem marcação. Confirma antes de ir, no gov.pt ou na entidade.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://dados.gov.pt/datasets/pontos-de-atendimento-de-servicos-publicos
+    title: dados.gov.pt — Pontos de Atendimento de Serviços Públicos (AMA/ARTE, dados de 25/11/2026)
+    accessedAt: 2026-12-14
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: 'Generated 2026-12-14 from the AMA/ARTE open dataset (lojas-de-cidadao.xlsx, 25/11/2026, CC BY), status "Aberta". Entities as listed: Águas de Santarém, E.M, S.A.; AHRESP - Associação da Hotelaria, Restauração e Similares de Portugal; AT - Autoridade Tributária e Aduaneira; CM Santarém - Câmara Municipal de Santarém; E - REDES - DISTRIBUIÇÃO DE ELETRICIDADE, S.A; EC - Espaço Cidadão - (ARTE); EE - Espaço Empresa - (Município); Exército Português; Floene - Floene Energias, S.A.; GALP - GDP - Gás de Portugal, S.A.; Gestão; IMT - Instituto da Mobilidade e dos Transportes, I.P..'

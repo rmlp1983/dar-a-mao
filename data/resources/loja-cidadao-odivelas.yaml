@@ -1,0 +1,52 @@
+id: loja-cidadao-odivelas
+name: Loja de Cidadão de Odivelas
+shortDescription: 'Vários serviços públicos no mesmo sítio: AIMA, Finanças, Registos e Notariado (Cartão de Cidadão), Segurança Social.'
+description: 'Na Loja do Cidadão há balcões de várias entidades públicas. Nesta loja: AIMA, Finanças, Registos e Notariado (Cartão de Cidadão), Segurança Social.'
+provider:
+  name: Agência para a Reforma Tecnológica do Estado (ARTE)
+  type: publico
+categories:
+  - direitos
+  - dinheiro
+  - migrantes
+scope: concelhio
+locations:
+  - concelho: '1116'
+channels:
+  - type: presencial
+    address: Strada Shopping, Loja 2048 - Estrada de Paiã, Casal do Troca
+    postalCode: 2675-626
+    geo:
+      lat: 38.78179
+      lon: -9.19152
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '08:30'
+          closes: '19:30'
+        - days:
+            - sa
+          opens: '08:30'
+          closes: '14:00'
+    requiresAppointment: desconhecido
+howToAccess:
+  - Alguns serviços pedem marcação. Confirma antes de ir, no gov.pt ou na entidade.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://dados.gov.pt/datasets/pontos-de-atendimento-de-servicos-publicos
+    title: dados.gov.pt — Pontos de Atendimento de Serviços Públicos (AMA/ARTE, dados de 25/11/2026)
+    accessedAt: 2026-12-14
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: 'Generated 2026-12-14 from the AMA/ARTE open dataset (lojas-de-cidadao.xlsx, 25/11/2026, CC BY), status "Aberta". Entities as listed: AIMA - Agência para a Integração, Migrações e Asilo; AT - Autoridade Tributária e Aduaneira; CLAIM - Centro Local de Apoio à Integração de Migrantes; CM Odivelas - Câmara Municipal de Odivelas; CTT - Correios de Portugal, S.A.; EC - Espaço Cidadão - (ARTE); EE - Espaço Empresa - (ARTE); GALP - GDP - Gás de Portugal, S.A.; Gestão; Goldenergy - Goldenergy - Comercializadora de energia, S.A.; IRN - Instituto dos Registos e do Notariado, I.P.; ISS - Instituto da Segurança Social, I.P.; SIMAR - Serviços Intermunicipalizados de Loures e Odivelas.'
