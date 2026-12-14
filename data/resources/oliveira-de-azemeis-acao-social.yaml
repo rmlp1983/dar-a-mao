@@ -1,0 +1,40 @@
+id: oliveira-de-azemeis-acao-social
+name: Divisão Municipal de Ação Social de Oliveira de Azeméis
+shortDescription: Serviço de ação social da Câmara de Oliveira de Azeméis. Informa sobre os apoios sociais do concelho.
+provider:
+  name: Câmara Municipal de Oliveira de Azeméis
+  type: autarquia
+  url: https://www.cm-oaz.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0113'
+channels:
+  - type: phone
+    number: '256600600'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: dmas@cm-oaz.pt
+  - type: presencial
+    address: Rua dos Bombeiros Voluntários, 17, 1.º andar, Oliveira de Azeméis
+    postalCode: 3720-216
+    hours: desconhecido
+    requiresAppointment: desconhecido
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-oaz.pt/contactos.267/contactos_uteis.389.html
+    title: Câmara Municipal de Oliveira de Azeméis — Contactos
+    accessedAt: 2026-12-14
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: Verified 2026-12-14 on cm-oaz.pt (address, phone, email). No hours on the page.

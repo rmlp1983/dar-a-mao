@@ -1,0 +1,38 @@
+id: valongo-saas-sobrado
+name: Atendimento social em Sobrado (Valongo)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, para quem vive em Sobrado, no concelho de Valongo.
+description: Serviço de Atendimento e Acompanhamento Social (SAAS) do Município de Valongo em Sobrado, assegurado por Centro Social e Paroquial de Santo André de Sobrado. Informa, aconselha e encaminha para respostas, serviços ou prestações sociais.
+provider:
+  name: Centro Social e Paroquial de Santo André de Sobrado
+  type: outro
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: freguesia
+locations:
+  - concelho: '1315'
+channels:
+  - type: phone
+    number: '934226057'
+    free: false
+    hours: desconhecido
+  - type: presencial
+    address: Largo do Passal, n.º 100, 1.º andar, Sobrado
+    postalCode: 4440-301
+    hours: desconhecido
+    requiresAppointment: desconhecido
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-valongo.pt/diretorio-de-servicos/areas-de-intervencao/intervencao-social/acao-social/servico-de-atendimento-e-acompanhamento-social-saas
+    title: Câmara Municipal de Valongo — Serviço de Atendimento e Acompanhamento Social (SAAS)
+    accessedAt: 2026-12-14
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: 'Verified 2026-12-14 on cm-valongo.pt (page updated 7 Oct 2026): entity, address, postal code and phones as listed. No hours on the page.'

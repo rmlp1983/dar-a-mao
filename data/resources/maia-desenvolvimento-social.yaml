@@ -1,0 +1,71 @@
+id: maia-desenvolvimento-social
+name: Divisão de Desenvolvimento Social da Câmara da Maia
+shortDescription: Serviço de ação social da Câmara da Maia. Informa sobre os apoios e respostas sociais do concelho.
+provider:
+  name: Câmara Municipal da Maia
+  type: autarquia
+  url: https://www.cm-maia.pt/
+categories:
+  - dinheiro
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1306'
+channels:
+  - type: phone
+    number: '229408600'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '09:00'
+          closes: '12:30'
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '14:00'
+          closes: '17:30'
+  - type: presencial
+    address: Praça do Doutor José Vieira de Carvalho, Cidade da Maia
+    postalCode: 4474-006
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '09:00'
+          closes: '12:30'
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '14:00'
+          closes: '17:30'
+    requiresAppointment: desconhecido
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-maia.pt/desenvolvimento-social-e-bem-estar/contacto-da-divisao-de-desenvolvimento-social
+    title: Câmara Municipal da Maia — Contacto da Divisão de Desenvolvimento Social
+    accessedAt: 2026-12-14
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: Verified 2026-12-14 on cm-maia.pt (address, phone, hours). The division email on the page names a staff member, so it is not published.

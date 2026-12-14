@@ -1,0 +1,46 @@
+id: valongo-saas-ermesinde
+name: Atendimento social em Ermesinde (Valongo)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, para quem vive em Ermesinde, no concelho de Valongo.
+description: Serviço de Atendimento e Acompanhamento Social (SAAS) do Município de Valongo em Ermesinde, assegurado por Centro Social de Ermesinde. Informa, aconselha e encaminha para respostas, serviços ou prestações sociais.
+provider:
+  name: Centro Social de Ermesinde
+  type: outro
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: freguesia
+locations:
+  - concelho: '1315'
+channels:
+  - type: phone
+    number: '937901829'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '936378085'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '938787622'
+    free: false
+    hours: desconhecido
+  - type: presencial
+    address: Travessa João de Deus, 261 e Travessa João de Deus, s/n, Ermesinde
+    postalCode: 4445-475
+    hours: desconhecido
+    requiresAppointment: desconhecido
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-valongo.pt/diretorio-de-servicos/areas-de-intervencao/intervencao-social/acao-social/servico-de-atendimento-e-acompanhamento-social-saas
+    title: Câmara Municipal de Valongo — Serviço de Atendimento e Acompanhamento Social (SAAS)
+    accessedAt: 2026-12-14
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: 'Verified 2026-12-14 on cm-valongo.pt (page updated 7 Oct 2026): entity, address, postal code and phones as listed. No hours on the page.'

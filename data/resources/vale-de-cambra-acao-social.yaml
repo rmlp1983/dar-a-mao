@@ -1,0 +1,48 @@
+id: vale-de-cambra-acao-social
+name: Ação Social da Câmara de Vale de Cambra
+shortDescription: Serviço de ação social da Câmara de Vale de Cambra. Atendimento presencial às segundas à tarde.
+provider:
+  name: Câmara Municipal de Vale de Cambra — Divisão de Ação Social e Educação
+  type: autarquia
+  url: https://www.cm-valedecambra.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0119'
+channels:
+  - type: phone
+    number: '256420510'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: dase@cm-valedecambra.pt
+  - type: presencial
+    address: Av. Camilo Tavares de Matos, Vale de Cambra
+    postalCode: 3730-140
+    hours:
+      periods:
+        - days:
+            - mo
+          opens: '14:00'
+          closes: '17:30'
+    requiresAppointment: desconhecido
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-valedecambra.pt/pages/379
+    title: Município de Vale de Cambra — Ação Social
+    accessedAt: 2026-12-14
+  - url: https://www.cm-valedecambra.pt/pages/608
+    title: Município de Vale de Cambra — Contactos & horários
+    accessedAt: 2026-12-14
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: 'Verified 2026-12-14 on cm-valedecambra.pt: address, phone, email (Ação Social page); in-person hours Mondays 14h00–17h30 (Contactos & horários). Phone hours not stated.'

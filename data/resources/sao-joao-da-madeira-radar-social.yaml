@@ -1,0 +1,41 @@
+id: sao-joao-da-madeira-radar-social
+name: Radar Social de São João da Madeira
+shortDescription: 'Equipa da Câmara a quem podes contar que alguém precisa de ajuda: falta de comida, casa sem condições, isolamento.'
+description: O Radar Social identifica pessoas e famílias em situação de vulnerabilidade social e encaminha-as para respostas adequadas, com as entidades da Rede Social. Qualquer pessoa pode sinalizar uma situação, por exemplo de um familiar, vizinho ou desconhecido. A privacidade de quem sinaliza e de quem é sinalizado é protegida.
+provider:
+  name: Câmara Municipal de São João da Madeira — Divisão de Ação Social, Inclusão e Saúde
+  type: autarquia
+  url: https://www.cm-sjm.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0116'
+channels:
+  - type: phone
+    number: '932031220'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: radarsocial@cm-sjm.pt
+  - type: presencial
+    address: Edifício do Fórum Municipal, Avenida da Liberdade, 354, São João da Madeira
+    postalCode: 3701-502
+    hours: desconhecido
+    requiresAppointment: desconhecido
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-sjm.pt/pt/atendimento-social
+    title: Câmara Municipal de São João da Madeira — Atendimento social
+    accessedAt: 2026-12-14
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: 'Verified 2026-12-14 on cm-sjm.pt (updated 14 Jan 2026): purpose, who can report, privacy, mobile, email, address. No hours on the page.'

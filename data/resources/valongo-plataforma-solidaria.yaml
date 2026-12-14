@@ -1,0 +1,78 @@
+id: valongo-plataforma-solidaria
+name: Plataforma Solidária (Valongo)
+shortDescription: Roupa, artigos de higiene, refeições ao jantar e material ortopédico para famílias encaminhadas pela ação social de Valongo.
+description: 'Serviço da Câmara de Valongo que dá bens e serviços a famílias em situação de vulnerabilidade: vestuário, calçado, artigos de higiene e para a casa, mobiliário, refeições para o jantar (Plano de Emergência de Apoio Alimentar) e empréstimo de material ortopédico.'
+provider:
+  name: Câmara Municipal de Valongo
+  type: autarquia
+  url: https://www.cm-valongo.pt/
+categories:
+  - alimentacao
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '1315'
+channels:
+  - type: phone
+    number: '930519359'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '09:00'
+          closes: '12:30'
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '14:00'
+          closes: '17:30'
+  - type: phone
+    number: '967238269'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '09:00'
+          closes: '12:30'
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '14:00'
+          closes: '17:30'
+  - type: email
+    address: plataformasolidaria@cm-valongo.pt
+  - type: email
+    address: planoemergenciaapoioalimentar@cm-valongo.pt
+howToAccess:
+  - É para famílias encaminhadas pelos técnicos de intervenção social do Município. Fala primeiro com o atendimento social (SAAS) da tua freguesia.
+  - Fica no Largo do Centenário, em Valongo.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-valongo.pt/diretorio-de-servicos/areas-de-intervencao/intervencao-social/acao-social/plataforma-solidaria
+    title: Câmara Municipal de Valongo — Plataforma Solidária
+    accessedAt: 2026-12-14
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: Verified 2026-12-14 on cm-valongo.pt (description, recipients by referral, phones, emails, hours). No postal code, so the place is in howToAccess.

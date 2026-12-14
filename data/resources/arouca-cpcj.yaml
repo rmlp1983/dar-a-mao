@@ -1,0 +1,79 @@
+id: arouca-cpcj
+name: CPCJ de Arouca
+shortDescription: Comissão que protege crianças e jovens em perigo. Podes contactá-la se uma criança está em risco.
+description: A Comissão de Proteção de Crianças e Jovens intervém quando uma criança ou jovem está em perigo. Qualquer pessoa pode comunicar uma situação. Se o perigo for imediato, liga 112.
+provider:
+  name: Comissão de Proteção de Crianças e Jovens de Arouca
+  type: publico
+categories:
+  - familia
+  - protecao
+topics:
+  - criancas-perigo
+audiences:
+  - criancas
+  - jovens
+scope: concelhio
+locations:
+  - concelho: '0104'
+channels:
+  - type: phone
+    number: '256940256'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '09:00'
+          closes: '12:30'
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '14:00'
+          closes: '17:30'
+  - type: email
+    address: cpcj.arouca@cnpdpcj.pt
+  - type: presencial
+    address: Gabinete Via Verde Social, Av. 25 de Abril, n.º 22-B, Arouca
+    postalCode: 4540-102
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '09:00'
+          closes: '12:30'
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '14:00'
+          closes: '17:30'
+    requiresAppointment: desconhecido
+cost: desconhecido
+emergency: false
+available24h: false
+addressIsPublic: true
+sources:
+  - url: https://www.cm-arouca.pt/municipio/areas-de-atuacao/acao-social/cpcj-comissao-de-protecao-de-criancas-e-jovens/
+    title: Câmara Municipal de Arouca — CPCJ
+    accessedAt: 2026-12-14
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: Verified 2026-12-14 on cm-arouca.pt (address, hours, phone, email). Address published by the official source.

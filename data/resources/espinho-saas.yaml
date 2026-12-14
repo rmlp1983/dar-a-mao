@@ -1,0 +1,55 @@
+id: espinho-saas
+name: Atendimento social de Espinho (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em todo o concelho de Espinho.
+description: Serviço de Atendimento e Acompanhamento Social da Câmara de Espinho. Atende na Câmara e nos espaços da ADCE, da Cerciespinho e do Centro Social de Paramos.
+provider:
+  name: Câmara Municipal de Espinho
+  type: autarquia
+  url: https://portal.cm-espinho.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0107'
+channels:
+  - type: phone
+    number: '227335800'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '09:30'
+          closes: '12:30'
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '14:00'
+          closes: '17:00'
+  - type: email
+    address: saas-suporte-espinho@cm-espinho.pt
+howToAccess:
+  - É preferível marcar antes, por telefone ou pessoalmente, na Câmara ou numa das instituições parceiras.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://portal.cm-espinho.pt/fotos/documentos/2023_03_14_edital_22_23_regsaas_89015926765b121e30d9f2.pdf
+    title: Câmara Municipal de Espinho — Regulamento do SAAS (Edital 22/2023)
+    accessedAt: 2026-12-14
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: 'Verified 2026-12-14 in the SAAS regulation (Edital 22/2023, cm-espinho.pt): locations (art. 9), hours and booking (art. 11), support email (art. on complaints). Phone is the Câmara line printed on the regulation, where bookings are made. No current SAAS web page found; review when one exists.'

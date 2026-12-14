@@ -1,0 +1,40 @@
+id: trofa-centro-comunitario
+name: Ação Social da Câmara da Trofa (Centro Comunitário Municipal)
+shortDescription: Atendimento social da Câmara da Trofa, no Fórum Trofa XXI. Informa e apoia quem está em dificuldade.
+provider:
+  name: Câmara Municipal da Trofa
+  type: autarquia
+  url: https://mun-trofa.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1318'
+channels:
+  - type: phone
+    number: '252409290'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: accaosocial@mun-trofa.pt
+  - type: presencial
+    address: Fórum Trofa XXI, Rua Padre Joaquim Augusto da Fonseca Pedrosa, Trofa
+    postalCode: 4785-419
+    hours: desconhecido
+    requiresAppointment: desconhecido
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://mun-trofa.pt/menu/514/contactos-municipais
+    title: Município da Trofa — Contactos municipais e horários
+    accessedAt: 2026-12-14
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: 'Verified 2026-12-14 on mun-trofa.pt contacts (Centro Comunitário Municipal: address, phone, accaosocial email). SAAS hours appear only in a 2023 news item, so hours are left unknown.'
