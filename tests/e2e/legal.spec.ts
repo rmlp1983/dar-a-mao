@@ -33,3 +33,16 @@ test('every page points to the public address dar-a-mao.pt', async ({ page }) =>
     'https://dar-a-mao.pt/sobre',
   );
 });
+
+test('contributions get the same licences, and the municipality data is credited', async ({
+  page,
+}) => {
+  await page.goto('/contribuir');
+  await expect(page.locator('main')).toContainText('fica com a mesma licença do guia');
+  await page.goto('/como-verificamos');
+  await expect(page.locator('main')).toContainText('Carta Administrativa Oficial de Portugal');
+  await expect(page.getByRole('link', { name: 'Direção-Geral do Território' })).toHaveAttribute(
+    'href',
+    'https://www.dgterritorio.gov.pt/',
+  );
+});
