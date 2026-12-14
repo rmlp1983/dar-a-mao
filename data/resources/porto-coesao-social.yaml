@@ -1,0 +1,36 @@
+id: porto-coesao-social
+name: Ação social da Câmara do Porto
+shortDescription: Serviço da Câmara do Porto responsável pela ação social. Informa sobre os apoios e respostas sociais do município.
+provider:
+  {
+    name: Câmara Municipal do Porto — Direção Municipal de Coesão Social e Saúde,
+    type: autarquia,
+    url: 'https://acaosocial.cm-porto.pt/',
+  }
+categories: [dinheiro, habitacao]
+scope: concelhio
+locations: [{ concelho: '1312' }]
+channels:
+  - { type: phone, number: '225899260', free: false, hours: desconhecido }
+  - { type: email, address: dmcss@cm-porto.pt }
+howToAccess:
+  - Para atendimento social perto de casa, procura o serviço de atendimento social (SAAS) da tua zona.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://acaosocial.cm-porto.pt/contactos/contactos
+    title: Câmara Municipal do Porto — Ação Social, contactos
+    accessedAt: 2026-12-14
+verification:
+  {
+    status: verificado,
+    verifiedAt: '2026-12-14',
+    verifiedBy: rmlp,
+    method: site-oficial,
+    nextReviewBy: '2027-06-14',
+  }
+notes: >-
+  Verified 2026-12-14 on acaosocial.cm-porto.pt contacts (Quinta de Bonjóia, Rua de Bonjóia 185,
+  4300-082). Address not published as a channel: the page lists it as the department's seat, not as a
+  public desk, and gives no hours.

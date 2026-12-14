@@ -40,7 +40,7 @@ const WORDS = {
     everyPh: 'Todos os dias, incluindo feriados',
     weekdays: 'Dias úteis',
     and: 'e',
-    range: (d: string, a: string, b: string) => `${d}, das ${a} às ${b}`,
+    span: (a: string, b: string) => `das ${a} às ${b}`,
     always: '24 horas, todos os dias',
     unknown: 'Horário por confirmar',
   },
@@ -49,7 +49,7 @@ const WORDS = {
     everyPh: 'Every day, including public holidays',
     weekdays: 'Weekdays',
     and: 'and',
-    range: (d: string, a: string, b: string) => `${d}, ${a} to ${b}`,
+    span: (a: string, b: string) => `${a} to ${b}`,
     always: '24 hours, every day',
     unknown: 'Hours to be confirmed',
   },
@@ -87,9 +87,15 @@ export function describeHours(hours: OpeningHours, lang: Lang = 'pt'): string {
   const w = WORDS[lang];
   if (hours === '24h') return w.always;
   if (hours === 'desconhecido') return w.unknown;
-  const parts = hours.periods.map((p) =>
-    w.range(describeDays(p.days, lang), clock(p.opens, lang), clock(p.closes, lang)),
-  );
+  // Consecutive periods on the same days share one sentence: "Dias úteis, das 9h às 13h e das 14h às 17h".
+  const groups: { days: string[]; spans: string[] }[] = [];
+  for (const p of hours.periods) {
+    const span = w.span(clock(p.opens, lang), clock(p.closes, lang));
+    const last = groups.at(-1);
+    if (last && last.days.join() === p.days.join()) last.spans.push(span);
+    else groups.push({ days: p.days, spans: [span] });
+  }
+  const parts = groups.map((g) => `${describeDays(g.days, lang)}, ${g.spans.join(` ${w.and} `)}`);
   return [parts.join('; '), hours.note].filter(Boolean).join('. ');
 }
 

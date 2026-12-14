@@ -1,0 +1,36 @@
+id: vila-nova-de-gaia-gaia-protege
+name: Gaia Protege+
+shortDescription: Gabinete da Câmara de Gaia que apoia vítimas de violência, com acompanhamento psicológico, social e jurídico gratuito.
+description: >-
+  Apoia vítimas de violência doméstica, violência de género, tráfico de seres humanos, mutilação genital
+  feminina, bullying e outras formas de violência. O acompanhamento psicossocial e jurídico é gratuito. Se
+  estás em perigo agora, liga 112.
+provider:
+  { name: Câmara Municipal de Vila Nova de Gaia, type: autarquia, url: 'https://www.cm-gaia.pt/' }
+categories: [protecao]
+topics: [violencia-domestica, trafico, vitimas-crime]
+audiences: [vitimas]
+scope: concelhio
+locations: [{ concelho: '1317' }]
+channels:
+  - { type: phone, number: '223742441', free: false, hours: desconhecido }
+  - { type: phone, number: '936083515', free: false, hours: desconhecido }
+  - { type: email, address: gaiaprotegemais@cm-gaia.pt }
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-gaia.pt/pt/cidade/acao-social/gaia-protege-gabinete-de-atendimento-a-vitimas-de-violencia/
+    title: Câmara Municipal de Gaia — Gaia Protege+
+    accessedAt: 2026-12-14
+verification:
+  {
+    status: verificado,
+    verifiedAt: '2026-12-14',
+    verifiedBy: rmlp,
+    method: site-oficial,
+    nextReviewBy: '2027-06-14',
+  }
+notes: >-
+  Verified 2026-12-14 on cm-gaia.pt: phones, email, "assistência e acompanhamento de vítimas, ao nível
+  psicossocial e jurídico, de forma gratuita". No hours and no address on the page.

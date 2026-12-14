@@ -1,0 +1,56 @@
+id: porto-balcao-de-inclusao
+name: Balcão de Inclusão (Porto)
+shortDescription: Atendimento da Câmara do Porto para pessoas com deficiência ou incapacidade, as suas famílias e entidades.
+description: >-
+  Equipa que dá informação e ajuda a resolver questões de pessoas com deficiência, incapacidade ou
+  necessidades especiais, e faz a ponte com outros serviços públicos. Atende por telefone, por escrito ou
+  presencialmente, com marcação.
+provider:
+  { name: Câmara Municipal do Porto, type: autarquia, url: 'https://acaosocial.cm-porto.pt/' }
+categories: [deficiencia]
+audiences: [deficiencia]
+scope: concelhio
+locations: [{ concelho: '1312' }]
+channels:
+  - type: phone
+    number: '225899260'
+    free: false
+    hours:
+      {
+        periods:
+          [
+            { days: [mo, tu, we, th, fr], opens: '09:00', closes: '13:00' },
+            { days: [mo, tu, we, th, fr], opens: '14:00', closes: '17:00' },
+          ],
+      }
+  - { type: email, address: balcaodeinclusao@cm-porto.pt }
+  - type: presencial
+    address: Praça General Humberto Delgado, 266
+    postalCode: 4000-286
+    hours:
+      {
+        periods:
+          [
+            { days: [mo, tu, we, th, fr], opens: '09:00', closes: '13:00' },
+            { days: [mo, tu, we, th, fr], opens: '14:00', closes: '17:00' },
+          ],
+      }
+    requiresAppointment: true
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://acaosocial.cm-porto.pt/pessoas-com-deficiencia/gabinete-de-inclusao
+    title: Câmara Municipal do Porto — Balcão de Inclusão
+    accessedAt: 2026-12-14
+verification:
+  {
+    status: verificado,
+    verifiedAt: '2026-12-14',
+    verifiedBy: rmlp,
+    method: site-oficial,
+    nextReviewBy: '2027-06-14',
+  }
+notes: >-
+  Verified 2026-12-14 on acaosocial.cm-porto.pt: hours cover phone, written and in-person contact; in person
+  only with appointment.
