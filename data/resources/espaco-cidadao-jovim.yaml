@@ -1,0 +1,57 @@
+id: espaco-cidadao-jovim
+name: Espaço Cidadão de Jovim
+shortDescription: Balcão onde um mediador te ajuda a tratar de serviços públicos online, como o Cartão de Cidadão ou as Finanças.
+description: 'O Espaço Cidadão é um balcão de atendimento digital assistido: um mediador ajuda-te a usar os serviços públicos online de várias entidades, num só sítio. Por exemplo, renovar o Cartão de Cidadão, ativar a Chave Móvel Digital ou pedir documentos das Finanças.'
+provider:
+  name: Rede de Espaços Cidadão (ARTE e entidade local)
+  type: publico
+categories:
+  - direitos
+scope: concelhio
+locations:
+  - concelho: '1304'
+channels:
+  - type: presencial
+    address: Rua Manuel Pinto Martins nº 70
+    postalCode: 4510-084
+    geo:
+      lat: 41.10984
+      lon: -8.52091
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '09:00'
+          closes: '12:30'
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '14:00'
+          closes: '17:30'
+    requiresAppointment: desconhecido
+howToAccess:
+  - Leva o teu documento de identificação. Alguns serviços podem pedir marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://dados.gov.pt/datasets/pontos-de-atendimento-de-servicos-publicos
+    title: dados.gov.pt — Pontos de Atendimento de Serviços Públicos (AMA/ARTE, dados de 25/11/2026)
+    accessedAt: 2026-12-14
+  - url: https://www.arte.gov.pt/documents/24077/268958/Manual_Referencia_EC.pdf/55928fa7-01ef-4c3e-ac37-2743519c2743
+    title: ARTE — Manual de Referência dos Espaços Cidadão
+    accessedAt: 2026-12-14
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: Generated 2026-12-14 from the AMA/ARTE open dataset (espacos-cidadao.xlsx, 25/11/2026, CC BY), status "Aberto". Description from the ARTE reference manual.
