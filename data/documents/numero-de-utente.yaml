@@ -1,0 +1,35 @@
+id: numero-de-utente
+name: Número de utente do SNS
+plainExplanation: >-
+  É o número que te identifica no Serviço Nacional de Saúde. Se tens Cartão de Cidadão, já o tens: está
+  no verso do cartão. Ter o número não quer dizer que estás inscrito num centro de saúde nem que o SNS
+  paga os teus cuidados. Para isso, o teu registo tem de ter também o documento de identificação, o NIF,
+  a morada em Portugal e, se és estrangeiro, a autorização de residência.
+whereToGet: >-
+  Recebes o número na primeira vez que vais a um centro de saúde ou hospital público, mesmo que não
+  precises de cuidados nesse dia. Leva o documento de identificação. Para te inscreveres no centro de
+  saúde, vai ao da tua zona com o Cartão de Cidadão, ou, se és estrangeiro, com a autorização de
+  residência, o NIF e a tua morada. Se não sabes qual é o teu centro de saúde, liga para o SNS 24,
+  808 24 24 24.
+alternatives: >-
+  Se o teu registo está incompleto, tens 180 dias para juntar os dados que faltam. Até lá, podes ter de
+  pagar os cuidados.
+sources:
+  - url: https://www.gov.pt/servicos/pedir-o-numero-de-utente-do-sns
+    title: gov.pt — Obter o número nacional de utente do SNS
+    accessedAt: 2026-12-14
+  - url: https://www.gov.pt/servicos/inscrever-se-no-centro-de-saude
+    title: gov.pt — Inscrever-se no centro de saúde
+    accessedAt: 2026-12-14
+  - url: https://www.sns24.gov.pt/pt/servico/registo-nacional-de-utentes-rnu/
+    title: SNS 24 — Registo Nacional de Utentes (RNU)
+    accessedAt: 2026-12-14
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: >-
+  Verified 2026-12-14 on the three pages. No cost is stated on them, so cost is omitted. The 180-day
+  rule and the four data needed for SNS coverage come from the SNS 24 RNU page.

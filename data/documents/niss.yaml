@@ -1,0 +1,32 @@
+id: niss
+name: Número da Segurança Social (NISS)
+plainExplanation: >-
+  É o número que te identifica na Segurança Social. Precisas dele para trabalhar com contrato e para
+  pedir subsídios e apoios. Se tens Cartão de Cidadão, já tens NISS e não precisas de o pedir.
+whereToGet: >-
+  Pede-se online, no portal da Segurança Social (Pedido de NISS), com cópia digitalizada do teu
+  documento de identificação. Se vens de fora da UE, juntas também o comprovativo de trabalho (por
+  exemplo, o contrato) e o comprovativo do pedido de autorização de residência. Quem tem proteção
+  internacional pode usar a autorização de residência provisória ou o recibo do pedido. Depois recebes
+  uma carta registada a dizer onde levantar o número. Para marcar o atendimento: plataforma SIGA ou
+  telefone 210 548 888 ou 300 088 888, dias úteis das 9h às 18h.
+alternatives: >-
+  O teu empregador ou um representante legal pode fazer o pedido por ti, com procuração ou o
+  formulário PA12. Se tens bilhete de identidade vitalício, também pedes online, com cópia do bilhete.
+cost: Gratuito.
+sources:
+  - url: https://www.gov.pt/servicos/pedir-o-numero-de-identificacao-da-seguranca-social-niss-
+    title: gov.pt — Pedir o Número de Identificação da Segurança Social (NISS)
+    accessedAt: 2026-12-14
+  - url: https://www.gov.pt/guias/como-pedir-o-nif-e-o-niss-para-pessoas-estrangeiras-em-portugal
+    title: gov.pt — Como pedir o NIF e o NISS para pessoas estrangeiras em Portugal
+    accessedAt: 2026-12-14
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: >-
+  Verified 2026-12-14 on both gov.pt pages: online form, documents per case (EU, third country,
+  international protection), registered letter, SIGA and phones, "O pedido do NISS é gratuito".
