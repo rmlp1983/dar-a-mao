@@ -13,21 +13,40 @@ const KIND_LABEL: Record<Kind, string> = {
   concelho: 'Concelho',
 };
 
-/** The prepared index, once loaded. */
-let index: ReturnType<typeof prepare> | undefined;
-/** The download in progress, so several searches share one request. */
-let loading: Promise<ReturnType<typeof prepare>> | undefined;
+/** The core index (saved on the first visit) and the local services (fetched on first use). */
+const CORE = '/d/pesquisa.json';
+const LOCAL = '/d/pesquisa-locais.json';
 
-/** Downloads and prepares the search index once. */
-function load(): Promise<ReturnType<typeof prepare>> {
-  if (index) return Promise.resolve(index);
-  loading ??= fetch('/d/pesquisa.json')
-    .then((r) => {
-      if (!r.ok) throw new Error(String(r.status));
-      return r.json() as Promise<IndexRow[]>;
-    })
-    .then((rows) => (index = prepare(rows)));
-  return loading;
+/** Rows of each index file, downloaded once; reset on failure so a retry can work. */
+const parts = new Map<string, Promise<IndexRow[]>>();
+function loadPart(url: string): Promise<IndexRow[]> {
+  const cached = parts.get(url);
+  if (cached) return cached;
+  const promise = fetch(url).then((r) => {
+    if (!r.ok) throw new Error(String(r.status));
+    return r.json() as Promise<IndexRow[]>;
+  });
+  parts.set(url, promise);
+  promise.catch(() => parts.delete(url));
+  return promise;
+}
+
+/** The prepared index with both parts, once both are loaded. */
+let full: ReturnType<typeof prepare> | undefined;
+/** The core alone, while the local part cannot be loaded (offline before any search). */
+let coreOnly: ReturnType<typeof prepare> | undefined;
+
+/** The index to search, and whether the local services are missing from it. */
+async function load(): Promise<{ index: ReturnType<typeof prepare>; localMissing: boolean }> {
+  if (full) return { index: full, localMissing: false };
+  const core = await loadPart(CORE);
+  try {
+    full = prepare([...core, ...(await loadPart(LOCAL))]);
+    return { index: full, localMissing: false };
+  } catch {
+    coreOnly ??= prepare(core);
+    return { index: coreOnly, localMissing: true };
+  }
 }
 
 /** Shows the results as a list of links, each with its kind and summary. */
@@ -72,12 +91,16 @@ export function initSearch(root: Document = document) {
       return;
     }
     try {
-      const hits = searchSite(q, await load());
+      const { index, localMissing } = await load();
+      const hits = searchSite(q, index);
       if (input.value.trim() !== q) return; // a newer search is on its way
       render(list, hits);
       status.textContent = hits.length
         ? `${hits.length === 1 ? 'Encontrámos 1 resultado' : `Encontrámos ${hits.length} resultados`}.`
         : 'Não encontrámos nada. Experimenta outra palavra ou escolhe uma necessidade abaixo.';
+      // Offline before the local services were ever saved: say the search is incomplete.
+      if (localMissing)
+        status.textContent += ' Sem internet, ainda não procurámos nos serviços locais.';
       error.hidden = true;
     } catch {
       error.hidden = false;
@@ -87,6 +110,15 @@ export function initSearch(root: Document = document) {
 
   // Start the download as soon as the field gets focus, so the first search is instant.
   input.addEventListener('focus', () => void load().catch(() => {}), { once: true });
+  // On the very first visit the worker does not control the page yet, so it cannot keep the
+  // local part. Ask once more when it takes over, so searching local services works offline.
+  if ('serviceWorker' in navigator && !navigator.serviceWorker.controller) {
+    navigator.serviceWorker.addEventListener(
+      'controllerchange',
+      () => void fetch(LOCAL).catch(() => undefined),
+      { once: true },
+    );
+  }
   input.addEventListener('input', () => {
     clearTimeout(timer);
     timer = setTimeout(run, 150);
