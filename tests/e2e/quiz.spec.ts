@@ -43,6 +43,8 @@ test.describe('questionnaire with JavaScript', () => {
     await startQuiz(page);
     await page.getByRole('link', { name: 'Comida' }).click();
     await page.getByRole('combobox', { name: 'Concelho' }).fill('Lisboa');
+    // Wait for the suggestions: on a slow runner Enter would otherwise submit the typed text.
+    await expect(page.getByRole('option', { name: /Lisboa/ }).first()).toBeVisible();
     await page.keyboard.press('ArrowDown');
     await page.keyboard.press('Enter');
     await page.getByRole('button', { name: 'Ver ajuda' }).click();
