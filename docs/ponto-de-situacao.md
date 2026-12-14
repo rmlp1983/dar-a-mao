@@ -12,7 +12,7 @@ Para retomar o trabalho no dia seguinte. Atualizar este ficheiro no fim de cada 
 | Serviços locais Gaia/Porto  |         40 | cm-gaia.pt, cm-porto.pt, AIMA (PR #33)                       |
 | Lojas e Espaços Cidadão     |      1 240 | ARTE, dados.gov.pt, CC BY 4.0 (PR #34), 252 de 308 concelhos |
 | CLAIM (apoio a migrantes)   |        149 | aima.gov.pt/pt/claim (PR #37, substitui #35)                 |
-| Área Metropolitana do Porto |         23 | sites das 15 câmaras (PR #36, a fundir quando o CI passar)   |
+| Área Metropolitana do Porto |         23 | sites das 15 câmaras (PR #36)                                |
 
 Código: os cartões de resultados e o índice de pesquisa estão divididos em parte nacional (no
 pré-cache, 206,6 KB de 250 KB) e parte local (um só ficheiro igual para todos, descarregado na
