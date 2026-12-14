@@ -10,19 +10,26 @@
 import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 
+/** Label of the weekly maintenance issue. */
 const LABEL = 'manutencao';
 const MAX_BODY = 60_000; // GitHub limit is 65,536 characters
+/** Runs the gh CLI with arguments (no shell) and returns its output. */
 const gh = (...args) => execFileSync('gh', args, { encoding: 'utf8' }).trim();
+/** A file's text, or empty when the file is missing. */
 const read = (f) => (existsSync(f) ? readFileSync(f, 'utf8').trim() : '');
 
+// Results of the earlier workflow steps.
 const totals = JSON.parse(read('reviews.json') || '{"overdue":0,"soon":0,"errors":0}');
 const linksBroken = process.env.LINKS_EXIT !== '0';
 const dataInvalid = process.env.REVIEWS_EXIT === '1';
+// Today's date in Lisbon (YYYY-MM-DD) and a link to this workflow run.
 const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Lisbon' }).format(new Date());
 const run = `${process.env.GITHUB_SERVER_URL}/${process.env.GITHUB_REPOSITORY}/actions/runs/${process.env.GITHUB_RUN_ID}`;
 
+// Anything to do: due reviews, data errors or broken links.
 const work = totals.overdue + totals.soon + totals.errors > 0 || linksBroken || dataInvalid;
 
+// The issue text, in Portuguese (the maintainers read it).
 let body = [
   `Verificação automática de ${today} ([execução](${run})).`,
   '',
@@ -46,10 +53,12 @@ if (body.length > MAX_BODY) {
 }
 writeFileSync('weekly-issue.md', body);
 
+// The open weekly issue, if there is one.
 const open = JSON.parse(
   gh('issue', 'list', '--label', LABEL, '--state', 'open', '--json', 'number', '--limit', '1'),
 )[0];
 
+// Work to do: update the open issue, or open a new one.
 if (work) {
   gh(
     'label',
@@ -79,6 +88,7 @@ if (work) {
     console.log(`Opened ${url}`);
   }
 } else if (open) {
+  // Nothing to do: close the open issue.
   gh('issue', 'comment', String(open.number), '--body', `Nada pendente em ${today}. A fechar.`);
   gh('issue', 'close', String(open.number));
   console.log(`Closed issue #${open.number}`);

@@ -13,9 +13,11 @@ import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { gzipSync } from 'node:zlib';
 
+// The built folder to check, and whether a missing build is allowed (skipped).
 const DIST = process.argv[2] ?? 'dist';
 const SKIP_MISSING = process.argv.includes('--skip-missing');
 const KB = 1024;
+/** Size limits for the home page, gzipped. */
 const BUDGET = { homeHtmlCss: 30 * KB, homeJs: 30 * KB, homeTotal: 150 * KB };
 
 if (!existsSync(DIST)) {
@@ -27,13 +29,16 @@ if (!existsSync(DIST)) {
   process.exit(1);
 }
 
+/** Gzipped size of a file, in bytes. */
 const gz = (path) => gzipSync(readFileSync(path), { level: 9 }).length;
+/** Every file under a folder, recursively. */
 const walk = (dir) =>
   readdirSync(dir).flatMap((name) => {
     const p = join(dir, name);
     return statSync(p).isDirectory() ? walk(p) : [p];
   });
 
+// Every problem found; any one fails the script.
 const errors = [];
 const htmlFiles = walk(DIST).filter((f) => f.endsWith('.html'));
 
@@ -42,6 +47,7 @@ function refs(html) {
   const out = { css: [], js: [], img: [], external: [] };
   const tagRe = /<(script|link|img|iframe|source|video|audio)\b[^>]*>/gi;
   for (const [tag, name] of html.matchAll(tagRe)) {
+    // Value of an attribute of the current tag.
     const attr = (a) => tag.match(new RegExp(`\\s${a}=["']([^"']+)["']`, 'i'))?.[1];
     const lower = name.toLowerCase();
     let url;
@@ -63,6 +69,7 @@ function refs(html) {
   return out;
 }
 
+// CSP and privacy checks on every page.
 for (const file of htmlFiles) {
   const html = readFileSync(file, 'utf8');
   const name = relative(DIST, file);
@@ -80,6 +87,7 @@ for (const file of htmlFiles) {
 const home = join(DIST, 'index.html');
 const homeHtml = readFileSync(home, 'utf8');
 const { css, js, img } = refs(homeHtml);
+/** Total gzipped size of a set of local URLs (each counted once). */
 const size = (urls) =>
   [...new Set(urls)].reduce((sum, u) => {
     const p = join(DIST, u.replace(/^\//, ''));
@@ -89,6 +97,7 @@ const htmlCss = gz(home) + size(css);
 const jsSize = size(js);
 const total = htmlCss + jsSize + size(img);
 
+/** Checks one budget and returns its row for the table. */
 const row = (label, value, budget) => {
   const ok = value <= budget;
   if (!ok) errors.push(`${label}: ${(value / KB).toFixed(1)} KB > ${(budget / KB).toFixed(0)} KB`);

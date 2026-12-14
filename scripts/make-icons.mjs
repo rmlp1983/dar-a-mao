@@ -7,7 +7,9 @@
 import { writeFileSync } from 'node:fs';
 import { deflateSync } from 'node:zlib';
 
+/** Background colour (RGB): the site's dark teal. */
 const BG = [0x0b, 0x5d, 0x57];
+/** Foreground colour (RGB): the amber heart. */
 const FG = [0xf5, 0xb8, 0x41];
 // favicon.svg path, as absolute cubic Bézier segments on a 32 × 32 grid.
 const CURVES = [
@@ -36,6 +38,7 @@ const CURVES = [
     [9, 17.5],
   ],
 ];
+/** The heart outline as a polygon: each curve sampled at 24 points. */
 const polygon = CURVES.flatMap(([p0, p1, p2, p3]) =>
   Array.from({ length: 24 }, (_, i) => {
     const t = i / 24;
@@ -46,6 +49,7 @@ const polygon = CURVES.flatMap(([p0, p1, p2, p3]) =>
   }),
 );
 
+/** True when a point is inside the heart (ray casting). */
 function inPolygon(x, y) {
   let inside = false;
   for (let i = 0, j = polygon.length - 1; i < polygon.length; j = i++) {
@@ -56,14 +60,17 @@ function inPolygon(x, y) {
   return inside;
 }
 
+/** True when a point is inside the rounded square (corner radius r) of the normal icon. */
 function inRoundedSquare(x, y, r) {
   const cx = Math.min(Math.max(x, r), 32 - r);
   const cy = Math.min(Math.max(y, r), 32 - r);
   return (x - cx) ** 2 + (y - cy) ** 2 <= r * r;
 }
 
+/** Draws the icon at a size; maskable icons fill the whole square (no rounded corners). */
 function render(size, { maskable }) {
   const px = Buffer.alloc(size * size * 4);
+  // Samples per pixel on each axis (4×4 = 16), for smooth edges.
   const S = 4;
   for (let py = 0; py < size; py++) {
     for (let pxl = 0; pxl < size; pxl++) {
@@ -78,6 +85,7 @@ function render(size, { maskable }) {
           else bg++;
         }
       }
+      // Share of samples inside the icon shape: becomes the pixel's opacity.
       const cover = (bg + fg) / (S * S);
       const o = (py * size + pxl) * 4;
       for (let k = 0; k < 3; k++)
@@ -88,16 +96,19 @@ function render(size, { maskable }) {
   return png(size, px);
 }
 
+/** Lookup table for the PNG checksum (CRC-32). */
 const CRC = Array.from({ length: 256 }, (_, n) => {
   let c = n;
   for (let k = 0; k < 8; k++) c = c & 1 ? 0xedb88320 ^ (c >>> 1) : c >>> 1;
   return c >>> 0;
 });
+/** CRC-32 checksum of a buffer, as PNG requires for each chunk. */
 const crc32 = (buf) => {
   let c = 0xffffffff;
   for (const b of buf) c = CRC[(c ^ b) & 0xff] ^ (c >>> 8);
   return (c ^ 0xffffffff) >>> 0;
 };
+/** One PNG chunk: length, type, data and checksum. */
 function chunk(type, data) {
   const len = Buffer.alloc(4);
   len.writeUInt32BE(data.length);
@@ -106,11 +117,13 @@ function chunk(type, data) {
   crc.writeUInt32BE(crc32(td));
   return Buffer.concat([len, td, crc]);
 }
+/** Encodes RGBA pixels as a PNG file. */
 function png(size, rgba) {
   const ihdr = Buffer.alloc(13);
   ihdr.writeUInt32BE(size, 0);
   ihdr.writeUInt32BE(size, 4);
   ihdr.set([8, 6, 0, 0, 0], 8); // 8-bit RGBA
+  // Each row of pixels starts with a filter byte (0 = none).
   const rows = Buffer.alloc(size * (size * 4 + 1));
   for (let y = 0; y < size; y++)
     rgba.copy(rows, y * (size * 4 + 1) + 1, y * size * 4, (y + 1) * size * 4);
@@ -122,6 +135,7 @@ function png(size, rgba) {
   ]);
 }
 
+// Write the three icons the web manifest lists.
 writeFileSync('public/icon-192.png', render(192, { maskable: false }));
 writeFileSync('public/icon-512.png', render(512, { maskable: false }));
 writeFileSync('public/icon-maskable-512.png', render(512, { maskable: true }));

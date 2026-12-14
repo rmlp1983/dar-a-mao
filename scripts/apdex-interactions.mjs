@@ -9,14 +9,19 @@
 import { spawn } from 'node:child_process';
 import { chromium } from '@playwright/test';
 
+// Command-line options: the built folder to serve and how many rounds to run.
 const args = process.argv.slice(2);
 const dir = args.find((a) => !a.startsWith('--')) ?? 'dist-fixtures';
 const rounds = Number(args.find((a) => a.startsWith('--rounds='))?.split('=')[1] ?? 5);
+/** Local port for the test server. */
 const PORT = 4396;
 const BASE = `http://localhost:${PORT}`;
+/** Apdex target T in ms: at most T is "satisfied", up to 4T "tolerating". */
 const T = 100;
+/** The lowest acceptable score; below it the script fails. */
 const MIN_APDEX = 0.94;
 
+// Serve the built site locally, then give the server a moment to start.
 const server = spawn(process.execPath, ['scripts/serve.mjs', String(PORT), dir], {
   stdio: 'ignore',
 });
@@ -35,6 +40,7 @@ const OBSERVE = () => {
   }).observe({ type: 'event', durationThreshold: 16, buffered: true });
 };
 
+/** The journeys measured: the questionnaire, the search and the menus. */
 const JOURNEYS = {
   async quiz(page) {
     await page.goto(`${BASE}/encontrar-ajuda`);
@@ -62,11 +68,13 @@ const JOURNEYS = {
   },
 };
 
+// Every interaction duration, and the same split by journey.
 const durations = [];
 const perJourney = {};
 try {
   for (let i = 0; i < rounds; i++) {
     for (const [name, run] of Object.entries(JOURNEYS)) {
+      // A fresh phone-sized browser per run, with the CPU slowed 4× and the observer installed.
       const context = await browser.newContext({ viewport: { width: 412, height: 915 } });
       await context.addInitScript(OBSERVE);
       const page = await context.newPage();
@@ -85,11 +93,13 @@ try {
   server.kill();
 }
 
+/** Apdex of a list of durations, with the satisfied/tolerating/frustrated counts. */
 const apdexOf = (list) => {
   const s = list.filter((d) => d <= T).length;
   const t = list.filter((d) => d > T && d <= 4 * T).length;
   return { apdex: list.length ? (s + t / 2) / list.length : 1, s, t, f: list.length - s - t };
 };
+/** The q-th quantile of a list (e.g. 0.75 for p75). */
 const p = (list, q) =>
   [...list].sort((a, b) => a - b)[Math.min(list.length - 1, Math.floor(q * list.length))] ?? 0;
 for (const [name, list] of Object.entries(perJourney)) {

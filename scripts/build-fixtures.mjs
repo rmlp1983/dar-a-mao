@@ -6,6 +6,7 @@
  */
 import { spawnSync } from 'node:child_process';
 
+// Run the normal Astro build with the fake records, a separate output folder and a fixed date.
 const result = spawnSync('npx', ['astro', 'build'], {
   stdio: 'inherit',
   shell: process.platform === 'win32',
