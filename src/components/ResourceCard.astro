@@ -56,7 +56,7 @@ const stale = daysBetween(verifiedAt, today) > STALE_DAYS;
 // Facts the browser filters on: has a phone, needs no appointment, audiences.
 const facts = cardFacts(r);
 
-// "Serviço público", "IPSS"…, in the page language.
+// "Serviço público", "Instituição de solidariedade"…, in the page language.
 const typeLabel = t(locale, `card.type.${r.provider.type}`);
 /** Content from the data files is in Portuguese: say so on English pages (WCAG 3.1.2). */
 const contentLang = locale === 'pt' ? undefined : 'pt-PT';

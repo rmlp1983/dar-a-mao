@@ -1,7 +1,7 @@
 /** Data validation (src/lib/data/validate.ts): the rules that decide what can be published. */
 import { describe, expect, it } from 'vitest';
 import { loadConcelhos, loadTaxonomy } from '../../src/lib/data/load';
-import { phoneNumber } from '../../src/lib/data/schema';
+import { phoneNumber, time } from '../../src/lib/data/schema';
 import { validateDataset, type RawFile } from '../../src/lib/data/validate';
 
 // The real taxonomy and municipalities, so the rules are tested against the real reference data.
@@ -84,6 +84,15 @@ describe('phone numbers', () => {
   it.each(['800 202 148', '12345', '1234567890', '600123456', '+351912802669', '116'])(
     'rejects %s',
     (n) => expect(phoneNumber.safeParse(n).success).toBe(false),
+  );
+});
+
+describe('opening times', () => {
+  it.each(['00:00', '09:30', '19:59', '23:59', '24:00'])('accepts %s', (t) =>
+    expect(time.safeParse(t).success).toBe(true),
+  );
+  it.each(['24:01', '24:30', '25:00', '9:30', '09:60', '0930'])('rejects %s', (t) =>
+    expect(time.safeParse(t).success).toBe(false),
   );
 });
 

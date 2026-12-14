@@ -26,8 +26,8 @@ export const phoneNumber = z
     message: 'Not a valid Portuguese number (9 digits or a known short number)',
   });
 
-/** A time written as HH:MM, from 00:00 to 24:00. */
-const time = z.string().regex(/^([01]\d|2[0-4]):[0-5]\d$/, 'Use HH:MM');
+/** A time written as HH:MM, from 00:00 to 23:59, or 24:00 for "until midnight". */
+export const time = z.string().regex(/^(([01]\d|2[0-3]):[0-5]\d|24:00)$/, 'Use HH:MM');
 export const DAYS = ['mo', 'tu', 'we', 'th', 'fr', 'sa', 'su', 'ph'] as const; // ph = public holiday
 
 /** When a channel answers: always, unknown, or weekly periods. */

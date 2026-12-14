@@ -593,7 +593,7 @@ export function initQuiz(): void {
     applyRefinements();
   });
 
-  // "Começar de novo": clears every answer and returns to question 1.
+  // "Mudar respostas": clears every answer and returns to question 2 (the needs).
   $<HTMLButtonElement>(root, '[data-restart]').addEventListener('click', () => {
     Object.assign(state, { cats: [], place: null, situations: [], filters: [] });
     input.value = '';

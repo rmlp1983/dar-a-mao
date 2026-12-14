@@ -55,7 +55,7 @@ const ogDescription = sensitive
     ? 'Contacts and useful information.'
     : 'Contactos e informação útil.'
   : description;
-// "Atualizado em 14 de dezembro de 2026" in the footer: the build date, in the page language.
+// The build date in the page language, for the offline notice ("…atualizada a 14 de dezembro de 2026").
 const builtOn = new Intl.DateTimeFormat(htmlLang[locale], { dateStyle: 'long' }).format(
   new Date(`${getData().today}T12:00:00Z`),
 );

@@ -44,7 +44,7 @@ export function placeGroup(
   r: Resource,
   place: Concelho,
 ): Exclude<Group, 'now'> | null {
-  // Municipality code → municipality, to place regional resources by district.
+  // Municipality code → municipality, to place district and regional resources (by district or NUTS III).
   const byCode = new Map(data.geo.concelhos.map((c) => [c.code, c]));
   return groupOf(
     { scope: r.scope, codes: (r.locations ?? []).map((l) => l.concelho) },
