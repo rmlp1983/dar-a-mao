@@ -26,10 +26,23 @@ sources:
   - url: https://www.garantiainfancia.gov.pt/-/prestacao-social-unica
     title: Garantia para a Infância — Prestação Social Única
     accessedAt: 2026-12-14
+  - url: https://portugal.gov.pt/gc25/comunicacao/noticias/prestacao-social-unica-o-que-e-e-como-funciona
+    title: Governo — Prestação Social Única, o que é e como funciona
+    accessedAt: 2026-12-14
 verification:
-  status: por-verificar
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
 notes: >-
-  Drafted 2026-12-14 from the decree text. Article refs: who can apply 4.º, 8.º, 9.º, 18.º-20.º;
+  Verified 2026-12-14 against the decree and the Government article of 29.05.2026 (portugal.gov.pt),
+  which confirms: 18+, residence, 1 year for non-EU, whole household, income and assets (cars) below
+  a limit, duties only for people of working age without work and able to work (exceptions: students,
+  informal carers, incapacity), no IRS, 1-year periods renewed after a new check, managed by the ISS.
+  The article describes the proposal (before the decree); where wording differs, the decree wins.
+  How to apply comes from the decree only. Review on 2027-01-15: seg-social.pt service page, request
+  channel and document list (Portaria 394/2026). Drafted 2026-12-14 from the decree text. Article refs: who can apply 4.º, 8.º, 9.º, 18.º-20.º;
   amount 24.º-28.º; IRS 29.º; 12 months 30.º; renewal 33.º; insertion plan 21.º n.º 3; where to apply
   31.º n.º 1-2; decision time 31.º n.º 5; automatic conversion 57.º; effects on 31/12/2026 63.º.
   Not included: documents (art. 32.º leaves them to a regulation; Portaria 394/2026 could not be read),
