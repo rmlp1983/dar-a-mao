@@ -9,10 +9,11 @@
  *   the network fails (contacts must not be stale when there is a connection).
  * - /_astro/*: cache-first (immutable, hashed names).
  * - A new deploy means a new version: old caches are deleted on activation.
- * - Pages of sensitive records are never added by browsing (only what everyone gets).
+ * - Pages that name a sensitive subject are never added by browsing (only what everyone gets).
  */
-// Replaced at build time with the real version and precache list (see src/pages/sw.js.ts).
-const CONFIG = { version: 'dev', precache: ['/'] };
+// Replaced at build time with the real version, precache list and the codes and slugs of the
+// sensitive needs, taken from data/taxonomy.yaml (see src/pages/sw.js.ts).
+const CONFIG = { version: 'dev', precache: ['/'], sensitive: ['a4', 'contactos-protecao'] };
 
 /** One cache per deploy, so a new version starts clean. */
 const CACHE = `gu-${CONFIG.version}`;
@@ -24,8 +25,8 @@ const STAMP = 'x-gu-cached-at';
 const OFFLINE_PAGE = '/sem-ligacao';
 /** After this, a slow network counts as no network and the cached copy is used. */
 const NETWORK_TIMEOUT_MS = 8000;
-/** Pages that name a sensitive subject: never stored by browsing. */
-const SENSITIVE = /^\/(recurso|apoios)\/c-[0-9a-f]{8}$|contactos-protecao|^\/r\/\d+\/a4$/;
+/** Neutral addresses of records in a sensitive category (/recurso/c-1a2b3c4d). */
+const SENSITIVE_RECORD = /^\/(recurso|apoios)\/c-[0-9a-f]{8}$/;
 /** Hashed asset URLs (scripts, styles, fonts) inside a page's HTML. */
 const ASSET = /\/_astro\/[^"'\s)<>]+/g;
 const CHUNK = /["'](\.\/[\w.-]+\.js)["']/g; // imports between bundled modules
@@ -115,9 +116,24 @@ self.addEventListener('activate', (event) => {
   );
 });
 
-/** True when a page may be cached: precached pages, or any page that is not sensitive. */
+/**
+ * True when an address names a sensitive subject: a sensitive record, or a sensitive need as
+ * a path segment (/r/1317/a4, /en/r/1317/a4, /encontrar-ajuda/a4, /ajuda/contactos-protecao)
+ * or as a query value (/resultados?c=a4&l=1317, which the server rewrites without the browser
+ * seeing a new address).
+ */
+function isSensitive(url) {
+  const named = (value) => CONFIG.sensitive.includes(value);
+  return (
+    SENSITIVE_RECORD.test(url.pathname) ||
+    url.pathname.split('/').some(named) ||
+    [...url.searchParams.values()].some(named)
+  );
+}
+
+/** True when a page may be cached: a precached page (the same for everyone), or one not sensitive. */
 function mayStore(url) {
-  return CONFIG.precache.includes(url.pathname) || !SENSITIVE.test(url.pathname);
+  return CONFIG.precache.includes(url.pathname) || !isSensitive(url);
 }
 
 /** Pages and data: a fresh cached copy at once (refreshed behind it), else the network. */
