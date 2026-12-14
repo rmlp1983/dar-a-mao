@@ -1,0 +1,36 @@
+id: linha-cidadao-deficiencia
+name: Linha do Cidadão com Deficiência
+shortDescription: Linha gratuita do Provedor de Justiça para pessoas com deficiência. Dias úteis.
+provider: { name: Provedoria de Justiça, type: publico }
+categories: [deficiencia, direitos]
+audiences: [deficiencia]
+scope: nacional
+channels:
+  - {
+      type: phone,
+      number: '800208462',
+      free: true,
+      hours: { periods: [{ days: [mo, tu, we, th, fr], opens: '09:30', closes: '17:30' }] },
+    }
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - {
+      url: 'https://www.gov.pt/linhas-uteis',
+      title: 'gov.pt — Linhas úteis da Administração Pública',
+      accessedAt: '2026-12-12',
+    }
+  - {
+      url: 'https://www.provedor-jus.pt/en/who-we-are/contacts/',
+      title: 'Provedoria de Justiça — Contacts',
+      accessedAt: '2026-12-14',
+    }
+verification:
+  {
+    status: verificado,
+    verifiedBy: rmlp,
+    verifiedAt: '2026-12-14',
+    method: site-oficial,
+    nextReviewBy: '2027-06-14',
+  }

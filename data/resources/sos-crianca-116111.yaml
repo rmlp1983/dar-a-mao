@@ -1,0 +1,30 @@
+id: sos-crianca-116111
+name: SOS Criança — Linha de Apoio
+shortDescription: Apoio especializado a crianças e jovens. Gratuito, confidencial e anónimo.
+provider: { name: Instituto de Apoio à Criança (IAC), type: ipss, url: 'https://iacrianca.pt/' }
+categories: [familia, protecao]
+topics: [criancas-perigo]
+audiences: [criancas, jovens]
+scope: nacional
+channels:
+  - { type: phone, number: '116111', free: true, hours: desconhecido }
+  - { type: whatsapp, number: '913069404', hours: desconhecido }
+cost: gratuito
+emergency: true
+available24h: false
+sources:
+  - {
+      url: 'https://iacrianca.pt/precisasdeajuda/',
+      title: IAC — Precisas de ajuda? Liga para o 116 111,
+      accessedAt: '2026-12-12',
+    }
+verification:
+  {
+    status: verificado,
+    verifiedBy: rmlp,
+    verifiedAt: '2026-12-14',
+    method: site-oficial,
+    nextReviewBy: '2027-03-14',
+  }
+notes: >-
+  Number and WhatsApp confirmed in IAC press releases (2025-10, 2026-02). Hours conflict: gov.pt says 24h every day; IAC says working days only (older flyers: 9h-19h). Hours kept unknown until IAC publishes them.

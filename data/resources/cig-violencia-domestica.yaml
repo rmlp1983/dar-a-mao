@@ -1,0 +1,45 @@
+id: cig-violencia-domestica
+name: Serviço de Informação às Vítimas de Violência Doméstica
+shortDescription: Informação e apoio a vítimas de violência doméstica. Gratuito, anónimo e confidencial, 24 horas.
+provider:
+  {
+    name: Comissão para a Cidadania e a Igualdade de Género (CIG),
+    type: publico,
+    url: 'https://www.cig.gov.pt/',
+  }
+categories: [protecao]
+topics: [violencia-domestica]
+audiences: [vitimas]
+scope: nacional
+channels:
+  - { type: phone, number: '800202148', free: true, hours: 24h }
+  - type: sms
+    number: '3060'
+    free: true
+    hours: desconhecido
+    note: Se não podes ou não queres telefonar, envia uma mensagem.
+  - {
+      type: email,
+      address: violencia@cig.gov.pt,
+      note: 'Para questões, pedidos de apoio e apoio emocional.',
+    }
+cost: gratuito
+emergency: true
+available24h: true
+sources:
+  - url: 'https://www.cig.gov.pt/area-portal-da-violencia/portal-violencia-domestica/servico-de-informacao-as-vitimas-de-violencia-domestica/'
+    title: CIG — Serviço de Informação às Vítimas de Violência Doméstica
+    accessedAt: '2026-12-12'
+  - url: 'https://www.cig.gov.pt/area-portal-da-violencia/portal-violencia-domestica/apoio-vitimas-violencia-domestica/'
+    title: CIG — Apoio a vítimas de violência doméstica
+    accessedAt: '2026-12-12'
+verification:
+  {
+    status: verificado,
+    verifiedBy: rmlp,
+    verifiedAt: '2026-12-14',
+    method: site-oficial,
+    nextReviewBy: '2027-03-14',
+  }
+notes: >-
+  Number confirmed by the user and on cig.gov.pt on 2026-12-14 (gov.pt/linhas-uteis shows 808, which is wrong). SMS 3060 hours are not published.

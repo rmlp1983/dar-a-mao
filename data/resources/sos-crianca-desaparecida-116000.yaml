@@ -1,0 +1,38 @@
+id: sos-crianca-desaparecida-116000
+name: Linha SOS Criança Desaparecida
+shortDescription: Para comunicar o desaparecimento de uma criança. Linha europeia gratuita, anónima e confidencial.
+provider: { name: Instituto de Apoio à Criança (IAC), type: ipss, url: 'https://iacrianca.pt/' }
+categories: [protecao, familia]
+topics: [criancas-perigo]
+audiences: [criancas]
+scope: nacional
+channels:
+  - type: phone
+    number: '116000'
+    free: true
+    hours: 24h
+    note: Aos fins de semana, feriados e à noite, as chamadas seguem automaticamente para a Polícia Judiciária.
+cost: gratuito
+emergency: true
+available24h: true
+sources:
+  - {
+      url: 'https://iacrianca.pt/linha-sos-crianca-desaparecida-116-000/',
+      title: IAC — Linha SOS Criança Desaparecida 116 000,
+      accessedAt: '2026-12-12',
+    }
+  - {
+      url: 'https://www.gov.pt/guias/contactos-de-emergencia-em-portugal',
+      title: 'gov.pt — Contactos de emergência em Portugal',
+      accessedAt: '2026-12-14',
+    }
+verification:
+  {
+    status: verificado,
+    verifiedBy: rmlp,
+    verifiedAt: '2026-12-14',
+    method: site-oficial,
+    nextReviewBy: '2027-03-14',
+  }
+notes: >-
+  24h every day confirmed on gov.pt (contactos de emergência). The night/weekend routing to the PJ comes from the IAC page read on 2026-12-12.

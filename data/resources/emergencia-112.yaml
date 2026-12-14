@@ -1,0 +1,30 @@
+id: emergencia-112
+name: Número Europeu de Emergência
+shortDescription: Para perigo imediato. Liga 112 para pedir polícia, bombeiros ou ambulância.
+provider: { name: Secretaria-Geral do Ministério da Administração Interna, type: publico }
+categories: [emergencia]
+scope: nacional
+channels:
+  - { type: phone, number: '112', free: true, hours: 24h }
+cost: gratuito
+emergency: true
+available24h: true
+sources:
+  - {
+      url: 'https://www.gov.pt/linhas-uteis',
+      title: 'gov.pt — Linhas úteis da Administração Pública',
+      accessedAt: '2026-12-12',
+    }
+  - {
+      url: 'https://www.gov.pt/guias/contactos-de-emergencia-em-portugal',
+      title: 'gov.pt — Contactos de emergência em Portugal',
+      accessedAt: '2026-12-14',
+    }
+verification:
+  {
+    status: verificado,
+    verifiedBy: rmlp,
+    verifiedAt: '2026-12-14',
+    method: site-oficial,
+    nextReviewBy: '2027-03-14',
+  }

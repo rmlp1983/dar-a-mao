@@ -1,0 +1,30 @@
+id: lnes-144
+name: Linha Nacional de Emergência Social
+shortDescription: Resposta imediata a situações de emergência social, como ficar sem casa ou sem apoio. 24 horas.
+provider: { name: Instituto da Segurança Social, type: publico }
+categories: [emergencia, habitacao, dinheiro]
+scope: nacional
+channels:
+  - { type: phone, number: '144', free: true, hours: 24h }
+cost: gratuito
+emergency: true
+available24h: true
+sources:
+  - {
+      url: 'https://www.gov.pt/linhas-uteis',
+      title: 'gov.pt — Linhas úteis da Administração Pública',
+      accessedAt: '2026-12-12',
+    }
+  - {
+      url: 'https://www2.gov.pt/pt/guias/cuidador-informal/linha-de-emergencia-social',
+      title: 'gov.pt — Linha de emergência social',
+      accessedAt: '2026-12-14',
+    }
+verification:
+  {
+    status: verificado,
+    verifiedBy: rmlp,
+    verifiedAt: '2026-12-14',
+    method: site-oficial,
+    nextReviewBy: '2027-03-14',
+  }

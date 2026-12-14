@@ -1,0 +1,27 @@
+# Linhas nacionais ainda por confirmar (rascunho, NÃO é publicado).
+# Verificação feita em 2026-12-12. Cada entrada diz o que falta e porquê.
+
+pendentes:
+  - nome: SNS 24 — opção de aconselhamento psicológico
+    numero: '808242424'
+    falta: confirmar que a opção 4 é aconselhamento psicológico e se existe em inglês
+    porque: Nenhuma página oficial lida o confirma. Não foi incluído na ficha da Linha SNS 24.
+
+  - nome: SOS Criança 116 111 — horário
+    numero: '116111'
+    falta: horário (o gov.pt diz 24 h; o IAC diz só dias úteis)
+    porque: O número está verificado; o horário fica 'desconhecido' até o IAC o publicar.
+
+  - nome: Linha de Apoio ao Migrante
+    falta: tudo
+    porque: Não foi encontrada numa fonte oficial lida (procurar em aima.gov.pt).
+
+  - nome: Linha Vida (ICAD)
+    falta: tudo
+    porque: >-
+      Não foi encontrada. O gov.pt lista uma "Linha SOS Droga" (1414, dias úteis 10h–20h): confirmar
+      se é a mesma resposta ou outra.
+
+  - nome: Linha de apoio a vítimas de tráfico de seres humanos
+    falta: tudo
+    porque: A página da CIG sobre tráfico não indica telefone nem email.
