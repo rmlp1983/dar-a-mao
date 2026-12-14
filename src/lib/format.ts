@@ -7,8 +7,10 @@ export function formatPhone(number: string): string {
   return number;
 }
 
+/** Languages the interface is written in. */
 type Lang = 'pt' | 'en';
 
+/** Day names used to describe opening hours, by language. */
 const DAY_NAMES: Record<Lang, Record<string, string>> = {
   pt: {
     mo: 'segunda',
@@ -31,6 +33,7 @@ const DAY_NAMES: Record<Lang, Record<string, string>> = {
     ph: 'public holidays',
   },
 };
+/** The phrases that build an opening-hours sentence, by language. */
 const WORDS = {
   pt: {
     every: 'Todos os dias',
@@ -51,12 +54,16 @@ const WORDS = {
     unknown: 'Hours to be confirmed',
   },
 } as const;
+/** Monday to Friday, written "Dias úteis" when a period covers exactly these. */
 const WEEKDAYS = ['mo', 'tu', 'we', 'th', 'fr'];
+/** Every day of the week (public holidays are listed separately as "ph"). */
 const ALL_DAYS = [...WEEKDAYS, 'sa', 'su'];
 
+/** Describes a set of days: "Todos os dias", "Dias úteis" or a list ("Sábado e domingo"). */
 function describeDays(days: string[], lang: Lang): string {
   const w = WORDS[lang];
   const set = new Set(days);
+  // True when every day of the list is in the period.
   const has = (list: string[]) => list.every((d) => set.has(d));
   if (has(ALL_DAYS)) return set.has('ph') ? w.everyPh : w.every;
   if (has(WEEKDAYS) && set.size === 5) return w.weekdays;
@@ -86,6 +93,7 @@ export function describeHours(hours: OpeningHours, lang: Lang = 'pt'): string {
   return [parts.join('; '), hours.note].filter(Boolean).join('. ');
 }
 
+/** Short month names, for "Verificado em dez/2026". */
 const MONTHS: Record<Lang, string[]> = {
   pt: ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'],
   en: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],

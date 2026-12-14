@@ -15,9 +15,11 @@ export const SITUATIONS = [
   { id: 'migrantes', audiences: ['migrantes'] },
 ] as const;
 
+/** The label of a situation option (question 4), in the page language. */
 export const situationLabel = (id: (typeof SITUATIONS)[number]['id'], locale: Locale) =>
   t(locale, `quiz.situation.${id}`);
 
+/** The category fields the questionnaire needs. */
 interface Category {
   id: string;
   code: string;
@@ -42,6 +44,7 @@ export function quizCategories<T extends Category>(categories: readonly T[]): T[
   return categories.filter((c) => c.id !== 'emergencia');
 }
 
+/** The municipality fields the questionnaire needs. */
 interface PlaceLike {
   code: string;
   name: string;
@@ -54,12 +57,14 @@ export function placeGroups<T extends PlaceLike>(places: readonly T[], locale: L
   // Mainland districts first (alphabetically), then the Azores, then Madeira.
   const key = (p: T) =>
     p.region === 'acores' ? '1' : p.region === 'madeira' ? '2' : `0${p.distrito}`;
+  // Group heading: "Açores", "Madeira" or "Distrito de <name>".
   const label = (k: string) =>
     k === '1'
       ? t(locale, 'place.acores')
       : k === '2'
         ? t(locale, 'place.madeira')
         : t(locale, 'place.district', { name: k.slice(1) });
+  // Municipalities by group key.
   const groups = new Map<string, T[]>();
   for (const p of places) groups.set(key(p), [...(groups.get(key(p)) ?? []), p]);
   return [...groups.entries()]
@@ -72,6 +77,7 @@ export function placeGroups<T extends PlaceLike>(places: readonly T[], locale: L
 
 /** Option label that tells apart municipalities with the same name (Lagoa, Calheta). */
 export function placeLabel<T extends PlaceLike>(p: T, all: readonly T[]): string {
+  // Two or more municipalities share this name, so the district is added.
   const twins = all.filter((x) => x.name === p.name).length > 1;
   return twins ? `${p.name} (${p.distrito})` : p.name;
 }
