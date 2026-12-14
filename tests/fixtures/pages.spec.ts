@@ -104,6 +104,36 @@ test.describe('resource page (F4)', () => {
   });
 });
 
+test.describe('official sources', () => {
+  test('open in a new tab, and screen readers are told', async ({ page }) => {
+    for (const path of [
+      '/recurso/cantina-exemplo-gaia',
+      '/apoios/apoio-exemplo-renda',
+      '/r/1317/a1',
+    ]) {
+      await page.goto(path);
+      const source = page.getByRole('link', { name: 'Fonte de exemplo (abre noutro separador)' });
+      await expect(source.first()).toHaveAttribute('target', '_blank');
+      await expect(source.first()).toHaveAttribute('rel', 'noopener noreferrer');
+    }
+  });
+
+  test('of sensitive records stay in the same tab, so the quick exit leaves nothing open', async ({
+    page,
+  }) => {
+    await page.goto('/ajuda/contactos-protecao');
+    await page.getByRole('link', { name: 'Ver detalhes de Linha Exemplo de Proteção' }).click();
+    const source = page.getByRole('link', { name: 'Fonte de exemplo', exact: true });
+    await expect(source).toHaveCount(1);
+    await expect(source).not.toHaveAttribute('target', /.*/);
+    // The card in the results for the sensitive need (no municipality given).
+    await page.goto('/r/0/a4');
+    const onCard = page.locator('.resource-provenance a');
+    await expect(onCard).toHaveCount(1);
+    await expect(onCard).not.toHaveAttribute('target', /.*/);
+  });
+});
+
 test.describe('need and municipality pages (F5)', () => {
   test('a need page lists national services, benefits and municipalities', async ({ page }) => {
     await page.goto('/ajuda/casa');

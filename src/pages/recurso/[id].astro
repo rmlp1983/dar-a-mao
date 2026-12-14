@@ -218,7 +218,7 @@ const hasCore = r.channels.some((c) => 'number' in c && (c.number === '112' || c
       </section>
     )}
 
-    <Provenance record={r} today={data.today} />
+    <Provenance record={r} today={data.today} newTab={!sensitive} />
 
     {!hasCore && (
       <section aria-labelledby="urgent">
