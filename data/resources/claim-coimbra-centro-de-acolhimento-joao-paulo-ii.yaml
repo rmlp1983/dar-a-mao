@@ -1,0 +1,37 @@
+id: claim-coimbra-centro-de-acolhimento-joao-paulo-ii
+name: CLAIM — Centro de Acolhimento João Paulo II
+shortDescription: Centro de apoio a migrantes. Dá informação e apoio em todo o processo de acolhimento e integração.
+provider:
+  name: Centro de Acolhimento João Paulo II
+  type: outro
+categories:
+  - migrantes
+audiences:
+  - migrantes
+scope: concelhio
+locations:
+  - concelho: '0603'
+channels:
+  - type: email
+    address: claimcoimbra@gmail.com
+  - type: presencial
+    address: Rua dos Combatentes da Grande Guerra, 157, R/C Direito
+    postalCode: 3030-181
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Escreve por email antes de ir, para saber o horário e se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://aima.gov.pt/pt/claim
+    title: AIMA — Centros Locais de Apoio à Integração de Migrantes (CLAIM)
+    accessedAt: 2026-12-14
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: Generated 2026-12-14 from the AIMA CLAIM list (name, address, postal code, email exactly as listed). Municipality from the postal locality "Santo António dos Olivais" (not a municipality), resolved from the parts of the postal line, the parish table in the generator or the entity name. No phone or hours on the list.

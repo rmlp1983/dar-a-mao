@@ -1,0 +1,37 @@
+id: claim-vendas-novas
+name: CLAIM — Câmara Municipal de Vendas Novas
+shortDescription: Centro de apoio a migrantes. Dá informação e apoio em todo o processo de acolhimento e integração.
+provider:
+  name: Câmara Municipal de Vendas Novas
+  type: autarquia
+categories:
+  - migrantes
+audiences:
+  - migrantes
+scope: concelhio
+locations:
+  - concelho: '0712'
+channels:
+  - type: email
+    address: claim@cm-vendasnovas.pt
+  - type: presencial
+    address: Rua S. Domingos de Sávio (junto ao jardim público)
+    postalCode: 7080-071
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Escreve por email antes de ir, para saber o horário e se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://aima.gov.pt/pt/claim
+    title: AIMA — Centros Locais de Apoio à Integração de Migrantes (CLAIM)
+    accessedAt: 2026-12-14
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: Generated 2026-12-14 from the AIMA CLAIM list (name, address, postal code, email exactly as listed). Municipality from the postal locality "Vendas Novas". No phone or hours on the list.
