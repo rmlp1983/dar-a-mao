@@ -1,0 +1,97 @@
+id: vila-nova-de-gaia-saas-pedroso
+name: Atendimento social em Pedroso (Gaia)
+shortDescription: Informação, orientação e apoio social para quem vive na freguesia de Pedroso, em Vila Nova de Gaia.
+description: Serviço de Atendimento e Acompanhamento Social (SAAS) da Câmara de Gaia para a freguesia de Pedroso, assegurado por Centro Social da Paróquia de São Salvador de Grijó. Dá informação, orientação e apoio a pessoas e famílias em situação de vulnerabilidade social.
+provider:
+  name: Centro Social da Paróquia de São Salvador de Grijó
+  type: outro
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: freguesia
+locations:
+  - concelho: '1317'
+channels:
+  - type: phone
+    number: '227647093'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '09:00'
+          closes: '13:00'
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '14:00'
+          closes: '17:00'
+  - type: phone
+    number: '927558576'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '09:00'
+          closes: '13:00'
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '14:00'
+          closes: '17:00'
+  - type: phone
+    number: '927558569'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '09:00'
+          closes: '13:00'
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '14:00'
+          closes: '17:00'
+  - type: email
+    address: saas.grijo@csgrijo.pt
+howToAccess:
+  - 'Atendimento em Rua Venda de Baixo, n.º 997, Fração D: segunda a sexta, 9h00 às 13h00 e 14h00 às 17h00.'
+  - Liga antes para saber se precisas de marcar.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-gaia.pt/pt/cidade/acao-social/servico-de-atendimento-e-acompanhamento-social/locais-de-atendimento/
+    title: 'Câmara Municipal de Gaia — SAAS: locais de atendimento'
+    accessedAt: 2026-12-14
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: Verified 2026-12-14 on the cm-gaia.pt SAAS list (entity, place, hours, phones, email exactly as listed). No postal code on the page, so no presencial channel; the place is in howToAccess. The desk hours are applied to the phones. Provider type unknown per entity, so "outro".

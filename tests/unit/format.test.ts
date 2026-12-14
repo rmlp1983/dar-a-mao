@@ -43,6 +43,30 @@ describe('describeHours', () => {
       describeHours({ periods: [{ days: ['sa', 'su'], opens: '10:00', closes: '13:00' }] }),
     ).toBe('Sábado e domingo, das 10h às 13h');
   });
+
+  it('joins a lunch break into one sentence, and keeps different days apart', () => {
+    const wd: ('mo' | 'tu' | 'we' | 'th' | 'fr')[] = ['mo', 'tu', 'we', 'th', 'fr'];
+    expect(
+      describeHours({
+        periods: [
+          { days: wd, opens: '09:00', closes: '13:00' },
+          { days: wd, opens: '14:00', closes: '17:00' },
+          { days: ['we'], opens: '09:30', closes: '12:30' },
+        ],
+      }),
+    ).toBe('Dias úteis, das 9h às 13h e das 14h às 17h; Quarta, das 9h30 às 12h30');
+    expect(
+      describeHours(
+        {
+          periods: [
+            { days: wd, opens: '09:00', closes: '13:00' },
+            { days: wd, opens: '14:00', closes: '17:00' },
+          ],
+        },
+        'en',
+      ),
+    ).toBe('Weekdays, 9:00 to 13:00 and 14:00 to 17:00');
+  });
 });
 
 it('formats month/year', () => {

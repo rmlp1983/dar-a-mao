@@ -1,0 +1,61 @@
+id: vila-nova-de-gaia-cpcj-sul
+name: CPCJ de Vila Nova de Gaia Sul
+shortDescription: Comissão que protege crianças e jovens em perigo. Podes contactá-la se uma criança está em risco.
+description: >-
+  A Comissão de Proteção de Crianças e Jovens intervém quando uma criança ou jovem está em perigo. Qualquer
+  pessoa pode comunicar uma situação. Se o perigo for imediato, liga 112.
+provider:
+  { name: Comissão de Proteção de Crianças e Jovens de Vila Nova de Gaia Sul, type: publico }
+categories: [familia, protecao]
+topics: [criancas-perigo]
+audiences: [criancas, jovens]
+scope: concelhio
+locations: [{ concelho: '1317' }]
+channels:
+  - {
+      type: phone,
+      number: '227841308',
+      free: false,
+      hours:
+        {
+          periods:
+            [
+              { days: [mo, tu, we, th, fr], opens: '09:00', closes: '12:30' },
+              { days: [mo, tu, we, th, fr], opens: '14:00', closes: '17:30' },
+            ],
+        },
+    }
+  - { type: email, address: cpcj.vilanovagaiasul@cnpdpcj.pt }
+  - type: presencial
+    address: Rua Professor José Marques Queirós Júnior, 93, Pedroso
+    postalCode: 4415-383
+    hours:
+      {
+        periods:
+          [
+            { days: [mo, tu, we, th, fr], opens: '09:00', closes: '12:30' },
+            { days: [mo, tu, we, th, fr], opens: '14:00', closes: '17:30' },
+          ],
+      }
+    requiresAppointment: true
+howToAccess:
+  - O atendimento presencial é só com marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+addressIsPublic: true
+sources:
+  - url: https://www.cm-gaia.pt/pt/cidade/acao-social/cpcj-comissao-de-protecao-de-criancas-e-jovens/contactos/
+    title: Câmara Municipal de Gaia — CPCJ, contactos
+    accessedAt: 2026-12-14
+verification:
+  {
+    status: verificado,
+    verifiedAt: '2026-12-14',
+    verifiedBy: rmlp,
+    method: site-oficial,
+    nextReviewBy: '2027-06-14',
+  }
+notes: >-
+  Verified 2026-12-14 on cm-gaia.pt. Gaia has two CPCJs (Norte and Sul); the page does not say which
+  freguesias each covers, so both list the whole concelho. Address published by the official source.

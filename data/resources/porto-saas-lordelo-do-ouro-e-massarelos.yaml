@@ -1,0 +1,96 @@
+id: porto-saas-lordelo-do-ouro-e-massarelos
+name: 'Atendimento social: Lordelo do Ouro e Massarelos (Porto)'
+shortDescription: Informação, orientação e apoio social para quem vive em Lordelo do Ouro e Massarelos, no Porto.
+description: Serviço de Atendimento e Acompanhamento Social (SAAS) do Porto para Lordelo do Ouro e Massarelos, assegurado por ADILO – Agência de Desenvolvimento Integrado de Lordelo do Ouro. Dá informação, orientação e apoio a quem vive nesta zona e está em situação de vulnerabilidade social.
+provider:
+  name: ADILO – Agência de Desenvolvimento Integrado de Lordelo do Ouro
+  type: outro
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: freguesia
+locations:
+  - concelho: '1312'
+channels:
+  - type: phone
+    number: '226187106'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '09:00'
+          closes: '13:00'
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '14:00'
+          closes: '17:00'
+  - type: phone
+    number: '936894672'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '09:00'
+          closes: '13:00'
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '14:00'
+          closes: '17:00'
+  - type: presencial
+    address: Rua Bernardino Machado n.º82/100
+    postalCode: 4150-136
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '09:00'
+          closes: '13:00'
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '14:00'
+          closes: '17:00'
+    requiresAppointment: desconhecido
+howToAccess:
+  - Liga para marcar o atendimento, ou vai às instalações.
+  - Cada zona do Porto tem uma entidade. Se não sabes qual é a tua, vê o mapa na página da Câmara.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://acaosocial.cm-porto.pt/saas/saasi
+    title: Câmara Municipal do Porto — Onde encontrar o SAAS Porto
+    accessedAt: 2026-12-14
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: Verified 2026-12-14 on the acaosocial.cm-porto.pt SAAS table (entity, territory, hours, places, phones as listed). The page says to phone to book or go in person; the table hours are applied to the phones.
