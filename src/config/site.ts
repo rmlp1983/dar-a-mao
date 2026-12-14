@@ -6,6 +6,7 @@
 /** Placeholder marker: production builds fail while any value still contains it. */
 export const PLACEHOLDER = 'TODO-';
 
+/** Site-wide settings, read by the layout, the pages and the build checks. */
 export const site = {
   /** Neutral name shown in the browser tab and the PWA manifest (ADR 002). */
   neutralName: 'Guia Útil',

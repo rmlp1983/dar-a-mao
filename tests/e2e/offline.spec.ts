@@ -1,9 +1,11 @@
 /** F9 — Offline after the first visit (service worker, ADR 003). */
 import { expect, test, type Page } from '@playwright/test';
 
+/** Waits until the service worker has cached the pages needed offline and controls the page. */
 async function waitForPrecache(page: Page) {
   await page.evaluate(async () => {
     await navigator.serviceWorker.ready;
+    // Pages the offline tests open.
     const needed = [
       '/ajuda-urgente',
       '/encontrar-ajuda',
@@ -56,6 +58,36 @@ test('works offline after the first visit, and says so', async ({ page, context 
   await context.setOffline(false);
   await page.goto('/ajuda-urgente');
   await expect(page.locator('[data-offline]')).toBeHidden();
+});
+
+test('never stores a page about a sensitive need, whatever its address', async ({ page }) => {
+  await page.goto('/');
+  await waitForPrecache(page);
+  // Violence (a4) through every route to its pages, then two ordinary pages as a control.
+  const visited = [
+    '/encontrar-ajuda/a4',
+    '/resultados?c=a4&l=1317',
+    '/r/1317/a4',
+    '/en/r/1317/a4',
+    '/en/find-help/a4',
+    '/encontrar-ajuda/a1',
+    '/resultados?c=a1&l=1317',
+  ];
+  for (const path of visited) await page.goto(path);
+  const stored = await page.evaluate(async (paths) => {
+    const name = (await caches.keys()).find((k) => /^gu-\d/.test(k))!;
+    const cache = await caches.open(name);
+    return Promise.all(paths.map(async (path) => !!(await cache.match(path))));
+  }, visited);
+  expect(stored).toEqual([false, false, false, false, false, true, true]);
+});
+
+test('serves the worker without comments and with the sensitive needs from the data', async ({
+  request,
+}) => {
+  const sw = await (await request.get('/sw.js')).text();
+  expect(sw).toContain('"sensitive":["a4","contactos-protecao"]');
+  expect(sw).not.toMatch(/^\s*(\/\/|\/\*)/m);
 });
 
 test('the app can be installed with a neutral name', async ({ page, request }) => {

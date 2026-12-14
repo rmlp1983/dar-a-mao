@@ -4,6 +4,7 @@
  */
 import type { Locale } from './index';
 
+/** The Portuguese and English address of each page that exists in both languages. */
 export const localized = {
   home: { pt: '/', en: '/en' },
   urgent: { pt: '/ajuda-urgente', en: '/en/urgent-help' },
@@ -11,7 +12,9 @@ export const localized = {
   results: { pt: '/resultados', en: '/en/results' },
 } as const satisfies Record<string, Record<Locale, string>>;
 
+/** A page that exists in both languages. */
 export type LocalizedPage = keyof typeof localized;
+/** The address of a page in each language, for hreflang and the language switch. */
 export type Alternates = Record<Locale, string>;
 
 /** Question 3 without JavaScript. */
@@ -25,6 +28,7 @@ export const resultsPage = (locale: Locale, l: string, c: string): string =>
 /** The data file with all result cards, in the language of the interface. */
 export const cardsFile: Record<Locale, string> = { pt: '/d/cartoes', en: '/d/cards-en' };
 
+/** Both language versions of a page. */
 export function alternatesFor(page: LocalizedPage): Alternates {
   return localized[page];
 }

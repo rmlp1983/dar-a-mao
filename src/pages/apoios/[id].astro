@@ -15,6 +15,7 @@ import { getData } from '../../lib/data/load';
 import { benefitPath, categoryById, documentItems, resourcePath } from '../../lib/catalog';
 import { cleanPath, isSensitive, paths } from '../../lib/paths';
 
+/** One page per published benefit guide, at its id or its neutral code. */
 export function getStaticPaths() {
   const data = getData();
   return data.published.benefits.map((b) => ({
@@ -23,14 +24,20 @@ export function getStaticPaths() {
   }));
 }
 
+// The guide of this page, and facts used below.
 const data = getData();
 const b = data.published.benefits.find((x) => x.id === Astro.props.id)!;
+// Sensitive: neutral tab title and previews.
 const sensitive = isSensitive(b.categories, data.taxonomy.categories);
+// Its first category, for the breadcrumbs.
 const category = categoryById(data, b.categories[0]!)!;
+// "Documentos" checklist.
 const docs = documentItems(data, b.requiredDocuments);
+// "Onde pedir ajuda": the published resources the guide names.
 const help = (b.whereToGetHelp ?? [])
   .map((id) => data.published.resources.find((r) => r.id === id))
   .filter((r) => !!r);
+// schema.org GovernmentService data for search engines.
 const jsonLd = {
   '@type': 'GovernmentService',
   name: b.name,
@@ -132,7 +139,7 @@ const jsonLd = {
 
     <ShareTools />
 
-    <Provenance record={b} today={data.today} />
+    <Provenance record={b} today={data.today} newTab={!sensitive} />
 
     <p class="notice disclaimer">
       Esta informação é um resumo. As regras e os valores podem mudar. Confirma sempre na fonte

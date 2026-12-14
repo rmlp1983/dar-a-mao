@@ -15,6 +15,7 @@ export type Kind = (typeof KINDS)[number];
 /** One index row: [kind, title, summary, url, extra keywords]. Short for a small file. */
 export type IndexRow = [kind: Kind, title: string, summary: string, url: string, words: string];
 
+/** An index row with its fields split into words once, ahead of the searches. */
 interface Prepared {
   row: IndexRow;
   title: string[];
@@ -22,6 +23,7 @@ interface Prepared {
   summary: string[];
 }
 
+/** One search result, ready to show. */
 export interface Hit {
   kind: Kind;
   title: string;
@@ -29,6 +31,7 @@ export interface Hit {
   url: string;
 }
 
+/** Splits the index into words once, when it loads. */
 export function prepare(rows: readonly IndexRow[]): Prepared[] {
   return rows.map((row) => ({
     row,
@@ -55,6 +58,7 @@ function best(q: string, list: readonly string[], weight: number): number {
 export function searchSite(query: string, index: readonly Prepared[], limit = 20): Hit[] {
   const q = tokens(query);
   if (!q.length) return [];
+  // Pages with at least one matching word, how many words matched, and the total score.
   const scored: { p: Prepared; matched: number; score: number }[] = [];
   for (const p of index) {
     let matched = 0;
@@ -67,6 +71,7 @@ export function searchSite(query: string, index: readonly Prepared[], limit = 20
     }
     if (matched) scored.push({ p, matched, score });
   }
+  // Most words matched by any page: only those pages are shown.
   const most = Math.max(0, ...scored.map((x) => x.matched));
   return scored
     .filter((x) => x.matched === most)

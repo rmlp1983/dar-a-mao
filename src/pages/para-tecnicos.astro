@@ -12,11 +12,14 @@ import { listedCategories, placeCategoryPairs } from '../lib/catalog';
 import { paths } from '../lib/paths';
 import { placeGroups } from '../lib/quiz';
 
+// The site's own address, written on the poster and in its QR code.
 const data = getData();
 const origin = new URL(Astro.site!).origin;
 const homeUrl = `${origin}/`;
+// Choices for the poster form.
 const groups = placeGroups(data.geo.concelhos);
 const needs = listedCategories(data);
+// Municipality/need pages that exist, so the poster links to the most specific one.
 const pairs = placeCategoryPairs(data)
   .map((p) => `${p.place.slug}/${p.category.slug}`)
   .join(' ');

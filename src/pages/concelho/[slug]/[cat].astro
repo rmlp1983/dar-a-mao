@@ -12,6 +12,7 @@ import { placeCategoryPairs } from '../../../lib/catalog';
 import { paths } from '../../../lib/paths';
 import { selectResults } from '../../../lib/results';
 
+/** One page per municipality and need that has at least one local service. */
 export function getStaticPaths() {
   return placeCategoryPairs(getData()).map(({ place, category }) => ({
     params: { slug: place.slug, cat: category.slug },
@@ -19,6 +20,7 @@ export function getStaticPaths() {
   }));
 }
 
+// The municipality, the need and the matching resources, in display order.
 const data = getData();
 const place = data.geo.concelhos.find((c) => c.code === Astro.props.code)!;
 const cat = data.taxonomy.categories.find((c) => c.id === Astro.props.category)!;

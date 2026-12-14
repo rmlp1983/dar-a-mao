@@ -13,14 +13,17 @@ export function listedCategories(data: Dataset): Category[] {
   return data.taxonomy.categories.filter((c) => !c.quizOnly && c.id !== 'emergencia');
 }
 
+/** Finds a category by its stable id (e.g. "alimentacao"). */
 export function categoryById(data: Dataset, id: string): Category | undefined {
   return data.taxonomy.categories.find((c) => c.id === id);
 }
 
+/** Page address of a resource: /recurso/<id>, or a neutral code in sensitive categories. */
 export function resourcePath(data: Dataset, r: { id: string; categories: readonly string[] }) {
   return paths.resource(r, data.taxonomy.categories);
 }
 
+/** Page address of a benefit guide: /apoios/<id>, or a neutral code in sensitive categories. */
 export function benefitPath(data: Dataset, b: { id: string; categories: readonly string[] }) {
   return paths.benefit(b, data.taxonomy.categories);
 }
@@ -32,6 +35,7 @@ export function placeArea(c: Pick<Concelho, 'distrito' | 'region'>): string {
   return c.distrito;
 }
 
+/** Sorts records alphabetically by name, with Portuguese rules (accents, ç). */
 const byName = (a: { name: string }, b: { name: string }) => a.name.localeCompare(b.name, 'pt');
 
 /** Where a resource sits for a municipality (local, regional, national) or null. */
@@ -40,6 +44,7 @@ export function placeGroup(
   r: Resource,
   place: Concelho,
 ): Exclude<Group, 'now'> | null {
+  // Municipality code → municipality, to place district and regional resources (by district or NUTS III).
   const byCode = new Map(data.geo.concelhos.map((c) => [c.code, c]));
   return groupOf(
     { scope: r.scope, codes: (r.locations ?? []).map((l) => l.concelho) },
@@ -50,6 +55,7 @@ export function placeGroup(
 
 /** Resources that serve a municipality specifically (not national ones), by name. */
 export function servingPlace(data: Dataset, place: Concelho) {
+  // Resources tied to this municipality, then those that cover its wider area.
   const local: Resource[] = [];
   const regional: Resource[] = [];
   for (const r of data.published.resources) {
@@ -79,10 +85,12 @@ export function nationalFor(data: Dataset, categoryId: string): Resource[] {
     .sort((a, b) => Number(b.emergency) - Number(a.emergency) || byName(a, b));
 }
 
+/** Published benefit guides for a need, by name. */
 export function benefitsFor(data: Dataset, categoryId: string) {
   return data.published.benefits.filter((b) => b.categories.includes(categoryId)).sort(byName);
 }
 
+/** One line of a "documents to bring" checklist. */
 export interface DocItem {
   label: string;
   /** Link to the document page, only when that page is published. */
@@ -94,6 +102,7 @@ export interface DocItem {
 export function documentItems(data: Dataset, refs: readonly DocumentRef[] = []): DocItem[] {
   return refs.map((ref) => {
     if (typeof ref === 'string') return { label: ref };
+    // Any valid record gives the name; only a published one gets a link.
     const all = data.all.documents.find((d) => d.id === ref.doc);
     const published = data.published.documents.find((d) => d.id === ref.doc);
     return {
@@ -114,18 +123,22 @@ function categoryWords(c: Category): string {
  * of their categories, so a synonym typed by a person finds them too.
  */
 export function buildSearchIndex(data: Dataset): IndexRow[] {
+  // Category names and words for a record, so searching a synonym finds the record.
   const cats = (ids: readonly string[]) =>
     ids
       .map((id) => categoryById(data, id))
       .filter((c): c is Category => !!c)
       .map((c) => `${c.name} ${categoryWords(c)}`)
       .join(' ');
+  // Names of the municipalities a resource serves, so searching "Gaia" finds it.
   const placeNames = (r: Resource) =>
     (r.locations ?? [])
       .map((l) => data.geo.concelhos.find((c) => c.code === l.concelho)?.name ?? '')
       .join(' ');
 
+  // The emergency category has no page of its own: its words lead to /ajuda-urgente.
   const emergency = categoryById(data, 'emergencia');
+  // Each row: [kind, title, description, link, extra words to match].
   const rows: IndexRow[] = [
     [
       'ajuda',

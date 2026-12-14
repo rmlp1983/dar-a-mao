@@ -9,14 +9,18 @@ import type { DocumentRef } from '../../lib/data/schema';
 import { benefitPath } from '../../lib/catalog';
 import { paths } from '../../lib/paths';
 
+/** One page per published document. */
 export function getStaticPaths() {
   return getData().published.documents.map((d) => ({ params: { id: d.id } }));
 }
 
+// The document of this page.
 const data = getData();
 const d = data.published.documents.find((x) => x.id === Astro.params.id)!;
+// True when a list of required documents names this document.
 const asks = (refs: readonly DocumentRef[] = []) =>
   refs.some((ref) => typeof ref !== 'string' && ref.doc === d.id);
+// "Quem pede este documento": the benefit guides that ask for it.
 const benefits = data.published.benefits.filter((b) => asks(b.requiredDocuments));
 ---
 
@@ -64,7 +68,7 @@ const benefits = data.published.benefits.filter((b) => asks(b.requiredDocuments)
         </ul>
       </section>
     )}
-    <Provenance record={d} today={data.today} />
+    <Provenance record={d} today={data.today} newTab />
     <ReportError />
   </div>
 </Base>

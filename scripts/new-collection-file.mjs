@@ -8,6 +8,7 @@
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 
+// All municipalities, and the ones asked for (by slug, or every one in a NUTS III region).
 const { concelhos } = JSON.parse(readFileSync('data/geo/concelhos.json', 'utf8'));
 const args = process.argv.slice(2);
 const targets =
@@ -48,8 +49,10 @@ const TYPES = [
   ['Apoio a migrantes (CLAIM ou equivalente)', ['migrantes'], 'outro'],
 ];
 
+/** Today's date, written in the file header. */
 const today = new Date().toISOString().slice(0, 10);
 
+/** The text of a collection file for one municipality: one empty block per resource type. */
 function file(c) {
   const blocks = TYPES.map(
     ([title, categories, providerType]) => `
@@ -93,6 +96,7 @@ ${blocks}
 `;
 }
 
+// Write one file per municipality, never overwriting a file someone is filling in.
 mkdirSync('data/_a-recolher', { recursive: true });
 for (const c of targets) {
   const path = `data/_a-recolher/${c.slug}.yaml`;

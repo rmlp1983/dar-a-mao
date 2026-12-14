@@ -15,17 +15,24 @@ import type { TimeZone } from '../lib/opening-hours';
 import '../styles/resource-card.css';
 import { cardFacts, type Group } from '../lib/results';
 import { getData } from '../lib/data/load';
-import { paths } from '../lib/paths';
+import { isSensitive, paths } from '../lib/paths';
+import SourceLink from './SourceLink.astro';
 import { t, type Locale } from '../i18n';
 
 interface Props {
+  /** The service to show. */
   resource: Resource;
+  /** Build date (YYYY-MM-DD), to tell how old the verification is. */
   today: string;
+  /** The results section the card is in; written to data-group for the browser. */
   group?: Group;
+  /** Time zone of the service, for "aberto agora". */
   timeZone?: TimeZone;
+  /** Heading level of the service name, to fit the page outline. */
   headingLevel?: 2 | 3;
   /** Link to the full page (F4). Off on that page itself. */
   showDetails?: boolean;
+  /** Interface language. */
   locale?: Locale;
 }
 const {
@@ -37,13 +44,22 @@ const {
   showDetails = true,
   locale = 'pt',
 } = Astro.props;
+// Address of the full page of this service.
 const detailsHref = paths.resource(r, getData().taxonomy.categories);
+// Sources of sensitive records open in the same tab (see SourceLink.astro).
+const sourcesInNewTab = !isSensitive(r.categories, getData().taxonomy.categories);
+// The first phone number, for the share message.
 const firstPhone = r.channels.find((c) => c.type === 'phone');
+// The heading element to render (h2 or h3).
 const Heading = `h${headingLevel}` as 'h2' | 'h3';
+// Only published records reach this component, and those always have this date.
 const verifiedAt = r.verification.verifiedAt!;
+// Older than 6 months: show the "may be out of date" notice.
 const stale = daysBetween(verifiedAt, today) > STALE_DAYS;
+// Facts the browser filters on: has a phone, needs no appointment, audiences.
 const facts = cardFacts(r);
 
+// "Serviço público", "Instituição de solidariedade"…, in the page language.
 const typeLabel = t(locale, `card.type.${r.provider.type}`);
 /** Content from the data files is in Portuguese: say so on English pages (WCAG 3.1.2). */
 const contentLang = locale === 'pt' ? undefined : 'pt-PT';
@@ -98,9 +114,7 @@ const contentLang = locale === 'pt' ? undefined : 'pt-PT';
     {r.sources.map((s, i) => (
       <>
         {i > 0 && ', '}
-        <a href={s.url} rel="noopener noreferrer">
-          {s.title}
-        </a>
+        <SourceLink url={s.url} title={s.title} newTab={sourcesInNewTab} locale={locale} />
       </>
     ))}
   </p>

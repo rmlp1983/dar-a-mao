@@ -5,6 +5,7 @@
  */
 import { z } from 'zod';
 
+/** A date written as YYYY-MM-DD. */
 const isoDate = z.iso.date();
 
 /** https only (secção 6: URLs que não sejam https: falham o build). */
@@ -25,9 +26,11 @@ export const phoneNumber = z
     message: 'Not a valid Portuguese number (9 digits or a known short number)',
   });
 
-const time = z.string().regex(/^([01]\d|2[0-4]):[0-5]\d$/, 'Use HH:MM');
+/** A time written as HH:MM, from 00:00 to 23:59, or 24:00 for "until midnight". */
+export const time = z.string().regex(/^(([01]\d|2[0-3]):[0-5]\d|24:00)$/, 'Use HH:MM');
 export const DAYS = ['mo', 'tu', 'we', 'th', 'fr', 'sa', 'su', 'ph'] as const; // ph = public holiday
 
+/** When a channel answers: always, unknown, or weekly periods. */
 export const openingHours = z.union([
   z.literal('24h'),
   /** Hours could not be confirmed at the source: shown as "Horário por confirmar". */
@@ -41,11 +44,13 @@ export const openingHours = z.union([
   }),
 ]);
 
+/** Yes, no, or not confirmed at the source. */
 const yesNoUnknown = z.union([z.boolean(), z.literal('desconhecido')]);
 
 /** A public note under a channel, in plain language (e.g. routing at night). */
 const channelNote = z.string().max(200).optional();
 
+/** One way to reach a service: phone, SMS, WhatsApp, email, website or in person. */
 export const channel = z.discriminatedUnion('type', [
   z.strictObject({
     type: z.literal('phone'),
@@ -82,14 +87,17 @@ export const channel = z.discriminatedUnion('type', [
   }),
 ]);
 
+/** The official page a record was checked against, and when it was read. */
 export const source = z.strictObject({
   url: httpsUrl,
   title: z.string().min(3),
   accessedAt: isoDate,
 });
 
+/** Life cycle of a record: only "verificado" is ever published. */
 export const STATUSES = ['verificado', 'por-verificar', 'desatualizado', 'arquivado'] as const;
 
+/** Who checked a record, when, how, and when it must be checked again. */
 export const verification = z.strictObject({
   status: z.enum(STATUSES),
   verifiedAt: isoDate.optional(),
@@ -99,6 +107,7 @@ export const verification = z.strictObject({
   nextReviewBy: isoDate.optional(),
 });
 
+/** A stable lowercase id that is also the file name, e.g. "linha-1411". */
 const slugId = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'Use a lowercase slug (a-z, 0-9, -)');
 
 /**
@@ -110,6 +119,7 @@ export const documentRef = z.union([
   z.string().min(3).max(200),
 ]);
 
+/** A service people can contact: a helpline, a canteen, an office (data/resources). */
 export const resource = z
   .object({
     id: slugId,
@@ -148,12 +158,14 @@ export const resource = z
   })
   .strict()
   .superRefine((r, ctx) => {
+    // Local services must say which municipalities they serve.
     const local = r.scope === 'concelhio' || r.scope === 'freguesia';
     if (local && !r.locations?.length) {
       ctx.addIssue({ code: 'custom', message: `scope "${r.scope}" needs locations` });
     }
   });
 
+/** A guide to a state benefit: who can apply, what you get, how to ask (data/benefits). */
 export const benefit = z
   .object({
     id: slugId,
@@ -181,6 +193,7 @@ export const benefit = z
   })
   .strict();
 
+/** An explanation of a document people are asked for (data/documents). */
 export const document = z
   .object({
     id: slugId,
@@ -195,12 +208,14 @@ export const document = z
   })
   .strict();
 
+/** A sub-topic of a need, e.g. "cantinas-sociais" under "alimentacao". */
 const taxonomyChild = z.object({
   id: slugId,
   name: z.string(),
   synonyms: z.array(z.string()).default([]),
 });
 
+/** The needs people choose from, their sub-topics and the audiences (data/taxonomy.yaml). */
 export const taxonomy = z
   .object({
     categories: z
@@ -223,16 +238,19 @@ export const taxonomy = z
     audiences: z.array(z.object({ id: slugId, name: z.string() })),
   })
   .superRefine((t, ctx) => {
+    // Ids, URL slugs and neutral codes must each be unique across categories.
     for (const key of ['id', 'slug', 'code'] as const) {
       const values = t.categories.map((c) => c[key]);
       const dup = values.find((v, i) => values.indexOf(v) !== i);
       if (dup) ctx.addIssue({ code: 'custom', message: `duplicate category ${key} "${dup}"` });
     }
+    // Sub-topic ids must be unique across all categories, not only within one.
     const childIds = t.categories.flatMap((c) => c.children.map((ch) => ch.id));
     const dupChild = childIds.find((v, i) => childIds.indexOf(v) !== i);
     if (dupChild) ctx.addIssue({ code: 'custom', message: `duplicate topic id "${dupChild}"` });
   });
 
+/** The official list of Portugal's 308 municipalities (CAOP), with district and timezone. */
 export const concelhos = z.object({
   source: z.string(),
   version: z.string(),
@@ -253,6 +271,7 @@ export const concelhos = z.object({
     .length(308),
 });
 
+// Types inferred from the schemas, used across the site.
 export type Resource = z.infer<typeof resource>;
 export type Benefit = z.infer<typeof benefit>;
 export type Document = z.infer<typeof document>;

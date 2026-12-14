@@ -13,19 +13,25 @@ import { t, type Locale } from '../i18n';
 import { localized, resultsPage } from '../i18n/routes';
 
 interface Props {
+  /** Page language. */
   locale: Locale;
+  /** Neutral municipality code (DTMN), or "0" for "Prefiro não dizer". */
   l: string;
+  /** Neutral need code, e.g. "a1". */
   c: string;
 }
 const { locale, l, c } = Astro.props;
 
 const data = getData();
+// The need and the place behind the codes (getStaticPaths only builds valid pairs).
 const category = data.taxonomy.categories.find((x) => x.code === c)!;
 const place = l === NO_PLACE ? undefined : data.geo.concelhos.find((x) => x.code === l);
+// The matching resources, in display order.
 const ranked = selectResults(data.published.resources, data.geo.concelhos, {
   category: category.id,
   concelho: place?.code,
 });
+// Heading text: the need, and where.
 const label = needLabel(category, locale);
 const where = place
   ? t(locale, 'results.in', { place: place.name })

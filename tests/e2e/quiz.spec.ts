@@ -1,8 +1,10 @@
+/** The questionnaire (F2–F3), with and without JavaScript, and its privacy guarantees. */
 import { expect, test, type Page } from '@playwright/test';
 
 /** Neutral codes and names that must never reach the network or the URL (ADR 002). */
 const SECRETS = ['1317', 'gaia', 'a1', 'alimentacao', 'comida'];
 
+/** Opens the questionnaire from the home page and waits until its script is ready. */
 async function startQuiz(page: Page) {
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/');

@@ -1,3 +1,4 @@
+/** Formatting of phone numbers, opening hours and dates for display (src/lib/format.ts). */
 import { describe, expect, it } from 'vitest';
 import { describeHours, formatPhone, monthYear } from '../../src/lib/format';
 

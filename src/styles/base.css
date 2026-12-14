@@ -1,3 +1,4 @@
+/* Global base styles: reset, typography, links, focus, layout and shared building blocks. */
 @import './tokens.css';
 
 *,
@@ -7,6 +8,7 @@
 }
 
 html {
+  /* Keep the text size when a phone rotates to landscape. */
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
   /* Keep focused elements clear of the sticky header (WCAG 2.4.11). */
@@ -61,6 +63,7 @@ a:hover {
   text-decoration-thickness: 0.16em;
 }
 
+/* A clear focus outline for keyboard users only (not on mouse clicks). */
 :focus-visible {
   outline: var(--focus-width) solid var(--c-focus);
   outline-offset: 3px;
@@ -72,6 +75,7 @@ svg {
   height: auto;
 }
 
+/* Hidden on screen but still read by screen readers. */
 .visually-hidden {
   position: absolute !important;
   width: 1px;
@@ -84,6 +88,7 @@ svg {
   border: 0;
 }
 
+/* Centred page column with side padding. */
 .container {
   width: 100%;
   max-width: 64rem;
@@ -91,6 +96,7 @@ svg {
   padding-inline: var(--sp-4);
 }
 
+/* "Saltar para o conteúdo": off screen until focused with the keyboard. */
 .skip-link {
   position: absolute;
   top: var(--sp-2);
@@ -136,17 +142,20 @@ svg {
   height: 1.25em;
 }
 
+/* The main action: amber background. */
 .btn-primary {
   background: var(--c-accent);
   color: var(--c-on-accent);
 }
 
+/* Secondary actions: outlined. */
 .btn-secondary {
   background: transparent;
   color: var(--c-primary);
   border-color: currentColor;
 }
 
+/* A highlighted message box: empty states, disclaimers, change notices and errors. */
 .notice {
   max-width: var(--measure);
   padding: var(--sp-4);

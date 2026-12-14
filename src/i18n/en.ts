@@ -68,6 +68,7 @@ export const en: Record<UiKey, string> = {
   'card.detailsOf': ' about {name}',
   'card.stale': 'This information was checked more than 6 months ago. Confirm it before you go.',
   'card.verified': 'Checked in {date}. Source:',
+  'link.newTab': ' (opens in a new tab)',
   'channel.call': 'Call {number}',
   'channel.sms': 'Send a text to {number}',
   'channel.whatsapp': 'Write on WhatsApp ({number})',

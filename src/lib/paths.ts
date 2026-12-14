@@ -9,8 +9,10 @@
 import { createHash } from 'node:crypto';
 import type { Category } from './data/schema';
 
+/** The category fields needed to build a path. */
 type CategoryLike = Pick<Category, 'id' | 'slug' | 'sensitive'>;
 
+/** True when any of a record's categories is sensitive (e.g. protection from violence). */
 export function isSensitive(
   categories: readonly string[],
   taxonomy: readonly CategoryLike[],
@@ -23,6 +25,7 @@ export function neutralSegment(id: string): string {
   return `c-${createHash('sha256').update(id).digest('hex').slice(0, 8)}`;
 }
 
+/** The last part of a record's address: its id, or a neutral code when sensitive. */
 function recordSegment(
   record: { id: string; categories: readonly string[] },
   taxonomy: readonly CategoryLike[],
@@ -38,6 +41,7 @@ export function cleanPath(pathname: string): string {
   return pathname.replace(/(\/index)?\.html$/, '') || '/';
 }
 
+/** Page addresses of the site. Prefer these over hand-written URLs, so a change is made once. */
 export const paths = {
   home: '/',
   urgent: '/ajuda-urgente',
@@ -58,12 +62,15 @@ export const paths = {
   /** Emergencies have their own page; every other need gets /ajuda/<slug>. */
   category: (c: Pick<Category, 'id' | 'slug'>) =>
     c.id === 'emergencia' ? '/ajuda-urgente' : `/ajuda/${c.slug}`,
+  /** A municipality page, e.g. /concelho/porto. */
   place: (p: { slug: string }) => `/concelho/${p.slug}`,
+  /** The help for one need in one municipality, e.g. /concelho/porto/comida. */
   placeCategory: (p: { slug: string }, c: Pick<Category, 'slug'>) =>
     `/concelho/${p.slug}/${c.slug}`,
   resource: (r: { id: string; categories: readonly string[] }, taxonomy: readonly CategoryLike[]) =>
     `/recurso/${recordSegment(r, taxonomy)}`,
   benefit: (b: { id: string; categories: readonly string[] }, taxonomy: readonly CategoryLike[]) =>
     `/apoios/${recordSegment(b, taxonomy)}`,
+  /** A document explanation page, e.g. /documentos/cartao-de-cidadao. */
   document: (d: { id: string }) => `/documentos/${d.id}`,
 };

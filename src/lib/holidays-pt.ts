@@ -23,6 +23,7 @@ export function easterSunday(year: number): string {
   return iso(year, month, day);
 }
 
+/** Formats year, month and day as YYYY-MM-DD. */
 const iso = (y: number, m: number, d: number) =>
   `${y}-${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
 
@@ -33,6 +34,7 @@ export function addDays(date: string, days: number): string {
   return iso(t.getUTCFullYear(), t.getUTCMonth() + 1, t.getUTCDate());
 }
 
+/** Holidays on the same date every year: [month, day, name]. */
 const FIXED: Array<[number, number, string]> = [
   [1, 1, 'Ano Novo'],
   [4, 25, 'Dia da Liberdade'],
@@ -46,6 +48,7 @@ const FIXED: Array<[number, number, string]> = [
   [12, 25, 'Natal'],
 ];
 
+/** Holidays already computed, by year. */
 const cache = new Map<number, Map<string, string>>();
 
 /** National public holidays of a year: date → name. */

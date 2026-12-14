@@ -14,14 +14,18 @@ import { dirname } from 'node:path';
 import { chromium } from '@playwright/test';
 import lighthouse from 'lighthouse';
 
+// Command-line options: the built folder, runs per page and where to write the JSON report.
 const args = process.argv.slice(2);
 const dir = args.find((a) => !a.startsWith('--')) ?? 'dist-fixtures';
 const runs = Number(args.find((a) => a.startsWith('--runs='))?.split('=')[1] ?? 3);
 const jsonOut =
   args.find((a) => a.startsWith('--json='))?.split('=')[1] ?? 'reports/lighthouse.json';
+/** Local port for the test server. */
 const PORT = 4398;
+/** The lowest acceptable Lighthouse score in every category. */
 const MIN_SCORE = 98;
 const T_MS = 1000; // Apdex target for page loads (LCP)
+/** The lowest acceptable Apdex for page loads. */
 const MIN_APDEX = 0.94;
 
 /** [path, indexable]: pages marked noindex are not scored for SEO (that is intended). */
@@ -39,15 +43,19 @@ const PAGES = [
   ['/en/find-help', true],
   ['/r/1317/a1', false],
 ];
+/** The Lighthouse categories scored. */
 const CATEGORIES = ['performance', 'accessibility', 'best-practices', 'seo'];
 
+// Serve the built site locally, then give the server a moment to start.
 const server = spawn(process.execPath, ['scripts/serve.mjs', String(PORT), dir], {
   stdio: 'ignore',
 });
 await new Promise((r) => setTimeout(r, 800));
+// Lighthouse drives the Playwright Chromium through this debugging port.
 const DEBUG_PORT = 9223;
 const browser = await chromium.launch({ args: [`--remote-debugging-port=${DEBUG_PORT}`] });
 
+// Per-page results for the JSON report, and whether any gate failed.
 const results = [];
 let failed = false;
 try {
@@ -83,9 +91,11 @@ try {
         ),
       });
     }
+    // SEO is not gated on noindex pages.
     const gated = CATEGORIES.filter((c) => indexable || c !== 'seo');
     const low = gated.filter((c) => scores[c] < MIN_SCORE);
     if (low.length) failed = true;
+    /** The worst value of a metric across the runs. */
     const worst = (k) => Math.max(...samples.map((x) => x[k]));
     results.push({ path, indexable, scores, samples, low });
     console.log(
@@ -103,6 +113,7 @@ try {
   server.kill();
 }
 
+// Apdex over every page load: LCP within T is satisfied, within 4T tolerating.
 const lcps = results.flatMap((r) => r.samples.map((s) => s.lcp));
 const satisfied = lcps.filter((v) => v <= T_MS).length;
 const tolerating = lcps.filter((v) => v > T_MS && v <= 4 * T_MS).length;

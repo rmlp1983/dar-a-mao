@@ -4,11 +4,13 @@ import PlaceStepView from '../../views/PlaceStepView.astro';
 import { getData } from '../../lib/data/load';
 import { quizCategories } from '../../lib/quiz';
 
+/** One page per need option of question 2. */
 export function getStaticPaths() {
   const data = getData();
   return quizCategories(data.taxonomy.categories).map((c) => ({ params: { code: c.code } }));
 }
 
+// Neutral code of the chosen need.
 const { code } = Astro.params;
 ---
 

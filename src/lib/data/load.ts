@@ -15,10 +15,12 @@ const DATA_DIR = 'data';
  */
 export const RECORDS_DIR = process.env.DATA_DIR || DATA_DIR;
 
+/** Reads and parses one YAML file. */
 function readYaml(path: string): unknown {
   return parse(readFileSync(path, 'utf8'));
 }
 
+/** Reads every YAML record in a folder of RECORDS_DIR, in file-name order. */
 function readDir(dir: string): RawFile[] {
   const full = join(RECORDS_DIR, dir);
   if (!existsSync(full)) return [];
@@ -38,21 +40,25 @@ export function today(): string {
   return new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Lisbon' }).format(new Date());
 }
 
+/** Reads and validates data/taxonomy.yaml (needs, sub-topics and audiences). */
 export function loadTaxonomy() {
   return taxonomySchema.parse(readYaml(join(DATA_DIR, 'taxonomy.yaml')));
 }
 
+/** Reads and validates the 308 municipalities in data/geo/concelhos.json. */
 export function loadConcelhos() {
   const raw = JSON.parse(readFileSync(join(DATA_DIR, 'geo', 'concelhos.json'), 'utf8'));
   return concelhosSchema.parse(raw);
 }
 
+/** Everything the pages need: validated records, taxonomy, geography and the build date. */
 export type Dataset = DatasetResult & {
   taxonomy: ReturnType<typeof loadTaxonomy>;
   geo: ReturnType<typeof loadConcelhos>;
   today: string;
 };
 
+/** The dataset is loaded once per build and reused by every page. */
 let cache: Dataset | undefined;
 
 /** Loads, validates and caches the dataset. Does not throw on rule errors: callers decide. */

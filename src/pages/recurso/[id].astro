@@ -21,6 +21,7 @@ import { categoryById, documentItems, placeArea, resourcePath } from '../../lib/
 import { cleanPath, isSensitive, paths } from '../../lib/paths';
 import { timeZoneOf } from '../../lib/results';
 
+/** One page per published resource, at its id or its neutral code. */
 export function getStaticPaths() {
   const data = getData();
   return data.published.resources.map((r) => ({
@@ -29,12 +30,17 @@ export function getStaticPaths() {
   }));
 }
 
+// The resource of this page, and facts used below.
 const data = getData();
 const r = data.published.resources.find((x) => x.id === Astro.props.id)!;
+// Sensitive: neutral tab title and previews.
 const sensitive = isSensitive(r.categories, data.taxonomy.categories);
+// Its first category, for the breadcrumbs.
 const category = categoryById(data, r.categories[0]!)!;
+// Time zone for "aberto agora".
 const tz = timeZoneOf(r, data.geo.concelhos);
 
+// Kind of organisation, in plain words.
 const TYPE_LABEL: Record<Resource['provider']['type'], string> = {
   publico: 'Serviço público',
   autarquia: 'Câmara ou junta de freguesia',
@@ -43,15 +49,18 @@ const TYPE_LABEL: Record<Resource['provider']['type'], string> = {
   ong: 'Associação',
   outro: 'Outra entidade',
 };
+// What it costs, in plain words.
 const COST: Record<Resource['cost'], string> = {
   gratuito: 'Gratuito.',
   'custo-chamada': 'O serviço é gratuito, mas a chamada pode ter custo.',
   pago: 'Tem custo. Pergunta o valor antes.',
   desconhecido: 'Custo por confirmar.',
 };
+// The municipalities it serves (empty for national services).
 const places = (r.locations ?? [])
   .map((l) => data.geo.concelhos.find((c) => c.code === l.concelho))
   .filter((c) => !!c);
+// "Onde": the whole country, the district, the region or the municipalities.
 const area =
   r.scope === 'nacional'
     ? 'Todo o país.'
@@ -60,14 +69,19 @@ const area =
       : r.scope === 'regional'
         ? `Região: ${[...new Set(places.map((p) => p.nuts3 ?? placeArea(p)))].join(', ')}.`
         : `${places.map((p) => p.name).join(', ')}.`;
+// Who it is for, by name.
 const audiences = (r.audiences ?? [])
   .map((id) => data.taxonomy.audiences.find((a) => a.id === id)?.name)
   .filter(Boolean);
+// Languages spoken, by name in Portuguese ("inglês", "francês").
 const languageNames = new Intl.DisplayNames(['pt-PT'], { type: 'language' });
 const languages = (r.languages ?? []).map((l) => languageNames.of(l) ?? l);
+// "Documentos a levar" checklist.
 const docs = documentItems(data, r.requiredDocuments);
 
+// Phone numbers in international form for structured data (short numbers unchanged).
 const telephone = (n: string) => (n.length === 9 ? `+351${n}` : n);
+// schema.org Service data, so search engines can show the contacts correctly.
 const jsonLd = {
   '@type': 'Service',
   name: r.name,
@@ -116,7 +130,9 @@ const jsonLd = {
     return [];
   }),
 };
+// The first phone number, for the share message.
 const firstPhone = r.channels.find((c) => c.type === 'phone');
+// When this resource is 112 or 144, the fallback cards for them are not repeated.
 const hasCore = r.channels.some((c) => 'number' in c && (c.number === '112' || c.number === '144'));
 ---
 
@@ -202,7 +218,7 @@ const hasCore = r.channels.some((c) => 'number' in c && (c.number === '112' || c
       </section>
     )}
 
-    <Provenance record={r} today={data.today} />
+    <Provenance record={r} today={data.today} newTab={!sensitive} />
 
     {!hasCore && (
       <section aria-labelledby="urgent">

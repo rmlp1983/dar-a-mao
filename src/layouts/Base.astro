@@ -1,4 +1,8 @@
 ---
+/**
+ * The frame of every page: <head> (title, description, canonical, hreflang, social preview),
+ * the emergency bar, the quick exit, the main navigation, the footer and the print footer.
+ */
 import '../styles/base.css';
 import '../styles/print.css';
 import EmergencyBar from '../components/EmergencyBar.astro';
@@ -15,7 +19,9 @@ import { getData } from '../lib/data/load';
 interface Props {
   /** Page subject for the tab title, e.g. "Ajuda urgente". Neutral name always comes first. */
   subject?: string;
+  /** Meta description and, on normal pages, the social preview text. */
   description: string;
+  /** Page language. */
   locale?: Locale;
   /**
    * Sensitive pages (violence, safety) get neutral social previews and
@@ -39,22 +45,28 @@ const {
   noindex = false,
   alternates,
 } = Astro.props;
+// Tab title: neutral name first; sensitive pages never name their subject.
 const title = sensitive
   ? pageTitle(locale === 'en' ? 'Contacts' : 'Contactos')
   : pageTitle(subject);
+// Social preview text: neutral on sensitive pages.
 const ogDescription = sensitive
   ? locale === 'en'
     ? 'Contacts and useful information.'
     : 'Contactos e informação útil.'
   : description;
+// The build date in the page language, for the offline notice ("…atualizada a 14 de dezembro de 2026").
 const builtOn = new Intl.DateTimeFormat(htmlLang[locale], { dateStyle: 'long' }).format(
   new Date(`${getData().today}T12:00:00Z`),
 );
+// The one official address of this page, for search engines.
 const canonical = new URL(cleanPath(Astro.url.pathname), Astro.site);
+// The other language, and this page's address in it (or that language's home page).
 const other: Locale = locale === 'pt' ? 'en' : 'pt';
 const otherHref = alternates?.[other] ?? localized.home[other];
 /** Links from an English page to a page that exists only in Portuguese. */
 const ptOnly = locale === 'pt' ? {} : { hreflang: 'pt-PT' };
+// Footer links to the information pages (Portuguese only).
 const footerLinks = [
   { href: paths.about, key: 'footer.about' },
   { href: paths.howWeVerify, key: 'footer.howWeVerify' },

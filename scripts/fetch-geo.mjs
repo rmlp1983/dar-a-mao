@@ -10,7 +10,9 @@
  */
 import { writeFileSync, mkdirSync } from 'node:fs';
 
+/** The CAOP edition the file is built from. */
 const CAOP_VERSION = 'CAOP2025';
+/** Official sources: OGC API for the mainland, WFS for the Azores (two groups) and Madeira. */
 const SOURCES = {
   continente: 'https://ogcapi.dgterritorio.gov.pt/collections/municipios/items?f=json&limit=1000',
   raaCenOri: wfs('caop_raa', 'raa_cen_ori_municipios'),
@@ -18,6 +20,7 @@ const SOURCES = {
   ram: wfs('caop_ram', 'ram_municipios'),
 };
 
+/** The WFS GetFeature URL for one layer, as GeoJSON in latitude/longitude. */
 function wfs(workspace, layer) {
   const params = new URLSearchParams({
     service: 'wfs',
@@ -30,6 +33,7 @@ function wfs(workspace, layer) {
   return `https://geo2.dgterritorio.gov.pt/geoserver/${workspace}/wfs?${params}`;
 }
 
+/** Fetches JSON, with a 3-minute timeout (the official servers can be slow). */
 async function getJson(url) {
   const res = await fetch(url, { signal: AbortSignal.timeout(180_000) });
   if (!res.ok) throw new Error(`${res.status} ${url}`);
@@ -70,8 +74,10 @@ function centroid(geometry) {
   return { lat: round(y), lon: round(x) };
 }
 
+/** Rounds a coordinate to 4 decimals (about 10 m), enough to find the nearest municipality. */
 const round = (n) => Math.round(n * 1e4) / 1e4;
 
+/** "Vila Nova de Gaia" → "vila-nova-de-gaia". */
 export function slugify(text) {
   return text
     .normalize('NFD')
@@ -81,8 +87,10 @@ export function slugify(text) {
     .replace(/^-|-$/g, '');
 }
 
+/** The first property present among several possible names (the layers differ). */
 const pick = (p, ...keys) => keys.map((k) => p[k]).find((v) => v != null);
 
+// One row per municipality from every source.
 const rows = [];
 for (const [region, url] of Object.entries(SOURCES)) {
   const fc = await getAllFeatures(url);
@@ -124,6 +132,7 @@ if (concelhos.length !== 308) {
   throw new Error(`Expected 308 municipalities, got ${concelhos.length}`);
 }
 
+// Write the file the site reads (data/geo/concelhos.json).
 mkdirSync('data/geo', { recursive: true });
 writeFileSync(
   'data/geo/concelhos.json',

@@ -6,13 +6,19 @@
 import { t, type Locale } from '../i18n';
 
 interface Props {
+  /** Language of the texts. */
   locale?: Locale;
+  /** Show the 112 card; false when the page already lists 112 from the data. */
   show112?: boolean;
+  /** Show the 144 card; false when the page already lists 144 from the data. */
   show144?: boolean;
+  /** Heading level of the card titles, to fit the page outline. */
   headingLevel?: 2 | 3;
 }
 const { show112 = true, show144 = true, headingLevel = 2, locale = 'pt' } = Astro.props;
+// "Ligar" / "Call", the start of each button.
 const call = t(locale, 'emergency.call');
+// The heading element to render (h2 or h3).
 const Heading = `h${headingLevel}` as 'h2' | 'h3';
 ---
 

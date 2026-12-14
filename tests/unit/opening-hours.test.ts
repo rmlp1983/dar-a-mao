@@ -1,10 +1,13 @@
+/** Holidays in Portugal and the "aberto agora" status (src/lib/holidays-pt.ts, opening-hours.ts). */
 import { describe, expect, it } from 'vitest';
 import { addDays, easterSunday, isHoliday, nationalHolidays } from '../../src/lib/holidays-pt';
 import { localParts, openStatus, statusLabel, type Hours } from '../../src/lib/opening-hours';
 
+/** Open on weekdays 09:00–18:00. */
 const WEEKDAYS = {
   periods: [{ days: ['mo', 'tu', 'we', 'th', 'fr'], opens: '09:00', closes: '18:00' }],
 } as Hours;
+/** Open every day 15:30–00:30, past midnight. */
 const EVENINGS = {
   periods: [{ days: ['mo', 'tu', 'we', 'th', 'fr', 'sa', 'su'], opens: '15:30', closes: '00:30' }],
 } as Hours;

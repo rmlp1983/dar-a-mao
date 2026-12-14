@@ -7,7 +7,9 @@ import { t, type Locale } from '../i18n';
 import { localized } from '../i18n/routes';
 
 interface Props {
+  /** The trail after "Início"; the last item is the current page (its href is ignored). */
   items: { label: string; href?: string }[];
+  /** Language of the labels and of the home link. */
   locale?: Locale;
 }
 const { items, locale = 'pt' } = Astro.props;
@@ -18,6 +20,7 @@ const { items, locale = 'pt' } = Astro.props;
     <li>
       <a href={localized.home[locale]}>{t(locale, 'nav.home')}</a>
     </li>
+    {/* Every item links back, except the last one: the page you are on. */}
     {items.map((item, i) =>
       item.href && i < items.length - 1 ? (
         <li>

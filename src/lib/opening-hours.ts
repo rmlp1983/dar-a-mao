@@ -10,21 +10,27 @@ import { ct, type ClientLocale } from '../i18n/client';
 import { clock } from './format';
 import { addDays, isHoliday } from './holidays-pt';
 
+/** A weekday, or "ph" for public holidays. */
 export type Day = 'mo' | 'tu' | 'we' | 'th' | 'fr' | 'sa' | 'su' | 'ph';
+/** One opening period, e.g. weekdays from 09:00 to 18:00. */
 export interface Period {
   days: Day[];
   opens: string;
   closes: string;
 }
+/** A service's hours: always open, unknown, or a list of periods with an optional note. */
 export type Hours = '24h' | 'desconhecido' | { periods: Period[]; note?: string | undefined };
+/** The time zones used in Portugal: mainland, Azores and Madeira. */
 export type TimeZone = 'Europe/Lisbon' | 'Atlantic/Azores' | 'Atlantic/Madeira';
 
+/** Whether a service is open right now, and when it closes or opens next. */
 export type Status =
   | { kind: 'open'; closesAt?: string | undefined; always?: boolean }
   | { kind: 'closed'; opensAt?: string | undefined; opensDay?: 'today' | 'tomorrow' | undefined }
   | { kind: 'unknown' }
   | { kind: 'holiday-unknown' };
 
+/** Weekdays in the order Date.getUTCDay() returns them (Sunday first). */
 const WEEK: Day[] = ['su', 'mo', 'tu', 'we', 'th', 'fr', 'sa'];
 
 /** Local date ("YYYY-MM-DD"), minutes since midnight and weekday in a time zone. */
@@ -38,6 +44,7 @@ export function localParts(now: Date, timeZone: TimeZone) {
     minute: '2-digit',
     hourCycle: 'h23',
   }).formatToParts(now);
+  // Value of one part of the formatted date (year, month, hour…).
   const get = (t: string) => parts.find((p) => p.type === t)!.value;
   const date = `${get('year')}-${get('month')}-${get('day')}`;
   const [y, m, d] = date.split('-').map(Number) as [number, number, number];
@@ -45,6 +52,7 @@ export function localParts(now: Date, timeZone: TimeZone) {
   return { date, minutes: Number(get('hour')) * 60 + Number(get('minute')), weekday };
 }
 
+/** "09:30" → 570 (minutes since midnight). */
 const toMin = (t: string) => {
   const [h, m] = t.split(':').map(Number) as [number, number];
   return h * 60 + m;
@@ -64,9 +72,11 @@ function periodsFor(
   return periods.filter((p) => p.days.includes(weekday));
 }
 
+/** The day before and after a weekday, for periods that cross midnight. */
 const prevWeekday = (d: Day): Day => WEEK[(WEEK.indexOf(d) + 6) % 7]!;
 const nextWeekday = (d: Day): Day => WEEK[(WEEK.indexOf(d) + 1) % 7]!;
 
+/** Whether a service is open at `now`, in its time zone, given the holidays of its place. */
 export function openStatus(
   hours: Hours,
   now: Date,
@@ -95,12 +105,14 @@ export function openStatus(
     if (minutes >= o && (crosses || minutes < c)) return { kind: 'open', closesAt: p.closes };
   }
 
+  // Closed now: the next period that opens later today, if any.
   const later = today
     .map((p) => p.opens)
     .filter((o) => toMin(o) > minutes)
     .sort();
   if (later.length) return { kind: 'closed', opensAt: later[0], opensDay: 'today' };
 
+  // Nothing more today: the first period tomorrow, if any.
   const tomorrow = periodsFor(hours.periods, addDays(date, 1), nextWeekday(weekday), holidays);
   const first = (tomorrow ?? []).map((p) => p.opens).sort()[0];
   if (first) return { kind: 'closed', opensAt: first, opensDay: 'tomorrow' };
@@ -109,6 +121,7 @@ export function openStatus(
 
 /** Short plain-language label for a status, in the page language. */
 export function statusLabel(s: Status, locale: ClientLocale = 'pt'): string {
+  // Times in the page's style: "18h" in Portuguese, "18:00" in English.
   const time = (t: string) => clock(t, locale);
   switch (s.kind) {
     case 'open':
