@@ -2,9 +2,9 @@
 
 Textos curtos para quem quer dar a conhecer o guia: juntas de freguesia, câmaras municipais (Rede Social / CLAS), IPSS, centros de saúde, escolas, paróquias e farmácias.
 
-Para cartazes com código QR para um concelho ou uma necessidade, use a página **[/para-tecnicos](https://dar-a-mao.vercel.app/para-tecnicos)**: escolha, carregue em "Imprimir cartaz" (A4 ou A5).
+Para cartazes com código QR para um concelho ou uma necessidade, use a página **[/para-tecnicos](https://dar-a-mao.pt/para-tecnicos)**: escolha, carregue em "Imprimir cartaz" (A4 ou A5).
 
-> **O endereço público ainda é provisório** (`dar-a-mao.vercel.app`). Confirme o endereço final antes de imprimir em quantidade.
+> **O endereço público é `dar-a-mao.pt`.** Confirme que já abre antes de imprimir em quantidade.
 
 ## Regras para todos os textos
 
@@ -15,11 +15,11 @@ Para cartazes com código QR para um concelho ou uma necessidade, use a página 
 
 ## Redes sociais (curto)
 
-> Precisas de ajuda com comida, casa, contas ou saúde? Encontra serviços de apoio perto de ti em poucos toques: dar-a-mao.vercel.app. Gratuito, sem registo, não guarda os teus dados. Em perigo agora? Liga 112.
+> Precisas de ajuda com comida, casa, contas ou saúde? Encontra serviços de apoio perto de ti em poucos toques: dar-a-mao.pt. Gratuito, sem registo, não guarda os teus dados. Em perigo agora? Liga 112.
 
 ## WhatsApp ou SMS
 
-> Olá. Deixo-te um guia com contactos de apoio (comida, casa, dinheiro, saúde e outros), por concelho: dar-a-mao.vercel.app
+> Olá. Deixo-te um guia com contactos de apoio (comida, casa, dinheiro, saúde e outros), por concelho: dar-a-mao.pt
 > É gratuito, não pede registo e funciona sem internet depois da primeira visita.
 > Em perigo: 112. Emergência social: 144 (gratuito, 24 horas).
 
@@ -29,22 +29,22 @@ Para cartazes com código QR para um concelho ou uma necessidade, use a página 
 
 > Bom dia,
 >
-> Partilhamos o **Dar a Mão**, um guia gratuito na internet que ajuda as pessoas a encontrar serviços de apoio (comida, alojamento, apoios sociais, saúde, documentos) no seu concelho e a nível nacional: dar-a-mao.vercel.app
+> Partilhamos o **Dar a Mão**, um guia gratuito na internet que ajuda as pessoas a encontrar serviços de apoio (comida, alojamento, apoios sociais, saúde, documentos) no seu concelho e a nível nacional: dar-a-mao.pt
 >
 > - Responde-se a duas ou três perguntas e aparecem os contactos mais indicados.
 > - Não pede registo e não guarda dados pessoais. Funciona em telemóveis antigos e sem internet depois da primeira visita.
 > - Cada contacto tem a fonte oficial e a data em que foi confirmado.
 > - Nos resultados, "Partilhar estes contactos" cria uma mensagem para WhatsApp ou SMS, e "Imprimir" cria uma folha A4 com código QR.
 >
-> Para cartazes A4 ou A5 com código QR do vosso concelho: dar-a-mao.vercel.app/para-tecnicos
+> Para cartazes A4 ou A5 com código QR do vosso concelho: dar-a-mao.pt/para-tecnicos
 >
-> Se conhecerem um serviço que falta, ou um contacto errado, podem dizer-nos em dar-a-mao.vercel.app/sugerir-recurso. Confirmamos cada serviço numa fonte oficial antes de o publicar.
+> Se conhecerem um serviço que falta, ou um contacto errado, podem dizer-nos em dar-a-mao.pt/sugerir-recurso. Confirmamos cada serviço numa fonte oficial antes de o publicar.
 >
 > Com os melhores cumprimentos,
 
 ## Texto para boletins, sites e newsletters
 
-> **Guia gratuito com contactos de apoio.** O Dar a Mão reúne, num só sítio, os serviços de apoio social do concelho e as linhas nacionais: refeições, alojamento, apoios ao rendimento, saúde, documentos e direitos. Não é preciso registo e não guarda dados. Disponível em dar-a-mao.vercel.app. Em perigo, ligue 112. Emergência social: 144.
+> **Guia gratuito com contactos de apoio.** O Dar a Mão reúne, num só sítio, os serviços de apoio social do concelho e as linhas nacionais: refeições, alojamento, apoios ao rendimento, saúde, documentos e direitos. Não é preciso registo e não guarda dados. Disponível em dar-a-mao.pt. Em perigo, ligue 112. Emergência social: 144.
 
 ## Para quem atende (técnicos, voluntários, balcões)
 

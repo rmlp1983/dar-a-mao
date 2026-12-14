@@ -8,12 +8,18 @@ import { paths } from '../lib/paths';
 <InfoPage
   title="Privacidade"
   description="Não recolhemos dados sobre ti. Explicamos o que fica no teu dispositivo e o que não fica."
-  updated="2026-12-12"
+  updated="2026-12-14"
 >
   <p class="lead">
     <strong>Não recolhemos dados sobre ti.</strong> Não há contas, cookies, publicidade,
     estatísticas de visitas nem rastreadores, e não usamos serviços de outras empresas dentro das
     páginas.
+  </p>
+
+  <h2>Quem é responsável</h2>
+  <p>
+    O responsável por este site e pelos dados pessoais referidos nesta página é {site.owner}.
+    Contacto: <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>.
   </p>
 
   <h2>As tuas respostas</h2>
@@ -45,6 +51,11 @@ import { paths } from '../lib/paths';
       se forem iguais para toda a gente.
     </li>
     <li>
+      As ligações para as fontes oficiais abrem noutro separador, e o <strong>Sair rápido</strong>{' '}
+      não fecha esse separador. Nas páginas sobre violência, essas ligações abrem no mesmo
+      separador, para não ficar nada aberto.
+    </li>
+    <li>
       Quem tiver acesso ao teu telemóvel ou computador pode ver o histórico do navegador. Vê como
       reduzir este risco em <a href={paths.safety}>Segurança online</a>.
     </li>
@@ -64,8 +75,12 @@ import { paths } from '../lib/paths';
   <h2>Quando nos contactas</h2>
   <ul>
     <li>
-      Se nos enviares um email, usamos o teu endereço só para responder, e apagamos a conversa
-      quando já não for precisa.
+      Se nos enviares um email, usamos o teu endereço e a tua mensagem só para responder. Fazemos
+      isto por interesse legítimo em responder a quem nos contacta.
+    </li>
+    <li>
+      As mensagens ficam na caixa de correio do projeto, no Gmail (Google), e são apagadas{' '}
+      {site.emailRetentionMonths} meses depois da última resposta. O site não guarda emails.
     </li>
     <li>
       Os pedidos feitos no GitHub (reportar um erro ou sugerir um serviço) são públicos. Não
@@ -73,10 +88,28 @@ import { paths } from '../lib/paths';
     </li>
   </ul>
 
+  <h2>Empresas que tratam dados técnicos</h2>
+  <p>
+    A Vercel (alojamento) e a Google (email) podem tratar dados fora da União Europeia. As garantias
+    que usam estão nas políticas de privacidade da{' '}
+    <a href="https://vercel.com/legal/privacy-policy" rel="noopener noreferrer">
+      Vercel
+    </a>{' '}
+    e da{' '}
+    <a href="https://policies.google.com/privacy" rel="noopener noreferrer">
+      Google
+    </a>
+    .
+  </p>
+
   <h2>Os teus direitos</h2>
   <p>
-    Podes pedir para ver ou apagar qualquer mensagem que nos tenhas enviado, através de{' '}
-    <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>. Também podes apresentar queixa
-    à Comissão Nacional de Proteção de Dados (CNPD).
+    Podes pedir para ver, corrigir ou apagar os teus dados, e opor-te ao seu tratamento, através de{' '}
+    <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>. Respondemos no prazo de um mês.
+    Também podes apresentar queixa à{' '}
+    <a href="https://www.cnpd.pt/" rel="noopener noreferrer">
+      Comissão Nacional de Proteção de Dados (CNPD)
+    </a>
+    .
   </p>
 </InfoPage>

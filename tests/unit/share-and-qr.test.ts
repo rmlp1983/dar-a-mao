@@ -26,7 +26,7 @@ describe('shareText', () => {
 });
 
 describe('qrPath', () => {
-  const url = 'https://dar-a-mao.vercel.app/concelho/vila-nova-de-gaia/comida';
+  const url = 'https://dar-a-mao.pt/concelho/vila-nova-de-gaia/comida';
 
   it('draws exactly the dark modules of the code, with a 4-module quiet zone', () => {
     const { data, size } = encode(url, { ecc: 'M', border: 0 });

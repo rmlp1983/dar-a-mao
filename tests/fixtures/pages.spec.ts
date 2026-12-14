@@ -78,11 +78,11 @@ test.describe('resource page (F4)', () => {
       (await page.locator('script[type="application/ld+json"]').textContent())!,
     );
     expect(ld['@type']).toBe('Service');
-    expect(ld.url).toBe('https://dar-a-mao.vercel.app/recurso/cantina-exemplo-gaia');
+    expect(ld.url).toBe('https://dar-a-mao.pt/recurso/cantina-exemplo-gaia');
     expect(ld.availableChannel[0].servicePhone.telephone).toBe('+351220000001');
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
       'href',
-      'https://dar-a-mao.vercel.app/recurso/cantina-exemplo-gaia',
+      'https://dar-a-mao.pt/recurso/cantina-exemplo-gaia',
     );
     expect(errors, 'console errors (CSP included)').toEqual([]);
   });

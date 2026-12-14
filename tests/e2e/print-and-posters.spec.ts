@@ -10,7 +10,7 @@ test('printing hides navigation and buttons and adds the page QR code', async ({
   await expect(page.locator('.site-footer')).toBeHidden();
   const footer = page.locator('.print-footer');
   await expect(footer).toBeVisible();
-  await expect(footer).toContainText('dar-a-mao.vercel.app/ajuda-urgente');
+  await expect(footer).toContainText('dar-a-mao.pt/ajuda-urgente');
   await expect(footer.locator('svg.qr path')).toHaveAttribute('d', /^M/);
   const size = await page.evaluate(() => parseFloat(getComputedStyle(document.body).fontSize));
   expect(size).toBeGreaterThanOrEqual(16); // 12 pt
@@ -19,12 +19,12 @@ test('printing hides navigation and buttons and adds the page QR code', async ({
 test('poster: QR code and text follow the municipality and need chosen', async ({ page }) => {
   await page.goto('/para-tecnicos');
   const url = page.locator('[data-poster-url]');
-  await expect(url).toHaveText('dar-a-mao.vercel.app');
+  await expect(url).toHaveText('dar-a-mao.pt');
   const path = page.locator('[data-poster] svg.qr path');
   const before = await path.getAttribute('d');
 
   await page.getByLabel('Concelho (opcional)').selectOption({ label: 'Vila Nova de Gaia' });
-  await expect(url).toHaveText('dar-a-mao.vercel.app/concelho/vila-nova-de-gaia');
+  await expect(url).toHaveText('dar-a-mao.pt/concelho/vila-nova-de-gaia');
   expect(await path.getAttribute('d')).not.toBe(before);
   await expect(page.locator('[data-poster-place-text]')).toContainText('Vila Nova de Gaia');
 
@@ -32,7 +32,7 @@ test('poster: QR code and text follow the municipality and need chosen', async (
   await page
     .getByLabel('Necessidade (opcional)')
     .selectOption({ label: 'Violência e insegurança' });
-  await expect(url).toHaveText('dar-a-mao.vercel.app/ajuda/contactos-protecao');
+  await expect(url).toHaveText('dar-a-mao.pt/ajuda/contactos-protecao');
   await expect(page.locator('[data-poster-sensitive]')).toBeVisible();
 
   await page.getByLabel('A5').check();

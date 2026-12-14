@@ -20,6 +20,10 @@ export const site = {
    */
   contactEmail: 'rmlpsoftware@gmail.com',
   repoUrl: 'https://github.com/rmlp1983/dar-a-mao',
+  /** Person responsible for the site and for the personal data in emails (GDPR art. 13). */
+  owner: 'Ricardo Pereira',
+  /** How long emails sent to the project are kept before they are deleted. */
+  emailRetentionMonths: 12,
   defaultLocale: 'pt-PT',
 } as const;
 
