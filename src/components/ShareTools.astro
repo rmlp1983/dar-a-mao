@@ -1,0 +1,69 @@
+---
+/**
+ * F8 — "Partilhar" (Web Share, or copy a plain-text message for WhatsApp or SMS) and
+ * "Imprimir / Guardar PDF". The message lists the names, phones and links of the items
+ * marked data-share-item that are visible on the page. Needs JavaScript, so the
+ * buttons stay hidden without it (printing still works from the browser menu).
+ */
+import { t, type Locale } from '../i18n';
+
+interface Props {
+  locale?: Locale;
+}
+const { locale = 'pt' } = Astro.props;
+---
+
+<div class="share-tools no-print" data-share-tools hidden>
+  <button class="btn btn-secondary" type="button" data-share>
+    {t(locale, 'share.button')}
+  </button>
+  <button class="btn btn-secondary" type="button" data-print>
+    {t(locale, 'share.print')}
+  </button>
+  <p class="share-status" role="status" data-share-status></p>
+  <div data-share-fallback hidden>
+    <label for="share-text">{t(locale, 'share.copyLabel')}</label>
+    <textarea id="share-text" rows="8" readonly data-share-text></textarea>
+  </div>
+</div>
+
+<script>
+  import { initShareTools } from '../scripts/share';
+  initShareTools();
+</script>
+
+<style>
+  .share-tools {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--sp-3);
+    margin: var(--sp-5) 0;
+    max-width: var(--measure);
+  }
+
+  .share-tools[hidden] {
+    display: none;
+  }
+
+  .share-status {
+    flex-basis: 100%;
+    margin: 0;
+    min-height: 1.5em;
+  }
+
+  [data-share-fallback] {
+    flex-basis: 100%;
+  }
+
+  textarea {
+    display: block;
+    width: 100%;
+    margin-top: var(--sp-2);
+    padding: var(--sp-3);
+    font: inherit;
+    color: var(--c-ink);
+    background: var(--c-surface);
+    border: 2px solid var(--c-border);
+    border-radius: var(--radius-s);
+  }
+</style>

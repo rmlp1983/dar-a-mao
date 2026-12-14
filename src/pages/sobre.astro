@@ -1,0 +1,59 @@
+---
+import InfoPage from '../views/InfoPage.astro';
+import { site } from '../config/site';
+import { paths } from '../lib/paths';
+---
+
+<InfoPage
+  title="Sobre"
+  description="O que é o Dar a Mão, quem o faz e como funciona."
+  updated="2026-12-12"
+>
+  <p class="lead">
+    O {site.projectName} é um guia gratuito que ajuda pessoas em dificuldade a encontrar, em poucos
+    toques, a quem ligar, onde ir e que documentos levar.
+  </p>
+
+  <h2>Como funciona</h2>
+  <ul>
+    <li>
+      Respondes a duas ou três perguntas em <a href={paths.quiz}>Encontrar ajuda</a>: o que precisas
+      e onde estás. Mostramos primeiro o que está aberto agora e perto de ti, e depois as linhas
+      nacionais.
+    </li>
+    <li>
+      As respostas ficam só no teu dispositivo. Não há contas, nem cookies, nem rastreadores. Lê a
+      página <a href={paths.privacy}>Privacidade</a>.
+    </li>
+    <li>O 112 e o 144 estão sempre visíveis, em todas as páginas.</li>
+    <li>Depois da primeira visita, as páginas principais funcionam sem internet.</li>
+  </ul>
+
+  <h2>De onde vem a informação</h2>
+  <p>
+    Cada serviço é confirmado numa fonte oficial, com a data em que foi confirmado. Se não
+    conseguimos confirmar, não publicamos. Explicamos tudo em
+    <a href={paths.howWeVerify}>Como verificamos</a>.
+  </p>
+
+  <h2>Quem faz</h2>
+  <p>
+    É um projeto independente e sem fins lucrativos. Não tem ligação a nenhuma entidade pública ou
+    privada, nem recebe dinheiro de ninguém. Os nomes das entidades aparecem só para indicar onde
+    pedir ajuda.
+  </p>
+  <p>
+    O código e os dados são abertos e estão no
+    <a href={site.repoUrl} rel="noopener noreferrer">
+      repositório do projeto
+    </a>
+    . Qualquer pessoa pode ver como funciona e propor melhorias: lê{' '}
+    <a href={paths.contribute}>Contribuir</a>.
+  </p>
+
+  <h2>Contacto</h2>
+  <p>
+    <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>. Não respondemos a pedidos de
+    ajuda urgente: em perigo, liga 112. Para emergência social, liga 144.
+  </p>
+</InfoPage>

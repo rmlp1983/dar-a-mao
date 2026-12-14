@@ -13,6 +13,7 @@ categories:
     code: a0
     name: Emergência e perigo imediato
     quizLabel: Estou em perigo agora
+    en: { name: Emergency and immediate danger, quizLabel: I am in danger now }
     synonyms: [perigo, urgente, socorro, ajuda já, emergencia, '112', ameaça]
 
   - id: alimentacao
@@ -20,6 +21,7 @@ categories:
     code: a1
     name: Comida
     quizLabel: Comida
+    en: { name: Food, quizLabel: Food }
     synonyms: [fome, alimentação, refeição, refeições, comer, almoço, jantar, cabaz, cantina]
     children:
       - {
@@ -48,6 +50,7 @@ categories:
     code: a2
     name: Casa e alojamento
     quizLabel: Casa ou alojamento
+    en: { name: Housing and shelter, quizLabel: Housing or shelter }
     synonyms:
       [casa, habitação, alojamento, despejo, renda, senhorio, dormir, abrigo, sem casa, sem-abrigo]
     children:
@@ -83,6 +86,7 @@ categories:
     code: a3
     name: Dinheiro e contas
     quizLabel: Dinheiro e contas
+    en: { name: Money and bills, quizLabel: Money and bills }
     synonyms:
       [dinheiro, contas, dívidas, luz, água, gás, internet, subsídio, apoio, prestação, rendimento]
     children:
@@ -114,6 +118,7 @@ categories:
     code: a4
     name: Violência e insegurança
     quizLabel: Violência ou insegurança
+    en: { name: Violence and safety, quizLabel: Violence or feeling unsafe }
     sensitive: true
     synonyms:
       [violência, agressão, maus-tratos, bater, ameaça, abuso, medo, vítima, violência doméstica]
@@ -145,6 +150,7 @@ categories:
     code: a5
     name: Saúde e saúde mental
     quizLabel: Saúde e saúde mental
+    en: { name: Health and mental health, quizLabel: Health and mental health }
     synonyms:
       [
         saúde,
@@ -179,6 +185,7 @@ categories:
     code: a6
     name: Trabalho e formação
     quizLabel: Trabalho e formação
+    en: { name: Work and training, quizLabel: Work and training }
     synonyms: [trabalho, emprego, desemprego, iefp, formação, curso, despedimento]
 
   - id: familia
@@ -186,6 +193,7 @@ categories:
     code: a7
     name: Crianças e família
     quizLabel: Crianças e família
+    en: { name: Children and family, quizLabel: Children and family }
     synonyms: [crianças, filhos, bebé, grávida, gravidez, creche, escola, abono, família]
 
   - id: idosos
@@ -193,6 +201,7 @@ categories:
     code: a8
     name: Pessoas idosas e dependentes
     quizLabel: Pessoa idosa ou dependente
+    en: { name: Older and dependent people, quizLabel: Older or dependent person }
     synonyms: [idoso, idosa, reforma, pensão, solidão, cuidador, lar, apoio domiciliário]
 
   - id: deficiencia
@@ -200,6 +209,7 @@ categories:
     code: a9
     name: Deficiência
     quizLabel: Deficiência
+    en: { name: Disability, quizLabel: Disability }
     synonyms: [deficiência, incapacidade, cadeira de rodas, surdo, cego, autismo]
 
   - id: migrantes
@@ -207,6 +217,7 @@ categories:
     code: b1
     name: Migrantes e refugiados
     quizLabel: Migrantes
+    en: { name: Migrants and refugees, quizLabel: Migrants }
     synonyms:
       [
         migrante,
@@ -223,6 +234,7 @@ categories:
     code: b2
     name: Documentos e direitos
     quizLabel: Documentos e direitos
+    en: { name: Documents and rights, quizLabel: Documents and rights }
     synonyms:
       [documentos, advogado, tribunal, apoio judiciário, direitos, queixa, provedor, formulário]
 
@@ -231,6 +243,7 @@ categories:
     code: b9
     name: Outra necessidade
     quizLabel: Outra
+    en: { name: Other needs, quizLabel: Other }
     quizOnly: true
     synonyms: []
 

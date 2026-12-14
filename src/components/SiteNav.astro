@@ -1,0 +1,90 @@
+---
+/**
+ * Main navigation: a short row of links under the sticky header (never inside it, so the
+ * emergency bar stays small). Pure HTML; wraps on narrow screens. Ends with the link to
+ * the same page in the other language (F11).
+ */
+import { t, type Locale } from '../i18n';
+import { localized } from '../i18n/routes';
+import { cleanPath, paths } from '../lib/paths';
+
+interface Props {
+  locale: Locale;
+  languageLink: { href: string; text: string; label?: string | undefined; lang: string };
+}
+const { locale, languageLink } = Astro.props;
+
+const LINKS =
+  locale === 'pt'
+    ? [
+        { href: paths.quiz, label: t(locale, 'nav.quiz') },
+        { href: paths.benefits, label: t(locale, 'nav.benefits') },
+        { href: paths.places, label: t(locale, 'nav.places') },
+        { href: paths.search, label: t(locale, 'nav.search') },
+      ]
+    : [
+        { href: localized.quiz.en, label: t(locale, 'nav.quiz') },
+        { href: localized.urgent.en, label: t(locale, 'emergency.more') },
+      ];
+const home = localized.home[locale];
+const current = cleanPath(Astro.url.pathname);
+const isCurrent = (href: string) => current === href || current.startsWith(`${href}/`);
+---
+
+<nav class="site-nav" aria-label={t(locale, 'nav.label')}>
+  <ul class="container" role="list">
+    <li>
+      <a href={home} aria-current={current === home ? 'page' : undefined}>
+        {t(locale, 'nav.home')}
+      </a>
+    </li>
+    {LINKS.map((l) => (
+      <li>
+        <a href={l.href} aria-current={isCurrent(l.href) ? 'page' : undefined}>
+          {l.label}
+        </a>
+      </li>
+    ))}
+    <li class="lang">
+      <a
+        href={languageLink.href}
+        hreflang={languageLink.lang}
+        lang={languageLink.lang}
+        aria-label={languageLink.label}
+      >
+        {languageLink.text}
+      </a>
+    </li>
+  </ul>
+</nav>
+
+<style>
+  .site-nav {
+    border-bottom: 1px solid var(--c-border);
+    background: var(--c-surface);
+  }
+
+  .site-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 var(--sp-5);
+    margin-block: 0;
+    list-style: none;
+  }
+
+  .site-nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--target-min);
+    font-weight: 600;
+  }
+
+  .site-nav .lang {
+    margin-inline-start: auto;
+  }
+
+  .site-nav a[aria-current='page'] {
+    text-decoration-thickness: 3px;
+    text-underline-offset: 0.3em;
+  }
+</style>

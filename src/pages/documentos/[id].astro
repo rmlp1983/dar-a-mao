@@ -1,0 +1,80 @@
+---
+/** F6 — One document: what it is, where to get it, alternatives, and who asks for it. */
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Provenance from '../../components/Provenance.astro';
+import ReportError from '../../components/ReportError.astro';
+import { getData } from '../../lib/data/load';
+import type { DocumentRef } from '../../lib/data/schema';
+import { benefitPath } from '../../lib/catalog';
+import { paths } from '../../lib/paths';
+
+export function getStaticPaths() {
+  return getData().published.documents.map((d) => ({ params: { id: d.id } }));
+}
+
+const data = getData();
+const d = data.published.documents.find((x) => x.id === Astro.params.id)!;
+const asks = (refs: readonly DocumentRef[] = []) =>
+  refs.some((ref) => typeof ref !== 'string' && ref.doc === d.id);
+const benefits = data.published.benefits.filter((b) => asks(b.requiredDocuments));
+---
+
+<Base subject={d.name} description={d.plainExplanation.slice(0, 150)}>
+  <div class="container prose">
+    <Breadcrumbs
+      items={[
+        { label: 'Apoios', href: paths.benefits },
+        { label: 'Documentos', href: paths.documents },
+        { label: d.name },
+      ]}
+    />
+    <h1>{d.name}</h1>
+    <section aria-labelledby="what">
+      <h2 id="what">O que é</h2>
+      <p>{d.plainExplanation}</p>
+    </section>
+    {d.whereToGet && (
+      <section aria-labelledby="where">
+        <h2 id="where">Onde pedir</h2>
+        <p>{d.whereToGet}</p>
+      </section>
+    )}
+    {d.cost && (
+      <section aria-labelledby="cost">
+        <h2 id="cost">Custo</h2>
+        <p>{d.cost}</p>
+      </section>
+    )}
+    {d.alternatives && (
+      <section aria-labelledby="alt">
+        <h2 id="alt">Se não tiveres este documento</h2>
+        <p>{d.alternatives}</p>
+      </section>
+    )}
+    {benefits.length > 0 && (
+      <section aria-labelledby="used">
+        <h2 id="used">Apoios que o pedem</h2>
+        <ul>
+          {benefits.map((b) => (
+            <li>
+              <a href={benefitPath(data, b)}>{b.name}</a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+    <Provenance record={d} today={data.today} />
+    <ReportError />
+  </div>
+</Base>
+
+<style>
+  .prose {
+    max-width: calc(var(--measure) + 2 * var(--sp-4));
+  }
+
+  section {
+    margin-top: var(--sp-6);
+  }
+</style>

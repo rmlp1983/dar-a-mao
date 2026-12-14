@@ -2,7 +2,8 @@
  * Cross-file validation and publication rules (secções 6 e 8).
  *
  * Errors fail the build. Warnings go to the verification report.
- * Publication: only `verificado`, verified within the last 12 months.
+ * Publication: only `verificado`, verified within the last 12 months. The same rules
+ * apply to resources, benefits and documents.
  */
 import type { z } from 'zod';
 import {
@@ -12,6 +13,7 @@ import {
   type Benefit,
   type Concelho,
   type Document,
+  type DocumentRef,
   type Resource,
   type Taxonomy,
 } from './schema.ts';
@@ -27,21 +29,26 @@ export interface RawFile {
 export interface DatasetInput {
   resources: RawFile[];
   benefits: RawFile[];
-  documents: unknown[];
+  documents: RawFile[];
   taxonomy: Taxonomy;
   concelhos: Concelho[];
   /** ISO date used as "today" (injectable for tests). */
   today: string;
 }
 
+interface Records {
+  resources: Resource[];
+  benefits: Benefit[];
+  documents: Document[];
+}
+
 export interface DatasetResult {
   errors: string[];
   warnings: string[];
   /** All valid records, whatever their status (for the report). */
-  all: { resources: Resource[]; benefits: Benefit[] };
+  all: Records;
   /** Records that may be shown on the site. */
-  published: { resources: Resource[]; benefits: Benefit[] };
-  documents: Document[];
+  published: Records;
 }
 
 export const MAX_AGE_DAYS = 365; // unpublished automatically after 12 months
@@ -59,7 +66,7 @@ function formatIssues(file: string, error: z.ZodError): string[] {
 type Verified = Pick<Resource, 'id' | 'sources' | 'verification'> & { emergency?: boolean };
 
 /**
- * Applies the shared verification rules to a resource or benefit.
+ * Applies the shared verification rules to a record.
  * Returns whether the record may be published.
  */
 function checkVerification(
@@ -120,18 +127,49 @@ export function validateDataset(input: DatasetInput): DatasetResult {
   const audienceIds = new Set(taxonomy.audiences.map((a) => a.id));
   const concelhoCodes = new Set(concelhos.map((c) => c.code));
 
-  // Documents
-  const documents: Document[] = [];
-  input.documents.forEach((d, i) => {
-    const parsed = documentSchema.safeParse(d);
-    if (parsed.success) documents.push(parsed.data);
-    else errors.push(...formatIssues(`data/documents.yaml[${i}]`, parsed.error));
-  });
-  const documentIds = new Set<string>();
-  for (const d of documents) {
-    if (documentIds.has(d.id)) errors.push(`data/documents.yaml: duplicate id "${d.id}"`);
-    documentIds.add(d.id);
+  // Ids are unique within each kind of record and must match the file name.
+  const seen = new Map<string, string>();
+  const checkId = (file: string, kind: string, id: string, expectedId: string) => {
+    if (id !== expectedId)
+      errors.push(`${file}: id "${id}" must match the file name "${expectedId}"`);
+    const key = `${kind}/${id}`;
+    const other = seen.get(key);
+    if (other) errors.push(`${file}: duplicate id "${id}" (also in ${other})`);
+    else seen.set(key, file);
+  };
+
+  /** Parses, checks ids and verification; returns [all valid, publishable]. */
+  function parseAll<T extends Verified>(
+    files: RawFile[],
+    kind: string,
+    schema: z.ZodType<T>,
+    extra: (file: string, record: T) => void,
+  ): [T[], T[]] {
+    const all: T[] = [];
+    const published: T[] = [];
+    for (const raw of files) {
+      const parsed = schema.safeParse(raw.data);
+      if (!parsed.success) {
+        errors.push(...formatIssues(raw.file, parsed.error));
+        continue;
+      }
+      const record = parsed.data;
+      all.push(record);
+      checkId(raw.file, kind, record.id, raw.expectedId);
+      extra(raw.file, record);
+      if (checkVerification(raw.file, record, today, errors, warnings)) published.push(record);
+    }
+    return [all, published];
   }
+
+  // Documents first: resources and benefits refer to them.
+  const [allDocuments, publishedDocuments] = parseAll(
+    input.documents,
+    'document',
+    documentSchema,
+    () => {},
+  );
+  const documentIds = new Set(allDocuments.map((d) => d.id));
 
   const checkRefs = (
     file: string,
@@ -139,7 +177,7 @@ export function validateDataset(input: DatasetInput): DatasetResult {
       categories: string[];
       topics?: string[] | undefined;
       audiences?: string[] | undefined;
-      docs?: string[] | undefined;
+      docs?: DocumentRef[] | undefined;
     },
   ) => {
     for (const c of refs.categories) {
@@ -156,74 +194,68 @@ export function validateDataset(input: DatasetInput): DatasetResult {
     for (const a of refs.audiences ?? []) {
       if (!audienceIds.has(a)) errors.push(`${file}: unknown audience "${a}"`);
     }
-    for (const doc of refs.docs ?? []) {
-      if (!documentIds.has(doc)) errors.push(`${file}: unknown document "${doc}"`);
-    }
-  };
-
-  const seen = new Map<string, string>();
-  const checkId = (file: string, id: string, expectedId: string) => {
-    if (id !== expectedId)
-      errors.push(`${file}: id "${id}" must match the file name "${expectedId}"`);
-    const other = seen.get(id);
-    if (other) errors.push(`${file}: duplicate id "${id}" (also in ${other})`);
-    else seen.set(id, file);
-  };
-
-  // Resources
-  const allResources: Resource[] = [];
-  const publishedResources: Resource[] = [];
-  for (const raw of input.resources) {
-    const parsed = resourceSchema.safeParse(raw.data);
-    if (!parsed.success) {
-      errors.push(...formatIssues(raw.file, parsed.error));
-      continue;
-    }
-    const r = parsed.data;
-    allResources.push(r);
-    checkId(raw.file, r.id, raw.expectedId);
-    checkRefs(raw.file, {
-      categories: r.categories,
-      topics: r.topics,
-      audiences: r.audiences,
-      docs: r.requiredDocuments,
-    });
-    for (const loc of r.locations ?? []) {
-      if (!concelhoCodes.has(loc.concelho)) {
-        errors.push(
-          `${raw.file}: unknown municipality code "${loc.concelho}" (use the CAOP DTMN code)`,
-        );
+    for (const ref of refs.docs ?? []) {
+      if (typeof ref !== 'string' && !documentIds.has(ref.doc)) {
+        errors.push(`${file}: unknown document "${ref.doc}" (add data/documents/${ref.doc}.yaml)`);
       }
     }
-    if (checkVerification(raw.file, r, today, errors, warnings)) publishedResources.push(r);
-  }
+  };
 
-  // Benefits
-  const allBenefits: Benefit[] = [];
-  const publishedBenefits: Benefit[] = [];
+  const [allResources, publishedResources] = parseAll(
+    input.resources,
+    'resource',
+    resourceSchema,
+    (file, r) => {
+      checkRefs(file, {
+        categories: r.categories,
+        topics: r.topics,
+        audiences: r.audiences,
+        docs: r.requiredDocuments,
+      });
+      const sensitive = r.categories.some((c) => categoryById.get(c)?.sensitive);
+      const withAddress = r.channels.some((ch) => ch.type === 'presencial');
+      if (sensitive && withAddress && r.addressIsPublic !== true) {
+        errors.push(
+          `${file}: an address in a protection category is published only with addressIsPublic: true, ` +
+            'when the official source publishes it (never for shelters, whose address is confidential)',
+        );
+      }
+      for (const loc of r.locations ?? []) {
+        if (!concelhoCodes.has(loc.concelho)) {
+          errors.push(
+            `${file}: unknown municipality code "${loc.concelho}" (use the CAOP DTMN code)`,
+          );
+        }
+      }
+    },
+  );
+
   const resourceIds = new Set(allResources.map((r) => r.id));
-  for (const raw of input.benefits) {
-    const parsed = benefitSchema.safeParse(raw.data);
-    if (!parsed.success) {
-      errors.push(...formatIssues(raw.file, parsed.error));
-      continue;
-    }
-    const b = parsed.data;
-    allBenefits.push(b);
-    checkId(raw.file, b.id, raw.expectedId);
-    checkRefs(raw.file, { categories: b.categories, docs: b.requiredDocuments });
-    for (const id of b.whereToGetHelp ?? []) {
-      if (!resourceIds.has(id))
-        errors.push(`${raw.file}: unknown resource "${id}" in whereToGetHelp`);
-    }
-    if (checkVerification(raw.file, b, today, errors, warnings)) publishedBenefits.push(b);
-  }
+  const [allBenefits, publishedBenefits] = parseAll(
+    input.benefits,
+    'benefit',
+    benefitSchema,
+    (file, b) => {
+      checkRefs(file, {
+        categories: b.categories,
+        audiences: b.audiences,
+        docs: b.requiredDocuments,
+      });
+      for (const id of b.whereToGetHelp ?? []) {
+        if (!resourceIds.has(id))
+          errors.push(`${file}: unknown resource "${id}" in whereToGetHelp`);
+      }
+    },
+  );
 
   return {
     errors,
     warnings,
-    all: { resources: allResources, benefits: allBenefits },
-    published: { resources: publishedResources, benefits: publishedBenefits },
-    documents,
+    all: { resources: allResources, benefits: allBenefits, documents: allDocuments },
+    published: {
+      resources: publishedResources,
+      benefits: publishedBenefits,
+      documents: publishedDocuments,
+    },
   };
 }

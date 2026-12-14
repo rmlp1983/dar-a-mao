@@ -1,0 +1,171 @@
+---
+/**
+ * F6 — Guide to one benefit, always in the same sections: O que é · Quem pode pedir ·
+ * O que recebes · Documentos · Como pedir · Prazos · Onde pedir ajuda · Fonte e data.
+ * No exact amounts (they change; the official source has them) and the standard disclaimer.
+ */
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import DocumentChecklist from '../../components/DocumentChecklist.astro';
+import JsonLd from '../../components/JsonLd.astro';
+import Provenance from '../../components/Provenance.astro';
+import ReportError from '../../components/ReportError.astro';
+import ShareTools from '../../components/ShareTools.astro';
+import { getData } from '../../lib/data/load';
+import { benefitPath, categoryById, documentItems, resourcePath } from '../../lib/catalog';
+import { cleanPath, isSensitive, paths } from '../../lib/paths';
+
+export function getStaticPaths() {
+  const data = getData();
+  return data.published.benefits.map((b) => ({
+    params: { id: benefitPath(data, b).replace('/apoios/', '') },
+    props: { id: b.id },
+  }));
+}
+
+const data = getData();
+const b = data.published.benefits.find((x) => x.id === Astro.props.id)!;
+const sensitive = isSensitive(b.categories, data.taxonomy.categories);
+const category = categoryById(data, b.categories[0]!)!;
+const docs = documentItems(data, b.requiredDocuments);
+const help = (b.whereToGetHelp ?? [])
+  .map((id) => data.published.resources.find((r) => r.id === id))
+  .filter((r) => !!r);
+const jsonLd = {
+  '@type': 'GovernmentService',
+  name: b.name,
+  description: b.summary,
+  url: new URL(cleanPath(Astro.url.pathname), Astro.site).href,
+  areaServed: { '@type': 'Country', name: 'Portugal' },
+};
+---
+
+<Base subject={b.name} description={b.summary} sensitive={sensitive}>
+  <JsonLd slot="head" data={jsonLd} />
+  <div
+    class="container prose"
+    data-share-item
+    data-share-name={b.name}
+    data-share-url={cleanPath(Astro.url.pathname)}
+  >
+    <Breadcrumbs
+      items={[
+        { label: 'Apoios', href: paths.benefits },
+        { label: category.name, href: paths.category(category) },
+        { label: b.name },
+      ]}
+    />
+    <h1>{b.name}</h1>
+
+    {b.changeNotice && (
+      <div class="notice change" role="note">
+        <p>
+          <strong>Mudança anunciada.</strong> {b.changeNotice}
+        </p>
+      </div>
+    )}
+
+    <section aria-labelledby="what">
+      <h2 id="what">O que é</h2>
+      <p>{b.summary}</p>
+    </section>
+
+    <section aria-labelledby="who">
+      <h2 id="who">Quem pode pedir</h2>
+      <ul>
+        {b.whoCanApply.map((w) => (
+          <li>{w}</li>
+        ))}
+      </ul>
+    </section>
+
+    <section aria-labelledby="get">
+      <h2 id="get">O que recebes</h2>
+      <p>{b.whatYouGet}</p>
+      <p class="hint">Os valores mudam todos os anos. Confirma o valor atual na fonte oficial.</p>
+    </section>
+
+    {docs.length > 0 && (
+      <section aria-labelledby="docs">
+        <h2 id="docs">Documentos</h2>
+        <DocumentChecklist items={docs} idPrefix="doc" />
+      </section>
+    )}
+
+    <section aria-labelledby="how">
+      <h2 id="how">Como pedir</h2>
+      {b.automatic && (
+        <p>
+          <strong>Não precisas de fazer pedido:</strong> este apoio é atribuído automaticamente a
+          quem tem direito.
+        </p>
+      )}
+      <ol class="steps">
+        {b.howToApply.map((s) => (
+          <li>
+            <strong>{s.title}</strong>
+            {s.detail && <p>{s.detail}</p>}
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    {b.deadlines && (
+      <section aria-labelledby="deadlines">
+        <h2 id="deadlines">Prazos</h2>
+        <p>{b.deadlines}</p>
+      </section>
+    )}
+
+    {help.length > 0 && (
+      <section aria-labelledby="help">
+        <h2 id="help">Onde pedir ajuda</h2>
+        <ul>
+          {help.map((r) => (
+            <li>
+              <a href={resourcePath(data, r)}>{r.name}</a>: {r.shortDescription}
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    <ShareTools />
+
+    <Provenance record={b} today={data.today} />
+
+    <p class="notice disclaimer">
+      Esta informação é um resumo. As regras e os valores podem mudar. Confirma sempre na fonte
+      oficial ou no atendimento.
+    </p>
+
+    <ReportError />
+  </div>
+</Base>
+
+<style>
+  .prose {
+    max-width: calc(var(--measure) + 2 * var(--sp-4));
+  }
+
+  section,
+  .disclaimer {
+    margin-top: var(--sp-6);
+  }
+
+  .change p {
+    margin: 0;
+  }
+
+  .hint {
+    color: var(--c-ink-muted);
+  }
+
+  .steps li + li {
+    margin-top: var(--sp-3);
+  }
+
+  .steps p {
+    margin: var(--sp-1) 0 0;
+  }
+</style>

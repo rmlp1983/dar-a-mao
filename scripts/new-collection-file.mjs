@@ -79,7 +79,7 @@ function file(c) {
   return `# Ficheiro de recolha — ${c.name} (${c.distrito}), código CAOP ${c.code}
 # Criado em ${today}. Rascunho: NÃO é publicado.
 #
-# Como usar (ver CONTRIBUTING-conteudos.md quando existir):
+# Como usar (ver CONTRIBUTING-conteudos.md):
 # 1. Preenche um bloco por serviço. Usa apenas fontes oficiais (site da câmara, da entidade,
 #    Rede Social/CLAS). Nunca inventes telefones, moradas ou horários.
 # 2. Quando um recurso estiver confirmado (site oficial ou telefonema), copia-o para

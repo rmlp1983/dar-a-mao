@@ -1,0 +1,15 @@
+id: documento-exemplo
+name: Documento de Exemplo
+plainExplanation: Um documento fictício que prova quem és. Serve só para os testes automáticos.
+whereToGet: Num balcão de exemplo.
+alternatives: Se não o tiveres, pergunta no balcão que outro documento aceitam.
+cost: Gratuito.
+sources:
+  - url: https://example.org/fonte
+    title: Fonte de exemplo
+    accessedAt: 2026-11-01
+verification:
+  status: verificado
+  verifiedAt: 2026-11-01
+  verifiedBy: testes
+  method: site-oficial

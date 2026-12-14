@@ -1,0 +1,139 @@
+---
+/**
+ * F5 — One page per municipality (all 308). Local and regional services by need, then a way
+ * to the national lines. Without local services yet: says so plainly, never an empty page,
+ * and stays out of search engines until it has content.
+ */
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import CoreLines from '../../components/CoreLines.astro';
+import ResourceCard from '../../components/ResourceCard.astro';
+import ShareTools from '../../components/ShareTools.astro';
+import { getData } from '../../lib/data/load';
+import { listedCategories, placeArea, servingPlace } from '../../lib/catalog';
+import { paths } from '../../lib/paths';
+import { timeZoneOf } from '../../lib/results';
+
+export function getStaticPaths() {
+  return getData().geo.concelhos.map((c) => ({
+    params: { slug: c.slug },
+    props: { code: c.code },
+  }));
+}
+
+const data = getData();
+const place = data.geo.concelhos.find((c) => c.code === Astro.props.code)!;
+const { local, regional } = servingPlace(data, place);
+const byCategory = listedCategories(data)
+  .map((cat) => ({ cat, items: local.filter((r) => r.categories[0] === cat.id) }))
+  .filter((g) => g.items.length);
+const empty = local.length === 0 && regional.length === 0;
+---
+
+<Base
+  subject={place.name}
+  description={`Serviços de apoio social e de emergência em ${place.name}.`}
+  noindex={empty}
+>
+  <div class="container page">
+    <Breadcrumbs items={[{ label: 'Concelhos', href: paths.places }, { label: place.name }]} />
+    <h1>Ajuda em {place.name}</h1>
+    <p class="lead">{placeArea(place)}</p>
+
+    {empty && (
+      <p class="notice">
+        Ainda não temos serviços locais confirmados em {place.name}. As linhas nacionais podem
+        ajudar-te já. Conheces um serviço local? <a href={paths.suggest}>Sugere-o aqui</a>.
+      </p>
+    )}
+
+    {byCategory.map(({ cat, items }) => (
+      <section aria-labelledby={`c-${cat.id}`}>
+        <h2 id={`c-${cat.id}`}>{cat.name}</h2>
+        <ul class="cards" role="list">
+          {items.map((r) => (
+            <li>
+              <ResourceCard
+                resource={r}
+                today={data.today}
+                group="local"
+                timeZone={timeZoneOf(r, data.geo.concelhos)}
+              />
+            </li>
+          ))}
+        </ul>
+        <p>
+          <a href={paths.placeCategory(place, cat)}>
+            Ver também as linhas nacionais<span class="visually-hidden">: {cat.name}</span>
+          </a>
+        </p>
+      </section>
+    ))}
+
+    {regional.length > 0 && (
+      <section aria-labelledby="regional">
+        <h2 id="regional">Na região</h2>
+        <ul class="cards" role="list">
+          {regional.map((r) => (
+            <li>
+              <ResourceCard resource={r} today={data.today} group="regional" />
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    {!empty && <ShareTools />}
+
+    <section aria-labelledby="needs">
+      <h2 id="needs">Em todo o país</h2>
+      <ul class="columns" role="list">
+        {listedCategories(data).map((c) => (
+          <li>
+            <a href={paths.category(c)}>{c.name}</a>
+          </li>
+        ))}
+      </ul>
+      <p>
+        <a href={paths.urgent}>Ver todas as linhas de ajuda</a>
+      </p>
+    </section>
+
+    <section aria-labelledby="urgent">
+      <h2 id="urgent">Se for urgente</h2>
+      <CoreLines headingLevel={3} />
+    </section>
+  </div>
+</Base>
+
+<style>
+  .page section {
+    margin-top: var(--sp-7);
+  }
+
+  .lead {
+    font-size: var(--fs-1);
+  }
+
+  .cards {
+    display: grid;
+    gap: var(--sp-4);
+    margin: var(--sp-4) 0;
+    padding: 0;
+    list-style: none;
+    max-width: var(--measure);
+  }
+
+  .columns {
+    columns: 14rem;
+    gap: var(--sp-5);
+    padding: 0;
+    list-style: none;
+  }
+
+  .columns a {
+    display: inline-block;
+    min-height: var(--target-min);
+    padding-block: var(--sp-2);
+  }
+</style>

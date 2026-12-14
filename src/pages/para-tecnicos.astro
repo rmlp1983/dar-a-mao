@@ -1,0 +1,360 @@
+---
+/**
+ * F14 — For social workers and partners: how to use and share the guide, and a poster
+ * (A4 or A5) with a QR code generated on the device for a municipality and/or a need.
+ * Without JavaScript the general poster is shown and can be printed from the browser.
+ */
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import Qr from '../components/Qr.astro';
+import { getData } from '../lib/data/load';
+import { listedCategories, placeCategoryPairs } from '../lib/catalog';
+import { paths } from '../lib/paths';
+import { placeGroups } from '../lib/quiz';
+
+const data = getData();
+const origin = new URL(Astro.site!).origin;
+const homeUrl = `${origin}/`;
+const groups = placeGroups(data.geo.concelhos);
+const needs = listedCategories(data);
+const pairs = placeCategoryPairs(data)
+  .map((p) => `${p.place.slug}/${p.category.slug}`)
+  .join(' ');
+---
+
+<Base
+  subject="Para técnicos e parceiros"
+  description="Como usar e divulgar o guia: partilha, impressão e cartazes com código QR."
+>
+  <div class="container poster-page">
+    <Breadcrumbs items={[{ label: 'Para técnicos e parceiros' }]} />
+    <h1>Para técnicos e parceiros</h1>
+    <div class="prose">
+      <p class="lead">
+        Se trabalhas numa junta de freguesia, num centro de saúde, numa IPSS, numa escola ou numa
+        farmácia, podes usar este guia com as pessoas que atendes e divulgá-lo.
+      </p>
+      <h2>Como usar com as pessoas</h2>
+      <ul>
+        <li>
+          Responde às perguntas com a pessoa em <a href={paths.quiz}>Encontrar ajuda</a>. Não é
+          preciso conta, e as respostas ficam só no dispositivo.
+        </li>
+        <li>
+          Nos resultados e em cada ficha, <strong>Partilhar estes contactos</strong> cria uma
+          mensagem simples com nomes, telefones e ligações, pronta para WhatsApp ou SMS.
+        </li>
+        <li>
+          <strong>Imprimir ou guardar PDF</strong> cria uma folha A4 limpa, com os números bem
+          visíveis e um código QR para a página atualizada.
+        </li>
+        <li>
+          Depois da primeira visita, as páginas principais funcionam sem internet. Os números 112 e
+          144 funcionam sempre.
+        </li>
+      </ul>
+      <p>
+        Conheces um serviço que falta? <a href={paths.suggest}>Sugere-o aqui</a>. Confirmamos cada
+        serviço numa fonte oficial antes de o publicar.
+      </p>
+    </div>
+
+    <h2 id="poster-title">Cartaz para afixar</h2>
+    <p class="prose">
+      Escolhe o concelho e a necessidade (ou deixa em branco para um cartaz geral) e imprime. O
+      código QR é gerado no teu dispositivo.
+    </p>
+
+    <form class="poster-form no-print" data-poster-form hidden>
+      <div class="field">
+        <label for="poster-place">Concelho (opcional)</label>
+        <select id="poster-place" data-poster-place>
+          <option value="">Todo o país</option>
+          {groups.map((g) => (
+            <optgroup label={g.group}>
+              {g.items.map((p) => (
+                <option value={p.slug}>{p.name}</option>
+              ))}
+            </optgroup>
+          ))}
+        </select>
+      </div>
+      <div class="field">
+        <label for="poster-need">Necessidade (opcional)</label>
+        <select id="poster-need" data-poster-need>
+          <option value="">Todas</option>
+          {needs.map((c) => (
+            <option
+              value={c.slug}
+              data-name={c.name}
+              data-sensitive={c.sensitive ? '1' : undefined}
+            >
+              {c.name}
+            </option>
+          ))}
+        </select>
+      </div>
+      <fieldset class="field">
+        <legend>Tamanho</legend>
+        <label class="radio">
+          <input type="radio" name="size" value="a4" checked /> A4
+        </label>
+        <label class="radio">
+          <input type="radio" name="size" value="a5" /> A5
+        </label>
+      </fieldset>
+      <p class="notice" data-poster-sensitive hidden>
+        Num cartaz sobre violência, pensa no sítio onde o afixas: num espaço mais reservado, como
+        uma casa de banho, a pessoa pode lê-lo sem ser vista.
+      </p>
+      <button class="btn btn-primary" type="button" data-poster-print>
+        Imprimir cartaz
+      </button>
+    </form>
+
+    <section
+      class="poster a4"
+      aria-label="Pré-visualização do cartaz"
+      data-poster
+      data-origin={origin}
+      data-pairs={pairs}
+    >
+      <p class="poster-title">Precisas de ajuda?</p>
+      <p class="poster-need" data-poster-need-text>
+        Comida, casa, dinheiro, saúde e muito mais.
+      </p>
+      <p class="poster-place" data-poster-place-text>
+        Serviços de apoio em todo o país.
+      </p>
+      <div class="poster-qr">
+        <Qr url={homeUrl} label="Código QR do guia" class="poster-code" />
+        <p>Aponta a câmara do telemóvel para o código, ou escreve no navegador:</p>
+      </div>
+      <p class="poster-url">
+        <strong data-poster-url>{homeUrl.replace(/^https:\/\//, '').replace(/\/$/, '')}</strong>
+      </p>
+      <p class="poster-free">Gratuito. Sem registo. Não guarda os teus dados.</p>
+      <p class="poster-urgent">
+        Em perigo agora? Liga <strong>112</strong>.<br />
+        Emergência social: <strong>144</strong>. Chamadas gratuitas, 24 horas.
+      </p>
+    </section>
+  </div>
+</Base>
+
+<script>
+  import { initPoster } from '../scripts/poster';
+  initPoster();
+</script>
+
+<style>
+  .prose {
+    max-width: var(--measure);
+  }
+
+  .lead {
+    font-size: var(--fs-1);
+  }
+
+  h2 {
+    margin-top: var(--sp-7);
+  }
+
+  .prose li + li {
+    margin-top: var(--sp-2);
+  }
+
+  .poster-form {
+    display: grid;
+    gap: var(--sp-4);
+    max-width: var(--measure);
+    margin: var(--sp-5) 0;
+  }
+
+  .field label:not(.radio),
+  .field legend {
+    display: block;
+    font-weight: 700;
+    margin-bottom: var(--sp-2);
+  }
+
+  .field select {
+    width: 100%;
+    min-height: var(--target-min);
+    padding: var(--sp-2) var(--sp-3);
+    font: inherit;
+    color: var(--c-ink);
+    background: var(--c-surface);
+    border: 2px solid var(--c-border);
+    border-radius: var(--radius-s);
+  }
+
+  fieldset {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  .radio {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--sp-2);
+    min-height: var(--target-min);
+    margin-right: var(--sp-5);
+  }
+
+  .radio input {
+    width: 1.25rem;
+    height: 1.25rem;
+    accent-color: var(--c-primary);
+  }
+
+  /* The poster: always dark on white, like the paper it becomes. */
+  .poster {
+    max-width: 36rem;
+    margin: var(--sp-5) 0;
+    padding: var(--sp-6);
+    background: #fff;
+    color: #18302d;
+    border: 2px solid #18302d;
+    border-radius: var(--radius-m);
+  }
+
+  .poster p {
+    margin: 0 0 var(--sp-4);
+  }
+
+  .poster-title {
+    font-size: var(--fs-4);
+    font-weight: 800;
+    line-height: var(--lh-tight);
+  }
+
+  .poster-need {
+    font-size: var(--fs-2);
+    font-weight: 700;
+  }
+
+  .poster-place {
+    font-size: var(--fs-1);
+  }
+
+  .poster-qr {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--sp-4);
+    align-items: center;
+  }
+
+  .poster :global(.poster-code) {
+    width: 12rem;
+    height: 12rem;
+    flex: none;
+  }
+
+  .poster-qr p {
+    flex: 1 1 12rem;
+  }
+
+  .poster-url {
+    font-size: var(--fs-1);
+    overflow-wrap: anywhere;
+  }
+
+  .poster-urgent {
+    padding: var(--sp-4);
+    border: 3px solid #a4161a;
+    border-radius: var(--radius-s);
+    font-size: var(--fs-1);
+  }
+
+  @media print {
+    .poster {
+      max-width: none;
+      margin: 0;
+      padding: 0;
+      border: 0;
+      font-size: 18pt;
+      break-inside: avoid;
+    }
+
+    .poster p {
+      margin-bottom: 6mm;
+    }
+
+    .poster-title {
+      font-size: 56pt;
+    }
+
+    .poster-need {
+      font-size: 30pt;
+    }
+
+    .poster-place,
+    .poster-url,
+    .poster-urgent {
+      font-size: 20pt;
+    }
+
+    .poster :global(.poster-code) {
+      width: 95mm;
+      height: 95mm;
+    }
+
+    .poster.a5 {
+      font-size: 12pt;
+    }
+
+    .poster.a5 p {
+      margin-bottom: 3mm;
+    }
+
+    .poster.a5 .poster-title {
+      font-size: 30pt;
+    }
+
+    .poster.a5 .poster-need {
+      font-size: 17pt;
+    }
+
+    .poster.a5 .poster-place,
+    .poster.a5 .poster-url,
+    .poster.a5 .poster-urgent {
+      font-size: 12pt;
+    }
+
+    .poster.a5 .poster-urgent {
+      padding: 3mm;
+    }
+
+    .poster.a5 :global(.poster-code) {
+      width: 45mm;
+      height: 45mm;
+    }
+  }
+</style>
+
+<style is:global>
+  @page poster-a5 {
+    size: A5;
+    margin: 8mm;
+  }
+
+  @media print {
+    /* A named page on the body, so A5 starts on the first sheet. */
+    body:has(.poster.a5) {
+      page: poster-a5;
+    }
+
+    /* Only the poster goes to paper on this page. The site has a single stylesheet,
+       so every rule here is limited to the posters page. */
+    .poster-page > :not(.poster),
+    body:has(.poster-page) .site-header,
+    body:has(.poster-page) .site-nav,
+    body:has(.poster-page) .site-footer,
+    body:has(.poster-page) .print-footer {
+      display: none !important;
+    }
+  }
+</style>

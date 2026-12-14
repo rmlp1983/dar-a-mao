@@ -2,25 +2,39 @@
  * F2 — Questionnaire options, shared by the pages (build time) and the browser script.
  * Codes are neutral (ADR 002): ?c=a3&l=1317 says nothing to someone reading the history.
  */
+import { t, type Locale } from '../i18n';
 
-/** "Prefiro não dizer / Não sei": national resources only. */
-export const NO_PLACE = '0';
+export { NO_PLACE } from './quiz-codes';
 
 /** Question 4 (optional): only reorders and highlights, never hides help. */
 export const SITUATIONS = [
-  { id: 'criancas', label: 'Tenho crianças a cargo', audiences: ['criancas'] },
-  { id: 'idosos', label: 'Tenho 65 anos ou mais', audiences: ['idosos'] },
-  { id: 'deficiencia', label: 'Tenho deficiência', audiences: ['deficiencia'] },
-  { id: 'sem-abrigo', label: 'Estou sem casa neste momento', audiences: ['sem-abrigo'] },
-  { id: 'migrantes', label: 'Não tenho documentos portugueses', audiences: ['migrantes'] },
+  { id: 'criancas', audiences: ['criancas'] },
+  { id: 'idosos', audiences: ['idosos'] },
+  { id: 'deficiencia', audiences: ['deficiencia'] },
+  { id: 'sem-abrigo', audiences: ['sem-abrigo'] },
+  { id: 'migrantes', audiences: ['migrantes'] },
 ] as const;
+
+export const situationLabel = (id: (typeof SITUATIONS)[number]['id'], locale: Locale) =>
+  t(locale, `quiz.situation.${id}`);
 
 interface Category {
   id: string;
   code: string;
   name: string;
   quizLabel?: string | undefined;
+  en?: { name: string; quizLabel: string } | undefined;
   sensitive?: boolean | undefined;
+}
+
+/** The label of a need as a questionnaire answer, in the page language. */
+export function needLabel(c: Category, locale: Locale): string {
+  return locale === 'en' && c.en ? c.en.quizLabel : (c.quizLabel ?? c.name);
+}
+
+/** The name of a need (headings), in the page language. */
+export function needName(c: Category, locale: Locale): string {
+  return locale === 'en' && c.en ? c.en.name : c.name;
 }
 
 /** Question 2 options: every category except "emergência" (question 1 covers it). */
@@ -36,20 +50,22 @@ interface PlaceLike {
 }
 
 /** Municipalities grouped for a <select>: mainland by district, then the autonomous regions. */
-export function placeGroups<T extends PlaceLike>(places: readonly T[]) {
-  const label = (p: T) =>
-    p.region === 'acores'
-      ? 'Região Autónoma dos Açores'
-      : p.region === 'madeira'
-        ? 'Região Autónoma da Madeira'
-        : `Distrito de ${p.distrito}`;
+export function placeGroups<T extends PlaceLike>(places: readonly T[], locale: Locale = 'pt') {
+  // Mainland districts first (alphabetically), then the Azores, then Madeira.
+  const key = (p: T) =>
+    p.region === 'acores' ? '1' : p.region === 'madeira' ? '2' : `0${p.distrito}`;
+  const label = (k: string) =>
+    k === '1'
+      ? t(locale, 'place.acores')
+      : k === '2'
+        ? t(locale, 'place.madeira')
+        : t(locale, 'place.district', { name: k.slice(1) });
   const groups = new Map<string, T[]>();
-  for (const p of places) groups.set(label(p), [...(groups.get(label(p)) ?? []), p]);
-  const sortKey = (l: string) => (l.startsWith('Distrito') ? `0${l}` : `1${l}`);
+  for (const p of places) groups.set(key(p), [...(groups.get(key(p)) ?? []), p]);
   return [...groups.entries()]
-    .sort(([a], [b]) => sortKey(a).localeCompare(sortKey(b), 'pt'))
-    .map(([group, items]) => ({
-      group,
+    .sort(([a], [b]) => a.localeCompare(b, 'pt'))
+    .map(([k, items]) => ({
+      group: label(k),
       items: items.sort((a, b) => a.name.localeCompare(b.name, 'pt')),
     }));
 }

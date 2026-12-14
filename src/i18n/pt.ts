@@ -1,5 +1,10 @@
-/** Interface strings in European Portuguese (pt-PT). Plain language, B1 level. */
+/**
+ * Interface strings in European Portuguese (pt-PT). Plain language, B1 level.
+ * Placeholders in braces ({place}) are filled by t(). Content (names, descriptions,
+ * notes from the data files) is not here: it stays in Portuguese (F11).
+ */
 export const pt = {
+  // Layout
   'skip.main': 'Saltar para o conteúdo',
   'emergency.region': 'Contactos de emergência',
   'emergency.lead': 'Em perigo agora?',
@@ -10,10 +15,167 @@ export const pt = {
   'quickExit.label': 'Sair rápido',
   'quickExit.hint':
     'Sai já deste site para uma página de meteorologia. Também podes carregar duas vezes na tecla Esc.',
+  'nav.label': 'Principal',
   'nav.home': 'Início',
+  'nav.quiz': 'Encontrar ajuda',
+  'nav.benefits': 'Apoios',
+  'nav.places': 'Concelhos',
+  'nav.search': 'Pesquisar',
+  'lang.other': 'English',
+  'lang.otherLabel': 'Read this page in English',
+  'breadcrumbs.label': 'Estás aqui',
+  'offline.note':
+    'Sem internet. Estás a ver uma cópia guardada desta página, atualizada a {date}. As chamadas para o 112 e o 144 funcionam na mesma.',
   'footer.disclaimer':
     'Este site é informativo e não substitui os serviços oficiais. Não tem ligação a nenhuma entidade pública.',
   'footer.privacy': 'Não recolhemos dados sobre ti: sem contas, sem cookies, sem rastreadores.',
+  'footer.nav': 'Sobre o site',
+  'footer.about': 'Sobre',
+  'footer.howWeVerify': 'Como verificamos',
+  'footer.privacyPage': 'Privacidade',
+  'footer.accessibility': 'Acessibilidade',
+  'footer.legal': 'Aviso legal',
+  'footer.safety': 'Segurança online',
+  'footer.partners': 'Para técnicos e parceiros',
+  'footer.suggest': 'Sugerir um serviço',
+  'footer.contribute': 'Contribuir',
+  'content.ptOnly': '',
+  'print.updatedAt': 'Informação atualizada em',
+  'print.urgent': 'Em perigo: 112. Emergência social: 144. Chamadas gratuitas, 24 horas.',
+  'print.qr': 'Código QR desta página',
+
+  // Share and print
+  'share.button': 'Partilhar estes contactos',
+  'share.print': 'Imprimir ou guardar PDF',
+  'share.copyLabel': 'Copia esta mensagem:',
+
+  // 112 and 144
+  'core.112.title': 'Número Europeu de Emergência',
+  'core.112.text':
+    'Para perigo imediato: polícia, bombeiros ou ambulância. 24 horas. Chamada gratuita.',
+  'core.144.title': 'Linha Nacional de Emergência Social',
+  'core.144.text':
+    'Para situações de emergência social. 24 horas, todos os dias. Chamada gratuita.',
+
+  // Resource cards
+  'card.type.publico': 'Serviço público',
+  'card.type.autarquia': 'Câmara ou junta de freguesia',
+  'card.type.ipss': 'Instituição de solidariedade',
+  'card.type.misericordia': 'Misericórdia',
+  'card.type.ong': 'Associação',
+  'card.type.outro': 'Outra entidade',
+  'card.match': 'Indicado para a tua situação',
+  'card.details': 'Ver detalhes',
+  'card.detailsOf': ' de {name}',
+  'card.stale':
+    'Esta informação foi verificada há mais de 6 meses. Confirma antes de te deslocares.',
+  'card.verified': 'Verificado em {date}. Fonte:',
+  'channel.call': 'Ligar {number}',
+  'channel.sms': 'Enviar SMS para {number}',
+  'channel.whatsapp': 'Escrever no WhatsApp ({number})',
+  'channel.email': 'Enviar email para {address}',
+  'channel.web': 'Site oficial',
+  'channel.mapOpen': 'Abrir no mapa',
+  'channel.mapSee': 'Ver morada no mapa',
+  'channel.geo': 'Abrir na app de mapas do telemóvel',
+  'channel.accessibility': 'Acessibilidade: {text}',
+  'cost.free': 'Gratuito.',
+  'cost.paid': 'Tem custo de chamada.',
+  'cost.unknown': 'Custo por confirmar.',
+  'appointment.yes': 'Precisa de marcação.',
+  'appointment.no': 'Sem marcação.',
+  'appointment.unknown': 'Marcação: por confirmar.',
+
+  // Results
+  'results.subject': 'Resultados',
+  'results.description': 'Ajuda encontrada para a tua escolha.',
+  'results.title': 'A ajuda que encontrámos',
+  'results.change': 'Mudar respostas',
+  'results.in': 'em {place}',
+  'results.everywhere': 'em todo o país',
+  'results.group.now': 'Agora mesmo, 24 horas',
+  'results.group.local': 'Em {place}',
+  'results.group.near': 'Perto de ti',
+  'results.group.regional': 'Na tua região',
+  'results.group.national': 'Em todo o país',
+  'results.emptyLocal':
+    'Ainda não temos recursos confirmados em {place}. Estes serviços nacionais podem ajudar-te já. Conheces um serviço local?',
+  'results.suggest': 'Sugere-o aqui',
+  'results.urgent': 'Se for urgente',
+  'results.emergencyLines': 'Linhas de emergência',
+  'results.allLines': 'Ver todas as linhas de ajuda',
+  'results.none.title': 'Ainda não sabemos o que procuras',
+  'results.none.text': 'Responde a duas perguntas rápidas para veres a ajuda certa.',
+  'results.none.description': 'Encontra ajuda perto de ti.',
+
+  // Questionnaire
+  'quiz.subject': 'Encontrar ajuda',
+  'quiz.description': 'Responde a três perguntas simples e vê a quem ligar e onde pedir ajuda.',
+  'quiz.step': 'Passo {n} de 3',
+  'quiz.need.title': 'Com o que precisas de ajuda?',
+  'quiz.need.hint': 'Escolhe o que é mais importante agora.',
+  'quiz.need.multiLegend': 'Escolhe tudo aquilo em que precisas de ajuda',
+  'quiz.need.multiError': 'Escolhe pelo menos uma opção.',
+  'quiz.continue': 'Continuar',
+  'quiz.need.toggleMulti': 'Preciso de ajuda com várias coisas',
+  'quiz.urgentNote': 'Em perigo agora?',
+  'quiz.urgentLink': 'Vê as linhas de ajuda urgente',
+  'quiz.place.title': 'Onde estás?',
+  'quiz.place.label': 'Concelho',
+  'quiz.place.hint': 'Escreve o nome. Por exemplo: Vila Nova de Gaia.',
+  'quiz.place.listLabel': 'Concelhos',
+  'quiz.place.error': 'Escolhe um concelho da lista, ou carrega em «Prefiro não dizer».',
+  'quiz.place.submit': 'Ver ajuda',
+  'quiz.place.geo': 'Usar a minha localização',
+  'quiz.place.none': 'Prefiro não dizer',
+  'quiz.place.privacy':
+    'A localização é usada só neste telemóvel ou computador, para encontrar o concelho mais próximo. Não a guardamos nem a enviamos.',
+  'quiz.back': 'Voltar',
+  'quiz.refine.summary': 'Alguma destas situações se aplica? (opcional)',
+  'quiz.refine.hint': 'Serve só para pôr primeiro o que é mais indicado. Nunca esconde ajuda.',
+  'quiz.refine.legend': 'Situações',
+  'quiz.filters': 'Filtros',
+  'quiz.filter.open': 'Aberto agora',
+  'quiz.filter.noappt': 'Sem marcação',
+  'quiz.filter.phone': 'Atendimento telefónico',
+  'quiz.filteredOut': 'Nenhum resultado com estes filtros.',
+  'quiz.clearFilters': 'Limpar filtros',
+  'quiz.loadError':
+    'Não foi possível carregar os resultados. Verifica a ligação à internet. Os números de emergência acima funcionam sempre.',
+  'quiz.situation.criancas': 'Tenho crianças a cargo',
+  'quiz.situation.idosos': 'Tenho 65 anos ou mais',
+  'quiz.situation.deficiencia': 'Tenho deficiência',
+  'quiz.situation.sem-abrigo': 'Estou sem casa neste momento',
+  'quiz.situation.migrantes': 'Não tenho documentos portugueses',
+  'quiz.nojs.hint': 'Escolhe da lista. Se não quiseres dizer, escolhe a primeira opção.',
+  'quiz.nojs.none': 'Prefiro não dizer / Não sei',
+  'quiz.nojs.back': 'Voltar à pergunta anterior',
+  'quiz.nojs.description': 'Escolhe o teu concelho para ver ajuda perto de ti.',
+  'place.district': 'Distrito de {name}',
+  'place.acores': 'Região Autónoma dos Açores',
+  'place.madeira': 'Região Autónoma da Madeira',
+
+  // Urgent help
+  'urgent.subject': 'Ajuda urgente',
+  'urgent.description': 'Linhas de emergência e de ajuda em Portugal, disponíveis 24 horas.',
+  'urgent.title': 'Ajuda urgente',
+  'urgent.lead': 'Se tu ou outra pessoa estão em perigo agora, liga 112.',
+  'urgent.pending':
+    'Estamos a confirmar as outras linhas de ajuda (violência doméstica, apoio psicológico, crianças) nas fontes oficiais. Só as mostramos depois de confirmadas.',
+
+  // Home
+  'home.subject': 'Início',
+  'home.description':
+    'Diz-nos o que precisas e onde estás. Mostramos-te a quem ligar, onde ir e que documentos levar.',
+  'home.title': 'Estamos aqui para ajudar.',
+  'home.lead': 'Diz-nos o que precisas e mostramos-te onde pedir ajuda.',
+  'home.q1': 'Precisas de ajuda urgente agora?',
+  'home.a.urgent': 'Sim, estou em perigo ou alguém está',
+  'home.a.urgentSub': 'Mostramos já a quem ligar.',
+  'home.a.today': 'Preciso de ajuda hoje',
+  'home.a.todaySub': 'Comida, casa, dinheiro, saúde e mais.',
+  'home.a.info': 'Quero informação sobre apoios',
+  'home.a.infoSub': 'Vê que ajudas existem perto de ti.',
 } as const;
 
 export type UiKey = keyof typeof pt;

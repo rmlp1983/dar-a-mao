@@ -1,0 +1,55 @@
+id: cantina-exemplo-gaia
+name: Cantina Exemplo de Gaia
+shortDescription: Refeições quentes ao almoço para quem precisa (serviço fictício de teste).
+description: Serviço inventado para testar a ficha completa. Não existe.
+provider:
+  name: Associação Exemplo
+  type: ipss
+  url: https://example.org/associacao
+categories: [alimentacao]
+topics: [cantinas-sociais]
+audiences: [sem-abrigo, idosos]
+scope: concelhio
+locations:
+  - concelho: '1317'
+channels:
+  - type: phone
+    number: '220000001'
+    free: false
+    hours:
+      periods:
+        - days: [mo, tu, we, th, fr]
+          opens: '09:00'
+          closes: '17:00'
+  - type: presencial
+    address: Rua de Exemplo, 1
+    postalCode: 4400-001
+    geo: { lat: 41.12, lon: -8.61 }
+    hours:
+      periods:
+        - days: [mo, tu, we, th, fr]
+          opens: '12:00'
+          closes: '14:00'
+    requiresAppointment: false
+    accessibility: Entrada sem degraus.
+  - type: email
+    address: teste@example.org
+howToAccess:
+  - Vai ao balcão à hora de almoço.
+  - Diz que precisas de uma refeição.
+requiredDocuments:
+  - doc: documento-exemplo
+  - Comprovativo de morada recente
+languages: [pt, en]
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://example.org/fonte
+    title: Fonte de exemplo
+    accessedAt: 2026-11-01
+verification:
+  status: verificado
+  verifiedAt: 2026-11-01
+  verifiedBy: testes
+  method: site-oficial

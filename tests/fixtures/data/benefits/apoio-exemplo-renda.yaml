@@ -1,0 +1,28 @@
+id: apoio-exemplo-renda
+name: Apoio Exemplo à Renda
+summary: Apoio fictício para ajudar a pagar a renda da casa, usado só nos testes.
+whoCanApply:
+  - Pessoas com contrato de arrendamento.
+  - Pessoas com rendimentos baixos.
+whatYouGet: Uma ajuda mensal para pagar parte da renda.
+requiredDocuments:
+  - doc: documento-exemplo
+    note: De todas as pessoas da casa.
+  - Contrato de arrendamento
+howToApply:
+  - title: Junta os documentos
+  - title: Faz o pedido online
+    detail: No portal de exemplo, com a tua autenticação.
+deadlines: Podes pedir em qualquer altura.
+whereToGetHelp: [cantina-exemplo-gaia]
+changeNotice: Este apoio fictício vai ser substituído por outro no próximo ano.
+categories: [habitacao]
+sources:
+  - url: https://example.org/fonte
+    title: Fonte de exemplo
+    accessedAt: 2026-11-01
+verification:
+  status: verificado
+  verifiedAt: 2026-11-01
+  verifiedBy: testes
+  method: site-oficial

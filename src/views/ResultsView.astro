@@ -1,0 +1,57 @@
+---
+/**
+ * F3 without JavaScript: pre-built results for one need × municipality (or "não sei").
+ * Reached through /resultados?c=<code>&l=<code> (vercel.json rewrite). Neutral codes in
+ * the path too; not indexed by search engines (the readable pages are /concelho/...).
+ */
+import Base from '../layouts/Base.astro';
+import ResultsList from '../components/ResultsList.astro';
+import { getData } from '../lib/data/load';
+import { NO_PLACE, needLabel } from '../lib/quiz';
+import { selectResults } from '../lib/results';
+import { t, type Locale } from '../i18n';
+import { localized, resultsPage } from '../i18n/routes';
+
+interface Props {
+  locale: Locale;
+  l: string;
+  c: string;
+}
+const { locale, l, c } = Astro.props;
+
+const data = getData();
+const category = data.taxonomy.categories.find((x) => x.code === c)!;
+const place = l === NO_PLACE ? undefined : data.geo.concelhos.find((x) => x.code === l);
+const ranked = selectResults(data.published.resources, data.geo.concelhos, {
+  category: category.id,
+  concelho: place?.code,
+});
+const label = needLabel(category, locale);
+const where = place
+  ? t(locale, 'results.in', { place: place.name })
+  : t(locale, 'results.everywhere');
+---
+
+<Base
+  subject={t(locale, 'results.subject')}
+  description={t(locale, 'results.description')}
+  sensitive={category.sensitive ?? false}
+  locale={locale}
+  alternates={{ pt: resultsPage('pt', l, c), en: resultsPage('en', l, c) }}
+  noindex
+>
+  <div class="container">
+    <h1>{t(locale, 'results.title')}</h1>
+    <p class="summary">
+      {label}, {where}. <a href={localized.quiz[locale]}>{t(locale, 'results.change')}</a>
+    </p>
+    {locale === 'en' && ranked.length > 0 && <p>{t(locale, 'content.ptOnly')}</p>}
+    <ResultsList ranked={ranked} data={data} placeName={place?.name} locale={locale} />
+  </div>
+</Base>
+
+<style>
+  .summary {
+    font-size: var(--fs-1);
+  }
+</style>

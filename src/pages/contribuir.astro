@@ -1,0 +1,59 @@
+---
+import InfoPage from '../views/InfoPage.astro';
+import { site } from '../config/site';
+import { paths } from '../lib/paths';
+---
+
+<InfoPage
+  title="Contribuir"
+  description="Como ajudar o guia: avisar de erros, sugerir serviços, confirmar informação ou melhorar o código."
+  updated="2026-12-12"
+>
+  <p class="lead">
+    O guia só é útil se a informação estiver certa e completa. Há várias formas de ajudar, e nenhuma
+    precisa de saber programar.
+  </p>
+
+  <h2>Avisar de um erro</h2>
+  <p>
+    Em cada ficha há «Encontraste um erro?», com email e GitHub. Diz-nos o que está errado e, se
+    souberes, onde está a informação certa.
+  </p>
+
+  <h2>Sugerir um serviço que falta</h2>
+  <p>
+    Cantinas, bancos alimentares, gabinetes de apoio, linhas de ajuda:
+    <a href={paths.suggest}>sugere-o aqui</a>. Indica sempre a fonte oficial onde os dados estão
+    publicados.
+  </p>
+
+  <h2>Confirmar informação (curadoria)</h2>
+  <p>
+    Se trabalhas numa junta, câmara, IPSS ou rede social local, podes ajudar a confirmar os serviços
+    do teu concelho. Cada confirmação tem de ter uma fonte oficial e a data em que foi consultada.
+    Escreve-nos para{' '}
+    <a href={`mailto:${site.contactEmail}?subject=Curadoria`}>{site.contactEmail}</a>.
+  </p>
+
+  <h2>Divulgar</h2>
+  <p>
+    Cartazes A4 e A5 com código QR, e textos prontos para redes sociais e email, em
+    <a href={paths.partners}>Para técnicos e parceiros</a>.
+  </p>
+
+  <h2>Código e traduções</h2>
+  <p>
+    O código está no{' '}
+    <a href={site.repoUrl} rel="noopener noreferrer">
+      repositório público
+    </a>
+    . As regras são simples: nada de dados inventados, nada de rastreadores nem serviços de
+    terceiros, e tudo tem de funcionar sem JavaScript e com leitores de ecrã.
+  </p>
+
+  <h2>Por favor, nunca</h2>
+  <ul>
+    <li>Escrevas dados pessoais (teus ou de outras pessoas) em pedidos públicos.</li>
+    <li>Envies informação que não esteja publicada numa fonte oficial.</li>
+  </ul>
+</InfoPage>

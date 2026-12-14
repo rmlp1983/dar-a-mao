@@ -1,0 +1,90 @@
+---
+/**
+ * F7 — Safe browsing tips in plain language. Sensitive: neutral tab title and previews.
+ */
+import InfoPage from '../views/InfoPage.astro';
+import CoreLines from '../components/CoreLines.astro';
+import { paths } from '../lib/paths';
+---
+
+<InfoPage
+  title="Segurança online"
+  description="Dicas para usar o guia com mais segurança."
+  sensitive
+  updated="2026-12-12"
+>
+  <p class="lead">
+    Se alguém controla o teu telemóvel ou computador, estas dicas ajudam a que não saiba o que
+    procuraste. Nenhuma é perfeita: se estás em perigo, liga 112.
+  </p>
+  <CoreLines headingLevel={2} />
+
+  <h2>Sair depressa</h2>
+  <p>
+    Carrega em <strong>Sair rápido</strong>, no topo de cada página, ou na tecla Esc duas vezes. A
+    página muda para um site de meteorologia e as respostas são apagadas. O botão «Voltar» não
+    regressa aqui.
+  </p>
+
+  <h2>Navegação privada</h2>
+  <ul>
+    <li>
+      Abre uma janela privada (também chamada anónima ou InPrivate). No computador, costuma ser
+      Ctrl+Shift+N; no Firefox, Ctrl+Shift+P. No telemóvel, está no menu do navegador.
+    </li>
+    <li>
+      Quando fechas a janela privada, o navegador apaga o histórico e as cópias das páginas que
+      guardou para usar sem internet.
+    </li>
+  </ul>
+
+  <h2>Apagar o histórico</h2>
+  <ul>
+    <li>Nas definições do navegador, procura «Histórico» ou «Limpar dados de navegação».</li>
+    <li>
+      Apagar o histórico todo pode levantar suspeitas. Se for mais seguro, apaga só as páginas deste
+      site.
+    </li>
+    <li>
+      Para apagar também as cópias guardadas para usar sem internet, apaga os «dados de sites» ou
+      «cookies e dados de sites».
+    </li>
+  </ul>
+
+  <h2>Telemóvel partilhado ou controlado</h2>
+  <ul>
+    <li>
+      Se puderes, usa o telemóvel ou o computador de alguém de confiança, de uma biblioteca ou de um
+      serviço de apoio.
+    </li>
+    <li>
+      Fecha os separadores quando acabares. Confirma que não ficou o site aberto nos «separadores
+      recentes».
+    </li>
+    <li>
+      Atenção às sugestões do teclado e às pesquisas recentes, que podem mostrar o que escreveste.
+    </li>
+    <li>
+      Se instalaram uma app no teu telemóvel sem tu saberes, ela pode ver o que fazes. Um serviço de
+      apoio pode ajudar-te a verificar.
+    </li>
+  </ul>
+
+  <h2>Localização</h2>
+  <ul>
+    <li>
+      Algumas apps partilham onde estás: apps de família, de procurar o telemóvel, de mapas ou redes
+      sociais. Nas definições do telemóvel, vê que apps usam a localização e com quem a partilham.
+    </li>
+    <li>
+      Desligar a partilha de repente pode ser notado. Se tiveres medo da reação, fala primeiro com
+      um serviço de apoio.
+    </li>
+    <li>Este guia nunca envia a tua localização para lado nenhum.</li>
+  </ul>
+
+  <p>
+    Contactos de apoio: <a href="/ajuda/contactos-protecao">Contactos de proteção</a>. Mais sobre o
+    que guardamos em <a href={paths.privacy}>Privacidade</a>.
+  </p>
+</InfoPage>

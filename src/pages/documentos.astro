@@ -1,0 +1,44 @@
+---
+/** F6 — Documents people are often asked for, explained in plain language. */
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { getData } from '../lib/data/load';
+import { paths } from '../lib/paths';
+
+const data = getData();
+const docs = [...data.published.documents].sort((a, b) => a.name.localeCompare(b.name, 'pt'));
+---
+
+<Base
+  subject="Documentos"
+  description="Os documentos que costumam pedir nos serviços: o que são e onde os pedir."
+>
+  <div class="container prose">
+    <Breadcrumbs items={[{ label: 'Apoios', href: paths.benefits }, { label: 'Documentos' }]} />
+    <h1>Documentos que costumam pedir</h1>
+    {docs.length > 0 ? (
+      <ul class="links">
+        {docs.map((d) => (
+          <li>
+            <a href={paths.document(d)}>{d.name}</a>
+          </li>
+        ))}
+      </ul>
+    ) : (
+      <p class="notice">
+        Estamos a confirmar esta informação nas fontes oficiais. Só a mostramos depois de
+        confirmada.
+      </p>
+    )}
+  </div>
+</Base>
+
+<style>
+  .prose {
+    max-width: calc(var(--measure) + 2 * var(--sp-4));
+  }
+
+  .links li + li {
+    margin-top: var(--sp-3);
+  }
+</style>

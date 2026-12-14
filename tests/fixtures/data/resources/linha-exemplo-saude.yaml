@@ -1,0 +1,27 @@
+id: linha-exemplo-saude
+name: Linha Exemplo de Saúde
+shortDescription: Linha fictícia de aconselhamento, usada só nos testes automáticos.
+provider:
+  name: Serviço Público Exemplo
+  type: publico
+categories: [saude]
+scope: nacional
+channels:
+  - type: phone
+    number: '800000001'
+    free: true
+    hours: 24h
+  - type: web
+    url: https://example.org/saude
+cost: gratuito
+emergency: false
+available24h: true
+sources:
+  - url: https://example.org/fonte
+    title: Fonte de exemplo
+    accessedAt: 2026-11-01
+verification:
+  status: verificado
+  verifiedAt: 2026-11-01
+  verifiedBy: testes
+  method: site-oficial

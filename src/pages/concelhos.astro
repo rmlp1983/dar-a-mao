@@ -1,0 +1,54 @@
+---
+/** F5 — Every municipality (308), by district and autonomous region. Pure links. */
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { getData } from '../lib/data/load';
+import { paths } from '../lib/paths';
+import { placeGroups } from '../lib/quiz';
+
+const data = getData();
+const groups = placeGroups(data.geo.concelhos);
+---
+
+<Base subject="Concelhos" description="Ajuda e serviços de apoio em cada concelho de Portugal.">
+  <div class="container">
+    <Breadcrumbs items={[{ label: 'Concelhos' }]} />
+    <h1>Ajuda por concelho</h1>
+    <p class="lead">Escolhe o teu concelho para ver os serviços locais que já confirmámos.</p>
+    {groups.map((g, i) => (
+      <section aria-labelledby={`d-${i}`}>
+        <h2 id={`d-${i}`}>{g.group}</h2>
+        <ul class="columns" role="list">
+          {g.items.map((p) => (
+            <li>
+              <a href={paths.place(p)}>{p.name}</a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
+</Base>
+
+<style>
+  .lead {
+    font-size: var(--fs-1);
+  }
+
+  section {
+    margin-top: var(--sp-6);
+  }
+
+  .columns {
+    columns: 12rem;
+    gap: var(--sp-5);
+    padding: 0;
+    list-style: none;
+  }
+
+  .columns a {
+    display: inline-block;
+    min-height: var(--target-min);
+    padding-block: var(--sp-2);
+  }
+</style>

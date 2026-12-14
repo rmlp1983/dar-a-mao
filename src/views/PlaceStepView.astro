@@ -1,0 +1,96 @@
+---
+/**
+ * F2, question 3 without JavaScript: a GET form with neutral codes (ADR 002).
+ * /resultados?c=a1&l=1317 is rewritten by the host to the pre-built /r/1317/a1.
+ * With JS, people stay on /encontrar-ajuda and never reach this page.
+ */
+import Base from '../layouts/Base.astro';
+import { getData } from '../lib/data/load';
+import { NO_PLACE, placeGroups, placeLabel } from '../lib/quiz';
+import { t, type Locale, type UiKey } from '../i18n';
+import { localized, quizStep } from '../i18n/routes';
+
+interface Props {
+  locale: Locale;
+  code: string;
+}
+const { locale, code } = Astro.props;
+const L = (key: UiKey, vars?: Record<string, string | number>) => t(locale, key, vars);
+
+const data = getData();
+const places = data.geo.concelhos;
+const groups = placeGroups(places, locale);
+---
+
+<Base
+  subject={L('quiz.subject')}
+  description={L('quiz.nojs.description')}
+  locale={locale}
+  alternates={{ pt: quizStep('pt', code), en: quizStep('en', code) }}
+>
+  <div class="container step">
+    <p class="progress">{L('quiz.step', { n: 3 })}</p>
+    <h1>{L('quiz.place.title')}</h1>
+    <form method="get" action={localized.results[locale]}>
+      <input type="hidden" name="c" value={code} />
+      <label for="l">{L('quiz.place.label')}</label>
+      <p class="hint" id="l-hint">
+        {L('quiz.nojs.hint')}
+      </p>
+      <select id="l" name="l" aria-describedby="l-hint">
+        <option value={NO_PLACE}>{L('quiz.nojs.none')}</option>
+        {groups.map((g) => (
+          <optgroup label={g.group}>
+            {g.items.map((p) => (
+              <option value={p.code}>{placeLabel(p, places)}</option>
+            ))}
+          </optgroup>
+        ))}
+      </select>
+      <p class="actions">
+        <button class="btn btn-primary" type="submit">
+          {L('quiz.place.submit')}
+        </button>
+      </p>
+    </form>
+    <p>
+      <a href={localized.quiz[locale]}>{L('quiz.nojs.back')}</a>
+    </p>
+  </div>
+</Base>
+
+<style>
+  .step {
+    max-width: 44rem;
+  }
+
+  .progress,
+  .hint {
+    color: var(--c-ink-muted);
+  }
+
+  .progress {
+    font-weight: 600;
+  }
+
+  label {
+    display: block;
+    font-weight: 600;
+  }
+
+  select {
+    width: 100%;
+    max-width: 28rem;
+    min-height: var(--target-min);
+    padding: var(--sp-2) var(--sp-3);
+    border: 2px solid var(--c-border);
+    border-radius: var(--radius-s);
+    background: var(--c-surface);
+    color: var(--c-ink);
+    font: inherit;
+  }
+
+  .actions {
+    margin-top: var(--sp-5);
+  }
+</style>

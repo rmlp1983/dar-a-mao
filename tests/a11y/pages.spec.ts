@@ -10,6 +10,28 @@ const PAGES = [
   '/resultados?c=a1&l=1317',
   '/resultados',
   '/sugerir-recurso',
+  '/ajuda/comida',
+  '/ajuda/contactos-protecao',
+  '/concelhos',
+  '/concelho/vila-nova-de-gaia',
+  '/apoios',
+  '/documentos',
+  '/pesquisa',
+  '/para-tecnicos',
+  '/sem-ligacao',
+  '/en',
+  '/en/urgent-help',
+  '/en/find-help',
+  '/en/find-help/a1',
+  '/en/results?c=a1&l=1317',
+  '/en/results',
+  '/sobre',
+  '/como-verificamos',
+  '/privacidade',
+  '/acessibilidade',
+  '/aviso-legal',
+  '/contribuir',
+  '/seguranca-online',
 ];
 const SCHEMES = ['light', 'dark'] as const;
 
@@ -62,6 +84,7 @@ test.describe('questionnaire steps (with JavaScript)', () => {
     }) => {
       await page.emulateMedia({ colorScheme, reducedMotion: 'reduce' });
       await page.goto('/encontrar-ajuda');
+      await page.locator('#quiz[data-ready]').waitFor({ state: 'attached' });
       await page.getByRole('link', { name: 'Comida' }).click();
       await page.getByRole('combobox', { name: 'Concelho' }).fill('gaia');
       const check = async () => {

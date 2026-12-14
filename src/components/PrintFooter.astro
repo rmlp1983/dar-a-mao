@@ -1,0 +1,24 @@
+---
+/**
+ * F8 — Only on paper: the page address and its QR code (generated locally), so a printed
+ * list leads back to the up-to-date page. Hidden on screen.
+ */
+import Qr from './Qr.astro';
+import { t, type Locale } from '../i18n';
+
+interface Props {
+  url: string;
+  locale?: Locale;
+}
+const { url, locale = 'pt' } = Astro.props;
+const shown = url.replace(/^https:\/\//, '');
+---
+
+<aside class="print-only print-footer" aria-hidden="true">
+  <Qr url={url} label={t(locale, 'print.qr')} />
+  <p>
+    {t(locale, 'print.updatedAt')} <strong>{shown}</strong>
+    <br />
+    {t(locale, 'print.urgent')}
+  </p>
+</aside>

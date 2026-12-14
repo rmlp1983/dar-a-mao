@@ -7,20 +7,26 @@ import { parse } from 'yaml';
 import { concelhos as concelhosSchema, taxonomy as taxonomySchema } from './schema.ts';
 import { validateDataset, type DatasetResult, type RawFile } from './validate.ts';
 
+/** Reference data (taxonomy, geography): always from data/. */
 const DATA_DIR = 'data';
+/**
+ * Records (resources, benefits, documents). DATA_DIR points elsewhere only for the
+ * E2E fixtures build (tests/fixtures/data); astro.config.mjs refuses it on Vercel.
+ */
+export const RECORDS_DIR = process.env.DATA_DIR || DATA_DIR;
 
 function readYaml(path: string): unknown {
   return parse(readFileSync(path, 'utf8'));
 }
 
 function readDir(dir: string): RawFile[] {
-  const full = join(DATA_DIR, dir);
+  const full = join(RECORDS_DIR, dir);
   if (!existsSync(full)) return [];
   return readdirSync(full)
     .filter((f) => /\.ya?ml$/.test(f))
     .sort()
     .map((f) => ({
-      file: `${DATA_DIR}/${dir}/${f}`,
+      file: `${RECORDS_DIR}/${dir}/${f}`,
       expectedId: basename(f).replace(/\.ya?ml$/, ''),
       data: readYaml(join(full, f)),
     }));
@@ -54,13 +60,11 @@ export function loadDataset(): Dataset {
   if (cache) return cache;
   const taxonomy = loadTaxonomy();
   const geo = loadConcelhos();
-  const docsPath = join(DATA_DIR, 'documents.yaml');
-  const documents = existsSync(docsPath) ? ((readYaml(docsPath) as unknown[] | null) ?? []) : [];
   const date = today();
   const result = validateDataset({
     resources: readDir('resources'),
     benefits: readDir('benefits'),
-    documents,
+    documents: readDir('documents'),
     taxonomy,
     concelhos: geo.concelhos,
     today: date,

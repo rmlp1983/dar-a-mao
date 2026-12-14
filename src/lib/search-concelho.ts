@@ -52,7 +52,7 @@ export function distance(a: string, b: string, max: number): number {
 const allowed = (len: number) => (len >= 7 ? 2 : len >= 4 ? 1 : 0);
 
 /** Score of one query token against one name token: 0 exact, 1 prefix, 2+ fuzzy, Infinity none. */
-function tokenScore(q: string, n: string): number {
+export function tokenScore(q: string, n: string): number {
   if (q === n) return 0;
   if (n.startsWith(q)) return 1;
   const max = allowed(q.length);

@@ -3,8 +3,14 @@ import '../styles/base.css';
 import '../styles/print.css';
 import EmergencyBar from '../components/EmergencyBar.astro';
 import QuickExit from '../components/QuickExit.astro';
+import SiteNav from '../components/SiteNav.astro';
+import PrintFooter from '../components/PrintFooter.astro';
 import { pageTitle, site } from '../config/site';
-import { htmlLang, t, type Locale } from '../i18n';
+import { htmlDir, htmlLang, t, type Locale } from '../i18n';
+import { localized, type Alternates } from '../i18n/routes';
+import { paths } from '../lib/paths';
+import { cleanPath } from '../lib/paths';
+import { getData } from '../lib/data/load';
 
 interface Props {
   /** Page subject for the tab title, e.g. "Ajuda urgente". Neutral name always comes first. */
@@ -18,23 +24,68 @@ interface Props {
   sensitive?: boolean;
   /** Utility pages (pre-built results) stay out of search engines. */
   noindex?: boolean;
+  /**
+   * F11 — Addresses of this page in each language (src/i18n/routes.ts). Pages without
+   * one exist only in Portuguese; their language link goes to the English home page.
+   */
+  alternates?: Alternates | undefined;
 }
 
-const { subject, description, locale = 'pt', sensitive = false, noindex = false } = Astro.props;
-const title = sensitive ? pageTitle('Contactos') : pageTitle(subject);
-const ogDescription = sensitive ? 'Contactos e informação útil.' : description;
-const canonical = new URL(Astro.url.pathname, Astro.site);
+const {
+  subject,
+  description,
+  locale = 'pt',
+  sensitive = false,
+  noindex = false,
+  alternates,
+} = Astro.props;
+const title = sensitive
+  ? pageTitle(locale === 'en' ? 'Contacts' : 'Contactos')
+  : pageTitle(subject);
+const ogDescription = sensitive
+  ? locale === 'en'
+    ? 'Contacts and useful information.'
+    : 'Contactos e informação útil.'
+  : description;
+const builtOn = new Intl.DateTimeFormat(htmlLang[locale], { dateStyle: 'long' }).format(
+  new Date(`${getData().today}T12:00:00Z`),
+);
+const canonical = new URL(cleanPath(Astro.url.pathname), Astro.site);
+const other: Locale = locale === 'pt' ? 'en' : 'pt';
+const otherHref = alternates?.[other] ?? localized.home[other];
+/** Links from an English page to a page that exists only in Portuguese. */
+const ptOnly = locale === 'pt' ? {} : { hreflang: 'pt-PT' };
+const footerLinks = [
+  { href: paths.about, key: 'footer.about' },
+  { href: paths.howWeVerify, key: 'footer.howWeVerify' },
+  { href: paths.privacy, key: 'footer.privacyPage' },
+  { href: paths.accessibility, key: 'footer.accessibility' },
+  { href: paths.legal, key: 'footer.legal' },
+  { href: paths.safety, key: 'footer.safety' },
+  { href: paths.partners, key: 'footer.partners' },
+  { href: paths.suggest, key: 'footer.suggest' },
+  { href: paths.contribute, key: 'footer.contribute' },
+] as const;
 ---
 
 <!doctype html>
-<html lang={htmlLang[locale]}>
+<html lang={htmlLang[locale]} dir={htmlDir[locale]}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={ogDescription} />
     <link rel="canonical" href={canonical} />
+    {alternates && (
+      <>
+        <link rel="alternate" hreflang="pt-PT" href={new URL(alternates.pt, Astro.site)} />
+        <link rel="alternate" hreflang="en" href={new URL(alternates.en, Astro.site)} />
+        <link rel="alternate" hreflang="x-default" href={new URL(alternates.pt, Astro.site)} />
+      </>
+    )}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icon-192.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
     <meta name="theme-color" content="#f4f8f7" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0f1a19" media="(prefers-color-scheme: dark)" />
     <meta property="og:type" content="website" />
@@ -43,6 +94,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <meta property="og:site_name" content={site.neutralName} />
     <meta name="referrer" content="no-referrer" />
     {noindex && <meta name="robots" content="noindex" />}
+    <slot name="head" />
   </head>
   <body>
     <a class="skip-link" href="#main">
@@ -51,18 +103,48 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <QuickExit locale={locale} />
     <header class="site-header">
       <EmergencyBar locale={locale} />
+      <p class="offline-note" role="status" data-offline hidden>
+        {t(locale, 'offline.note', { date: builtOn })}
+      </p>
     </header>
+    <SiteNav
+      locale={locale}
+      languageLink={{
+        href: otherHref,
+        text: t(locale, 'lang.other'),
+        // Only when this very page exists in the other language.
+        label: alternates ? t(locale, 'lang.otherLabel') : undefined,
+        lang: htmlLang[other],
+      }}
+    />
     <main id="main" tabindex="-1">
       <slot />
+      <PrintFooter url={canonical.href} locale={locale} />
     </main>
     <footer class="site-footer">
       <div class="container">
         <p>{t(locale, 'footer.privacy')}</p>
         <p>{t(locale, 'footer.disclaimer')}</p>
+        <nav aria-label={t(locale, 'footer.nav')}>
+          <ul class="footer-links" role="list">
+            {footerLinks.map((l) => (
+              <li>
+                <a href={l.href} {...ptOnly}>
+                  {t(locale, l.key)}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
       </div>
     </footer>
   </body>
 </html>
+
+<script>
+  import { initApp } from '../scripts/app';
+  initApp();
+</script>
 
 <style is:global>
   @media (min-height: 36em) {
@@ -75,6 +157,15 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     html {
       scroll-padding-top: 7rem;
     }
+  }
+
+  .offline-note {
+    margin: 0;
+    padding: var(--sp-2) var(--sp-4);
+    background: var(--c-notice);
+    color: var(--c-on-notice);
+    font-size: var(--fs--1);
+    border-bottom: 1px solid var(--c-border);
   }
 
   main {
@@ -91,5 +182,19 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     border-top: 1px solid var(--c-border);
     color: var(--c-ink-muted);
     font-size: var(--fs--1);
+  }
+
+  .footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--sp-2) var(--sp-5);
+    margin: var(--sp-4) 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .footer-links a {
+    display: inline-block;
+    padding-block: var(--sp-1);
   }
 </style>

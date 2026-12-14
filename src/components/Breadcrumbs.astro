@@ -1,0 +1,55 @@
+---
+/**
+ * "Estás aqui" trail (WCAG 2.4.8 / 2.4.5 multiple ways). The current page is the last
+ * item, without a link and with aria-current.
+ */
+import { t, type Locale } from '../i18n';
+import { localized } from '../i18n/routes';
+
+interface Props {
+  items: { label: string; href?: string }[];
+  locale?: Locale;
+}
+const { items, locale = 'pt' } = Astro.props;
+---
+
+<nav class="breadcrumbs" aria-label={t(locale, 'breadcrumbs.label')}>
+  <ol>
+    <li>
+      <a href={localized.home[locale]}>{t(locale, 'nav.home')}</a>
+    </li>
+    {items.map((item, i) =>
+      item.href && i < items.length - 1 ? (
+        <li>
+          <a href={item.href}>{item.label}</a>
+        </li>
+      ) : (
+        <li aria-current="page">{item.label}</li>
+      ),
+    )}
+  </ol>
+</nav>
+
+<style>
+  .breadcrumbs ol {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--sp-1) var(--sp-2);
+    margin: 0 0 var(--sp-4);
+    padding: 0;
+    list-style: none;
+    font-size: var(--fs--1);
+    color: var(--c-ink-muted);
+  }
+
+  .breadcrumbs li + li::before {
+    content: '›';
+    margin-right: var(--sp-2);
+    color: var(--c-ink-muted);
+  }
+
+  .breadcrumbs a {
+    display: inline-block;
+    min-height: 1.5rem; /* 24 px target (WCAG 2.5.8) */
+  }
+</style>

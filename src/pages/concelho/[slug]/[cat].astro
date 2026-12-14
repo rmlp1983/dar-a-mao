@@ -1,0 +1,49 @@
+---
+/**
+ * F5 — A need in a municipality, readable URL (/concelho/vila-nova-de-gaia/comida).
+ * Built only when that municipality has at least one local service for the need;
+ * otherwise the need page and the municipality page cover it.
+ */
+import Base from '../../../layouts/Base.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import ResultsList from '../../../components/ResultsList.astro';
+import { getData } from '../../../lib/data/load';
+import { placeCategoryPairs } from '../../../lib/catalog';
+import { paths } from '../../../lib/paths';
+import { selectResults } from '../../../lib/results';
+
+export function getStaticPaths() {
+  return placeCategoryPairs(getData()).map(({ place, category }) => ({
+    params: { slug: place.slug, cat: category.slug },
+    props: { code: place.code, category: category.id },
+  }));
+}
+
+const data = getData();
+const place = data.geo.concelhos.find((c) => c.code === Astro.props.code)!;
+const cat = data.taxonomy.categories.find((c) => c.id === Astro.props.category)!;
+const ranked = selectResults(data.published.resources, data.geo.concelhos, {
+  category: cat.id,
+  concelho: place.code,
+});
+---
+
+<Base
+  subject={`${cat.name} em ${place.name}`}
+  description={`${cat.name}: serviços em ${place.name} e linhas nacionais.`}
+  sensitive={cat.sensitive}
+>
+  <div class="container">
+    <Breadcrumbs
+      items={[
+        { label: 'Concelhos', href: paths.places },
+        { label: place.name, href: paths.place(place) },
+        { label: cat.name },
+      ]}
+    />
+    <h1>
+      {cat.name} em {place.name}
+    </h1>
+    <ResultsList ranked={ranked} data={data} placeName={place.name} />
+  </div>
+</Base>

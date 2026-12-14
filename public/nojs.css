@@ -1,0 +1,4 @@
+/* Loaded only inside <noscript>: hides controls that need JavaScript (no layout shift for everyone else). */
+[data-needs-js] {
+  display: none !important;
+}

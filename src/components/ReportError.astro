@@ -1,0 +1,53 @@
+---
+/**
+ * "Reportar erro nesta ficha": email or GitHub. The subject names only the page path
+ * (neutral for sensitive pages), never anything about the person.
+ */
+import { site } from '../config/site';
+import { cleanPath } from '../lib/paths';
+
+const path = cleanPath(Astro.url.pathname);
+const subject = encodeURIComponent(`Erro na página ${path}`);
+const body = encodeURIComponent(
+  `Página: ${path}\nO que está errado (telefone, horário, morada…):\n\nOnde viste a informação certa (se souberes):\n`,
+);
+---
+
+<section class="report" aria-labelledby="report-title">
+  <h2 id="report-title">Encontraste um erro?</h2>
+  <p>
+    Se um contacto, horário ou morada estiver errado, diz-nos. Confirmamos na fonte oficial antes de
+    corrigir. Não envies dados pessoais.
+  </p>
+  <ul role="list">
+    <li>
+      <a href={`mailto:${site.contactEmail}?subject=${subject}&body=${body}`}>
+        Reportar erro nesta página por email
+      </a>
+    </li>
+    <li>
+      <a
+        href={`${site.repoUrl}/issues/new?template=informacao-errada.yml&title=${subject}&pagina=${encodeURIComponent(path)}`}
+        rel="noopener noreferrer"
+      >
+        Reportar no GitHub (precisa de conta)
+      </a>
+    </li>
+  </ul>
+</section>
+
+<style>
+  .report {
+    margin-top: var(--sp-7);
+    padding-top: var(--sp-5);
+    border-top: 1px solid var(--c-border);
+    max-width: var(--measure);
+  }
+
+  .report ul {
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: var(--sp-2);
+  }
+</style>

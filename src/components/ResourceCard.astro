@@ -9,10 +9,14 @@
  */
 import type { Resource } from '../lib/data/schema';
 import { daysBetween, STALE_DAYS } from '../lib/data/validate';
-import { describeHours, formatPhone, monthYear } from '../lib/format';
+import { formatPhone, monthYear } from '../lib/format';
+import ChannelList from './ChannelList.astro';
 import type { TimeZone } from '../lib/opening-hours';
 import '../styles/resource-card.css';
 import { cardFacts, type Group } from '../lib/results';
+import { getData } from '../lib/data/load';
+import { paths } from '../lib/paths';
+import { t, type Locale } from '../i18n';
 
 interface Props {
   resource: Resource;
@@ -20,6 +24,9 @@ interface Props {
   group?: Group;
   timeZone?: TimeZone;
   headingLevel?: 2 | 3;
+  /** Link to the full page (F4). Off on that page itself. */
+  showDetails?: boolean;
+  locale?: Locale;
 }
 const {
   resource: r,
@@ -27,32 +34,30 @@ const {
   group = 'national',
   timeZone = 'Europe/Lisbon',
   headingLevel = 3,
+  showDetails = true,
+  locale = 'pt',
 } = Astro.props;
+const detailsHref = paths.resource(r, getData().taxonomy.categories);
+const firstPhone = r.channels.find((c) => c.type === 'phone');
 const Heading = `h${headingLevel}` as 'h2' | 'h3';
 const verifiedAt = r.verification.verifiedAt!;
 const stale = daysBetween(verifiedAt, today) > STALE_DAYS;
 const facts = cardFacts(r);
 
-const TYPE_LABEL: Record<Resource['provider']['type'], string> = {
-  publico: 'Serviço público',
-  autarquia: 'Câmara ou junta de freguesia',
-  ipss: 'Instituição de solidariedade',
-  misericordia: 'Misericórdia',
-  ong: 'Associação',
-  outro: 'Outra entidade',
-};
-const costText = (free: boolean | 'desconhecido') =>
-  free === true ? 'Gratuito.' : free === false ? 'Tem custo de chamada.' : 'Custo por confirmar.';
-const appointmentText = (a: boolean | 'desconhecido') =>
-  a === true ? 'Precisa de marcação.' : a === false ? 'Sem marcação.' : 'Marcação: por confirmar.';
-const hoursAttr = (h: unknown) => JSON.stringify(h);
-const mapUrl = (address: string, postalCode: string) =>
-  `https://www.openstreetmap.org/search?query=${encodeURIComponent(`${address}, ${postalCode}`)}`;
+const typeLabel = t(locale, `card.type.${r.provider.type}`);
+/** Content from the data files is in Portuguese: say so on English pages (WCAG 3.1.2). */
+const contentLang = locale === 'pt' ? undefined : 'pt-PT';
 ---
 
 <article
   class="resource"
   data-result
+  data-share-item
+  data-share-name={r.name}
+  data-share-phone={
+    firstPhone && 'number' in firstPhone ? formatPhone(firstPhone.number) : undefined
+  }
+  data-share-url={detailsHref}
   data-id={r.id}
   data-group={group}
   data-name={r.name}
@@ -65,92 +70,31 @@ const mapUrl = (address: string, postalCode: string) =>
   data-now={r.emergency || r.available24h ? '1' : '0'}
   data-emergency={r.emergency ? '1' : '0'}
 >
-  <Heading class="resource-name">{r.name}</Heading>
+  <Heading class="resource-name" lang={contentLang}>
+    {r.name}
+  </Heading>
   <p class="resource-kind">
-    <span class="resource-badge">{TYPE_LABEL[r.provider.type]}</span> {r.provider.name}
+    <span class="resource-badge">{typeLabel}</span>{' '}
+    <span lang={contentLang}>{r.provider.name}</span>
   </p>
   <p class="resource-match" hidden>
-    Indicado para a tua situação
+    {t(locale, 'card.match')}
   </p>
-  <p class="resource-what">{r.shortDescription}</p>
-  <ul class="resource-channels" role="list">
-    {r.channels.map((c) => (
-      <li
-        class="resource-channel"
-        data-hours={'hours' in c ? hoursAttr(c.hours) : undefined}
-        data-tz={'hours' in c ? timeZone : undefined}
-      >
-        {c.type === 'phone' && (
-          <>
-            <a class="btn btn-call" href={`tel:${c.number}`}>
-              Ligar {formatPhone(c.number)}
-            </a>
-            <p class="resource-meta">
-              {c.label && <span>{c.label}. </span>}
-              {describeHours(c.hours)}. {costText(c.free)}
-            </p>
-          </>
-        )}
-        {c.type === 'sms' && (
-          <>
-            <a class="btn btn-secondary" href={`sms:${c.number}`}>
-              Enviar SMS para {formatPhone(c.number)}
-            </a>
-            <p class="resource-meta">
-              {describeHours(c.hours)}. {costText(c.free)}
-            </p>
-          </>
-        )}
-        {c.type === 'whatsapp' && (
-          <>
-            <a
-              class="btn btn-secondary"
-              href={`https://wa.me/351${c.number}`}
-              rel="noopener noreferrer"
-            >
-              Escrever no WhatsApp ({formatPhone(c.number)})
-            </a>
-            <p class="resource-meta">{describeHours(c.hours)}.</p>
-          </>
-        )}
-        {c.type === 'email' && (
-          <a class="btn btn-secondary" href={`mailto:${c.address}`}>
-            Enviar email para {c.address}
-          </a>
-        )}
-        {c.type === 'web' && (
-          <a href={c.url} rel="noopener noreferrer">
-            {c.label ?? 'Site oficial'}
-          </a>
-        )}
-        {c.type === 'presencial' && (
-          <>
-            <p class="resource-address">
-              {c.address}, {c.postalCode}
-            </p>
-            <a
-              class="btn btn-secondary"
-              href={mapUrl(c.address, c.postalCode)}
-              rel="noopener noreferrer"
-            >
-              Ver morada no mapa
-            </a>
-            <p class="resource-meta">
-              {describeHours(c.hours)}. {appointmentText(c.requiresAppointment)}
-            </p>
-          </>
-        )}
-        {'note' in c && c.note && <p class="resource-meta">{c.note}</p>}
-      </li>
-    ))}
-  </ul>
-  {stale && (
-    <p class="resource-stale">
-      Esta informação foi verificada há mais de 6 meses. Confirma antes de te deslocares.
+  <p class="resource-what" lang={contentLang}>
+    {r.shortDescription}
+  </p>
+  <ChannelList channels={r.channels} timeZone={timeZone} locale={locale} />
+  {showDetails && (
+    <p class="resource-details">
+      <a href={detailsHref} hreflang={locale === 'pt' ? undefined : 'pt-PT'}>
+        {t(locale, 'card.details')}
+        <span class="visually-hidden">{t(locale, 'card.detailsOf', { name: r.name })}</span>
+      </a>
     </p>
   )}
+  {stale && <p class="resource-stale">{t(locale, 'card.stale')}</p>}
   <p class="resource-provenance">
-    Verificado em {monthYear(verifiedAt)}. Fonte:{' '}
+    {t(locale, 'card.verified', { date: monthYear(verifiedAt, locale) })}{' '}
     {r.sources.map((s, i) => (
       <>
         {i > 0 && ', '}

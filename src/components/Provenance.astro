@@ -1,0 +1,34 @@
+---
+/** Source and verification date of a record, with the "older than 6 months" notice. */
+import type { Resource } from '../lib/data/schema';
+import { daysBetween, STALE_DAYS } from '../lib/data/validate';
+import { monthYear } from '../lib/format';
+
+interface Props {
+  record: Pick<Resource, 'sources' | 'verification'>;
+  today: string;
+}
+const { record, today } = Astro.props;
+const verifiedAt = record.verification.verifiedAt!;
+const stale = daysBetween(verifiedAt, today) > STALE_DAYS;
+---
+
+<section class="provenance" aria-labelledby="source">
+  <h2 id="source">Fonte</h2>
+  {stale && (
+    <p class="resource-stale">
+      Esta informação foi verificada há mais de 6 meses. Confirma na fonte oficial.
+    </p>
+  )}
+  <p>Verificado em {monthYear(verifiedAt)}, nas fontes oficiais:</p>
+  <ul>
+    {record.sources.map((s) => (
+      <li>
+        <a href={s.url} rel="noopener noreferrer">
+          {s.title}
+        </a>{' '}
+        (consultado em {monthYear(s.accessedAt)})
+      </li>
+    ))}
+  </ul>
+</section>

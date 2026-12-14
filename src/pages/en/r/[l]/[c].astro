@@ -1,0 +1,17 @@
+---
+/** F3 — Pre-built results without JavaScript (src/views/ResultsView.astro). */
+import ResultsView from '../../../../views/ResultsView.astro';
+import { getData } from '../../../../lib/data/load';
+import { NO_PLACE, quizCategories } from '../../../../lib/quiz';
+
+export function getStaticPaths() {
+  const data = getData();
+  const cats = quizCategories(data.taxonomy.categories);
+  const places = [NO_PLACE, ...data.geo.concelhos.map((c) => c.code)];
+  return places.flatMap((l) => cats.map((c) => ({ params: { l, c: c.code } })));
+}
+
+const { l, c } = Astro.params;
+---
+
+<ResultsView locale="en" l={l} c={c} />

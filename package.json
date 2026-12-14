@@ -17,12 +17,15 @@
     "format": "prettier --write .",
     "test": "vitest run",
     "test:e2e": "playwright test",
-    "budgets": "node scripts/check-budgets.mjs",
-    "verify": "npm run lint && npm run check && npm test && npm run data:report && npm run build && npm run budgets && npm run test:e2e",
+    "budgets": "node scripts/check-budgets.mjs dist && node scripts/precache-report.mjs dist && node scripts/check-budgets.mjs dist-fixtures --skip-missing",
+    "verify": "npm run lint && npm run check && npm test && npm run data:report && npm run build && npm run build:fixtures && npm run budgets && npm run test:e2e && npm run lighthouse && npm run apdex",
     "prepare": "husky",
     "data:report": "node scripts/data-report.mjs",
     "geo:fetch": "node scripts/fetch-geo.mjs",
-    "serve": "node scripts/serve.mjs"
+    "serve": "node scripts/serve.mjs",
+    "build:fixtures": "node scripts/build-fixtures.mjs",
+    "lighthouse": "node scripts/lighthouse.mjs dist-fixtures",
+    "apdex": "node scripts/apdex-interactions.mjs dist-fixtures"
   },
   "lint-staged": {
     "*.{js,mjs,ts,astro}": [
@@ -32,7 +35,8 @@
     "*.{css,json,md,yml,yaml}": "prettier --write"
   },
   "dependencies": {
-    "astro": "7.5.1"
+    "astro": "7.5.1",
+    "uqr": "0.1.3"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
@@ -44,6 +48,7 @@
     "eslint-plugin-astro": "3.2.3",
     "globals": "17.15.0",
     "husky": "9.1.7",
+    "lighthouse": "13.8.0",
     "lint-staged": "17.7.0",
     "prettier": "3.10.2",
     "prettier-plugin-astro": "1.1.2",

@@ -1,0 +1,261 @@
+---
+/**
+ * F4 — Full page of a resource: everything on the card plus how to access it, documents
+ * to bring (checklist, never stored), languages, accessibility, all channels with full hours,
+ * map links (no embeds), source and date, and a way to report errors.
+ * Sensitive resources get a neutral path (/recurso/c-xxxxxxxx) and a neutral tab title.
+ */
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import ChannelList from '../../components/ChannelList.astro';
+import CoreLines from '../../components/CoreLines.astro';
+import DocumentChecklist from '../../components/DocumentChecklist.astro';
+import JsonLd from '../../components/JsonLd.astro';
+import Provenance from '../../components/Provenance.astro';
+import ReportError from '../../components/ReportError.astro';
+import ShareTools from '../../components/ShareTools.astro';
+import { formatPhone } from '../../lib/format';
+import { getData } from '../../lib/data/load';
+import type { Resource } from '../../lib/data/schema';
+import { categoryById, documentItems, placeArea, resourcePath } from '../../lib/catalog';
+import { cleanPath, isSensitive, paths } from '../../lib/paths';
+import { timeZoneOf } from '../../lib/results';
+
+export function getStaticPaths() {
+  const data = getData();
+  return data.published.resources.map((r) => ({
+    params: { id: resourcePath(data, r).replace('/recurso/', '') },
+    props: { id: r.id },
+  }));
+}
+
+const data = getData();
+const r = data.published.resources.find((x) => x.id === Astro.props.id)!;
+const sensitive = isSensitive(r.categories, data.taxonomy.categories);
+const category = categoryById(data, r.categories[0]!)!;
+const tz = timeZoneOf(r, data.geo.concelhos);
+
+const TYPE_LABEL: Record<Resource['provider']['type'], string> = {
+  publico: 'Serviço público',
+  autarquia: 'Câmara ou junta de freguesia',
+  ipss: 'Instituição de solidariedade',
+  misericordia: 'Misericórdia',
+  ong: 'Associação',
+  outro: 'Outra entidade',
+};
+const COST: Record<Resource['cost'], string> = {
+  gratuito: 'Gratuito.',
+  'custo-chamada': 'O serviço é gratuito, mas a chamada pode ter custo.',
+  pago: 'Tem custo. Pergunta o valor antes.',
+  desconhecido: 'Custo por confirmar.',
+};
+const places = (r.locations ?? [])
+  .map((l) => data.geo.concelhos.find((c) => c.code === l.concelho))
+  .filter((c) => !!c);
+const area =
+  r.scope === 'nacional'
+    ? 'Todo o país.'
+    : r.scope === 'distrital'
+      ? `Distrito: ${[...new Set(places.map((p) => placeArea(p)))].join(', ')}.`
+      : r.scope === 'regional'
+        ? `Região: ${[...new Set(places.map((p) => p.nuts3 ?? placeArea(p)))].join(', ')}.`
+        : `${places.map((p) => p.name).join(', ')}.`;
+const audiences = (r.audiences ?? [])
+  .map((id) => data.taxonomy.audiences.find((a) => a.id === id)?.name)
+  .filter(Boolean);
+const languageNames = new Intl.DisplayNames(['pt-PT'], { type: 'language' });
+const languages = (r.languages ?? []).map((l) => languageNames.of(l) ?? l);
+const docs = documentItems(data, r.requiredDocuments);
+
+const telephone = (n: string) => (n.length === 9 ? `+351${n}` : n);
+const jsonLd = {
+  '@type': 'Service',
+  name: r.name,
+  description: r.shortDescription,
+  url: new URL(cleanPath(Astro.url.pathname), Astro.site).href,
+  provider: {
+    '@type':
+      r.provider.type === 'publico' || r.provider.type === 'autarquia'
+        ? 'GovernmentOrganization'
+        : 'Organization',
+    name: r.provider.name,
+    ...(r.provider.url ? { url: r.provider.url } : {}),
+  },
+  areaServed:
+    r.scope === 'nacional'
+      ? { '@type': 'Country', name: 'Portugal' }
+      : places.map((p) => ({ '@type': 'AdministrativeArea', name: p.name })),
+  ...(r.languages?.length ? { availableLanguage: r.languages } : {}),
+  availableChannel: r.channels.flatMap((c): Record<string, unknown>[] => {
+    if (c.type === 'phone')
+      return [
+        {
+          '@type': 'ServiceChannel',
+          servicePhone: { '@type': 'ContactPoint', telephone: telephone(c.number) },
+        },
+      ];
+    if (c.type === 'web') return [{ '@type': 'ServiceChannel', serviceUrl: c.url }];
+    if (c.type === 'presencial')
+      return [
+        {
+          '@type': 'ServiceChannel',
+          serviceLocation: {
+            '@type': 'Place',
+            address: {
+              '@type': 'PostalAddress',
+              streetAddress: c.address,
+              postalCode: c.postalCode,
+              addressCountry: 'PT',
+            },
+            ...(c.geo
+              ? { geo: { '@type': 'GeoCoordinates', latitude: c.geo.lat, longitude: c.geo.lon } }
+              : {}),
+          },
+        },
+      ];
+    return [];
+  }),
+};
+const firstPhone = r.channels.find((c) => c.type === 'phone');
+const hasCore = r.channels.some((c) => 'number' in c && (c.number === '112' || c.number === '144'));
+---
+
+<Base subject={r.name} description={r.shortDescription} sensitive={sensitive}>
+  <JsonLd slot="head" data={jsonLd} />
+  <div
+    class="container detail"
+    data-share-item
+    data-share-name={r.name}
+    data-share-phone={
+      firstPhone && 'number' in firstPhone ? formatPhone(firstPhone.number) : undefined
+    }
+    data-share-url={cleanPath(Astro.url.pathname)}
+  >
+    <Breadcrumbs
+      items={[{ label: category.name, href: paths.category(category) }, { label: r.name }]}
+    />
+    <h1>{r.name}</h1>
+    <p class="kind">
+      <span class="resource-badge">{TYPE_LABEL[r.provider.type]}</span>{' '}
+      {r.provider.url ? (
+        <a href={r.provider.url} rel="noopener noreferrer">
+          {r.provider.name}
+        </a>
+      ) : (
+        r.provider.name
+      )}
+    </p>
+    <p class="lead">{r.shortDescription}</p>
+    {r.description && <p>{r.description}</p>}
+
+    <dl class="facts">
+      <div>
+        <dt>Onde</dt>
+        <dd>{area}</dd>
+      </div>
+      {audiences.length > 0 && (
+        <div>
+          <dt>Para quem</dt>
+          <dd>{audiences.join(', ')}.</dd>
+        </div>
+      )}
+      <div>
+        <dt>Custo</dt>
+        <dd>{COST[r.cost]}</dd>
+      </div>
+      {languages.length > 0 && (
+        <div>
+          <dt>Línguas</dt>
+          <dd>{languages.join(', ')}.</dd>
+        </div>
+      )}
+      {(r.emergency || r.available24h) && (
+        <div>
+          <dt>Quando</dt>
+          <dd>{r.emergency ? 'Linha de emergência, 24 horas.' : 'Disponível 24 horas.'}</dd>
+        </div>
+      )}
+    </dl>
+
+    <section aria-labelledby="contact">
+      <h2 id="contact">Como contactar</h2>
+      <ChannelList channels={r.channels} timeZone={tz} detailed />
+    </section>
+
+    <ShareTools />
+
+    {r.howToAccess && r.howToAccess.length > 0 && (
+      <section aria-labelledby="access">
+        <h2 id="access">Como pedir ajuda</h2>
+        <ol class="steps">
+          {r.howToAccess.map((step) => (
+            <li>{step}</li>
+          ))}
+        </ol>
+      </section>
+    )}
+
+    {docs.length > 0 && (
+      <section aria-labelledby="docs">
+        <h2 id="docs">O que levar</h2>
+        <DocumentChecklist items={docs} idPrefix="doc" />
+      </section>
+    )}
+
+    <Provenance record={r} today={data.today} />
+
+    {!hasCore && (
+      <section aria-labelledby="urgent">
+        <h2 id="urgent">Se for urgente</h2>
+        <CoreLines headingLevel={3} />
+      </section>
+    )}
+
+    <ReportError />
+  </div>
+</Base>
+
+<script>
+  import { annotateOpenNow } from '../../scripts/open-now';
+  annotateOpenNow(document);
+</script>
+
+<style>
+  .detail {
+    max-width: calc(var(--measure) + 2 * var(--sp-4));
+  }
+
+  .kind {
+    color: var(--c-ink-muted);
+  }
+
+  .lead {
+    font-size: var(--fs-1);
+  }
+
+  .facts {
+    display: grid;
+    gap: var(--sp-3);
+    margin: var(--sp-5) 0;
+    padding: var(--sp-4);
+    background: var(--c-surface);
+    border: 1px solid var(--c-border);
+    border-radius: var(--radius-m);
+  }
+
+  .facts dt {
+    font-weight: 700;
+  }
+
+  .facts dd {
+    margin: 0;
+  }
+
+  section {
+    margin-top: var(--sp-6);
+  }
+
+  .steps li + li {
+    margin-top: var(--sp-2);
+  }
+</style>

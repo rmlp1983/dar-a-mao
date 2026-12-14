@@ -1,0 +1,33 @@
+name: Informação errada
+description: Um telefone, horário, morada ou regra de um apoio que está errado no site.
+title: 'Erro na página '
+labels: [dados, erro-reportado]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por ajudar. **Este pedido é público.** Não escrevas o teu nome, a tua situação ou outros dados pessoais.
+        Confirmamos sempre a correção numa fonte oficial antes de mudar o site.
+  - type: input
+    id: pagina
+    attributes:
+      label: Página
+      description: O endereço da página com o erro (por exemplo /recurso/…).
+    validations:
+      required: true
+  - type: textarea
+    id: errado
+    attributes:
+      label: O que está errado
+      description: Telefone, horário, morada, email, regra ou outro.
+    validations:
+      required: true
+  - type: textarea
+    id: certo
+    attributes:
+      label: Qual é a informação certa (se souberes)
+  - type: input
+    id: fonte
+    attributes:
+      label: Onde viste a informação certa
+      description: Link para o site oficial da entidade, Diário da República, Segurança Social, câmara municipal…

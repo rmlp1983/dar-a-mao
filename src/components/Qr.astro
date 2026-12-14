@@ -1,0 +1,25 @@
+---
+/** A QR code drawn as inline SVG at build time (src/lib/qr.ts). */
+import { qrPath } from '../lib/qr';
+
+interface Props {
+  url: string;
+  /** Accessible name, e.g. "Código QR para esta página". */
+  label: string;
+  class?: string;
+}
+const { url, label, class: className } = Astro.props;
+const { size, d } = qrPath(url);
+---
+
+<svg
+  class:list={['qr', className]}
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox={`0 0 ${size} ${size}`}
+  role="img"
+  aria-label={label}
+  shape-rendering="crispEdges"
+>
+  <rect width={size} height={size} fill="#fff"></rect>
+  <path d={d} fill="#000"></path>
+</svg>

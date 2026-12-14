@@ -1,0 +1,53 @@
+---
+/** Institutional pages (F12): title, breadcrumbs and readable text. Portuguese only. */
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+
+interface Props {
+  title: string;
+  description: string;
+  /** Neutral tab title and previews (pages about safety and violence). */
+  sensitive?: boolean;
+  /** Date the text was last reviewed (ISO). */
+  updated: string;
+}
+const { title, description, sensitive = false, updated } = Astro.props;
+const updatedText = new Intl.DateTimeFormat('pt-PT', { dateStyle: 'long' }).format(
+  new Date(`${updated}T12:00:00Z`),
+);
+---
+
+<Base subject={title} description={description} sensitive={sensitive}>
+  <div class="container info">
+    <Breadcrumbs items={[{ label: title }]} />
+    <h1>{title}</h1>
+    <div class="prose">
+      <slot />
+      <p class="updated">Última revisão deste texto: {updatedText}.</p>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .prose {
+    max-width: var(--measure);
+  }
+
+  .prose :global(h2) {
+    margin-top: var(--sp-7);
+  }
+
+  .prose :global(li + li) {
+    margin-top: var(--sp-2);
+  }
+
+  .prose :global(.lead) {
+    font-size: var(--fs-1);
+  }
+
+  .updated {
+    margin-top: var(--sp-7);
+    color: var(--c-ink-muted);
+    font-size: var(--fs--1);
+  }
+</style>

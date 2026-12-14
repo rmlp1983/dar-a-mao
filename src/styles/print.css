@@ -1,3 +1,11 @@
+/*
+ * F8 — Clean A4 printing: no navigation or buttons, text ≥ 12 pt, phone numbers and
+ * addresses easy to read, and the page address with a local QR code at the end.
+ */
+.print-only {
+  display: none;
+}
+
 @media print {
   @page {
     size: A4;
@@ -12,19 +20,117 @@
     background: #fff;
     color: #000;
     font-size: 12pt;
+    line-height: 1.4;
   }
 
   .no-print,
   .skip-link,
-  .quick-exit {
+  .quick-exit,
+  .site-nav,
+  .breadcrumbs,
+  .site-footer,
+  .chips,
+  .refine,
+  .report,
+  .resource-details,
+  .checklist-privacy,
+  [data-restart],
+  .btn-link {
     display: none !important;
   }
 
   .site-header {
     position: static !important;
+    background: #fff !important;
+    color: #000 !important;
+    border-bottom: 2pt solid #000;
+  }
+
+  .site-header * {
+    color: #000 !important;
+    background: #fff !important;
+    border-color: #000 !important;
+  }
+
+  main {
+    padding: 0 !important;
+  }
+
+  h1 {
+    font-size: 20pt;
+  }
+
+  h2 {
+    font-size: 15pt;
+    break-after: avoid;
+  }
+
+  h3 {
+    font-size: 13pt;
+    break-after: avoid;
   }
 
   a {
     color: #000;
+  }
+
+  /* Buttons become plain, bold text: "Ligar 220 000 001" still reads well on paper. */
+  .btn {
+    display: inline;
+    min-height: 0;
+    padding: 0;
+    border: 0;
+    background: none !important;
+    color: #000 !important;
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .btn svg {
+    display: none;
+  }
+
+  .resource,
+  .core-card,
+  .facts {
+    break-inside: avoid;
+    border: 1pt solid #000 !important;
+    background: #fff !important;
+    box-shadow: none !important;
+  }
+
+  .notice,
+  .resource-stale {
+    border: 1pt solid #000 !important;
+    background: #fff !important;
+    color: #000 !important;
+  }
+
+  .open-status {
+    display: none !important; /* "aberto agora" is only true at the moment of printing */
+  }
+
+  .print-only {
+    display: block;
+  }
+
+  .print-footer {
+    display: flex;
+    gap: 6mm;
+    align-items: center;
+    margin-top: 10mm;
+    padding-top: 4mm;
+    border-top: 1pt solid #000;
+    break-inside: avoid;
+  }
+
+  .print-footer .qr {
+    flex: none;
+    width: 30mm;
+    height: 30mm;
+  }
+
+  .print-footer p {
+    margin: 0;
   }
 }

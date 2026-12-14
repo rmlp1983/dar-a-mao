@@ -101,6 +101,15 @@ export const verification = z.strictObject({
 
 const slugId = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'Use a lowercase slug (a-z, 0-9, -)');
 
+/**
+ * A document people must bring: a reference to data/documents/<id>.yaml (linked to its
+ * page once published), or a plain description for one-off items.
+ */
+export const documentRef = z.union([
+  z.strictObject({ doc: slugId, note: z.string().max(200).optional() }),
+  z.string().min(3).max(200),
+]);
+
 export const resource = z
   .object({
     id: slugId,
@@ -121,13 +130,19 @@ export const resource = z
     locations: z.array(z.object({ concelho: z.string().regex(/^\d{4}$/) })).optional(),
     channels: z.array(channel).min(1),
     howToAccess: z.array(z.string()).optional(),
-    requiredDocuments: z.array(z.string()).optional(),
+    requiredDocuments: z.array(documentRef).optional(),
     languages: z.array(z.string().regex(/^[a-z]{2}$/)).optional(),
     cost: z.enum(['gratuito', 'custo-chamada', 'pago', 'desconhecido']),
     emergency: z.boolean(),
     available24h: z.boolean(),
     sources: z.array(source),
     verification,
+    /**
+     * Physical safety: in a sensitive category (protection from violence), an address is
+     * published only when this is true, i.e. the official source itself publishes it.
+     * Shelter addresses are confidential by law and must never be added.
+     */
+    addressIsPublic: z.boolean().optional(),
     /** Internal notes, never published. */
     notes: z.string().optional(),
   })
@@ -145,12 +160,21 @@ export const benefit = z
     name: z.string().min(3),
     summary: z.string().min(10).max(300),
     whoCanApply: z.array(z.string()).min(1),
+    /** Describes what you get, never exact amounts (they change; the source has them). */
     whatYouGet: z.string().min(10),
-    requiredDocuments: z.array(z.string()),
-    howToApply: z.array(z.object({ title: z.string(), detail: z.string().optional() })).min(1),
+    requiredDocuments: z.array(documentRef),
+    howToApply: z
+      .array(z.strictObject({ title: z.string().min(3), detail: z.string().optional() }))
+      .min(1),
+    /** Automatic benefits need no request: the page says so above the steps. */
+    automatic: z.boolean().default(false),
     deadlines: z.string().optional(),
+    /** Resource ids where people can get help with the request. */
     whereToGetHelp: z.array(z.string()).optional(),
+    /** Announced change shown first, e.g. a benefit being replaced. Its source goes in `sources`. */
+    changeNotice: z.string().min(10).max(400).optional(),
     categories: z.array(z.string()).min(1),
+    audiences: z.array(z.string()).optional(),
     sources: z.array(source),
     verification,
     notes: z.string().optional(),
@@ -164,7 +188,10 @@ export const document = z
     plainExplanation: z.string().min(10),
     whereToGet: z.string().optional(),
     alternatives: z.string().optional(),
-    sources: z.array(source).optional(),
+    cost: z.string().max(200).optional(),
+    sources: z.array(source),
+    verification,
+    notes: z.string().optional(),
   })
   .strict();
 
@@ -184,6 +211,8 @@ export const taxonomy = z
           code: z.string().regex(/^[a-z]\d$/),
           name: z.string(),
           quizLabel: z.string(),
+          /** F11 — English labels for the interface (the questionnaire and results). */
+          en: z.strictObject({ name: z.string().min(2), quizLabel: z.string().min(2) }),
           sensitive: z.boolean().default(false),
           quizOnly: z.boolean().default(false),
           synonyms: z.array(z.string()).default([]),
@@ -227,6 +256,7 @@ export const concelhos = z.object({
 export type Resource = z.infer<typeof resource>;
 export type Benefit = z.infer<typeof benefit>;
 export type Document = z.infer<typeof document>;
+export type DocumentRef = z.infer<typeof documentRef>;
 export type Taxonomy = z.infer<typeof taxonomy>;
 export type Category = Taxonomy['categories'][number];
 export type Concelho = z.infer<typeof concelhos>['concelhos'][number];

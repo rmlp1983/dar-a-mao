@@ -1,0 +1,188 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../config/site';
+import { t, type Locale } from '../i18n';
+import { alternatesFor, localized } from '../i18n/routes';
+import { paths } from '../lib/paths';
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const L = (key: Parameters<typeof t>[1]) => t(locale, key);
+/** "Quero informação sobre apoios": the benefit guides, or the questionnaire in English. */
+const infoHref = locale === 'pt' ? paths.benefits : localized.quiz.en;
+---
+
+<Base
+  subject={L('home.subject')}
+  description={L('home.description')}
+  locale={locale}
+  alternates={alternatesFor('home')}
+>
+  <section class="hero container" aria-labelledby="hero-title">
+    <div class="hero-text">
+      <p class="brand">{site.projectName}</p>
+      <h1 id="hero-title">{L('home.title')}</h1>
+      <p class="lead">{L('home.lead')}</p>
+    </div>
+    <svg
+      class="hero-art"
+      aria-hidden="true"
+      viewBox="0 0 240 180"
+      width="240"
+      height="180"
+      focusable="false"
+    >
+      <circle class="art-sun" cx="120" cy="90" r="78"></circle>
+      <path
+        class="art-hand art-hand-a"
+        d="M28 118c26-4 44-18 62-34 9-8 20-9 27-2 6 6 4 15-3 21l-13 11"
+      ></path>
+      <path
+        class="art-hand art-hand-b"
+        d="M212 62c-26 4-44 18-62 34-9 8-20 9-27 2-6-6-4-15 3-21l13-11"
+      ></path>
+    </svg>
+  </section>
+
+  <section class="container q1" aria-labelledby="q1-title">
+    <p class="progress">{t(locale, 'quiz.step', { n: 1 })}</p>
+    <h2 id="q1-title">{L('home.q1')}</h2>
+    <ul class="answers" role="list">
+      <li>
+        <a class="answer answer-urgent" href={localized.urgent[locale]}>
+          <span class="answer-title">{L('home.a.urgent')}</span>
+          <span class="answer-sub">{L('home.a.urgentSub')}</span>
+        </a>
+      </li>
+      <li>
+        <a class="answer answer-main" href={localized.quiz[locale]}>
+          <span class="answer-title">{L('home.a.today')}</span>
+          <span class="answer-sub">{L('home.a.todaySub')}</span>
+        </a>
+      </li>
+      <li>
+        <a class="answer" href={infoHref}>
+          <span class="answer-title">{L('home.a.info')}</span>
+          <span class="answer-sub">{L('home.a.infoSub')}</span>
+        </a>
+      </li>
+    </ul>
+  </section>
+</Base>
+
+<style>
+  .hero {
+    display: grid;
+    gap: var(--sp-5);
+    align-items: center;
+  }
+
+  .brand {
+    margin-bottom: var(--sp-2);
+    color: var(--c-primary);
+    font-weight: 700;
+  }
+
+  h1 {
+    font-size: clamp(var(--fs-3), 7vw, var(--fs-4));
+  }
+
+  .lead {
+    font-size: var(--fs-1);
+  }
+
+  .hero-art {
+    justify-self: center;
+    width: min(240px, 70%);
+  }
+
+  .art-sun {
+    fill: var(--c-accent);
+    opacity: 0.28;
+  }
+
+  .art-hand {
+    fill: none;
+    stroke-width: 9;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .art-hand-a {
+    stroke: var(--c-primary);
+  }
+
+  .art-hand-b {
+    stroke: var(--c-ink);
+  }
+
+  .q1 {
+    margin-top: var(--sp-6);
+  }
+
+  .progress {
+    color: var(--c-ink-muted);
+    font-weight: 600;
+  }
+
+  .q1 h2 {
+    font-size: var(--fs-2);
+  }
+
+  .answers {
+    display: grid;
+    gap: var(--sp-3);
+    max-width: var(--measure);
+    margin: var(--sp-4) 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .answer {
+    display: grid;
+    gap: var(--sp-1);
+    min-height: calc(var(--target-min) + var(--sp-4));
+    padding: var(--sp-4) var(--sp-5);
+    background: var(--c-surface);
+    border: 2px solid var(--c-border);
+    border-radius: var(--radius-m);
+    color: var(--c-ink);
+    text-decoration: none;
+  }
+
+  .answer:hover {
+    border-color: var(--c-primary);
+  }
+
+  .answer-title {
+    font-size: var(--fs-1);
+    font-weight: 700;
+  }
+
+  .answer-sub {
+    color: var(--c-ink-muted);
+  }
+
+  .answer-main {
+    background: var(--c-accent);
+    border-color: var(--c-accent);
+    color: var(--c-on-accent);
+  }
+
+  .answer-main .answer-sub {
+    color: var(--c-on-accent);
+  }
+
+  .answer-urgent {
+    border-color: var(--c-emergency);
+    border-left-width: 0.5rem;
+  }
+
+  @media (min-width: 48rem) {
+    .hero {
+      grid-template-columns: 3fr 2fr;
+    }
+  }
+</style>

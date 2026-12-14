@@ -39,10 +39,14 @@ jobs:
           set -o pipefail
           npm run --silent data:report | tee -a "$GITHUB_STEP_SUMMARY"
       - run: npm run build
+      - name: Build with the fake test records (E2E of pages that need data)
+        run: npm run build:fixtures
       - name: Performance budgets and CSP guards
         run: npm run budgets
       - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e
+      - name: Lighthouse (≥ 98 in every category) and lab Apdex (≥ 0.94)
+        run: npm run lighthouse && npm run apdex
       - if: failure()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:

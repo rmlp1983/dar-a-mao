@@ -1,0 +1,30 @@
+/**
+ * F11 — Pages that exist in both languages, and the address of each version. Pages not
+ * listed here exist only in Portuguese. Used for hreflang links and the language switch.
+ */
+import type { Locale } from './index';
+
+export const localized = {
+  home: { pt: '/', en: '/en' },
+  urgent: { pt: '/ajuda-urgente', en: '/en/urgent-help' },
+  quiz: { pt: '/encontrar-ajuda', en: '/en/find-help' },
+  results: { pt: '/resultados', en: '/en/results' },
+} as const satisfies Record<string, Record<Locale, string>>;
+
+export type LocalizedPage = keyof typeof localized;
+export type Alternates = Record<Locale, string>;
+
+/** Question 3 without JavaScript. */
+export const quizStep = (locale: Locale, code: string): string =>
+  `${localized.quiz[locale]}/${code}`;
+
+/** Pre-built results without JavaScript (the host rewrites /resultados?c=&l= to these). */
+export const resultsPage = (locale: Locale, l: string, c: string): string =>
+  locale === 'pt' ? `/r/${l}/${c}` : `/en/r/${l}/${c}`;
+
+/** The data file with all result cards, in the language of the interface. */
+export const cardsFile: Record<Locale, string> = { pt: '/d/cartoes', en: '/d/cards-en' };
+
+export function alternatesFor(page: LocalizedPage): Alternates {
+  return localized[page];
+}

@@ -1,14 +1,8 @@
 ---
-/**
- * F3 without JavaScript: pre-built results for each need × municipality (and "não sei").
- * Reached through /resultados?c=<code>&l=<code> (vercel.json rewrite). Neutral codes
- * in the path too; not indexed by search engines (readable pages come in phase 4).
- */
-import Base from '../../../layouts/Base.astro';
-import ResultsList from '../../../components/ResultsList.astro';
+/** F3 — Pre-built results without JavaScript (src/views/ResultsView.astro). */
+import ResultsView from '../../../views/ResultsView.astro';
 import { getData } from '../../../lib/data/load';
 import { NO_PLACE, quizCategories } from '../../../lib/quiz';
-import { selectResults } from '../../../lib/results';
 
 export function getStaticPaths() {
   const data = getData();
@@ -17,35 +11,7 @@ export function getStaticPaths() {
   return places.flatMap((l) => cats.map((c) => ({ params: { l, c: c.code } })));
 }
 
-const data = getData();
 const { l, c } = Astro.params;
-const category = data.taxonomy.categories.find((x) => x.code === c)!;
-const place = l === NO_PLACE ? undefined : data.geo.concelhos.find((x) => x.code === l);
-const ranked = selectResults(data.published.resources, data.geo.concelhos, {
-  category: category.id,
-  concelho: place?.code,
-});
-const label = category.quizLabel ?? category.name;
 ---
 
-<Base
-  subject="Resultados"
-  description="Ajuda encontrada para a tua escolha."
-  sensitive={category.sensitive ?? false}
-  noindex
->
-  <div class="container">
-    <h1>A ajuda que encontrámos</h1>
-    <p class="summary">
-      {label}, {place ? `em ${place.name}` : 'em todo o país'}.{' '}
-      <a href="/encontrar-ajuda">Mudar respostas</a>
-    </p>
-    <ResultsList ranked={ranked} data={data} placeName={place?.name} />
-  </div>
-</Base>
-
-<style>
-  .summary {
-    font-size: var(--fs-1);
-  }
-</style>
+<ResultsView locale="pt" l={l} c={c} />

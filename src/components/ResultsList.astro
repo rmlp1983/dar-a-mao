@@ -7,21 +7,29 @@ import type { Dataset } from '../lib/data/load';
 import { GROUP_ORDER, hasNoLocal, timeZoneOf, type Group, type Ranked } from '../lib/results';
 import CoreLines from './CoreLines.astro';
 import ResourceCard from './ResourceCard.astro';
+import ShareTools from './ShareTools.astro';
+import { t, type Locale } from '../i18n';
+import { localized } from '../i18n/routes';
+import { paths } from '../lib/paths';
 
 interface Props {
   ranked: Ranked[];
   data: Dataset;
   /** Municipality name, or undefined when the person preferred not to say. */
   placeName?: string | undefined;
+  locale?: Locale;
 }
-const { ranked, data, placeName } = Astro.props;
+const { ranked, data, placeName, locale = 'pt' } = Astro.props;
 
 const TITLES: Record<Group, string> = {
-  now: 'Agora mesmo, 24 horas',
-  local: placeName ? `Em ${placeName}` : 'Perto de ti',
-  regional: 'Na tua região',
-  national: 'Em todo o país',
+  now: t(locale, 'results.group.now'),
+  local: placeName
+    ? t(locale, 'results.group.local', { place: placeName })
+    : t(locale, 'results.group.near'),
+  regional: t(locale, 'results.group.regional'),
+  national: t(locale, 'results.group.national'),
 };
+const ptOnly = locale === 'pt' ? {} : { hreflang: 'pt-PT' };
 const numbers = new Set(
   ranked.flatMap((x) => x.resource.channels.flatMap((c) => ('number' in c ? [c.number] : []))),
 );
@@ -34,8 +42,11 @@ const noLocal = placeName !== undefined && hasNoLocal(ranked);
 <div class="results" data-results data-count={ranked.length}>
   {noLocal && (
     <p class="notice empty-local" data-empty-local>
-      Ainda não temos recursos confirmados em {placeName}. Estes serviços nacionais podem ajudar-te
-      já. Conheces um serviço local? <a href="/sugerir-recurso">Sugere-o aqui</a>.
+      {t(locale, 'results.emptyLocal', { place: placeName })}{' '}
+      <a href={paths.suggest} {...ptOnly}>
+        {t(locale, 'results.suggest')}
+      </a>
+      .
     </p>
   )}
   {groups.map(({ g, items }) => (
@@ -49,19 +60,28 @@ const noLocal = placeName !== undefined && hasNoLocal(ranked);
               today={data.today}
               group={g}
               timeZone={timeZoneOf(x.resource, data.geo.concelhos)}
+              locale={locale}
             />
           </li>
         ))}
       </ul>
     </section>
   ))}
+  {ranked.length > 0 && <ShareTools locale={locale} />}
   <section class="group" data-group-section="core" aria-labelledby="grp-core">
     <h2 id="grp-core">
-      {numbers.has('112') && numbers.has('144') ? 'Se for urgente' : 'Linhas de emergência'}
+      {numbers.has('112') && numbers.has('144')
+        ? t(locale, 'results.urgent')
+        : t(locale, 'results.emergencyLines')}
     </h2>
-    <CoreLines show112={!numbers.has('112')} show144={!numbers.has('144')} headingLevel={3} />
+    <CoreLines
+      show112={!numbers.has('112')}
+      show144={!numbers.has('144')}
+      headingLevel={3}
+      locale={locale}
+    />
     <p>
-      <a href="/ajuda-urgente">Ver todas as linhas de ajuda</a>
+      <a href={localized.urgent[locale]}>{t(locale, 'results.allLines')}</a>
     </p>
   </section>
 </div>
