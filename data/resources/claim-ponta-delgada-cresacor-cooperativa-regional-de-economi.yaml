@@ -1,0 +1,37 @@
+id: claim-ponta-delgada-cresacor-cooperativa-regional-de-economi
+name: CLAIM — Cresaçor Cooperativa Regional de Economia Solidária
+shortDescription: Centro de apoio a migrantes. Dá informação e apoio em todo o processo de acolhimento e integração.
+provider:
+  name: Cresaçor Cooperativa Regional de Economia Solidária
+  type: outro
+categories:
+  - migrantes
+audiences:
+  - migrantes
+scope: concelhio
+locations:
+  - concelho: '4203'
+channels:
+  - type: email
+    address: cresacor@cresacor.pt
+  - type: presencial
+    address: Rua Dona Maria José Borges, 137
+    postalCode: 9500-466
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Escreve por email antes de ir, para saber o horário e se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://aima.gov.pt/pt/claim
+    title: AIMA — Centros Locais de Apoio à Integração de Migrantes (CLAIM)
+    accessedAt: 2026-12-14
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: Generated 2026-12-14 from the AIMA CLAIM list (name, address, postal code, email exactly as listed). Municipality from the postal locality "Ponta delgada". No phone or hours on the list.

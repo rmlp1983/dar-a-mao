@@ -1,0 +1,37 @@
+id: claim-aveiro-casa-vera-cruz
+name: CLAIM — Casa Vera Cruz
+shortDescription: Centro de apoio a migrantes. Dá informação e apoio em todo o processo de acolhimento e integração.
+provider:
+  name: Casa Vera Cruz
+  type: outro
+categories:
+  - migrantes
+audiences:
+  - migrantes
+scope: concelhio
+locations:
+  - concelho: '0105'
+channels:
+  - type: email
+    address: claim.aveiro@casaveracruz.pt
+  - type: presencial
+    address: Praceta Dr. Alberto Souto, 14
+    postalCode: 3800-147
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Escreve por email antes de ir, para saber o horário e se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://aima.gov.pt/pt/claim
+    title: AIMA — Centros Locais de Apoio à Integração de Migrantes (CLAIM)
+    accessedAt: 2026-12-14
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: Generated 2026-12-14 from the AIMA CLAIM list (name, address, postal code, email exactly as listed). Municipality from the postal locality "Aveiro". No phone or hours on the list.
