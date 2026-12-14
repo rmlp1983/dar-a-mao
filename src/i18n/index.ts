@@ -2,11 +2,14 @@ import { en } from './en';
 import { fill } from './fill';
 import { pt, type UiKey } from './pt';
 
+/** Languages the pages are built in. */
 export type Locale = 'pt' | 'en';
 export type { UiKey };
 
+/** Every language, Portuguese first (the default). */
 export const LOCALES: readonly Locale[] = ['pt', 'en'];
 
+/** Page dictionaries, by language. */
 const dictionaries: Record<Locale, Record<UiKey, string>> = { pt, en };
 
 /** BCP 47 tag for the `lang` attribute. */
@@ -19,6 +22,7 @@ export const htmlLang: Record<Locale, string> = { pt: 'pt-PT', en: 'en' };
  */
 export const htmlDir: Record<Locale, 'ltr' | 'rtl'> = { pt: 'ltr', en: 'ltr' };
 
+/** An interface string in a language, with its {placeholders} filled. */
 export function t(locale: Locale, key: UiKey, vars?: Record<string, string | number>): string {
   return fill(dictionaries[locale][key], vars);
 }

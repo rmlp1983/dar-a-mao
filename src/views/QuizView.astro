@@ -18,15 +18,19 @@ import { t, type Locale, type UiKey } from '../i18n';
 import { alternatesFor, cardsFile, localized, quizStep } from '../i18n/routes';
 
 interface Props {
+  /** Page language. */
   locale: Locale;
 }
 const { locale } = Astro.props;
+// Shorthand for an interface string in the page language.
 const L = (key: UiKey, vars?: Record<string, string | number>) => t(locale, key, vars);
 
 const data = getData();
+// Question 2 options: every need except emergencies (question 1 covers them).
 const options = quizCategories(data.taxonomy.categories);
 /** [code, id, label] for the browser script. */
 const categoryMap = JSON.stringify(options.map((c) => [c.code, c.id, needLabel(c, locale)]));
+/** [situation id, audiences] for the browser script (question 4). */
 const situationMap = JSON.stringify(SITUATIONS.map((s) => [s.id, s.audiences]));
 ---
 

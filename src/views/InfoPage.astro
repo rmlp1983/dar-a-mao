@@ -4,7 +4,9 @@ import Base from '../layouts/Base.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 
 interface Props {
+  /** Page heading and tab subject. */
   title: string;
+  /** Meta description. */
   description: string;
   /** Neutral tab title and previews (pages about safety and violence). */
   sensitive?: boolean;
@@ -12,6 +14,7 @@ interface Props {
   updated: string;
 }
 const { title, description, sensitive = false, updated } = Astro.props;
+// "14 de dezembro de 2026", shown under the title.
 const updatedText = new Intl.DateTimeFormat('pt-PT', { dateStyle: 'long' }).format(
   new Date(`${updated}T12:00:00Z`),
 );

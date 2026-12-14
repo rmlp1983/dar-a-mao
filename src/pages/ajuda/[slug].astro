@@ -19,6 +19,7 @@ import {
 } from '../../lib/catalog';
 import { paths } from '../../lib/paths';
 
+/** One page per need, at its slug. */
 export function getStaticPaths() {
   return listedCategories(getData()).map((c) => ({
     params: { slug: c.slug },
@@ -26,17 +27,21 @@ export function getStaticPaths() {
   }));
 }
 
+// The need of this page and what answers it.
 const data = getData();
 const cat = data.taxonomy.categories.find((c) => c.id === Astro.props.id)!;
 const national = nationalFor(data, cat.id);
 const benefits = benefitsFor(data, cat.id);
+// Municipalities with local services for this need, by name.
 const places = placeCategoryPairs(data)
   .filter((p) => p.category.id === cat.id)
   .map((p) => p.place)
   .sort((a, b) => a.name.localeCompare(b.name, 'pt'));
+// Numbers already listed, so the 112/144 cards are not repeated.
 const numbers = new Set(
   national.flatMap((r) => r.channels.flatMap((c) => ('number' in c ? [c.number] : []))),
 );
+// Nothing published yet for this need: show the empty-state message.
 const empty = national.length === 0 && benefits.length === 0 && places.length === 0;
 ---
 

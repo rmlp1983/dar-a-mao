@@ -1,9 +1,11 @@
 /** F9 — Offline after the first visit (service worker, ADR 003). */
 import { expect, test, type Page } from '@playwright/test';
 
+/** Waits until the service worker has cached the pages needed offline and controls the page. */
 async function waitForPrecache(page: Page) {
   await page.evaluate(async () => {
     await navigator.serviceWorker.ready;
+    // Pages the offline tests open.
     const needed = [
       '/ajuda-urgente',
       '/encontrar-ajuda',

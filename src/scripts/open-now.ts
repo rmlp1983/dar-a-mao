@@ -5,6 +5,7 @@
 import { clientLocale } from '../i18n/client';
 import { openStatus, statusLabel, type Hours, type TimeZone } from '../lib/opening-hours';
 
+/** Writes the open/closed status next to every element with opening hours (data-hours). */
 export function annotateOpenNow(root: ParentNode, now: Date = new Date()): void {
   const locale = clientLocale();
   for (const el of root.querySelectorAll<HTMLElement>('[data-hours]')) {
@@ -16,6 +17,7 @@ export function annotateOpenNow(root: ParentNode, now: Date = new Date()): void 
     }
     const status = openStatus(hours, now, (el.dataset.tz as TimeZone) ?? 'Europe/Lisbon');
     if (status.kind === 'unknown') continue;
+    // Reuse the badge on a second pass (e.g. after the results are rebuilt).
     let badge = el.querySelector<HTMLElement>('.open-status');
     if (!badge) {
       badge = document.createElement('span');
@@ -24,6 +26,7 @@ export function annotateOpenNow(root: ParentNode, now: Date = new Date()): void 
     }
     badge.dataset.kind = status.kind;
     badge.textContent = statusLabel(status, locale);
+    // Read by the "Aberto agora" filter in the questionnaire.
     el.dataset.open = status.kind === 'open' ? '1' : '0';
   }
 }

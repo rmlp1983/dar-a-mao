@@ -8,9 +8,12 @@
 import type { Resource } from './data/schema';
 import type { TimeZone } from './opening-hours';
 
+/** Result sections: lines for right now, local, district/regional and national. */
 export type Group = 'now' | 'local' | 'regional' | 'national';
+/** The order the sections are shown in. */
 export const GROUP_ORDER: Group[] = ['now', 'local', 'regional', 'national'];
 
+/** The municipality fields the ranking needs. */
 export interface GeoPlace {
   code: string;
   distrito: string;
@@ -20,6 +23,7 @@ export interface GeoPlace {
   timezone: string;
 }
 
+/** What the person chose in the questionnaire. */
 export interface Selection {
   /** Category id from the taxonomy, or "outra" for anything. */
   category: string;
@@ -27,11 +31,13 @@ export interface Selection {
   concelho?: string | undefined;
 }
 
+/** A resource and the section it goes in. */
 export interface Ranked {
   resource: Resource;
   group: Group;
 }
 
+/** Scopes that serve named municipalities only. */
 const LOCAL_SCOPES = new Set(['concelhio', 'freguesia']);
 
 /**
@@ -48,22 +54,26 @@ export function groupOf(
   if (LOCAL_SCOPES.has(r.scope)) return r.codes.includes(place.code) ? 'local' : null;
   // District or regional resources: match on the district (distrital) or NUTS III (regional).
   const places = r.codes.map((c) => byCode.get(c)).filter((p): p is GeoPlace => !!p);
+  // The area that must match: the district for "distrital", otherwise NUTS III or the region.
   const area = (p: GeoPlace) =>
     r.scope === 'distrital' ? p.distrito : (p.nuts3 ?? p.region ?? p.distrito);
   return places.some((p) => area(p) === area(place)) ? 'regional' : null;
 }
 
+/** The fields used to sort results. */
 export interface Sortable {
   group: Group;
   emergency: boolean;
   name: string;
 }
 
+/** Sorts results: by section, then emergency lines first, then by name. */
 export const compareRanked = (a: Sortable, b: Sortable) =>
   GROUP_ORDER.indexOf(a.group) - GROUP_ORDER.indexOf(b.group) ||
   Number(b.emergency) - Number(a.emergency) ||
   a.name.localeCompare(b.name, 'pt');
 
+/** The resources that answer a selection, in the order they are shown. */
 export function selectResults(
   resources: readonly Resource[],
   geo: readonly GeoPlace[],
@@ -71,6 +81,7 @@ export function selectResults(
 ): Ranked[] {
   const byCode = new Map(geo.map((g) => [g.code, g]));
   const place = sel.concelho ? byCode.get(sel.concelho) : undefined;
+  // "outra" (something else) matches every need.
   const relevant = (r: Resource) => sel.category === 'outra' || r.categories.includes(sel.category);
 
   const ranked: Ranked[] = [];
@@ -82,8 +93,10 @@ export function selectResults(
       byCode,
     );
     if (!g) continue;
+    // Emergency and 24-hour lines go to the top section, whatever their scope.
     ranked.push({ resource: r, group: r.emergency || r.available24h ? 'now' : g });
   }
+  // The sort fields of a result.
   const key = (x: Ranked): Sortable => ({
     group: x.group,
     emergency: x.resource.emergency,

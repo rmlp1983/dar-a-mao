@@ -9,12 +9,17 @@
 import { loadDataset, RECORDS_DIR } from '../src/lib/data/load.ts';
 import { EMERGENCY_REVIEW_DAYS, MAX_AGE_DAYS, STALE_DAYS } from '../src/lib/data/validate.ts';
 
+// How many days ahead count as "due soon" (default 30).
 const within = Number(process.argv.find((a) => a.startsWith('--within='))?.split('=')[1] ?? 30);
 const d = loadDataset();
+/** One day in milliseconds. */
 const DAY = 86_400_000;
+/** Whole days between two ISO dates. */
 const days = (from, to) => Math.round((Date.parse(to) - Date.parse(from)) / DAY);
+/** An ISO date plus n days. */
 const addDays = (iso, n) => new Date(Date.parse(iso) + n * DAY).toISOString().slice(0, 10);
 
+/** Record folders and their label in the report. */
 const KINDS = [
   ['resources', 'Recurso'],
   ['benefits', 'Apoio'],
@@ -34,6 +39,7 @@ function dueDate(r) {
   return limits.sort(([a], [b]) => a.localeCompare(b))[0];
 }
 
+// Report rows: overdue reviews, reviews due soon, and records still pending verification.
 const overdue = [];
 const soon = [];
 const pending = [];
@@ -53,9 +59,12 @@ for (const [dir, label] of KINDS) {
     else if (left <= within) soon.push([date, row]);
   }
 }
+/** Rows sorted by their due date. */
 const sorted = (rows) => rows.sort(([a], [b]) => a.localeCompare(b)).map(([, row]) => row);
+/** Header of the review tables. */
 const HEAD = ['| Tipo | Ficheiro | Verificado em | Rever até | Porquê |', '|---|---|---|---|---|'];
 
+// The report, in Markdown.
 const out = [`## Revisões de dados (${d.today})`, ''];
 out.push(`### Vencidas (${overdue.length})`, '');
 out.push(...(overdue.length ? [...HEAD, ...sorted(overdue)] : ['Nenhuma.']), '');

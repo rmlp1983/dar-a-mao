@@ -7,10 +7,13 @@ import Qr from './Qr.astro';
 import { t, type Locale } from '../i18n';
 
 interface Props {
+  /** Full address of the page, for the QR code and the printed text. */
   url: string;
+  /** Language of the texts. */
   locale?: Locale;
 }
 const { url, locale = 'pt' } = Astro.props;
+// The address without "https://", easier to read and type from paper.
 const shown = url.replace(/^https:\/\//, '');
 ---
 

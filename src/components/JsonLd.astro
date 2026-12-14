@@ -4,8 +4,10 @@
  * so the CSP needs no 'unsafe-inline'; "<" is escaped so the text cannot close the tag.
  */
 interface Props {
+  /** The schema.org object; "@context" is added here. */
   data: Record<string, unknown>;
 }
+// The JSON text, with "<" escaped so it cannot close the <script> tag.
 const json = JSON.stringify({ '@context': 'https://schema.org', ...Astro.props.data }).replace(
   /</g,
   '\\u003c',

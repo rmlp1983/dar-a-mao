@@ -2,6 +2,7 @@
  * F8 — Clean A4 printing: no navigation or buttons, text ≥ 12 pt, phone numbers and
  * addresses easy to read, and the page address with a local QR code at the end.
  */
+/* Shown only on paper (e.g. the page address and QR code footer). */
 .print-only {
   display: none;
 }
@@ -12,6 +13,7 @@
     margin: 15mm;
   }
 
+  /* Always print in light colours, even when the screen uses the dark theme. */
   :root {
     color-scheme: light;
   }
@@ -23,6 +25,7 @@
     line-height: 1.4;
   }
 
+  /* Things that do not help on paper: navigation, filters, buttons for screens. */
   .no-print,
   .skip-link,
   .quick-exit,
@@ -39,6 +42,7 @@
     display: none !important;
   }
 
+  /* The header prints in black on white, without sticking to the top. */
   .site-header {
     position: static !important;
     background: #fff !important;
@@ -90,6 +94,7 @@
     display: none;
   }
 
+  /* Cards keep together on one page, with a plain black border. */
   .resource,
   .core-card,
   .facts {
@@ -114,6 +119,7 @@
     display: block;
   }
 
+  /* The page address and QR code at the end of the printout. */
   .print-footer {
     display: flex;
     gap: 6mm;

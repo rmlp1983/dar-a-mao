@@ -13,10 +13,12 @@ import { createServer } from 'node:http';
 import { extname, join, normalize } from 'node:path';
 import { createBrotliCompress, createGzip } from 'node:zlib';
 
+// Port, folder to serve, and the Vercel rules to apply.
 const PORT = Number(process.argv[2] ?? 4321);
 const ROOT = process.argv[3] ?? 'dist';
 const config = JSON.parse(readFileSync('vercel.json', 'utf8'));
 
+/** Content type by file extension. */
 const TYPES = {
   '.html': 'text/html; charset=utf-8',
   '.css': 'text/css; charset=utf-8',
@@ -32,9 +34,11 @@ const TYPES = {
 /** "/_astro/(.*)" → /^\/_astro\/(.*)$/ (only literal paths and regex groups are used here). */
 const sourceRegex = (source) => new RegExp(`^${source.replace(/\/(?!\()/g, '\\/')}$`);
 
+/** The rewritten path for a request (vercel.json "rewrites" with query conditions), or null. */
 function rewrite(pathname, query) {
   for (const r of config.rewrites ?? []) {
     if (!sourceRegex(r.source).test(pathname)) continue;
+    // Named captures from the query conditions, used in the destination.
     const groups = {};
     const ok = (r.has ?? []).every((h) => {
       if (h.type !== 'query') return false;
@@ -50,6 +54,7 @@ function rewrite(pathname, query) {
   return null;
 }
 
+/** The response headers vercel.json sets for a path. */
 function headersFor(pathname) {
   const out = {};
   for (const rule of config.headers ?? []) {
@@ -59,6 +64,7 @@ function headersFor(pathname) {
   return out;
 }
 
+/** The file to serve for a path (/x, /x.html or /x/index.html), never outside the folder. */
 function fileFor(pathname) {
   const safe = normalize(decodeURIComponent(pathname)).replace(/^(\.\.[/\\])+/, '');
   const candidates = [join(ROOT, safe), join(ROOT, `${safe}.html`), join(ROOT, safe, 'index.html')];
@@ -69,10 +75,12 @@ createServer((req, res) => {
   const url = new URL(req.url ?? '/', 'http://localhost');
   let { pathname } = url;
 
+  // Clean URLs: /page.html redirects to /page.
   if (config.cleanUrls && pathname.endsWith('.html')) {
     res.writeHead(308, { Location: pathname.replace(/(\/index)?\.html$/, '') || '/' });
     return res.end();
   }
+  // No trailing slash: /page/ redirects to /page.
   if (config.trailingSlash === false && pathname.length > 1 && pathname.endsWith('/')) {
     res.writeHead(308, { Location: pathname.slice(0, -1) + url.search });
     return res.end();
@@ -84,6 +92,7 @@ createServer((req, res) => {
   const headers = headersFor(pathname);
   // Like Vercel: compress text with Brotli (or gzip) when the browser accepts it.
   const accept = String(req.headers['accept-encoding'] ?? '');
+  /** Sends a file with the headers, compressed when it is text. */
   const send = (status, path, type) => {
     const encoding = /^(text\/|application\/(json|manifest)|image\/svg)/.test(type)
       ? accept.includes('br')

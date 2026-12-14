@@ -5,6 +5,7 @@
  */
 import { fill } from './fill';
 
+/** Browser strings in Portuguese. Its keys define ClientKey, so English must have them all. */
 const pt = {
   'title.need': 'Encontrar ajuda',
   'title.results': 'Resultados',
@@ -52,9 +53,12 @@ const pt = {
   'share.urgent': 'Em perigo: 112. Emergência social: 144. Chamadas gratuitas, 24 horas.',
 } as const;
 
+/** The name of a browser string, e.g. "place.chosen". */
 export type ClientKey = keyof typeof pt;
+/** Languages the browser scripts speak. */
 export type ClientLocale = 'pt' | 'en';
 
+/** Browser strings in English. */
 const en: Record<ClientKey, string> = {
   'title.need': 'Find help',
   'title.results': 'Results',
@@ -102,12 +106,15 @@ const en: Record<ClientKey, string> = {
   'share.urgent': 'In danger: 112. Social emergency: 144. Free calls, 24 hours.',
 };
 
+/** Both dictionaries, by language. */
 const strings: Record<ClientLocale, Record<ClientKey, string>> = { pt, en };
 
+/** The page language, read from <html lang>. */
 export function clientLocale(doc: Document = document): ClientLocale {
   return doc.documentElement.lang.startsWith('en') ? 'en' : 'pt';
 }
 
+/** A browser string in the page language, with its {placeholders} filled. */
 export function ct(
   key: ClientKey,
   vars?: Record<string, string | number>,

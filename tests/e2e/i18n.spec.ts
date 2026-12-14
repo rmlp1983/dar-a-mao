@@ -1,6 +1,7 @@
 /** F11 languages and F12 institutional pages. */
 import { expect, test } from '@playwright/test';
 
+/** Each Portuguese page and its English version. */
 const PAIRS = [
   ['/', '/en'],
   ['/ajuda-urgente', '/en/urgent-help'],
@@ -77,6 +78,7 @@ test('English urgent help keeps 112 and 144 first', async ({ page }) => {
   await expect(page.locator('.emergency')).toContainText('In danger now?');
 });
 
+/** Institutional pages and the heading each must show. */
 const INSTITUTIONAL = [
   ['/sobre', 'Sobre'],
   ['/como-verificamos', 'Como verificamos'],

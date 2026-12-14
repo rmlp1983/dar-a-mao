@@ -7,6 +7,7 @@
   border-radius: var(--radius-m);
 }
 
+/* A card that matches the situations the person ticked (src/scripts/quiz.ts). */
 .resource.is-match {
   outline: 3px solid var(--c-primary);
   outline-offset: -3px;
@@ -17,11 +18,13 @@
   margin-bottom: var(--sp-2);
 }
 
+/* Under the name: the kind of organisation (badge) and who provides the service. */
 .resource-kind {
   margin: 0 0 var(--sp-3);
   color: var(--c-ink-muted);
 }
 
+/* Small pill label with the kind of organisation ("Serviço público", "Instituição de solidariedade"). */
 .resource-badge {
   display: inline-block;
   margin-right: var(--sp-1);
@@ -32,12 +35,14 @@
   font-size: var(--fs--1);
 }
 
+/* "Indicado para a tua situação": shown by the questionnaire on matching cards. */
 .resource-match {
   margin: 0 0 var(--sp-3);
   font-weight: 700;
   color: var(--c-primary);
 }
 
+/* Phone, email, address and website, one per row. */
 .resource-channels {
   display: grid;
   gap: var(--sp-4);
@@ -55,11 +60,13 @@
   margin: 0 0 var(--sp-2);
 }
 
+/* "Ligar" button. */
 .btn-call {
   background: var(--c-primary);
   color: var(--c-on-primary);
 }
 
+/* Warning when the information has not been checked for a while. */
 .resource-stale {
   padding: var(--sp-3);
   background: var(--c-notice);
@@ -67,6 +74,7 @@
   border-radius: var(--radius-s);
 }
 
+/* "Verificado em … Fonte: …" line. */
 .resource-provenance {
   margin: 0;
   font-size: var(--fs--1);
@@ -91,6 +99,7 @@
   overflow-wrap: anywhere;
 }
 
+/* "Ver detalhes" link to the full resource page. */
 .resource-details {
   margin: 0 0 var(--sp-3);
   font-weight: 650;

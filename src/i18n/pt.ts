@@ -178,4 +178,5 @@ export const pt = {
   'home.a.infoSub': 'Vê que ajudas existem perto de ti.',
 } as const;
 
+/** The name of an interface string, e.g. "nav.home". en.ts must define every one. */
 export type UiKey = keyof typeof pt;

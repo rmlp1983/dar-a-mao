@@ -18,6 +18,7 @@ import {
   type Taxonomy,
 } from './schema.ts';
 
+/** One data file as read from disk, before validation. */
 export interface RawFile {
   /** Path relative to the repository, for messages. */
   file: string;
@@ -26,6 +27,7 @@ export interface RawFile {
   data: unknown;
 }
 
+/** Everything validateDataset needs: the raw files plus the reference data. */
 export interface DatasetInput {
   resources: RawFile[];
   benefits: RawFile[];
@@ -36,12 +38,14 @@ export interface DatasetInput {
   today: string;
 }
 
+/** Validated records of each kind. */
 interface Records {
   resources: Resource[];
   benefits: Benefit[];
   documents: Document[];
 }
 
+/** What validation returns: problems found and the records split by publication. */
 export interface DatasetResult {
   errors: string[];
   warnings: string[];
@@ -55,14 +59,17 @@ export const MAX_AGE_DAYS = 365; // unpublished automatically after 12 months
 export const STALE_DAYS = 183; // warning after 6 months
 export const EMERGENCY_REVIEW_DAYS = 92; // national emergency lines: every 3 months
 
+/** Whole days from one ISO date to another (negative if the second is earlier). */
 export function daysBetween(fromIso: string, toIso: string): number {
   return Math.floor((Date.parse(toIso) - Date.parse(fromIso)) / 86_400_000);
 }
 
+/** Turns schema errors into readable lines: "file: field — message". */
 function formatIssues(file: string, error: z.ZodError): string[] {
   return error.issues.map((i) => `${file}: ${i.path.join('.') || '(root)'} — ${i.message}`);
 }
 
+/** The fields every record kind shares for the verification rules. */
 type Verified = Pick<Resource, 'id' | 'sources' | 'verification'> & { emergency?: boolean };
 
 /**
@@ -118,11 +125,13 @@ function checkVerification(
   return true;
 }
 
+/** Validates every record, checks cross-references, and decides what may be published. */
 export function validateDataset(input: DatasetInput): DatasetResult {
   const errors: string[] = [];
   const warnings: string[] = [];
   const { taxonomy, concelhos, today } = input;
 
+  // Lookups for the cross-file checks below.
   const categoryById = new Map(taxonomy.categories.map((c) => [c.id, c]));
   const audienceIds = new Set(taxonomy.audiences.map((a) => a.id));
   const concelhoCodes = new Set(concelhos.map((c) => c.code));
@@ -171,6 +180,7 @@ export function validateDataset(input: DatasetInput): DatasetResult {
   );
   const documentIds = new Set(allDocuments.map((d) => d.id));
 
+  /** Checks that categories, sub-topics, audiences and documents a record names all exist. */
   const checkRefs = (
     file: string,
     refs: {
@@ -201,6 +211,7 @@ export function validateDataset(input: DatasetInput): DatasetResult {
     }
   };
 
+  // Resources: references, the address rule for protection services, and municipality codes.
   const [allResources, publishedResources] = parseAll(
     input.resources,
     'resource',
@@ -212,6 +223,7 @@ export function validateDataset(input: DatasetInput): DatasetResult {
         audiences: r.audiences,
         docs: r.requiredDocuments,
       });
+      // Protection services (e.g. domestic violence) may expose a location people must not find.
       const sensitive = r.categories.some((c) => categoryById.get(c)?.sensitive);
       const withAddress = r.channels.some((ch) => ch.type === 'presencial');
       if (sensitive && withAddress && r.addressIsPublic !== true) {
@@ -230,6 +242,7 @@ export function validateDataset(input: DatasetInput): DatasetResult {
     },
   );
 
+  // Benefits may point to resources that help with the request: those must exist.
   const resourceIds = new Set(allResources.map((r) => r.id));
   const [allBenefits, publishedBenefits] = parseAll(
     input.benefits,

@@ -1,3 +1,4 @@
+/** End-to-end and accessibility tests in a real browser, on a phone and a desktop screen. */
 import { defineConfig, devices } from '@playwright/test';
 
 /** The real site (dist/) and the build with fake records (dist-fixtures/, npm run build:fixtures). */
@@ -8,13 +9,16 @@ export default defineConfig({
   testDir: 'tests',
   fullyParallel: true,
   forbidOnly: !!process.env.CI,
+  // Retry once on CI, where machines are slower; never locally, so flaky tests show up.
   retries: process.env.CI ? 1 : 0,
   reporter: process.env.CI ? [['github'], ['html', { open: 'never' }]] : 'list',
   use: {
+    // Portuguese, Lisbon time, and a trace kept when a test fails.
     locale: 'pt-PT',
     timezoneId: 'Europe/Lisbon',
     trace: 'retain-on-failure',
   },
+  // Real-site tests and fake-record tests, each on a phone and a desktop screen.
   projects: [
     {
       name: 'mobile',
@@ -37,6 +41,7 @@ export default defineConfig({
       use: { ...devices['Desktop Chrome'], baseURL: `http://localhost:${FIXTURES_PORT}` },
     },
   ],
+  // One local server per build, with the same headers as Vercel (scripts/serve.mjs).
   webServer: [
     {
       command: `node scripts/serve.mjs ${PORT} dist`,

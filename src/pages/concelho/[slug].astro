@@ -14,6 +14,7 @@ import { listedCategories, placeArea, servingPlace } from '../../lib/catalog';
 import { paths } from '../../lib/paths';
 import { timeZoneOf } from '../../lib/results';
 
+/** One page for each of the 308 municipalities. */
 export function getStaticPaths() {
   return getData().geo.concelhos.map((c) => ({
     params: { slug: c.slug },
@@ -21,12 +22,15 @@ export function getStaticPaths() {
   }));
 }
 
+// The municipality of this page and the services for it.
 const data = getData();
 const place = data.geo.concelhos.find((c) => c.code === Astro.props.code)!;
 const { local, regional } = servingPlace(data, place);
+// Local services grouped by their first need.
 const byCategory = listedCategories(data)
   .map((cat) => ({ cat, items: local.filter((r) => r.categories[0] === cat.id) }))
   .filter((g) => g.items.length);
+// Nothing local or regional yet: say so, and keep the page out of search engines.
 const empty = local.length === 0 && regional.length === 0;
 ---
 

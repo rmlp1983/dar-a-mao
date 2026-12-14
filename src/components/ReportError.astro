@@ -6,7 +6,9 @@
 import { site } from '../config/site';
 import { cleanPath } from '../lib/paths';
 
+// The page address without ".html", as people see it.
 const path = cleanPath(Astro.url.pathname);
+// Email subject and body, URL-encoded for the mailto: link.
 const subject = encodeURIComponent(`Erro na página ${path}`);
 const body = encodeURIComponent(
   `Página: ${path}\nO que está errado (telefone, horário, morada…):\n\nOnde viste a informação certa (se souberes):\n`,

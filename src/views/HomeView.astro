@@ -1,4 +1,5 @@
 ---
+/** The home page (Portuguese and English): a greeting and three choices: in danger now, help today, information about benefits. */
 import Base from '../layouts/Base.astro';
 import { site } from '../config/site';
 import { t, type Locale } from '../i18n';
@@ -6,9 +7,11 @@ import { alternatesFor, localized } from '../i18n/routes';
 import { paths } from '../lib/paths';
 
 interface Props {
+  /** Page language. */
   locale: Locale;
 }
 const { locale } = Astro.props;
+// Shorthand for an interface string in the page language.
 const L = (key: Parameters<typeof t>[1]) => t(locale, key);
 /** "Quero informação sobre apoios": the benefit guides, or the questionnaire in English. */
 const infoHref = locale === 'pt' ? paths.benefits : localized.quiz.en;

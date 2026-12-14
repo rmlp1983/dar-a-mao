@@ -55,6 +55,7 @@ export default defineConfig({
   output: 'static',
   // dist-fixtures for the E2E build with test records (npm run build:fixtures).
   outDir: process.env.OUT_DIR || 'dist',
+  // Plain .html files, no trailing slashes: /sobre is served from sobre.html.
   trailingSlash: 'never',
   build: {
     format: 'file',
@@ -67,11 +68,13 @@ export default defineConfig({
     // before the first paint, and later pages reuse it from the cache.
     build: { assetsInlineLimit: 0, cssCodeSplit: false },
   },
+  // Portuguese at the root (/), English under /en.
   i18n: {
     locales: ['pt', 'en'],
     defaultLocale: 'pt',
     routing: { prefixDefaultLocale: false },
   },
+  // No dev toolbar or link prefetching: nothing loads that the person did not ask for.
   devToolbar: { enabled: false },
   prefetch: false,
   integrations: [placeholderGuard(), dataGuard()],

@@ -4,14 +4,17 @@
  * Pure and small: it ships to the browser.
  */
 
+/** The municipality fields the search needs. */
 export interface Place {
   code: string;
   name: string;
   distrito: string;
 }
 
+/** Small words ignored when matching ("de", "da"…), so "vila nova gaia" still matches. */
 const STOP = new Set(['de', 'da', 'do', 'das', 'dos', 'e', 'a', 'o']);
 
+/** Lowercase, without accents or punctuation: "São João" → "sao joao". */
 export function normalize(text: string): string {
   return text
     .normalize('NFD')
@@ -21,6 +24,7 @@ export function normalize(text: string): string {
     .trim();
 }
 
+/** The words of a text that matter for matching (normalized, without small words). */
 export function tokens(text: string): string[] {
   return normalize(text)
     .split(' ')
@@ -30,6 +34,7 @@ export function tokens(text: string): string[] {
 /** Levenshtein distance with an early exit above `max`. */
 export function distance(a: string, b: string, max: number): number {
   if (Math.abs(a.length - b.length) > max) return max + 1;
+  // Previous row of the edit-distance table.
   let prev = Array.from({ length: b.length + 1 }, (_, i) => i);
   for (let i = 1; i <= a.length; i++) {
     const cur = [i];
@@ -49,6 +54,7 @@ export function distance(a: string, b: string, max: number): number {
   return prev[b.length]!;
 }
 
+/** Typos tolerated by word length: none under 4 letters, 1 up to 6, then 2. */
 const allowed = (len: number) => (len >= 7 ? 2 : len >= 4 ? 1 : 0);
 
 /** Score of one query token against one name token: 0 exact, 1 prefix, 2+ fuzzy, Infinity none. */
@@ -62,17 +68,20 @@ export function tokenScore(q: string, n: string): number {
   return d <= max ? 2 + d : Infinity;
 }
 
+/** A municipality and how well it matched (lower is better). */
 export interface Match<T> {
   place: T;
   score: number;
 }
 
+/** The municipalities that best match what the person typed, best first. */
 export function searchPlaces<T extends Place>(query: string, places: readonly T[], limit = 8): T[] {
   const q = tokens(query);
   if (!q.length) return [];
   const results: Match<T>[] = [];
   for (const place of places) {
     const n = tokens(place.name);
+    // Sum of the best score of each typed word against the name's words.
     let total = 0;
     for (const qt of q) {
       let best = Infinity;
@@ -97,6 +106,7 @@ export function nearestPlace<T extends { centroid: { lat: number; lon: number } 
   lon: number,
   places: readonly T[],
 ): T | undefined {
+  // Degrees to radians.
   const rad = Math.PI / 180;
   let best: T | undefined;
   let bestD = Infinity;
@@ -104,6 +114,7 @@ export function nearestPlace<T extends { centroid: { lat: number; lon: number } 
     const { lat: plat, lon: plon } = p.centroid;
     const dLat = (plat - lat) * rad;
     const dLon = (plon - lon) * rad;
+    // Haversine term: grows with the distance, so the smallest is the nearest.
     const h =
       Math.sin(dLat / 2) ** 2 +
       Math.cos(lat * rad) * Math.cos(plat * rad) * Math.sin(dLon / 2) ** 2;

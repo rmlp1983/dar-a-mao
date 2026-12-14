@@ -4,12 +4,14 @@
  */
 import { ct, type ClientLocale } from '../i18n/client';
 
+/** One service to share: its name, and its phone and link when it has them. */
 export interface ShareItem {
   name: string;
   phone?: string | undefined;
   url?: string | undefined;
 }
 
+/** Builds the message: a heading, one block per service, and the emergency reminder. */
 export function shareText(items: readonly ShareItem[], locale: ClientLocale = 'pt'): string {
   const blocks = items.map((i) =>
     [i.name, i.phone && ct('share.phone', { phone: i.phone }, locale), i.url]

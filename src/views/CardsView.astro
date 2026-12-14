@@ -10,9 +10,11 @@ import { timeZoneOf } from '../lib/results';
 import { htmlLang, type Locale } from '../i18n';
 
 interface Props {
+  /** Language of the card labels (the data stays in Portuguese). */
   locale: Locale;
 }
 const { locale } = Astro.props;
+// The validated dataset: only published records are rendered.
 const data = getData();
 ---
 

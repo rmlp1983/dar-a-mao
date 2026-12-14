@@ -9,6 +9,7 @@
  * A web page cannot erase earlier history entries; the UI says so honestly.
  */
 
+/** What quickExit needs from the window, so tests can pass a fake one. */
 export interface ExitTarget {
   sessionStorage?: Pick<Storage, 'clear'>;
   location: Pick<Location, 'replace'>;
@@ -17,10 +18,12 @@ export interface ExitTarget {
 /** Hooks other modules register to wipe in-memory state on exit. */
 const memoryWipers = new Set<() => void>();
 
+/** Registers a function that wipes in-memory state (e.g. quiz answers) on quick exit. */
 export function onQuickExit(wipe: () => void): void {
   memoryWipers.add(wipe);
 }
 
+/** Wipes the site's state and replaces the page with the neutral site, without a Back step. */
 export function quickExit(target: ExitTarget, url: string): void {
   for (const wipe of memoryWipers) {
     try {
@@ -49,6 +52,7 @@ export function createDoubleEscapeHandler(
   windowMs: number = DOUBLE_ESC_WINDOW_MS,
   now: () => number = () => performance.now(),
 ): (event: Pick<KeyboardEvent, 'key' | 'repeat'>) => void {
+  // Time of the last Escape press; -Infinity means "no press yet".
   let lastPress = Number.NEGATIVE_INFINITY;
   return (event) => {
     if (event.key !== 'Escape' || event.repeat) return;
