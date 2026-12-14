@@ -3,7 +3,7 @@
  * shows the discreet offline notice while there is no connection.
  */
 export function initApp(root: Document = document) {
-  // The "Sem ligação" notice in the layout, if the page has one.
+  // The offline notice in the layout ("Sem internet…"), if the page has one.
   const notice = root.querySelector<HTMLElement>('[data-offline]');
   if (notice) {
     // Shows the notice while offline and hides it when the connection returns.

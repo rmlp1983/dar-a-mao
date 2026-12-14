@@ -41,7 +41,7 @@ export function cleanPath(pathname: string): string {
   return pathname.replace(/(\/index)?\.html$/, '') || '/';
 }
 
-/** Every page address of the site. Pages link through this, never with hand-written URLs. */
+/** Page addresses of the site. Prefer these over hand-written URLs, so a change is made once. */
 export const paths = {
   home: '/',
   urgent: '/ajuda-urgente',

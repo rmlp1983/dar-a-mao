@@ -28,7 +28,7 @@ const contentLang = locale === 'pt' ? undefined : 'pt-PT';
 const L = (key: UiKey, vars?: Record<string, string>) => t(locale, key, vars);
 // Opening hours in plain language, e.g. "Dias úteis, das 9h às 18h".
 const hoursText = (h: Parameters<typeof describeHours>[0]) => describeHours(h, locale);
-// "Chamada gratuita", "Chamada paga" or "Custo por confirmar".
+// "Gratuito.", "Tem custo de chamada." or "Custo por confirmar.".
 const costText = (free: boolean | 'desconhecido') =>
   L(free === true ? 'cost.free' : free === false ? 'cost.paid' : 'cost.unknown');
 // Whether an in-person visit needs an appointment, in words.

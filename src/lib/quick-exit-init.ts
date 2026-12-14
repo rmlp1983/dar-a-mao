@@ -5,7 +5,7 @@ import { createDoubleEscapeHandler, quickExit } from './quick-exit';
 export function initQuickExit(): void {
   const link = document.querySelector<HTMLAnchorElement>('a[data-quick-exit]');
   if (!link) return;
-  // The neutral destination, from the link itself (set by the layout from src/config/site.ts).
+  // The neutral destination, from the link itself (set by src/components/QuickExit.astro from site.quickExitUrl).
   const url = link.href;
   const leave = () => quickExit(window, url);
 

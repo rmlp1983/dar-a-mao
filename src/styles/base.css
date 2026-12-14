@@ -155,7 +155,7 @@ svg {
   border-color: currentColor;
 }
 
-/* A highlighted message box (warnings, "informação antiga"). */
+/* A highlighted message box: empty states, disclaimers, change notices and errors. */
 .notice {
   max-width: var(--measure);
   padding: var(--sp-4);
