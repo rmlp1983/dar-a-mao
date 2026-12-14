@@ -1,0 +1,43 @@
+id: gondomar-cpcj
+name: CPCJ de Gondomar
+shortDescription: Comissão que protege crianças e jovens em perigo. Podes contactá-la se uma criança está em risco.
+description: A Comissão de Proteção de Crianças e Jovens atua na prevenção e proteção de situações de perigo. Qualquer pessoa pode comunicar uma situação. Se o perigo for imediato, liga 112.
+provider:
+  name: Comissão de Proteção de Crianças e Jovens de Gondomar
+  type: publico
+categories:
+  - familia
+  - protecao
+topics:
+  - criancas-perigo
+audiences:
+  - criancas
+  - jovens
+scope: concelhio
+locations:
+  - concelho: '1304'
+channels:
+  - type: phone
+    number: '224663989'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '931680630'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: cpcj.gondomar@cnpdpcj.pt
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-gondomar.pt/atividade-municipal/acao-social/apoios-e-respostas-sociais/
+    title: Câmara Municipal de Gondomar — Apoios e respostas sociais
+    accessedAt: 2026-12-14
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: Verified 2026-12-14 on cm-gondomar.pt (phones, email). No address or hours on the page.

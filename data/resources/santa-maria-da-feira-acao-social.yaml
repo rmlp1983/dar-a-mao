@@ -1,0 +1,41 @@
+id: santa-maria-da-feira-acao-social
+name: Ação Social da Câmara de Santa Maria da Feira
+shortDescription: Ação social da Câmara da Feira. Pode dar apoio pontual em despesas de saúde, casa, comida, água, luz e gás.
+description: A Câmara de Santa Maria da Feira tem um programa de apoio a famílias desfavorecidas e de emergência social. Pode ajudar, de forma pontual e temporária, com medicamentos e atos médicos, ajudas técnicas, transporte, despesas de educação, alimentação, água, luz e gás, e renda ou prestação da casa. O pedido é articulado com a Segurança Social e as entidades da Rede Social.
+provider:
+  name: Câmara Municipal de Santa Maria da Feira — Divisão Ação Social
+  type: autarquia
+  url: https://cm-feira.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+topics:
+  - fundos-emergencia
+scope: concelhio
+locations:
+  - concelho: '0109'
+channels:
+  - type: phone
+    number: '256370800'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: divisao.social@cm-feira.pt
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-feira.pt/outros-contactos
+    title: Câmara Municipal de Santa Maria da Feira — Outros contactos
+    accessedAt: 2026-12-14
+  - url: https://cm-feira.pt/apoio-a-estratos-sociais-desfavorecidos
+    title: Câmara Municipal de Santa Maria da Feira — Apoio a estratos sociais desfavorecidos / emergência social
+    accessedAt: 2026-12-14
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: 'Verified 2026-12-14 on cm-feira.pt: Divisão Ação Social phone and email; the support described from the "medida A" page. The division address is not given (the footer address is the Câmara), so no presencial channel; no hours.'

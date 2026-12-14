@@ -1,0 +1,79 @@
+id: arouca-via-verde-social
+name: Via Verde Social (Arouca)
+shortDescription: Gabinete de ação social da Câmara de Arouca. Atendimento social e informações sobre habitação social.
+description: O atendimento e acompanhamento social de Arouca apoia pessoas e famílias em situação de vulnerabilidade ou emergência social, com bens essenciais (alimentos, higiene, roupa), ajudas técnicas e apoio a obras na habitação.
+provider:
+  name: Câmara Municipal de Arouca
+  type: autarquia
+  url: https://www.cm-arouca.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0104'
+channels:
+  - type: phone
+    number: '256940252'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '09:00'
+          closes: '12:30'
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '14:00'
+          closes: '17:30'
+  - type: presencial
+    address: Gabinete Via Verde Social, Av. 25 de Abril, n.º 22-B, Arouca
+    postalCode: 4540-102
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '09:00'
+          closes: '12:30'
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '14:00'
+          closes: '17:30'
+    requiresAppointment: desconhecido
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-arouca.pt/municipio/contactos/
+    title: Câmara Municipal de Arouca — Contactos
+    accessedAt: 2026-12-14
+  - url: https://www.cm-arouca.pt/municipio/areas-de-atuacao/acao-social/atendimento-e-acompanhamento-social/
+    title: Câmara Municipal de Arouca — Atendimento e acompanhamento social
+    accessedAt: 2026-12-14
+  - url: https://www.cm-arouca.pt/municipio/areas-de-atuacao/acao-social/habitacao-social/
+    title: Câmara Municipal de Arouca — Habitação social
+    accessedAt: 2026-12-14
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: 'Verified 2026-12-14 on cm-arouca.pt: Via Verde Social phone (contacts); gabinete address and hours (CPCJ entry, same gabinete); support types from the SAAS page; housing page says to contact Via Verde Social. The SAAS page has no own contacts.'

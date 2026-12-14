@@ -1,0 +1,98 @@
+id: paredes-acao-social
+name: Ação Social da Câmara de Paredes
+shortDescription: Serviço de ação social da Câmara de Paredes. Apoia pessoas e famílias em dificuldade.
+provider:
+  name: Câmara Municipal de Paredes
+  type: autarquia
+  url: https://www.cm-paredes.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1310'
+channels:
+  - type: phone
+    number: '255788800'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '09:00'
+          closes: '12:30'
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '14:00'
+          closes: '17:30'
+  - type: phone
+    number: '255788947'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '09:00'
+          closes: '12:30'
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '14:00'
+          closes: '17:30'
+  - type: email
+    address: acao.social@cm-paredes.pt
+  - type: presencial
+    address: Praça José Guilherme, Paredes
+    postalCode: 4580-130
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '09:00'
+          closes: '12:30'
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '14:00'
+          closes: '17:30'
+    requiresAppointment: desconhecido
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-paredes.pt/atividade-municipal/servicos/acao-social
+    title: Câmara Municipal de Paredes — Ação Social
+    accessedAt: 2026-12-14
+  - url: https://www.cm-paredes.pt/apoio-ao-cidadao/contactos
+    title: Câmara Municipal de Paredes — Contactos
+    accessedAt: 2026-12-14
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: 'Verified 2026-12-14: address, email, 255 788 800 and hours on the Ação Social page (updated 7 Oct 2026); the direct line 255 788 947 on the contacts page.'

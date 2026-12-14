@@ -1,0 +1,58 @@
+id: matosinhos-saas
+name: Atendimento social de Matosinhos (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em todo o concelho de Matosinhos.
+description: Serviço de Atendimento e Acompanhamento Social da Câmara de Matosinhos. Dá informação e orientação, acompanha pessoas e famílias e pode atribuir apoios pontuais em situações de emergência social e carência económica comprovada. Também acompanha quem recebe o RSI.
+provider:
+  name: Câmara Municipal de Matosinhos
+  type: autarquia
+  url: https://www.cm-matosinhos.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+topics:
+  - fundos-emergencia
+scope: concelhio
+locations:
+  - concelho: '1308'
+channels:
+  - type: phone
+    number: '229392210'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '09:30'
+          closes: '12:30'
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: '14:00'
+          closes: '17:00'
+  - type: email
+    address: saas-matosinhos@cm-matosinhos.pt
+howToAccess:
+  - A sede é no Centro Comercial Antiga Câmara, Rua Brito Capelo, n.º 223, loja 27, em Matosinhos.
+  - Também há atendimento nas quatro Uniões de Freguesias do concelho. Liga para saber onde e quando.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-matosinhos.pt/servicos-municipais/acao-social-e-saude/saas-servico-de-atendimento-e-acompanhamento-social
+    title: Câmara Municipal de Matosinhos — SAAS
+    accessedAt: 2026-12-14
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: Verified 2026-12-14 on cm-matosinhos.pt (address, hours, phone, email; activities incl. "prestações de caráter eventual"). No postal code on the page, so no presencial channel.

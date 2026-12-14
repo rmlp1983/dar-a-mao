@@ -1,0 +1,40 @@
+id: santo-tirso-acao-social
+name: Divisão de Ação Social da Câmara de Santo Tirso
+shortDescription: Serviço de ação social da Câmara de Santo Tirso. Informa sobre apoios sociais e à habitação.
+provider:
+  name: Câmara Municipal de Santo Tirso
+  type: autarquia
+  url: https://www.cm-stirso.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1314'
+channels:
+  - type: phone
+    number: '252830402'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: santotirso@cm-stirso.pt
+  - type: presencial
+    address: Rua Dr. José Cardoso Miranda, n.º 18, Santo Tirso
+    postalCode: 4780-451
+    hours: desconhecido
+    requiresAppointment: desconhecido
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://diretorio.cm-stirso.pt/diretorio-de-servicos/directorio_de_servicos/habitacao/apoio-ao-arrendamento?service_action_id=2
+    title: 'Câmara Municipal de Santo Tirso — Diretório de serviços: apoio ao arrendamento'
+    accessedAt: 2026-12-14
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: Verified 2026-12-14 on the cm-stirso.pt service directory (division address, phone, email). Older planning PDFs list 252 860 340; the directory is the current source. No hours.

@@ -1,0 +1,50 @@
+id: povoa-de-varzim-cpcj
+name: CPCJ da Póvoa de Varzim
+shortDescription: Comissão que protege crianças e jovens em perigo. Podes contactá-la se uma criança está em risco.
+description: A Comissão de Proteção de Crianças e Jovens intervém quando uma criança ou jovem está em perigo. Qualquer pessoa pode comunicar uma situação. Se o perigo for imediato, liga 112.
+provider:
+  name: Comissão de Proteção de Crianças e Jovens da Póvoa de Varzim
+  type: publico
+categories:
+  - familia
+  - protecao
+topics:
+  - criancas-perigo
+audiences:
+  - criancas
+  - jovens
+scope: concelhio
+locations:
+  - concelho: '1313'
+channels:
+  - type: phone
+    number: '252081281'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '912795227'
+    free: false
+    hours: desconhecido
+    note: A partir das 19h30, as chamadas são reencaminhadas para a PSP da Póvoa de Varzim.
+  - type: email
+    address: cpcj@cm-pvarzim.pt
+  - type: presencial
+    address: Rua da Vila Velha, n.º 45, Póvoa de Varzim
+    postalCode: 4490-555
+    hours: desconhecido
+    requiresAppointment: desconhecido
+cost: desconhecido
+emergency: false
+available24h: false
+addressIsPublic: true
+sources:
+  - url: https://www.cm-pvarzim.pt/contactos/contactos-uteis/servicos-municipais/
+    title: Câmara Municipal da Póvoa de Varzim — Serviços municipais
+    accessedAt: 2026-12-14
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: Verified 2026-12-14 on cm-pvarzim.pt (address, phones, the after-19h30 forwarding note, email). Address published by the official source. No hours on the page.

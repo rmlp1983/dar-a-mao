@@ -1,0 +1,70 @@
+id: vila-do-conde-acao-social
+name: Ação Social da Câmara de Vila do Conde
+shortDescription: Atendimento social da Câmara de Vila do Conde. Informa e apoia quem está em dificuldade. Só com marcação por telefone.
+provider:
+  name: Câmara Municipal de Vila do Conde — Divisão de Habitação e Ação Social
+  type: autarquia
+  url: https://www.cm-viladoconde.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1316'
+channels:
+  - type: phone
+    number: '252248400'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - we
+            - fr
+          opens: '09:00'
+          closes: '16:30'
+        - days:
+            - tu
+          opens: '09:00'
+          closes: '13:00'
+        - days:
+            - th
+          opens: '13:00'
+          closes: '16:30'
+  - type: presencial
+    address: Praça Vasco da Gama, Vila do Conde
+    postalCode: 4480-337
+    hours:
+      periods:
+        - days:
+            - mo
+            - we
+            - fr
+          opens: '09:00'
+          closes: '16:30'
+        - days:
+            - tu
+          opens: '09:00'
+          closes: '13:00'
+        - days:
+            - th
+          opens: '13:00'
+          closes: '16:30'
+    requiresAppointment: true
+howToAccess:
+  - Marca o atendimento antes, pelo telefone 252 248 400.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-viladoconde.pt/municipio/contactos/poi/divisao-de-habitacao-e-acao-social
+    title: Câmara Municipal de Vila do Conde — Divisão de Habitação e Ação Social
+    accessedAt: 2026-12-14
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: 'Verified 2026-12-14 on cm-viladoconde.pt: address, phone, the Ação Social hours per day, appointments by phone. The Habitação hours on the same page are different and not used here.'
