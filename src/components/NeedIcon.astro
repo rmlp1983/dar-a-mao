@@ -1,8 +1,10 @@
 ---
 /** Simple line icons for the needs. Always decorative: the text label is next to it. */
 interface Props {
+  /** Category id; unknown ids get the "outra" icon. */
   id: string;
 }
+// One SVG path per need, drawn on a 24×24 grid.
 const PATHS: Record<string, string> = {
   alimentacao: 'M4 11h16a8 8 0 0 1-16 0z M8 7c0-1 1-2 1-3 M12 7c0-1 1-2 1-3 M16 7c0-1 1-2 1-3',
   habitacao: 'M3 11 12 4l9 7 M5 10v10h14V10 M10 20v-6h4v6',
@@ -22,6 +24,7 @@ const PATHS: Record<string, string> = {
     'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7 M12 17v.01',
 };
 const { id } = Astro.props;
+// The path to draw.
 const d = PATHS[id] ?? PATHS.outra!;
 ---
 

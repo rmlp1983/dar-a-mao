@@ -14,12 +14,15 @@ import { t, type Locale } from '../i18n';
 import { alternatesFor } from '../i18n/routes';
 
 interface Props {
+  /** Page language. */
   locale: Locale;
 }
 const { locale } = Astro.props;
 
 const data = getData();
+// The two universal lines, always shown at the top.
 const CORE = ['112', '144'];
+/** Every phone-like number of a resource (phone, SMS, WhatsApp). */
 const numbersOf = (r: Resource) => r.channels.flatMap((c) => ('number' in c ? [c.number] : []));
 
 /** 112 first, then 144, then everything else. */
@@ -28,6 +31,7 @@ const corePriority = (r: Resource) => {
   return i === -1 ? CORE.length : i;
 };
 
+// National emergency and 24-hour lines, 112 and 144 first.
 const lines = data.published.resources
   .filter((r) => r.scope === 'nacional' && (r.emergency || r.available24h))
   .sort(
@@ -37,6 +41,7 @@ const lines = data.published.resources
       Number(b.available24h) - Number(a.available24h) ||
       a.name.localeCompare(b.name, 'pt'),
   );
+// 112/144 already in the data: their fallback cards are not repeated.
 const coreInData = new Set(lines.flatMap(numbersOf).filter((n) => CORE.includes(n)));
 
 // Group by the first category, in taxonomy order.

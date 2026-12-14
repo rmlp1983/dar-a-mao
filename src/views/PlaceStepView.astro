@@ -11,13 +11,17 @@ import { t, type Locale, type UiKey } from '../i18n';
 import { localized, quizStep } from '../i18n/routes';
 
 interface Props {
+  /** Page language. */
   locale: Locale;
+  /** Neutral code of the need chosen in question 2, e.g. "a1". */
   code: string;
 }
 const { locale, code } = Astro.props;
+// Shorthand for an interface string in the page language.
 const L = (key: UiKey, vars?: Record<string, string | number>) => t(locale, key, vars);
 
 const data = getData();
+// All 308 municipalities, grouped by district for the <select>.
 const places = data.geo.concelhos;
 const groups = placeGroups(places, locale);
 ---

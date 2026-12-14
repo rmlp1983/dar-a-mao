@@ -13,14 +13,18 @@ import { localized } from '../i18n/routes';
 import { paths } from '../lib/paths';
 
 interface Props {
+  /** The results, already sorted by selectResults(). */
   ranked: Ranked[];
+  /** The dataset, for time zones and links. */
   data: Dataset;
   /** Municipality name, or undefined when the person preferred not to say. */
   placeName?: string | undefined;
+  /** Interface language. */
   locale?: Locale;
 }
 const { ranked, data, placeName, locale = 'pt' } = Astro.props;
 
+// Section headings.
 const TITLES: Record<Group, string> = {
   now: t(locale, 'results.group.now'),
   local: placeName
@@ -29,13 +33,17 @@ const TITLES: Record<Group, string> = {
   regional: t(locale, 'results.group.regional'),
   national: t(locale, 'results.group.national'),
 };
+// Links to pages that exist only in Portuguese say so on English pages.
 const ptOnly = locale === 'pt' ? {} : { hreflang: 'pt-PT' };
+// Every number the results already show, so the 112/144 cards are not repeated.
 const numbers = new Set(
   ranked.flatMap((x) => x.resource.channels.flatMap((c) => ('number' in c ? [c.number] : []))),
 );
+// Only the sections that have results, in the fixed order.
 const groups = GROUP_ORDER.map((g) => ({ g, items: ranked.filter((x) => x.group === g) })).filter(
   (x) => x.items.length,
 );
+// Nothing local or regional for the chosen municipality: show the empty-state message.
 const noLocal = placeName !== undefined && hasNoLocal(ranked);
 ---
 

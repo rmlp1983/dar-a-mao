@@ -9,11 +9,14 @@ import { localized } from '../i18n/routes';
 import { cleanPath, paths } from '../lib/paths';
 
 interface Props {
+  /** Page language. */
   locale: Locale;
+  /** The link to this page in the other language (built by the layout). */
   languageLink: { href: string; text: string; label?: string | undefined; lang: string };
 }
 const { locale, languageLink } = Astro.props;
 
+// The main links; the English site has fewer pages.
 const LINKS =
   locale === 'pt'
     ? [
@@ -26,8 +29,11 @@ const LINKS =
         { href: localized.quiz.en, label: t(locale, 'nav.quiz') },
         { href: localized.urgent.en, label: t(locale, 'emergency.more') },
       ];
+// Address of the home page in this language.
 const home = localized.home[locale];
+// Address of the current page, to mark its link with aria-current.
 const current = cleanPath(Astro.url.pathname);
+// True for the link of the current page or of the section it belongs to.
 const isCurrent = (href: string) => current === href || current.startsWith(`${href}/`);
 ---
 

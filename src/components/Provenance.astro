@@ -5,11 +5,15 @@ import { daysBetween, STALE_DAYS } from '../lib/data/validate';
 import { monthYear } from '../lib/format';
 
 interface Props {
+  /** The record's sources and verification. */
   record: Pick<Resource, 'sources' | 'verification'>;
+  /** Build date (YYYY-MM-DD), to tell how old the verification is. */
   today: string;
 }
 const { record, today } = Astro.props;
+// Only published records reach this component, and those always have this date.
 const verifiedAt = record.verification.verifiedAt!;
+// Older than 6 months: show the "may be out of date" notice.
 const stale = daysBetween(verifiedAt, today) > STALE_DAYS;
 ---
 

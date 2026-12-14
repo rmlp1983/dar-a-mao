@@ -3,12 +3,15 @@
 import { qrPath } from '../lib/qr';
 
 interface Props {
+  /** The address the QR code opens. */
   url: string;
   /** Accessible name, e.g. "Código QR para esta página". */
   label: string;
+  /** Extra CSS class for the <svg>. */
   class?: string;
 }
 const { url, label, class: className } = Astro.props;
+// The SVG viewBox size and the path of the dark modules.
 const { size, d } = qrPath(url);
 ---
 
