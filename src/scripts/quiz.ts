@@ -12,7 +12,9 @@ import { NO_PLACE } from '../lib/quiz-codes';
 import { nearestPlace, normalize, searchPlaces } from '../lib/search-concelho';
 import { ct } from '../i18n/client';
 
+/** The three screens of the questionnaire. */
 type Step = 'need' | 'place' | 'results';
+/** The answers so far, kept in memory and in sessionStorage (this tab only). */
 interface State {
   step: Step;
   cats: string[]; // neutral codes, e.g. "a1"
@@ -20,28 +22,35 @@ interface State {
   situations: string[];
   filters: string[];
 }
+/** A municipality as loaded from /d/concelhos.json, with its centre for "use my location". */
 interface Place extends GeoPlace {
   name: string;
   region: string;
   centroid: { lat: number; lon: number };
 }
 
+/** sessionStorage key for the answers; short and neutral on purpose. */
 const STORE_KEY = 'gu.q';
+/** The tab title for each screen (always after the neutral site name). */
 const TITLES: Record<Step, () => string> = {
   need: () => ct('title.need'),
   place: () => ct('title.need'),
   results: () => ct('title.results'),
 };
 
+/** querySelector shorthand: the first match of `sel` inside `root`. */
 const $ = <T extends Element = HTMLElement>(root: ParentNode, sel: string) =>
   root.querySelector<T & Element>(sel) as T;
+/** querySelectorAll shorthand, as an array. */
 const $$ = <T extends Element = HTMLElement>(root: ParentNode, sel: string) => [
   ...root.querySelectorAll<T & Element>(sel),
 ];
 
 /* ---------- data (same files for everyone; cached promises) ---------- */
 
+/** The municipalities, loaded once; reset on failure so a retry can work. */
 let placesPromise: Promise<Place[]> | undefined;
+/** Loads the municipality list (compact rows: code, name, district, NUTS III, region, lat, lon). */
 function loadPlaces(): Promise<Place[]> {
   placesPromise ??= fetch('/d/concelhos.json')
     .then((r) => {
@@ -63,6 +72,7 @@ function loadPlaces(): Promise<Place[]> {
   return placesPromise;
 }
 
+/** The result cards, loaded once; reset on failure so a retry can work. */
 let cardsPromise: Promise<HTMLElement[]> | undefined;
 /** The cards in the page language (data-cards on #quiz); same file for everyone. */
 function loadCards(url: string): Promise<HTMLElement[]> {
@@ -82,6 +92,7 @@ function loadCards(url: string): Promise<HTMLElement[]> {
 
 /* ---------- state ---------- */
 
+/** The saved answers, or empty ones (also when storage is disabled or the data is broken). */
 function readState(): State {
   const empty: State = { step: 'need', cats: [], place: null, situations: [], filters: [] };
   try {
@@ -92,6 +103,7 @@ function readState(): State {
   }
 }
 
+/** Saves the answers for this tab, so a reload keeps them. */
 function saveState(s: State): void {
   try {
     sessionStorage.setItem(STORE_KEY, JSON.stringify(s));
@@ -102,15 +114,19 @@ function saveState(s: State): void {
 
 /* ---------- main ---------- */
 
+/** Enhances the questionnaire on /encontrar-ajuda. Does nothing on other pages. */
 export function initQuiz(): void {
   const found = document.getElementById('quiz');
   if (!found) return;
   const root: HTMLElement = found;
 
+  // Data attributes written at build time: cards URL, [code, id, label] per need, audiences per situation.
   const cardsUrl = root.dataset.cards ?? '/d/cartoes';
   const categories = JSON.parse(root.dataset.categories ?? '[]') as Array<[string, string, string]>;
+  // Neutral code → category id, and code → label for the summary sentence.
   const catId = new Map(categories.map(([code, id]) => [code, id]));
   const catLabel = new Map(categories.map(([code, , label]) => [code, label]));
+  // Situation id → audiences it highlights.
   const situationAudiences = new Map(
     (JSON.parse(root.dataset.situations ?? '[]') as Array<[string, string[]]>).map(([id, a]) => [
       id,
@@ -119,10 +135,12 @@ export function initQuiz(): void {
   );
 
   const state = readState();
+  // The <section> of each screen.
   const sections = new Map<Step, HTMLElement>(
     $$<HTMLElement>(root, '[data-step]').map((el) => [el.dataset.step as Step, el]),
   );
 
+  // Controls that only work with JavaScript start hidden; show them now.
   for (const el of $$<HTMLElement>(root, '[data-js-only]')) el.hidden = false;
 
   // Warm the caches while the person reads the first question (results then appear at once).
@@ -133,7 +151,9 @@ export function initQuiz(): void {
 
   /* ----- navigation between steps (same URL, so nothing revealing in the history) ----- */
 
+  /** Shows one screen, updates the title, and moves focus to its heading when asked. */
   function show(step: Step, focus: boolean): void {
+    // Switching screens, wrapped in a view transition unless reduced motion is preferred.
     const apply = () => {
       for (const [name, el] of sections) el.hidden = name !== step;
       document.title = document.title.replace(/—.*$/, `— ${TITLES[step]()}`);
@@ -146,6 +166,7 @@ export function initQuiz(): void {
     else apply();
   }
 
+  /** Goes to a screen with a new history entry at the same URL, so Back returns here. */
   function goTo(step: Step): void {
     root.dataset.moved = '';
     state.step = step;
@@ -154,6 +175,7 @@ export function initQuiz(): void {
     show(step, true);
   }
 
+  // Browser Back/Forward: show the screen saved in that history entry.
   window.addEventListener('popstate', (e) => {
     const step = (e.state as { quizStep?: Step } | null)?.quizStep ?? 'need';
     state.step = step;
@@ -163,6 +185,7 @@ export function initQuiz(): void {
 
   /* ----- question 2: needs ----- */
 
+  // One need: a tap on its link goes straight to question 3.
   for (const link of $$<HTMLAnchorElement>(root, 'a[data-cat]')) {
     link.addEventListener('click', (e) => {
       e.preventDefault();
@@ -171,10 +194,12 @@ export function initQuiz(): void {
     });
   }
 
+  // "Several needs" mode: a form with checkboxes instead of the single links.
   const single = $<HTMLElement>(root, '[data-single]');
   const multi = $<HTMLFormElement>(root, 'form[data-multi]');
   const toggle = $<HTMLButtonElement>(root, '[data-toggle-multi]');
   const multiError = $<HTMLElement>(root, '[data-multi-error]');
+  // Switches between one need (links) and several needs (checkboxes).
   toggle.addEventListener('click', () => {
     const on = toggle.getAttribute('aria-pressed') !== 'true';
     toggle.setAttribute('aria-pressed', String(on));
@@ -186,6 +211,7 @@ export function initQuiz(): void {
     );
     if (on) $<HTMLInputElement>(multi, 'input').focus();
   });
+  // Several needs: at least one must be chosen.
   multi.addEventListener('submit', (e) => {
     e.preventDefault();
     const chosen = $$<HTMLInputElement>(multi, 'input[name="c"]:checked').map((i) => i.value);
@@ -197,6 +223,7 @@ export function initQuiz(): void {
 
   /* ----- question 3: place (APG combobox pattern) ----- */
 
+  // Elements of question 3: the place combobox, its list and messages, and the location button.
   const placeForm = $<HTMLFormElement>(root, 'form[data-place-form]');
   const input = $<HTMLInputElement>(root, '#place-input');
   const list = $<HTMLUListElement>(root, '#place-list');
@@ -204,15 +231,18 @@ export function initQuiz(): void {
   const placeError = $<HTMLElement>(root, '[data-place-error]');
   const geoBtn = $<HTMLButtonElement>(root, '[data-geo]');
   const geoResult = $<HTMLElement>(root, '[data-geo-result]');
+  // All municipalities, the suggestions shown, and the highlighted suggestion (-1 = none).
   let places: Place[] = [];
   let suggestions: Place[] = [];
   let active = -1;
 
+  /** A municipality's name, with its district when another one has the same name. */
   const labelOf = (p: Place) => {
     const twins = places.filter((x) => x.name === p.name).length > 1;
     return twins ? `${p.name} (${p.distrito})` : p.name;
   };
 
+  /** Loads the municipalities for question 3 and refills the field with a saved answer. */
   async function preparePlace() {
     try {
       places = await loadPlaces();
@@ -226,6 +256,7 @@ export function initQuiz(): void {
     else if (!state.place && input.value.trim()) input.dispatchEvent(new Event('input'));
   }
 
+  /** Closes the suggestion list. */
   function closeList() {
     list.hidden = true;
     input.setAttribute('aria-expanded', 'false');
@@ -233,6 +264,7 @@ export function initQuiz(): void {
     active = -1;
   }
 
+  /** Highlights a suggestion by index (wraps around) for the arrow keys. */
   function setActive(i: number) {
     const items = $$<HTMLElement>(list, '[role="option"]');
     if (!items.length) return;
@@ -242,6 +274,7 @@ export function initQuiz(): void {
     items[active]!.scrollIntoView({ block: 'nearest' });
   }
 
+  /** Accepts a municipality: saves it, fills the field and announces it. */
   function choose(p: Place) {
     state.place = p.code;
     saveState(state);
@@ -252,10 +285,12 @@ export function initQuiz(): void {
     status.textContent = ct('place.chosen', { place: labelOf(p) });
   }
 
+  // Typing: a changed text clears the choice and rebuilds the suggestions.
   input.addEventListener('input', () => {
     state.place = null;
     geoResult.hidden = true;
     suggestions = searchPlaces(input.value, places);
+    // One <li role=option> per suggestion, with the district in small type.
     const items = suggestions.map((p, i) => {
       const li = document.createElement('li');
       li.id = `place-opt-${i}`;
@@ -278,6 +313,7 @@ export function initQuiz(): void {
     input.setAttribute('aria-expanded', String(open));
     active = -1;
     input.removeAttribute('aria-activedescendant');
+    // Announced to screen readers: how many suggestions, or none.
     status.textContent = input.value.trim()
       ? open
         ? items.length === 1
@@ -287,6 +323,7 @@ export function initQuiz(): void {
       : '';
   });
 
+  // Keyboard: arrows move through suggestions, Enter chooses, Escape closes the list.
   input.addEventListener('keydown', (e) => {
     if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
       if (list.hidden) return;
@@ -301,6 +338,7 @@ export function initQuiz(): void {
       closeList();
     }
   });
+  // Delay so a click on a suggestion lands before the list closes.
   input.addEventListener('blur', () => setTimeout(closeList, 150));
 
   placeForm.addEventListener('submit', (e) => {
@@ -308,6 +346,7 @@ export function initQuiz(): void {
     void submitPlace();
   });
 
+  /** "Ver ajuda": accepts the place (or an exact typed name) and shows the results. */
   async function submitPlace() {
     if (!state.place && input.value.trim()) {
       // Pressed before the list arrived: wait for it rather than reject a valid name.
@@ -326,12 +365,14 @@ export function initQuiz(): void {
     goTo('results');
   }
 
+  // "Prefiro não dizer": national help only.
   $<HTMLButtonElement>(root, '[data-no-place]').addEventListener('click', () => {
     state.place = NO_PLACE;
     input.value = '';
     goTo('results');
   });
 
+  // "Usar a minha localização": only offered when the browser supports it.
   if ('geolocation' in navigator) {
     geoBtn.hidden = false;
     geoBtn.addEventListener('click', () => {
@@ -355,12 +396,14 @@ export function initQuiz(): void {
     });
   }
 
+  // The "Voltar" buttons behave like the browser's Back.
   for (const b of $$<HTMLButtonElement>(root, '[data-back]')) {
     b.addEventListener('click', () => history.back());
   }
 
   /* ----- results ----- */
 
+  // Elements of the results screen.
   const groupsEl = $<HTMLElement>(root, '[data-groups]');
   const countEl = $<HTMLElement>(root, '[data-count]');
   const emptyLocal = $<HTMLElement>(root, '[data-empty-local]');
@@ -368,6 +411,7 @@ export function initQuiz(): void {
   const loadError = $<HTMLElement>(root, '[data-load-error]');
   const summary = $<HTMLElement>(root, '[data-summary]');
 
+  /** Builds the results: picks and groups the cards for the answers, then the summary sentence. */
   async function renderResults() {
     loadError.hidden = true;
     let cards: HTMLElement[];
@@ -378,10 +422,13 @@ export function initQuiz(): void {
       return;
     }
     const byCode = new Map(places.map((p) => [p.code, p]));
+    // The chosen municipality, or none for "Prefiro não dizer".
     const place = state.place && state.place !== NO_PLACE ? byCode.get(state.place) : undefined;
+    // The chosen category ids; "outra" or none means every need.
     const ids = state.cats.map((c) => catId.get(c)).filter((x): x is string => !!x);
     const anything = ids.includes('outra') || ids.length === 0;
 
+    // Each card that answers a chosen need and serves the place, with its section, sorted.
     const ranked = cards
       .map((card) => {
         const d = card.dataset;
@@ -399,12 +446,14 @@ export function initQuiz(): void {
       .filter((x): x is NonNullable<typeof x> => !!x)
       .sort(compareRanked);
 
+    // Section headings.
     const titles: Record<Group, string> = {
       now: ct('group.now'),
       local: place ? ct('group.local', { place: place.name }) : ct('group.near'),
       regional: ct('group.regional'),
       national: ct('group.national'),
     };
+    // One <section> per non-empty group, in the fixed order.
     const sectionsEls = GROUP_ORDER.flatMap((g) => {
       const items = ranked.filter((x) => x.group === g);
       if (!items.length) return [];
@@ -449,6 +498,7 @@ export function initQuiz(): void {
       li.hidden = !!groupsEl.querySelector(`a[href="tel:${li.dataset.number}"]`);
     }
 
+    // The summary sentence, e.g. "Comida, em Lisboa."
     const labels = state.cats.map((c) => catLabel.get(c) ?? '').filter(Boolean);
     const what =
       labels.length > 1
@@ -463,13 +513,16 @@ export function initQuiz(): void {
 
   /* ----- question 4 (optional) and filter chips: reorder and filter, never remove help ----- */
 
+  // Question 4 checkboxes and the filter buttons, restored from the saved answers.
   const situationBoxes = $$<HTMLInputElement>(root, 'input[data-situation]');
   const chips = $$<HTMLButtonElement>(root, '[data-filter]');
   for (const box of situationBoxes) box.checked = state.situations.includes(box.value);
   for (const chip of chips)
     chip.setAttribute('aria-pressed', String(state.filters.includes(chip.dataset.filter!)));
 
+  /** Applies question 4 (highlight and move matches up) and the filters (hide), then counts. */
   function applyRefinements() {
+    // Audiences of the situations ticked in question 4.
     const audiences = new Set(state.situations.flatMap((s) => situationAudiences.get(s) ?? []));
     for (const ul of $$<HTMLUListElement>(groupsEl, 'ul.cards')) {
       const lis = $$<HTMLLIElement>(ul, ':scope > li');
@@ -486,6 +539,7 @@ export function initQuiz(): void {
       ul.replaceChildren(...sorted);
     }
 
+    // Active filters: "open" (open now), "noappt" (no appointment), "phone".
     const f = new Set(state.filters);
     let visible = 0;
     let total = 0;
@@ -511,6 +565,7 @@ export function initQuiz(): void {
           : ct(f.size ? 'count.manyFiltered' : 'count.many', { n: visible });
   }
 
+  // Question 4: re-apply on every change.
   for (const box of situationBoxes) {
     box.addEventListener('change', () => {
       state.situations = situationBoxes.filter((b) => b.checked).map((b) => b.value);
@@ -518,6 +573,7 @@ export function initQuiz(): void {
       applyRefinements();
     });
   }
+  // Filters: toggle on click and re-apply.
   for (const chip of chips) {
     chip.addEventListener('click', () => {
       const on = chip.getAttribute('aria-pressed') !== 'true';
@@ -529,6 +585,7 @@ export function initQuiz(): void {
       applyRefinements();
     });
   }
+  // "Limpar filtros".
   $<HTMLButtonElement>(root, '[data-clear-filters]').addEventListener('click', () => {
     for (const chip of chips) chip.setAttribute('aria-pressed', 'false');
     state.filters = [];
@@ -536,6 +593,7 @@ export function initQuiz(): void {
     applyRefinements();
   });
 
+  // "Começar de novo": clears every answer and returns to question 1.
   $<HTMLButtonElement>(root, '[data-restart]').addEventListener('click', () => {
     Object.assign(state, { cats: [], place: null, situations: [], filters: [] });
     input.value = '';
@@ -547,6 +605,7 @@ export function initQuiz(): void {
 
   /* ----- restore after a reload (same tab only) ----- */
 
+  // After a reload, return to the saved screen only if its answers are still there.
   const restored = (history.state as { quizStep?: Step } | null)?.quizStep;
   const step: Step =
     restored === 'results' && state.cats.length && state.place

@@ -4,6 +4,7 @@
  */
 import { prepare, searchSite, type Hit, type IndexRow, type Kind } from '../lib/site-search';
 
+/** The label shown above each result, by kind of page. */
 const KIND_LABEL: Record<Kind, string> = {
   ajuda: 'Necessidade',
   apoio: 'Apoio',
@@ -12,9 +13,12 @@ const KIND_LABEL: Record<Kind, string> = {
   concelho: 'Concelho',
 };
 
+/** The prepared index, once loaded. */
 let index: ReturnType<typeof prepare> | undefined;
+/** The download in progress, so several searches share one request. */
 let loading: Promise<ReturnType<typeof prepare>> | undefined;
 
+/** Downloads and prepares the search index once. */
 function load(): Promise<ReturnType<typeof prepare>> {
   if (index) return Promise.resolve(index);
   loading ??= fetch('/d/pesquisa.json')
@@ -26,6 +30,7 @@ function load(): Promise<ReturnType<typeof prepare>> {
   return loading;
 }
 
+/** Shows the results as a list of links, each with its kind and summary. */
 function render(list: HTMLElement, hits: Hit[]) {
   list.replaceChildren(
     ...hits.map((h) => {
@@ -45,6 +50,7 @@ function render(list: HTMLElement, hits: Hit[]) {
   );
 }
 
+/** Wires the search form on /pesquisa. Does nothing on other pages. */
 export function initSearch(root: Document = document) {
   const form = root.querySelector<HTMLFormElement>('[data-search]');
   const input = root.querySelector<HTMLInputElement>('#q');
@@ -55,7 +61,9 @@ export function initSearch(root: Document = document) {
   form.hidden = false;
   input.value = '';
 
+  // Waits for a short pause in typing before searching.
   let timer: ReturnType<typeof setTimeout> | undefined;
+  /** Searches what is typed (2 letters or more) and announces how many results there are. */
   const run = async () => {
     const q = input.value.trim();
     if (q.length < 2) {
@@ -77,6 +85,7 @@ export function initSearch(root: Document = document) {
     }
   };
 
+  // Start the download as soon as the field gets focus, so the first search is instant.
   input.addEventListener('focus', () => void load().catch(() => {}), { once: true });
   input.addEventListener('input', () => {
     clearTimeout(timer);

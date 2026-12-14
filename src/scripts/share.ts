@@ -2,6 +2,7 @@
 import { clientLocale, ct } from '../i18n/client';
 import { shareText, type ShareItem } from '../lib/share-text';
 
+/** The services currently shown on the page (hidden ones excluded), ready to share. */
 function visibleItems(root: Document): ShareItem[] {
   return [...root.querySelectorAll<HTMLElement>('[data-share-item]')]
     .filter((el) => !el.closest('[hidden]'))
@@ -13,8 +14,10 @@ function visibleItems(root: Document): ShareItem[] {
     .filter((i) => i.name);
 }
 
+/** Wires every share/print toolbar: share sheet, then clipboard, then a text box to copy. */
 export function initShareTools(root: Document = document) {
   for (const tools of root.querySelectorAll<HTMLElement>('[data-share-tools]')) {
+    // The toolbar's buttons, its status message and the fallback text box.
     const share = tools.querySelector<HTMLButtonElement>('[data-share]')!;
     const print = tools.querySelector<HTMLButtonElement>('[data-print]')!;
     const status = tools.querySelector<HTMLElement>('[data-share-status]')!;
