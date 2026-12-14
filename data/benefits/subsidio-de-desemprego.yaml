@@ -1,0 +1,29 @@
+id: subsidio-de-desemprego
+name: Subsídio de desemprego
+summary: Uma prestação em dinheiro para quem perdeu o emprego sem ser por sua vontade, para compensar o salário que deixou de receber.
+whoCanApply:
+  - Trabalhadores por conta de outrem que ficaram desempregados sem ser por sua vontade.
+  - Também algumas vítimas de violência doméstica que saíram do trabalho por iniciativa própria.
+  - É preciso estar inscrito no centro de emprego.
+whatYouGet: Uma percentagem do salário que recebias, com um valor mínimo e um máximo, e um acréscimo para alguns casais com filhos e famílias monoparentais. O tempo depende da tua idade e de há quanto tempo descontas.
+requiredDocuments: []
+howToApply:
+  - title: Inscreve-te no centro de emprego (IEFP)
+  - title: Pede o subsídio no prazo de 90 dias
+    detail: Contados a partir do dia seguinte ao fim do contrato. Podes pedir no centro de emprego ou online. Se pedires depois, o atraso é descontado no tempo do subsídio.
+categories: [trabalho, dinheiro]
+sources:
+  - url: https://www.gov.pt/servicos/requerer-o-subsidio-de-desemprego
+    title: gov.pt — Pedir o subsídio de desemprego
+    accessedAt: 2026-12-12
+  - url: https://www.iefp.pt/subsidio-desemprego
+    title: IEFP — Subsídio de desemprego
+    accessedAt: 2026-12-14
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: >-
+  Verified 2026-12-14: steps and the 90-day rule from iefp.pt; who can apply from gov.pt (updated 19.10.2026). No document list on either page. Stays outside the PSU (only the subsídio SOCIAL de desemprego goes into it).

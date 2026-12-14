@@ -1,0 +1,29 @@
+id: abono-de-familia
+name: Abono de família para crianças e jovens
+summary: Uma prestação mensal em dinheiro para ajudar a pagar o sustento e a educação das crianças e dos jovens.
+whoCanApply:
+  - Os pais, os representantes legais, as instituições ou o próprio jovem, se tiver mais de 18 anos.
+  - A criança ou o jovem tem de viver em Portugal e não trabalhar (exceto em férias escolares).
+  - A partir dos 16 anos, só se o jovem estiver a estudar no nível de ensino exigido.
+whatYouGet: Um valor mensal que depende do escalão de rendimentos da família, com acréscimos para famílias monoparentais (a pedido) e numerosas. Também uma bolsa de estudo igual ao abono, atribuída automaticamente nos casos previstos.
+requiredDocuments: []
+howToApply:
+  - title: Pede online na Segurança Social Direta
+    detail: Entra com o Cartão de Cidadão, a Chave Móvel Digital ou o NISS e a palavra-passe.
+  - title: Ou num balcão da Segurança Social
+  - title: Se a criança nasceu há pouco
+    detail: Quando é feito o Cartão de Cidadão da criança, a Segurança Social pode enviar-te uma proposta de abono, se um dos pais tiver conta na Segurança Social Direta.
+categories: [familia, dinheiro]
+audiences: [criancas, jovens]
+sources:
+  - url: https://www.gov.pt/guias/apoio-a-familia/abono-de-familia
+    title: gov.pt — Abono de família
+    accessedAt: 2026-12-12
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: >-
+  Verified 2026-12-14 on the gov.pt guide. The gov.pt service page (requerer-o-abono-de-familia...) now returns 404. Documents vary by case (Guia Prático 4001), so none are listed.

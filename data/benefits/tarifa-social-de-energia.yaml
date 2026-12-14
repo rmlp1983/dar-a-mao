@@ -1,0 +1,29 @@
+id: tarifa-social-de-energia
+name: Tarifa Social de Energia (eletricidade e gás natural)
+summary: Um desconto na fatura da luz e do gás natural, aplicado automaticamente a quem tem direito.
+whoCanApply:
+  - Pessoas que recebem certas prestações sociais ou têm rendimentos baixos. A Direção-Geral de Energia e Geologia confirma isto com as Finanças e a Segurança Social.
+  - O contrato de energia tem de estar em teu nome, ser para a casa onde vives e ter a morada igual à das Finanças e da Segurança Social.
+whatYouGet: Um desconto na fatura da eletricidade e/ou do gás natural, aplicado pelo teu fornecedor.
+requiredDocuments: []
+automatic: true
+howToApply:
+  - title: Normalmente não precisas de fazer nada
+    detail: O desconto é aplicado automaticamente na fatura.
+  - title: Se achas que tens direito e não tens o desconto
+    detail: Pede à Segurança Social ou às Finanças um comprovativo de que recebes o apoio e entrega-o ao teu fornecedor de energia.
+  - title: Se recebes o abono de família fora da Segurança Social
+    detail: Por exemplo, na função pública. Pede ao serviço que paga o abono uma declaração com o escalão, o nome, o NIF e a morada, e entrega-a ao fornecedor.
+categories: [dinheiro]
+sources:
+  - url: https://www.dgeg.gov.pt/pt/areas-transversais/politicas-de-protecao-ao-consumidor-de-energia/tarifa-social-de-energia/como-e-atribuida-a-tarifa-social-de-energia/
+    title: DGEG — Como é atribuída a tarifa social de energia?
+    accessedAt: 2026-12-12
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: >-
+  Verified 2026-12-14 on dgeg.gov.pt: automatic recognition by DGEG, applied by the supplier; proof from Segurança Social/AT; declaration for abono paid outside Segurança Social. DGEG line 210 308 536 (weekdays 9-13h, 14-18h), no in-person service.

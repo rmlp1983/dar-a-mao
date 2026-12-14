@@ -1,0 +1,28 @@
+id: apoio-extraordinario-a-renda
+name: Apoio Extraordinário à Renda
+summary: Uma ajuda mensal, paga automaticamente, para famílias que gastam uma grande parte dos rendimentos com a renda da casa.
+whoCanApply:
+  - Famílias com residência fiscal em Portugal.
+  - Com contrato de arrendamento de habitação própria e permanente, registado nas Finanças e feito até 15 de março de 2023.
+  - Que gastam 35% ou mais dos rendimentos com a renda.
+  - Com rendimentos até ao limite do 6.º escalão do IRS.
+whatYouGet: Um apoio mensal que cobre a diferença entre o que pagas de renda e 35% dos teus rendimentos, até um limite máximo por mês. Se for muito pequeno, é pago de seis em seis meses.
+requiredDocuments: []
+automatic: true
+howToApply:
+  - title: Não precisas de fazer pedido
+    detail: As Finanças informam-te do valor e a Segurança Social paga por transferência bancária, até ao dia 20 de cada mês.
+deadlines: O apoio está previsto até 31 de dezembro de 2028 e é reavaliado todos os anos.
+categories: [habitacao]
+sources:
+  - url: https://www.portaldahabitacao.pt/apoio-extraordin%C3%A1rio-%C3%A0-renda
+    title: Portal da Habitação — Apoio Extraordinário à Renda
+    accessedAt: 2026-12-12
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-03-14
+notes: >-
+  Verified 2026-12-14 on portaldahabitacao.pt: automatic, paid by Segurança Social by the 20th, until 31/12/2028. IBAN step removed (not on the official page). Press (2026-02) says the Government intends to revoke and replace it: review every 3 months.

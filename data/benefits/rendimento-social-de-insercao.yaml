@@ -1,0 +1,28 @@
+id: rendimento-social-de-insercao
+name: Rendimento Social de Inserção (RSI)
+summary: Uma prestação mensal em dinheiro e um plano de inserção social e profissional, para pessoas e famílias com muito poucos rendimentos.
+whoCanApply:
+  - Pessoas que precisam de apoio para a sua integração social e profissional, ou da família, e cumprem os requisitos.
+  - É preciso aceitar assinar um contrato de inserção (estar disponível para trabalho, formação ou outras formas de inserção).
+whatYouGet: Uma prestação mensal em dinheiro para as necessidades básicas, com um valor de referência por pessoa da casa, e apoio para a inserção social e profissional. Dura 12 meses e a Segurança Social renova-a.
+requiredDocuments: []
+howToApply:
+  - title: Pede online na Segurança Social Direta
+  - title: Ou num balcão da Segurança Social
+changeNotice: O Decreto-Lei n.º 166/2026 cria a Prestação Social Única, que substitui o RSI e outras 12 prestações. Produz efeitos a 31 de dezembro de 2026. Até lá, quem recebe o RSI mantém os seus direitos.
+categories: [dinheiro]
+sources:
+  - url: https://www.gov.pt/servicos/pedir-o-rendimento-social-de-insercao
+    title: gov.pt — Pedir o rendimento social de inserção
+    accessedAt: 2026-12-12
+  - url: https://www.garantiainfancia.gov.pt/-/prestacao-social-unica
+    title: Garantia para a Infância — Prestação Social Única
+    accessedAt: 2026-12-12
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2026-12-31
+notes: >-
+  Verified 2026-12-14: gov.pt RSI page (updated 19.10.2026) still presents it as current; DL 166/2026 (published 13.08.2026) creates the PSU from 31/12/2026, and press says current RSI holders move over automatically. Replace this guide with a PSU guide by 31/12/2026.
