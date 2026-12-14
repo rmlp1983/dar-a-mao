@@ -16,8 +16,10 @@ sources:
     title: ERSAR — Tarifários sociais
     accessedAt: 2026-12-12
 verification:
-  status: por-verificar
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2026-12-31
 notes: >-
-  A lista de prestações da ERSAR ainda inclui o RSI e o subsídio social de desemprego, que a
-  PSU substitui a 31/12/2026: confirmar o que muda. A ERSAR avisa que a lista de concelhos é
-  de 2021.
+  Verified 2026-12-14 on ersar.pt: benefit list and automatic attribution in municipalities that joined (voluntary). The list still names RSI and subsídio social de desemprego, which the PSU replaces on 31/12/2026: review then.

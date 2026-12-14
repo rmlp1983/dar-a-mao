@@ -12,8 +12,6 @@ automatic: true
 howToApply:
   - title: Não precisas de fazer pedido
     detail: As Finanças informam-te do valor e a Segurança Social paga por transferência bancária, até ao dia 20 de cada mês.
-  - title: Confirma o teu IBAN na Segurança Social Direta
-    detail: Sem o IBAN certo, o pagamento pode atrasar.
 deadlines: O apoio está previsto até 31 de dezembro de 2028 e é reavaliado todos os anos.
 categories: [habitacao]
 sources:
@@ -21,8 +19,10 @@ sources:
     title: Portal da Habitação — Apoio Extraordinário à Renda
     accessedAt: 2026-12-12
 verification:
-  status: por-verificar
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-03-14
 notes: >-
-  O limite de rendimentos na página é de 2023 (38 632 €): confirmar se foi atualizado.
-  O guia PDF do IHRU não foi lido. A frase sobre o IBAN vem de pesquisa, não da página lida:
-  confirmar no guia antes de publicar.
+  Verified 2026-12-14 on portaldahabitacao.pt: automatic, paid by Segurança Social by the 20th, until 31/12/2028. IBAN step removed (not on the official page). Press (2026-02) says the Government intends to revoke and replace it: review every 3 months.

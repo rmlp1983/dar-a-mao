@@ -16,9 +16,10 @@ sources:
     title: gov.pt — Pedir o complemento solidário para idosos
     accessedAt: 2026-12-12
 verification:
-  status: por-verificar
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
 notes: >-
-  O canal de pedido vem de um resumo de pesquisa: a secção "Como e onde se pode pedir" não foi
-  extraída. Confirmar na página. A idade da reforma não foi escrita de propósito (a página diz
-  "66 anos e 7 meses em 2025" e o guia diz "66 anos e 5 meses"). Segundo o comunicado do
-  Governo, o CSI mantém-se com a PSU e pode acumular.
+  Verified 2026-12-14 on gov.pt (updated 19.10.2026): 6 years of residence, free state-comparticipated medicines after the first payment. Online (SSD) or balcão confirmed by Segurança Social. Retirement age left out on purpose (it changes every year).

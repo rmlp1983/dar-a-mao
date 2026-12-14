@@ -8,15 +8,22 @@ whoCanApply:
 whatYouGet: Uma percentagem do salário que recebias, com um valor mínimo e um máximo, e um acréscimo para alguns casais com filhos e famílias monoparentais. O tempo depende da tua idade e de há quanto tempo descontas.
 requiredDocuments: []
 howToApply:
-  - title: Inscreve-te no centro de emprego e pede o subsídio
+  - title: Inscreve-te no centro de emprego (IEFP)
+  - title: Pede o subsídio no prazo de 90 dias
+    detail: Contados a partir do dia seguinte ao fim do contrato. Podes pedir no centro de emprego ou online. Se pedires depois, o atraso é descontado no tempo do subsídio.
 categories: [trabalho, dinheiro]
 sources:
   - url: https://www.gov.pt/servicos/requerer-o-subsidio-de-desemprego
     title: gov.pt — Pedir o subsídio de desemprego
     accessedAt: 2026-12-12
+  - url: https://www.iefp.pt/subsidio-desemprego
+    title: IEFP — Subsídio de desemprego
+    accessedAt: 2026-12-14
 verification:
-  status: por-verificar
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
 notes: >-
-  Os passos do pedido e os documentos não foram extraídos da página: completar antes de
-  publicar. A frase "inscrito no centro de emprego" vem do FAQ da Garantia para a Infância.
-  Fica fora da PSU (o subsídio SOCIAL de desemprego é que entra na PSU).
+  Verified 2026-12-14: steps and the 90-day rule from iefp.pt; who can apply from gov.pt (updated 19.10.2026). No document list on either page. Stays outside the PSU (only the subsídio SOCIAL de desemprego goes into it).

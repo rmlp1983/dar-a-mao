@@ -8,8 +8,11 @@ whoCanApply:
 whatYouGet: Um valor mensal que depende do escalão de rendimentos da família, com acréscimos para famílias monoparentais (a pedido) e numerosas. Também uma bolsa de estudo igual ao abono, atribuída automaticamente nos casos previstos.
 requiredDocuments: []
 howToApply:
-  - title: Pede o abono de família
-    detail: Vê os passos na página do gov.pt indicada na fonte.
+  - title: Pede online na Segurança Social Direta
+    detail: Entra com o Cartão de Cidadão, a Chave Móvel Digital ou o NISS e a palavra-passe.
+  - title: Ou num balcão da Segurança Social
+  - title: Se a criança nasceu há pouco
+    detail: Quando é feito o Cartão de Cidadão da criança, a Segurança Social pode enviar-te uma proposta de abono, se um dos pais tiver conta na Segurança Social Direta.
 categories: [familia, dinheiro]
 audiences: [criancas, jovens]
 sources:
@@ -17,9 +20,10 @@ sources:
     title: gov.pt — Abono de família
     accessedAt: 2026-12-12
 verification:
-  status: por-verificar
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
 notes: >-
-  A página do serviço (https://www.gov.pt/servicos/requerer-o-abono-de-familia-para-criancas-e-jovens)
-  não foi lida: completar os passos e os documentos a partir dela. A Garantia para a Infância
-  não ficou como ficha própria porque as páginas lidas não a descrevem como uma prestação com
-  regras.
+  Verified 2026-12-14 on the gov.pt guide. The gov.pt service page (requerer-o-abono-de-familia...) now returns 404. Documents vary by case (Guia Prático 4001), so none are listed.

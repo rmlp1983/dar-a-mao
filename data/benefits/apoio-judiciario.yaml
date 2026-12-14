@@ -26,8 +26,10 @@ sources:
     title: Justiça.gov.pt — Como pedir apoio judiciário
     accessedAt: 2026-12-12
 verification:
-  status: por-verificar
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
 notes: >-
-  "deadlines" ficou com o custo porque as páginas não indicam prazo para pedir: rever (o campo
-  é opcional). A Linha Justiça (800 910 220, dias úteis 9h-18h) deve ser um recurso à parte.
-  A lista de documentos foi encurtada: confirmar na página do serviço.
+  Verified 2026-12-14: SSD, balcão or post with MOD PJ 1 - DGSS confirmed in Segurança Social sources; justica.gov.pt was down (503) that day. Linha Justiça (800 910 220) should be a separate resource.

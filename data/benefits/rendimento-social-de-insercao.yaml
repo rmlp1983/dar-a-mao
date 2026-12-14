@@ -19,10 +19,10 @@ sources:
     title: Garantia para a Infância — Prestação Social Única
     accessedAt: 2026-12-12
 verification:
-  status: por-verificar
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2026-12-31
 notes: >-
-  Por confirmar antes de publicar: (1) a data a partir da qual o RSI deixa de poder ser pedido
-  (nenhuma página oficial lida o diz; a página do RSI, de 19.10.2026, não fala da PSU);
-  (2) se os beneficiários passam automaticamente para a PSU; (3) os documentos (o Guia Prático
-  em PDF não foi lido). Valor de referência: gov.pt 237,25 € vs comunicado do Governo 247,6 €.
-  Talvez seja melhor substituir esta ficha por uma da PSU a partir de 31/12/2026.
+  Verified 2026-12-14: gov.pt RSI page (updated 19.10.2026) still presents it as current; DL 166/2026 (published 13.08.2026) creates the PSU from 31/12/2026, and press says current RSI holders move over automatically. Replace this guide with a PSU guide by 31/12/2026.

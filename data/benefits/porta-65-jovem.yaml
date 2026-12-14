@@ -3,6 +3,7 @@ name: Porta 65 Jovem
 summary: Uma ajuda mensal para pagar parte da renda da casa, para jovens que vivem sozinhos, em casal ou a partilhar casa.
 whoCanApply:
   - Jovens dos 18 aos 35 anos, com ou sem contrato de arrendamento.
+  - Num casal, uma das pessoas pode ter 36 anos, se a outra tiver 35 anos ou menos.
   - Não serve para rendas de quartos.
   - Ninguém da casa pode ser dono ou arrendatário de outra habitação, nem familiar do senhorio.
   - A renda não pode passar de 60% do rendimento médio mensal bruto da casa.
@@ -28,8 +29,10 @@ sources:
     title: Portal da Habitação — Porta 65 Jovem (perguntas frequentes)
     accessedAt: 2026-12-12
 verification:
-  status: por-verificar
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
 notes: >-
-  CONFLITO: idade dos casais. gov.pt diz "um dos elementos pode ter 36 anos" e o FAQ do
-  Portal da Habitação diz "até 37 anos". Por isso a regra dos casais ficou de fora: confirmar
-  com o IHRU. Os contactos do programa não foram lidos.
+  Verified 2026-12-14 on gov.pt (updated 19.10.2026). Couple rule from gov.pt ("um dos elementos pode ter 36 anos e o outro 35 anos, no máximo"); the IHRU FAQ said 37, gov.pt is the newer source. 45 working days from the IHRU FAQ.
