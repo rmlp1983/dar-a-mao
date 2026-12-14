@@ -3,6 +3,7 @@ import { site } from '../../config/site';
 
 /** RFC 9116 security.txt, generated so the contact stays in one place (src/config/site.ts). */
 export const GET: APIRoute = () => {
+  // The file must say when it expires: one year after the build.
   const expires = new Date();
   expires.setFullYear(expires.getFullYear() + 1);
   const body = [

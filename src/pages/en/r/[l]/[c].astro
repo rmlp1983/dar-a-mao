@@ -4,6 +4,7 @@ import ResultsView from '../../../../views/ResultsView.astro';
 import { getData } from '../../../../lib/data/load';
 import { NO_PLACE, quizCategories } from '../../../../lib/quiz';
 
+/** One page per municipality (or "Prefiro não dizer") and need: every possible answer. */
 export function getStaticPaths() {
   const data = getData();
   const cats = quizCategories(data.taxonomy.categories);
@@ -11,6 +12,7 @@ export function getStaticPaths() {
   return places.flatMap((l) => cats.map((c) => ({ params: { l, c: c.code } })));
 }
 
+// Neutral municipality code and need code from the URL.
 const { l, c } = Astro.params;
 ---
 

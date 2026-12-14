@@ -9,6 +9,7 @@ import { benefitPath, listedCategories } from '../lib/catalog';
 import { paths } from '../lib/paths';
 import { cardsFile, localized } from '../i18n/routes';
 
+/** The placeholder line in src/sw/sw.js that this endpoint replaces. */
 const CONFIG_LINE = "const CONFIG = { version: 'dev', precache: ['/'] };";
 
 /** The same pages and data for everyone (ADR 003): nothing here depends on the person. */
@@ -41,8 +42,10 @@ export function precacheList(): string[] {
   ];
 }
 
+/** Serves the service worker with this build's version and precache list. */
 export const GET: APIRoute = () => {
   if (!source.includes(CONFIG_LINE)) throw new Error('sw.js: CONFIG line not found');
+  // Unique per build: the date plus a timestamp.
   const version = `${getData().today}-${Date.now().toString(36)}`;
   const config = `const CONFIG = ${JSON.stringify({ version, precache: precacheList() })};`;
   return new Response(source.replace(CONFIG_LINE, config), {

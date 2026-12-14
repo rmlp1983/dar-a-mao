@@ -4,6 +4,7 @@
  */
 import { loadConcelhos } from '../../lib/data/load';
 
+/** Builds the compact municipality list (arrays instead of objects keep the file small). */
 export function GET() {
   const { concelhos } = loadConcelhos();
   const rows = concelhos.map((c) => [
