@@ -1,8 +1,11 @@
+/** Municipality search (src/lib/search-concelho.ts): forgiving of accents, case and typos. */
 import { describe, expect, it } from 'vitest';
 import geo from '../../data/geo/concelhos.json';
 import { distance, nearestPlace, normalize, searchPlaces } from '../../src/lib/search-concelho';
 
+// All 308 real municipalities.
 const places = geo.concelhos;
+/** The name of the best match for a query. */
 const first = (q: string) => searchPlaces(q, places)[0]?.name;
 
 describe('normalize', () => {

@@ -1,5 +1,7 @@
+/** Quick exit ("Sair rápido"): the button and double Escape leave fast and leave no trace. */
 import { expect, test, type Page } from '@playwright/test';
 
+/** The neutral site the quick exit opens (the weather service). */
 const EXIT = 'https://www.ipma.pt/';
 
 /** Serve a stub for the neutral site so tests never hit the network. */
@@ -9,6 +11,7 @@ async function stubExit(page: Page) {
   );
 }
 
+/** Stores saved answers, so the test can check that leaving clears them. */
 async function seedSession(page: Page) {
   await page.evaluate(() => sessionStorage.setItem('answers', 'c=a3&l=1317'));
 }

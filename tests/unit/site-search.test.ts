@@ -1,3 +1,4 @@
+/** Site search (src/lib/site-search.ts) over the fake records. */
 import { beforeAll, describe, expect, it } from 'vitest';
 import { prepare, searchSite } from '../../src/lib/site-search';
 
@@ -5,6 +6,7 @@ import { prepare, searchSite } from '../../src/lib/site-search';
 process.env.DATA_DIR = 'tests/fixtures/data';
 process.env.BUILD_DATE = '2026-12-01';
 
+/** The prepared search index, built once before the tests. */
 let index: ReturnType<typeof prepare>;
 beforeAll(async () => {
   const { loadDataset } = await import('../../src/lib/data/load');
@@ -14,6 +16,7 @@ beforeAll(async () => {
   index = prepare(buildSearchIndex(data));
 });
 
+/** The titles of the results for a query, in order. */
 const titles = (q: string) => searchSite(q, index).map((h) => h.title);
 
 describe('searchSite', () => {

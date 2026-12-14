@@ -1,3 +1,4 @@
+/** The share message (always ending with 112 and 144) and the QR code drawing. */
 import { describe, expect, it } from 'vitest';
 import { encode } from 'uqr';
 import { qrPath } from '../../src/lib/qr';

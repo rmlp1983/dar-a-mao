@@ -1,8 +1,10 @@
+/** Choosing and ordering results for a need and a municipality (src/lib/results.ts). */
 import { describe, expect, it } from 'vitest';
 import geo from '../../data/geo/concelhos.json';
 import type { Resource } from '../../src/lib/data/schema';
 import { cardFacts, hasNoLocal, selectResults, timeZoneOf } from '../../src/lib/results';
 
+// Real municipality codes, chosen to test local, regional (NUTS III) and district matches.
 const places = geo.concelhos;
 const GAIA = '1317';
 const PORTO = '1312';
@@ -29,6 +31,7 @@ function r(id: string, over: Partial<Resource> = {}): Resource {
   } as Resource;
 }
 
+/** The fictional records the tests choose from. */
 const data: Resource[] = [
   r('nacional-comida'),
   r('linha-24h', { categories: ['alimentacao', 'protecao'], available24h: true }),
@@ -43,6 +46,7 @@ const data: Resource[] = [
   }),
 ];
 
+/** The results for a choice, as "group:id" strings that are easy to compare. */
 const ids = (sel: Parameters<typeof selectResults>[2]) =>
   selectResults(data, places, sel).map((x) => `${x.group}:${x.resource.id}`);
 

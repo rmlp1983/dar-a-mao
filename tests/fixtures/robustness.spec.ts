@@ -4,6 +4,7 @@
  */
 import { expect, test, type Page } from '@playwright/test';
 
+/** The pages checked. */
 const PAGES = [
   '/',
   '/ajuda-urgente',
@@ -25,6 +26,7 @@ const PAGES = [
   '/en/urgent-help',
 ];
 
+/** Whether the page scrolls sideways, and the first elements that stick out. */
 async function overflow(page: Page) {
   return page.evaluate(() => {
     const doc = document.documentElement;

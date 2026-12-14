@@ -1,6 +1,8 @@
+/** Automated accessibility check (axe, WCAG 2.2 AA) of the real pages, in light and dark mode. */
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 
+/** The pages checked. */
 const PAGES = [
   '/',
   '/ajuda-urgente',
@@ -33,6 +35,7 @@ const PAGES = [
   '/contribuir',
   '/seguranca-online',
 ];
+/** Each page is checked in both colour schemes. */
 const SCHEMES = ['light', 'dark'] as const;
 
 for (const colorScheme of SCHEMES) {

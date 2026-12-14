@@ -1,7 +1,9 @@
+/** Page addresses (src/lib/paths.ts): readable for ordinary records, neutral for sensitive ones. */
 import { describe, expect, it } from 'vitest';
 import { loadTaxonomy } from '../../src/lib/data/load';
 import { cleanPath, isSensitive, neutralSegment, paths } from '../../src/lib/paths';
 
+// The real categories, so the sensitive one is the real one.
 const taxonomy = loadTaxonomy().categories;
 
 describe('paths', () => {

@@ -1,3 +1,4 @@
+/** Translations (F11): both languages complete and consistent, and formatting per language. */
 import { describe, expect, it } from 'vitest';
 import { en } from '../../src/i18n/en';
 import { pt } from '../../src/i18n/pt';
@@ -8,6 +9,7 @@ import { statusLabel } from '../../src/lib/opening-hours';
 import { shareText } from '../../src/lib/share-text';
 import { placeGroups } from '../../src/lib/quiz';
 
+/** The {placeholders} in a string, sorted, to compare Portuguese and English. */
 const placeholders = (s: string) => [...s.matchAll(/\{(\w+)\}/g)].map((m) => m[1]).sort();
 
 describe('dictionaries', () => {

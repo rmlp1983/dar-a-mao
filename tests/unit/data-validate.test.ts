@@ -1,10 +1,13 @@
+/** Data validation (src/lib/data/validate.ts): the rules that decide what can be published. */
 import { describe, expect, it } from 'vitest';
 import { loadConcelhos, loadTaxonomy } from '../../src/lib/data/load';
 import { phoneNumber } from '../../src/lib/data/schema';
 import { validateDataset, type RawFile } from '../../src/lib/data/validate';
 
+// The real taxonomy and municipalities, so the rules are tested against the real reference data.
 const taxonomy = loadTaxonomy();
 const concelhos = loadConcelhos().concelhos;
+/** A fixed "today", so date rules (stale, expired) give the same result every day. */
 const TODAY = '2026-12-12';
 
 /** A minimal valid, verified national resource. */
@@ -33,6 +36,7 @@ function resource(overrides: Record<string, unknown> = {}) {
   };
 }
 
+/** Validates resources as if they were files in data/resources/. */
 function run(resources: unknown[], today = TODAY) {
   const files: RawFile[] = resources.map((data, i) => ({
     file: `data/resources/r${i}.yaml`,

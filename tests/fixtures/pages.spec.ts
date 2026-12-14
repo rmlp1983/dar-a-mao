@@ -12,6 +12,7 @@ function watchErrors(page: Page) {
   return errors;
 }
 
+/** Serious or critical axe violations on the page, as readable lines (empty when fine). */
 async function axe(page: Page) {
   const { violations } = await new AxeBuilder({ page })
     .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice'])
@@ -236,6 +237,7 @@ test.describe('questionnaire with data', () => {
   });
 });
 
+/** Pages with fake data that axe also checks. */
 const A11Y_PAGES = [
   '/recurso/cantina-exemplo-gaia',
   '/ajuda/comida',

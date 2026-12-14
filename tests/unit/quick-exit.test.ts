@@ -1,3 +1,4 @@
+/** The quick-exit logic (src/lib/quick-exit.ts): what it clears and when double Escape fires. */
 import { describe, expect, it, vi } from 'vitest';
 import {
   createDoubleEscapeHandler,
@@ -6,6 +7,7 @@ import {
   quickExit,
 } from '../../src/lib/quick-exit';
 
+/** A fake keyboard event. */
 const key = (k: string, repeat = false) => ({ key: k, repeat });
 
 describe('quickExit', () => {

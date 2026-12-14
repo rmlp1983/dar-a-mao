@@ -1,5 +1,10 @@
+/**
+ * Emergency safety on every key page: the 112/144 bar works without JavaScript, the quick
+ * exit works as a plain link, tab titles are neutral, and nothing overflows sideways.
+ */
 import { expect, test } from '@playwright/test';
 
+/** Pages that must always show the emergency bar. */
 const PAGES = [
   '/',
   '/ajuda-urgente',
@@ -56,6 +61,7 @@ test('the emergency bar stays in view when scrolling on a tall screen', async ({
   await expect(page.getByRole('link', { name: 'Ligar 112 — Emergência' })).toBeInViewport();
 });
 
+/** Screen widths checked for horizontal overflow, from a small phone to a desktop. */
 const WIDTHS = [320, 600, 768, 834, 1024, 1152, 1280];
 // 100 %: default; 125 %: large text setting (also stands in for wider system fonts).
 const TEXT_SIZES = ['100%', '125%'];
