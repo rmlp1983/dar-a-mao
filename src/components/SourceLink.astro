@@ -1,0 +1,32 @@
+---
+/**
+ * A link to an official source (a gov page, a PDF). It opens in a new tab, so the guide stays
+ * open in its own tab while the person reads the source; screen readers hear that it does.
+ * Records in a sensitive category keep the same tab: a tab left open would survive the
+ * quick exit, which only clears the current tab (ADR 002).
+ */
+import { t, type Locale } from '../i18n';
+
+interface Props {
+  /** Address of the source. */
+  url: string;
+  /** Name of the source, as the link text. */
+  title: string;
+  /** Open in a new tab (false for records in a sensitive category). */
+  newTab: boolean;
+  /** Language of the hidden "new tab" note. */
+  locale?: Locale;
+}
+const { url, title, newTab, locale = 'pt' } = Astro.props;
+---
+
+{newTab ? (
+  <a href={url} target="_blank" rel="noopener noreferrer">
+    {title}
+    <span class="visually-hidden">{t(locale, 'link.newTab')}</span>
+  </a>
+) : (
+  <a href={url} rel="noopener noreferrer">
+    {title}
+  </a>
+)}

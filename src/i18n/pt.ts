@@ -70,6 +70,7 @@ export const pt = {
   'card.stale':
     'Esta informação foi verificada há mais de 6 meses. Confirma antes de te deslocares.',
   'card.verified': 'Verificado em {date}. Fonte:',
+  'link.newTab': ' (abre noutro separador)',
   'channel.call': 'Ligar {number}',
   'channel.sms': 'Enviar SMS para {number}',
   'channel.whatsapp': 'Escrever no WhatsApp ({number})',

@@ -15,7 +15,8 @@ import type { TimeZone } from '../lib/opening-hours';
 import '../styles/resource-card.css';
 import { cardFacts, type Group } from '../lib/results';
 import { getData } from '../lib/data/load';
-import { paths } from '../lib/paths';
+import { isSensitive, paths } from '../lib/paths';
+import SourceLink from './SourceLink.astro';
 import { t, type Locale } from '../i18n';
 
 interface Props {
@@ -45,6 +46,8 @@ const {
 } = Astro.props;
 // Address of the full page of this service.
 const detailsHref = paths.resource(r, getData().taxonomy.categories);
+// Sources of sensitive records open in the same tab (see SourceLink.astro).
+const sourcesInNewTab = !isSensitive(r.categories, getData().taxonomy.categories);
 // The first phone number, for the share message.
 const firstPhone = r.channels.find((c) => c.type === 'phone');
 // The heading element to render (h2 or h3).
@@ -111,9 +114,7 @@ const contentLang = locale === 'pt' ? undefined : 'pt-PT';
     {r.sources.map((s, i) => (
       <>
         {i > 0 && ', '}
-        <a href={s.url} rel="noopener noreferrer">
-          {s.title}
-        </a>
+        <SourceLink url={s.url} title={s.title} newTab={sourcesInNewTab} locale={locale} />
       </>
     ))}
   </p>

@@ -3,14 +3,17 @@
 import type { Resource } from '../lib/data/schema';
 import { daysBetween, STALE_DAYS } from '../lib/data/validate';
 import { monthYear } from '../lib/format';
+import SourceLink from './SourceLink.astro';
 
 interface Props {
   /** The record's sources and verification. */
   record: Pick<Resource, 'sources' | 'verification'>;
   /** Build date (YYYY-MM-DD), to tell how old the verification is. */
   today: string;
+  /** Open the sources in a new tab (false for records in a sensitive category). */
+  newTab: boolean;
 }
-const { record, today } = Astro.props;
+const { record, today, newTab } = Astro.props;
 // Only published records reach this component, and those always have this date.
 const verifiedAt = record.verification.verifiedAt!;
 // Older than 6 months: show the "may be out of date" notice.
@@ -28,10 +31,8 @@ const stale = daysBetween(verifiedAt, today) > STALE_DAYS;
   <ul>
     {record.sources.map((s) => (
       <li>
-        <a href={s.url} rel="noopener noreferrer">
-          {s.title}
-        </a>{' '}
-        (consultado em {monthYear(s.accessedAt)})
+        <SourceLink url={s.url} title={s.title} newTab={newTab} /> (consultado em{' '}
+        {monthYear(s.accessedAt)})
       </li>
     ))}
   </ul>
