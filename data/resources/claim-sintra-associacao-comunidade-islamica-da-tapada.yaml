@@ -1,0 +1,37 @@
+id: claim-sintra-associacao-comunidade-islamica-da-tapada
+name: CLAIM — Associação Comunidade Islâmica da Tapada das Mercês e Mem Martins (ACITMMM)
+shortDescription: Centro de apoio a migrantes. Dá informação e apoio em todo o processo de acolhimento e integração.
+provider:
+  name: Associação Comunidade Islâmica da Tapada das Mercês e Mem Martins (ACITMMM)
+  type: outro
+categories:
+  - migrantes
+audiences:
+  - migrantes
+scope: concelhio
+locations:
+  - concelho: '1111'
+channels:
+  - type: email
+    address: claimtapadadasmerces@gmail.com
+  - type: presencial
+    address: Avenida Miguel Torga, 48 B
+    postalCode: 2725-565
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Escreve por email antes de ir, para saber o horário e se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://aima.gov.pt/pt/claim
+    title: AIMA — Centros Locais de Apoio à Integração de Migrantes (CLAIM)
+    accessedAt: 2026-12-14
+verification:
+  status: verificado
+  verifiedAt: 2026-12-14
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-14
+notes: Generated 2026-12-14 from the AIMA CLAIM list (name, address, postal code, email exactly as listed). Municipality from the postal locality "Sintra". No phone or hours on the list.
