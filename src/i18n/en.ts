@@ -139,6 +139,8 @@ export const en: Record<UiKey, string> = {
   'quiz.filter.phone': 'Phone support',
   'quiz.filteredOut': 'No results with these filters.',
   'quiz.clearFilters': 'Clear filters',
+  'quiz.localUnavailable':
+    'Without internet, we cannot show the services near you yet. They appear when you are back online. The national lines below always work.',
   'quiz.loadError':
     'The results could not be loaded. Check your internet connection. The emergency numbers above always work.',
   'quiz.situation.criancas': 'I look after children',

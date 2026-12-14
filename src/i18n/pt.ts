@@ -141,6 +141,8 @@ export const pt = {
   'quiz.filter.phone': 'Atendimento telefónico',
   'quiz.filteredOut': 'Nenhum resultado com estes filtros.',
   'quiz.clearFilters': 'Limpar filtros',
+  'quiz.localUnavailable':
+    'Sem internet, ainda não conseguimos mostrar os serviços perto de ti. Aparecem quando voltares a ter ligação. As linhas nacionais abaixo funcionam sempre.',
   'quiz.loadError':
     'Não foi possível carregar os resultados. Verifica a ligação à internet. Os números de emergência acima funcionam sempre.',
   'quiz.situation.criancas': 'Tenho crianças a cargo',

@@ -11,7 +11,7 @@
 import { createReadStream, existsSync, readFileSync, statSync } from 'node:fs';
 import { createServer } from 'node:http';
 import { extname, join, normalize } from 'node:path';
-import { createBrotliCompress, createGzip } from 'node:zlib';
+import { constants, createBrotliCompress, createGzip } from 'node:zlib';
 
 // Port, folder to serve, and the Vercel rules to apply.
 const PORT = Number(process.argv[2] ?? 4321);
@@ -109,7 +109,15 @@ createServer((req, res) => {
     });
     const stream = createReadStream(path);
     if (!encoding) return stream.pipe(res);
-    stream.pipe(encoding === 'br' ? createBrotliCompress() : createGzip()).pipe(res);
+    // Fast Brotli level: Vercel compresses once and caches, while level 11 on every request
+    // took about 2 s for the 3 MB local cards file and slowed the tests.
+    stream
+      .pipe(
+        encoding === 'br'
+          ? createBrotliCompress({ params: { [constants.BROTLI_PARAM_QUALITY]: 5 } })
+          : createGzip(),
+      )
+      .pipe(res);
   };
   if (!file) return send(404, join(ROOT, '404.html'), TYPES['.html']);
   send(200, file, TYPES[extname(file)] ?? 'application/octet-stream');

@@ -1,8 +1,9 @@
 ---
 /**
- * Every published resource card, pre-rendered once per language. The questionnaire
- * downloads this same file for everyone and filters it on the device, so the answers
- * never leave it (principle 3). Not meant to be visited.
+ * The published resource cards, pre-rendered once per language and split in two files:
+ * national services (small, saved on the first visit) and all local and regional ones. The
+ * questionnaire downloads the same files for everyone and filters them on the device, so the
+ * answers never leave it (principle 3). Not meant to be visited.
  */
 import ResourceCard from '../components/ResourceCard.astro';
 import { getData } from '../lib/data/load';
@@ -12,8 +13,10 @@ import { htmlLang, type Locale } from '../i18n';
 interface Props {
   /** Language of the card labels (the data stays in Portuguese). */
   locale: Locale;
+  /** "national": scope nacional only; "local": every other scope. */
+  part: 'national' | 'local';
 }
-const { locale } = Astro.props;
+const { locale, part } = Astro.props;
 // The validated dataset: only published records are rendered.
 const data = getData();
 ---
@@ -26,13 +29,15 @@ const data = getData();
     <title>Guia Útil</title>
   </head>
   <body>
-    {data.published.resources.map((r) => (
-      <ResourceCard
-        resource={r}
-        today={data.today}
-        timeZone={timeZoneOf(r, data.geo.concelhos)}
-        locale={locale}
-      />
-    ))}
+    {data.published.resources
+      .filter((r) => (r.scope === 'nacional') === (part === 'national'))
+      .map((r) => (
+        <ResourceCard
+          resource={r}
+          today={data.today}
+          timeZone={timeZoneOf(r, data.geo.concelhos)}
+          locale={locale}
+        />
+      ))}
   </body>
 </html>

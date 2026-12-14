@@ -54,6 +54,6 @@ Este site é informativo e não substitui os serviços oficiais. Não tem afilia
 
 Contributos: ficam com as mesmas licenças (ver [`CONTRIBUTING-conteudos.md`](CONTRIBUTING-conteudos.md)).
 
-Dados de terceiros: a lista de concelhos vem da Carta Administrativa Oficial de Portugal (CAOP 2025), da Direção-Geral do Território (`data/geo/concelhos.json`).
+Dados de terceiros: a lista de concelhos vem da Carta Administrativa Oficial de Portugal (CAOP 2025), da Direção-Geral do Território (`data/geo/concelhos.json`). As Lojas do Cidadão e os Espaços Cidadão vêm do conjunto de dados abertos "Pontos de Atendimento de Serviços Públicos" da ARTE, em [dados.gov.pt](https://dados.gov.pt/datasets/pontos-de-atendimento-de-servicos-publicos), com a licença CC BY 4.0.
 
 Responsável: Ricardo Pereira (rmlpsoftware@gmail.com).

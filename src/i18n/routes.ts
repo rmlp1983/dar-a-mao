@@ -25,8 +25,18 @@ export const quizStep = (locale: Locale, code: string): string =>
 export const resultsPage = (locale: Locale, l: string, c: string): string =>
   locale === 'pt' ? `/r/${l}/${c}` : `/en/r/${l}/${c}`;
 
-/** The data file with all result cards, in the language of the interface. */
+/** The result cards of national services, in the language of the interface (saved for offline use). */
 export const cardsFile: Record<Locale, string> = { pt: '/d/cartoes', en: '/d/cards-en' };
+
+/**
+ * The result cards of every local and regional service. The same file for everyone, so the
+ * chosen place never leaves the device (ADR 002); downloaded when the questionnaire opens and
+ * then kept for offline use (ADR 003). Too large to download on every first visit.
+ */
+export const localCardsFile: Record<Locale, string> = {
+  pt: '/d/cartoes-locais',
+  en: '/d/local-cards-en',
+};
 
 /** Both language versions of a page. */
 export function alternatesFor(page: LocalizedPage): Alternates {

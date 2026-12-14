@@ -49,6 +49,9 @@ test('works offline after the first visit, and says so', async ({ page, context 
   await expect(page.getByRole('heading', { name: 'A ajuda que encontrámos' })).toBeVisible();
   await expect(page.locator('[data-step="results"] a[href="tel:144"]').first()).toBeVisible();
   await expect(page.locator('[data-load-error]')).toBeHidden();
+  // The local cards were never downloaded: say so, instead of a false "no local services".
+  await expect(page.locator('[data-local-unavailable]')).toBeVisible();
+  await expect(page.locator('[data-empty-local]')).toBeHidden();
 
   // A page never saved: a clear offline page with the emergency numbers.
   await page.goto('/concelho/braga');
@@ -58,6 +61,40 @@ test('works offline after the first visit, and says so', async ({ page, context 
   await context.setOffline(false);
   await page.goto('/ajuda-urgente');
   await expect(page.locator('[data-offline]')).toBeHidden();
+});
+
+test('local services work offline once the questionnaire was opened online', async ({
+  page,
+  context,
+}) => {
+  await page.goto('/encontrar-ajuda');
+  await waitForPrecache(page);
+  // The questionnaire downloads the local cards (the same file for everyone) and the worker keeps
+  // them, also on this very first visit, before the worker controlled the page.
+  await page.evaluate(async () => {
+    for (let i = 0; i < 100; i++) {
+      const name = (await caches.keys()).find((k) => /^gu-\d/.test(k));
+      if (name && (await (await caches.open(name)).match('/d/cartoes-locais'))) return;
+      await new Promise((r) => setTimeout(r, 100));
+    }
+    throw new Error('local cards were not saved');
+  });
+  await context.setOffline(true);
+
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('/encontrar-ajuda');
+  await page.locator('#quiz[data-ready]').waitFor({ state: 'attached' });
+  await page.getByRole('link', { name: 'Dinheiro e contas' }).click();
+  await page.getByRole('combobox', { name: 'Concelho' }).fill('Vila Nova de Gaia');
+  await page.keyboard.press('ArrowDown');
+  await page.keyboard.press('Enter');
+  await page.getByRole('button', { name: 'Ver ajuda' }).click();
+  await expect(page.getByRole('heading', { name: 'A ajuda que encontrámos' })).toBeVisible();
+  await expect(
+    page.getByRole('heading', { name: 'Atendimento social em Arcozelo (Gaia)' }),
+  ).toBeVisible();
+  await expect(page.locator('[data-local-unavailable]')).toBeHidden();
+  await context.setOffline(false);
 });
 
 test('never stores a page about a sensitive need, whatever its address', async ({ page }) => {
