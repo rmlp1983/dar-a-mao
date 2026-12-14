@@ -18,6 +18,8 @@ As pessoas que usam o site podem estar em crise. Um telefone errado pode custar 
 - **Sem dados pessoais.** Nunca escrevas nomes de técnicos ou de utentes, nem emails ou telemóveis pessoais. Isto vale para os ficheiros, as issues e os PRs, que são todos públicos. Em `verifiedBy` usa um pseudónimo.
 - **Segurança física: moradas de casas de abrigo nunca.** São confidenciais por lei. Na categoria `protecao`, uma morada só entra se a fonte oficial a publicar, e tens de o confirmar com `addressIsPublic: true`. Sem isso, o build falha de propósito. Na dúvida, publica só o telefone.
 - **Os valores dos apoios mudam todos os anos.** Explica quem pode pedir e como, e liga para a fonte. Não escrevas montantes.
+- **Não copies listas inteiras** de outras entidades (diretórios, listas de parceiros). Confirma cada serviço, um a um, na sua fonte oficial e escreve com as tuas palavras.
+- **Licença dos contributos.** Ao contribuir (pull request, issue ou email com dados ou textos), aceitas que o teu contributo fica disponível com a mesma licença do projeto: [CC BY-SA 4.0](LICENSE-CONTENT) para dados e textos, [MIT](LICENSE) para código. Só envies o que escreveste tu ou o que vem de factos publicados numa fonte oficial.
 - **Linguagem simples** (nível B1): frases curtas, palavras do dia a dia, sem siglas por explicar. A `shortDescription` tem no máximo 140 caracteres.
 
 ## 2. Estados de um registo

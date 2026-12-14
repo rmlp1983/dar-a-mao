@@ -52,4 +52,8 @@ Este site é informativo e não substitui os serviços oficiais. Não tem afilia
 - Código: [MIT](LICENSE).
 - Conteúdos (pasta `data/` e os textos das páginas): [CC BY-SA 4.0](LICENSE-CONTENT) (Creative Commons Atribuição-CompartilhaIgual 4.0 Internacional).
 
+Contributos: ficam com as mesmas licenças (ver [`CONTRIBUTING-conteudos.md`](CONTRIBUTING-conteudos.md)).
+
+Dados de terceiros: a lista de concelhos vem da Carta Administrativa Oficial de Portugal (CAOP 2025), da Direção-Geral do Território (`data/geo/concelhos.json`).
+
 Responsável: Ricardo Pereira (rmlpsoftware@gmail.com).
