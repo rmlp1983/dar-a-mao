@@ -1,0 +1,61 @@
+id: iefp-sao-joao-da-madeira
+name: Serviço de Emprego de São João da Madeira (IEFP)
+shortDescription: Serviço público de emprego. Inscreve-te aqui para procurar trabalho, formação ou pedir apoio no desemprego.
+provider:
+  name: Instituto do Emprego e Formação Profissional
+  type: publico
+categories:
+  - trabalho
+scope: concelhio
+locations:
+  - concelho: '0116'
+channels:
+  - type: phone
+    number: '256029750'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+  - type: presencial
+    address: Avenida Benjamim Araújo, 375
+    postalCode: 3700-061
+    geo:
+      lat: 40.90204
+      lon: -8.49095
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+    requiresAppointment: desconhecido
+  - type: web
+    url: https://iefponline.iefp.pt/
+    label: IEFP online
+howToAccess:
+  - Também podes tratar de muitos assuntos no iefponline, sem sair de casa.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.iefp.pt/detalheservico?id=323688
+    title: IEFP — Serviço de Emprego de São João da Madeira
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Generated 2026-12-15 from the office page on iefp.pt (address, phone, hours, GPS). It also serves nearby municipalities, which the page does not list as text, so only its own municipality is set.

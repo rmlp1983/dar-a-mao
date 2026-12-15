@@ -1,0 +1,61 @@
+id: iefp-figueira-da-foz
+name: Centro de Emprego da Figueira da Foz (IEFP)
+shortDescription: Serviço público de emprego. Inscreve-te aqui para procurar trabalho, formação ou pedir apoio no desemprego.
+provider:
+  name: Instituto do Emprego e Formação Profissional
+  type: publico
+categories:
+  - trabalho
+scope: concelhio
+locations:
+  - concelho: '0605'
+channels:
+  - type: phone
+    number: '233095900'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+  - type: presencial
+    address: Rua de Coimbra, 1 - Edif. Portas da Cidade
+    postalCode: 3080-047
+    geo:
+      lat: 40.14959
+      lon: -8.84808
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+    requiresAppointment: desconhecido
+  - type: web
+    url: https://iefponline.iefp.pt/
+    label: IEFP online
+howToAccess:
+  - Também podes tratar de muitos assuntos no iefponline, sem sair de casa.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.iefp.pt/detalheservico?id=324348
+    title: IEFP — Centro de Emprego da Figueira da Foz
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Generated 2026-12-15 from the office page on iefp.pt (address, phone, hours, GPS). It also serves nearby municipalities, which the page does not list as text, so only its own municipality is set.

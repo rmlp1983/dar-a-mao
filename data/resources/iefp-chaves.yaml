@@ -1,0 +1,61 @@
+id: iefp-chaves
+name: Serviço de Emprego de Chaves (IEFP)
+shortDescription: Serviço público de emprego. Inscreve-te aqui para procurar trabalho, formação ou pedir apoio no desemprego.
+provider:
+  name: Instituto do Emprego e Formação Profissional
+  type: publico
+categories:
+  - trabalho
+scope: concelhio
+locations:
+  - concelho: '1703'
+channels:
+  - type: phone
+    number: '276095730'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+  - type: presencial
+    address: Rua Bispo Idácio, 50-54
+    postalCode: 5400-303
+    geo:
+      lat: 41.74039
+      lon: -7.47146
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+    requiresAppointment: desconhecido
+  - type: web
+    url: https://iefponline.iefp.pt/
+    label: IEFP online
+howToAccess:
+  - Também podes tratar de muitos assuntos no iefponline, sem sair de casa.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.iefp.pt/detalheservico?id=323763
+    title: IEFP — Serviço de Emprego de Chaves
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Generated 2026-12-15 from the office page on iefp.pt (address, phone, hours, GPS). It also serves nearby municipalities, which the page does not list as text, so only its own municipality is set.
