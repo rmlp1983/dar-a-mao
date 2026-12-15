@@ -1,0 +1,43 @@
+id: sabugal-ajudas-tecnicas
+name: Banco de Ajudas Técnicas do Sabugal
+shortDescription: Empréstimo de equipamento a pessoas dependentes ou com dificuldade em andar, no Sabugal.
+provider:
+  name: Câmara Municipal do Sabugal
+  type: autarquia
+  url: https://www.cm-sabugal.pt/
+categories:
+  - idosos
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '0911'
+channels:
+  - type: phone
+    number: '271752230'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '961981628'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: asocial.educacao@cm-sabugal.pt
+howToAccess:
+  - Telefona para a ação social da Câmara, para saberes como pedir.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-sabugal.pt/municipio/areas-de-intervencao/acao-social-e-educacao/acao-social/banco-de-ajudas-tecnicas/
+    title: Município do Sabugal — Banco de Ajudas Técnicas
+    accessedAt: 2026-12-15
+  - url: https://www.cm-sabugal.pt/contactos/
+    title: Município do Sabugal — Contactos
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

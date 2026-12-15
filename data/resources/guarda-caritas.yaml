@@ -1,0 +1,45 @@
+id: guarda-caritas
+name: Cáritas Diocesana da Guarda — apoio social
+shortDescription: Atendimento e apoio social para pessoas e famílias em dificuldade, na Guarda.
+provider:
+  name: Cáritas Diocesana da Guarda
+  type: ipss
+  url: https://guarda.caritas.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - familia
+scope: concelhio
+locations:
+  - concelho: '0907'
+channels:
+  - type: phone
+    number: '271212428'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '924053995'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: apoio.social@caritasguarda.pt
+howToAccess:
+  - Escreve ou telefona, para explicares do que precisas.
+  - Fica no Colégio de São José, na Guarda.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://guarda.caritas.pt/contactos-2/
+    title: Cáritas Diocesana da Guarda — Contactos
+    accessedAt: 2026-12-15
+  - url: https://guarda.caritas.pt/apoio-as-familias/
+    title: Cáritas Diocesana da Guarda — O que fazemos
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Two pages of the site give different postal codes, so the address is only in the text.

@@ -1,0 +1,37 @@
+id: sabugal-apoio-consumidor
+name: Gabinete de Apoio ao Consumidor do Sabugal
+shortDescription: Ajuda com contratos, dívidas e reclamações, no concelho do Sabugal.
+provider:
+  name: Câmara Municipal do Sabugal
+  type: autarquia
+  url: https://www.cm-sabugal.pt/
+categories:
+  - direitos
+scope: concelhio
+locations:
+  - concelho: '0911'
+channels:
+  - type: phone
+    number: '271751040'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: apoio.consumidor@cm-sabugal.pt
+howToAccess:
+  - O atendimento é na terceira terça-feira de cada mês.
+  - Telefona antes, para marcares e saberes o local.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-sabugal.pt/municipio/areas-de-intervencao/acao-social-e-educacao/acao-social/deco-artigos/
+    title: Município do Sabugal — DECO
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

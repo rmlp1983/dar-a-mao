@@ -12,6 +12,10 @@ scope: concelhio
 locations:
   - concelho: '0903'
 channels:
+  - type: phone
+    number: '271712030'
+    free: false
+    hours: desconhecido
   - type: email
     address: claim@cm-celoricodabeira.pt
   - type: presencial
@@ -20,7 +24,7 @@ channels:
     hours: desconhecido
     requiresAppointment: desconhecido
 howToAccess:
-  - Escreve por email antes de ir, para saber o horário e se precisas de marcação.
+  - 'Telefona antes de ir, para saberes o horário e se precisas de marcação.'
 cost: desconhecido
 emergency: false
 available24h: false
@@ -28,10 +32,13 @@ sources:
   - url: https://aima.gov.pt/pt/claim
     title: AIMA — Centros Locais de Apoio à Integração de Migrantes (CLAIM)
     accessedAt: 2026-12-14
+  - url: https://www.cm-celoricodabeira.pt/areas-e-servicos/gabinete_acao_social_saude_familia/claim/
+    title: Município de Celorico da Beira — CLAIM
+    accessedAt: 2026-12-15
 verification:
   status: verificado
   verifiedAt: 2026-12-14
   verifiedBy: rmlp
   method: site-oficial
   nextReviewBy: 2027-06-14
-notes: Generated 2026-12-14 from the AIMA CLAIM list (name, address, postal code, email exactly as listed). Municipality from the postal locality "Celorico da Beira". No phone or hours on the list.
+notes: Generated 2026-12-14 from the AIMA CLAIM list (name, address, postal code, email exactly as listed). Municipality from the postal locality "Celorico da Beira". Phone and opening days from the council page, read 2026-12-15.

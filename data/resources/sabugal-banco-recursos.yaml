@@ -1,0 +1,42 @@
+id: sabugal-banco-recursos
+name: Banco de Recursos do Sabugal
+shortDescription: Roupa, calçado, móveis e brinquedos, de graça, para famílias em dificuldade, no Sabugal.
+provider:
+  name: Câmara Municipal do Sabugal
+  type: autarquia
+  url: https://www.cm-sabugal.pt/
+categories:
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '0911'
+channels:
+  - type: phone
+    number: '271752230'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '961981628'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: asocial.educacao@cm-sabugal.pt
+howToAccess:
+  - Telefona antes, para saberes como pedir ajuda.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-sabugal.pt/municipio/areas-de-intervencao/acao-social-e-educacao/acao-social/banco-de-recursos/
+    title: Município do Sabugal — Banco de Recursos
+    accessedAt: 2026-12-15
+  - url: https://www.cm-sabugal.pt/contactos/
+    title: Município do Sabugal — Contactos
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

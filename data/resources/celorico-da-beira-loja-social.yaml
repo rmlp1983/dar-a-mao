@@ -1,0 +1,37 @@
+id: celorico-da-beira-loja-social
+name: Loja Social de Celorico da Beira
+shortDescription: Roupa, calçado, móveis e brinquedos para famílias em dificuldade, em Celorico da Beira.
+provider:
+  name: Câmara Municipal de Celorico da Beira
+  type: autarquia
+  url: https://www.cm-celoricodabeira.pt/
+categories:
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '0903'
+channels:
+  - type: phone
+    number: '271747400'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: accaosocial@cm-celoricodabeira.pt
+howToAccess:
+  - A loja fica no Mercado Municipal e abre à terça e à quinta-feira, das 14:30 às 16:30.
+  - Para pedires ajuda, fala primeiro com a ação social da Câmara.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-celoricodabeira.pt/areas-e-servicos/gabinete_acao_social_saude_familia/loja_social/
+    title: Município de Celorico da Beira — Loja Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

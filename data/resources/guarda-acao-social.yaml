@@ -1,0 +1,62 @@
+id: guarda-acao-social
+name: Câmara Municipal da Guarda — apoio social
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho da Guarda.
+provider:
+  name: Câmara Municipal da Guarda
+  type: autarquia
+  url: https://www.mun-guarda.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0907'
+channels:
+  - type: phone
+    number: '271220200'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 16:30
+    label: Número geral da Câmara
+  - type: email
+    address: geral@mun-guarda.pt
+  - type: presencial
+    address: Praça do Município, Guarda
+    postalCode: 6301-854
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 16:30
+    requiresAppointment: desconhecido
+howToAccess:
+  - Pede para falar com a ação social.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.mun-guarda.pt/contactos/
+    title: Município da Guarda — Contactos
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: 'Verified 2026-12-15 on the official page. The social service page of the council site is empty (site being updated): only the general contacts.'

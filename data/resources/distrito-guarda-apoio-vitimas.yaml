@@ -1,0 +1,63 @@
+id: distrito-guarda-apoio-vitimas
+name: Apoio a vítimas de violência doméstica do distrito da Guarda (CFAD)
+shortDescription: Apoio psicológico, social e jurídico a vítimas de violência doméstica, no distrito da Guarda.
+provider:
+  name: CFAD — Centro de Formação, Assistência e Desenvolvimento
+  type: ipss
+  url: https://www.cfad.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '0907'
+  - concelho: '0901'
+  - concelho: '0902'
+  - concelho: '0903'
+  - concelho: '0904'
+  - concelho: '0905'
+  - concelho: '0906'
+  - concelho: '0908'
+  - concelho: '0909'
+  - concelho: '0910'
+  - concelho: '0911'
+  - concelho: '0912'
+  - concelho: '0913'
+  - concelho: '0914'
+channels:
+  - type: phone
+    number: '271214166'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: maisigualdademenosviolencia@cfad.pt
+  - type: presencial
+    address: Rua Soeiro Viegas, n.º 2-B, Guarda
+    postalCode: 6300-758
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Também dá apoio psicológico a crianças e jovens.
+  - Se vives noutro concelho do distrito, telefona para saberes onde te podem atender.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+addressIsPublic: true
+sources:
+  - url: https://www.cfad.pt/Projectos/IgualdadeViol%C3%AAncia.aspx
+    title: CFAD — (+) Igualdade (-) Violência
+    accessedAt: 2026-12-15
+  - url: https://www.cfad.pt/Contactos.aspx
+    title: CFAD — Contactos
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: 'Verified 2026-12-15 on the official page. The project page names the 14 municipalities of the district as its area. Project funding: check again in January 2027.'

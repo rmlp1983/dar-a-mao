@@ -1,0 +1,61 @@
+id: pinhel-balcao-inclusao
+name: Balcão da Inclusão de Pinhel
+shortDescription: Informação sobre direitos, apoios e serviços para pessoas com deficiência e famílias, em Pinhel.
+provider:
+  name: Câmara Municipal de Pinhel
+  type: autarquia
+  url: https://www.cm-pinhel.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '0910'
+channels:
+  - type: phone
+    number: '961254516'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+  - type: email
+    address: dics.pinhel@cm-pinhel.pt
+  - type: presencial
+    address: Avenida Frederico Ulrich, n.º 5, Pinhel
+    postalCode: 6400-378
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+    requiresAppointment: desconhecido
+howToAccess:
+  - Fica em frente ao Tribunal.
+  - Telefona antes de ir, para saberes se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-pinhel.pt/areas-de-acao/acao-social/balcao-de-inclusao/
+    title: Município de Pinhel — Balcão da Inclusão
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

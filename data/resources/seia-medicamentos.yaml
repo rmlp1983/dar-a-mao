@@ -1,0 +1,38 @@
+id: seia-medicamentos
+name: Apoio aos medicamentos em Seia
+shortDescription: Paga metade da tua parte dos medicamentos, se tens 66 anos ou mais, ou deficiência.
+provider:
+  name: Câmara Municipal de Seia
+  type: autarquia
+  url: https://cm-seia.pt/
+categories:
+  - saude
+  - idosos
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '0912'
+channels:
+  - type: phone
+    number: '238310237'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: uds@cm-seia.pt
+howToAccess:
+  - Há limites de rendimento e prazos para pedir. Telefona, para saberes se tens direito.
+  - Para o apoio por deficiência, precisas de um grau de 60% ou mais.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-seia.pt/viver/acao-social/acao-social/apoio-aos-medicamentos/
+    title: Município de Seia — Apoio aos Medicamentos
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

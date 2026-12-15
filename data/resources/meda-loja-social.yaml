@@ -1,0 +1,36 @@
+id: meda-loja-social
+name: Loja Social Mêda Amiga
+shortDescription: Roupa e outros bens para famílias em dificuldade, no concelho da Mêda.
+provider:
+  name: Câmara Municipal da Mêda
+  type: autarquia
+  url: https://www.cm-meda.pt/
+categories:
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '0909'
+channels:
+  - type: phone
+    number: '279880040'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: acaosocial@cm-meda.pt
+howToAccess:
+  - A loja fica na Avenida Gago Coutinho e Sacadura Cabral, ao lado da Proteção Civil.
+  - Abre à segunda, à terça e à quarta-feira, das 14:00 às 17:30. Podes pedir ajuda lá.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-meda.pt/acao-social-e-educacao/loja-social/
+    title: Município de Mêda — Loja Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

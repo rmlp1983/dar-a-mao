@@ -1,0 +1,40 @@
+id: celorico-da-beira-saas
+name: Atendimento social de Celorico da Beira (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Celorico da Beira.
+provider:
+  name: Câmara Municipal de Celorico da Beira
+  type: autarquia
+  url: https://www.cm-celoricodabeira.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0903'
+channels:
+  - type: phone
+    number: '271747400'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: accaosocial@cm-celoricodabeira.pt
+howToAccess:
+  - O atendimento é no edifício da Câmara, no Gabinete de Ação Social, Saúde e Família.
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-celoricodabeira.pt/areas-e-servicos/gabinete_acao_social_saude_familia/saas/
+    title: Município de Celorico da Beira — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.
