@@ -74,7 +74,7 @@ test('local services work offline once the questionnaire was opened online', asy
   await page.evaluate(async () => {
     for (let i = 0; i < 100; i++) {
       const name = (await caches.keys()).find((k) => /^gu-\d/.test(k));
-      if (name && (await (await caches.open(name)).match('/d/cartoes-locais'))) return;
+      if (name && (await (await caches.open(name)).match('/d/cartoes-locais.json'))) return;
       await new Promise((r) => setTimeout(r, 100));
     }
     throw new Error('local cards were not saved');

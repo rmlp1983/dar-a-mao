@@ -31,11 +31,11 @@ export const cardsFile: Record<Locale, string> = { pt: '/d/cartoes', en: '/d/car
 /**
  * The result cards of every local and regional service. The same file for everyone, so the
  * chosen place never leaves the device (ADR 002); downloaded when the questionnaire opens and
- * then kept for offline use (ADR 003). Too large to download on every first visit.
+ * then kept for offline use. Packed as data (src/lib/card-pack.ts, ADR 003). Too large to download on every first visit.
  */
 export const localCardsFile: Record<Locale, string> = {
-  pt: '/d/cartoes-locais',
-  en: '/d/local-cards-en',
+  pt: '/d/cartoes-locais.json',
+  en: '/d/local-cards-en.json',
 };
 
 /** Both language versions of a page. */

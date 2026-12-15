@@ -47,8 +47,8 @@ primeira utilização). Ver ADR 003, secção "Cartões locais num ficheiro à p
 
 ## A vigiar: tamanho dos ficheiros
 
-- `/d/cartoes-locais` tem cerca de 280 KB comprimidos. A ADR 003 manda rever o formato perto dos
-  400 KB, por isso convém fazê-lo antes de juntar muitos mais distritos.
+- `/d/cartoes-locais.json` tem 132 KB comprimidos, depois de passar a um formato compacto (antes, 275 KB).
+  O limite é 300 KB e é verificado no CI. Ver ADR 003.
 - O pré-cache está em 219 KB de 250 KB. Cresce com as listas de concelhos das páginas de cada
   necessidade e para quando todos os concelhos estiverem listados.
 

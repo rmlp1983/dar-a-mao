@@ -50,8 +50,13 @@ Com os Espaços Cidadão e as Lojas do Cidadão de todo o país (mais de 1200 se
 
 - **Decisão:** os cartões foram divididos em dois ficheiros, ambos iguais para toda a gente:
   - `/d/cartoes` tem os serviços nacionais. Continua no pré-cache, por isso o questionário funciona offline depois da primeira visita, como antes.
-  - `/d/cartoes-locais` tem os serviços locais e regionais. É descarregado quando o questionário abre e o service worker guarda-o. Na primeira visita, o worker ainda não controla a página, por isso o questionário pede o ficheiro outra vez quando ele assume o controlo.
+  - `/d/cartoes-locais.json` tem os serviços locais e regionais. É descarregado quando o questionário abre e o service worker guarda-o. Na primeira visita, o worker ainda não controla a página, por isso o questionário pede o ficheiro outra vez quando ele assume o controlo.
 - **Rejeitado:** um ficheiro por concelho (`/d/cartoes/1317`). Seria mais pequeno, mas o pedido revelaria ao servidor o concelho escolhido. Isso quebra o ADR 002: as respostas não saem do dispositivo.
 - **Consequência:** sem rede e sem nunca ter aberto o questionário com rede, os resultados mostram só os serviços nacionais. Aparece um aviso a dizer que os serviços perto de ti surgem quando houver ligação, nunca um falso "não há serviços locais".
-- **A vigiar:** o ficheiro local cresce com os dados. Se passar de cerca de 400 KB comprimidos, rever o formato, por exemplo com cartões em JSON compacto desenhados no dispositivo.
+- **Formato compacto (2026-12-15):** com 2258 serviços locais, o ficheiro chegou a 275 KB comprimidos e 5,2 MB de HTML para o telemóvel ler. Passou a ser `/d/cartoes-locais.json` (132 KB comprimidos, 0,7 MB):
+  - Os cartões continuam a ser desenhados uma só vez, no build, por `ResourceCard.astro`. O ficheiro guarda um modelo por cada forma de cartão e só os valores que mudam (`src/lib/card-pack.ts`).
+  - O build falha se, ao desempacotar, algum cartão não ficar exatamente igual ao original.
+  - O dispositivo só constrói os cartões que servem o concelho escolhido.
+  - **Rejeitado:** desenhar os cartões no dispositivo a partir dos dados. Seria preciso manter o mesmo cartão escrito em dois sítios, nas duas línguas.
+- **A vigiar:** os ficheiros locais crescem com os dados. `scripts/precache-report.mjs` falha se algum passar de 300 KB comprimidos.
 - **Índice de pesquisa, mesma regra:** `/d/pesquisa.json` (páginas, serviços nacionais, apoios, documentos e concelhos) continua no pré-cache. `/d/pesquisa-locais.json` tem os serviços locais e é descarregado na primeira pesquisa. Sem ele, a pesquisa offline usa só a parte guardada e diz que ainda não procurou nos serviços locais. Assim, o pré-cache deixa de crescer com os dados locais (205,9 KB em 14/12/2026).
