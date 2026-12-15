@@ -1,0 +1,45 @@
+id: seixal-santa-marta-saas
+name: Atendimento social de Santa Marta de Corroios (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Santa Marta de Corroios.
+provider:
+  name: Santa Casa da Misericórdia do Seixal
+  type: misericordia
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1510'
+channels:
+  - type: phone
+    number: '212545230'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '965866518'
+    free: false
+    hours: desconhecido
+  - type: presencial
+    address: Rua Pinhal da Estacada, n.º 273, Santa Marta de Corroios
+    postalCode: 2855-601
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - É para quem vive em Santa Marta de Corroios, Santa Marta do Pinhal ou na Quinta da Marialva.
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-seixal.pt/servico-de-atendimento-e-acompanhamento-social-do-seixal
+    title: Câmara Municipal do Seixal — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The only email on the page has a person's name; left out.

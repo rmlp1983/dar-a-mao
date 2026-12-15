@@ -1,0 +1,44 @@
+id: seixal-arrentela-saas
+name: Atendimento social da Arrentela (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, na Arrentela.
+provider:
+  name: Centro Paroquial de Bem-Estar Social de Arrentela
+  type: ipss
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1510'
+channels:
+  - type: phone
+    number: '212223051'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: saas@centroparoquialarrentela.pt
+  - type: presencial
+    address: Centro Comunitário Várias Culturas, Uma Só Vida, Praceta Gregório Crispim Oliveira, n.º 1A, Arrentela
+    postalCode: 2840-358
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Serve parte das antigas freguesias do Seixal, Arrentela e Aldeia de Paio Pires.
+  - 'Se tens dúvidas sobre o teu local de atendimento, pergunta à Câmara: 212 276 700.'
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-seixal.pt/servico-de-atendimento-e-acompanhamento-social-do-seixal
+    title: Câmara Municipal do Seixal — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

@@ -1,0 +1,63 @@
+id: palmela-saas
+name: Atendimento social de Palmela (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Palmela.
+provider:
+  name: Câmara Municipal de Palmela
+  type: autarquia
+  url: https://www.cm-palmela.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1508'
+channels:
+  - type: phone
+    number: '212881358'
+    free: false
+    hours: desconhecido
+    label: Palmela e Quinta do Anjo
+  - type: phone
+    number: '210890749'
+    free: false
+    hours: desconhecido
+    label: Pinhal Novo
+  - type: phone
+    number: '265914224'
+    free: false
+    hours: desconhecido
+    label: Poceirão e Marateca
+  - type: phone
+    number: '968825686'
+    free: false
+    hours: desconhecido
+    label: Poceirão e Marateca
+  - type: phone
+    number: '961844512'
+    free: false
+    hours: desconhecido
+    label: Poceirão e Marateca
+  - type: email
+    address: centrosocialquintanjo@gmail.com
+  - type: email
+    address: saas@fundacao-coi.pt
+  - type: email
+    address: ccspedro@caritas-setubal.com
+howToAccess:
+  - Liga para o contacto da tua freguesia e marca antes de ir.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-palmela.pt/viver/intervencao-social/atendimento-social
+    title: Município de Palmela — Atendimento Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Run by Centro Social de Quinta do Anjo, Fundação COI and Cáritas Diocesana de Setúbal. No addresses or hours on the page.

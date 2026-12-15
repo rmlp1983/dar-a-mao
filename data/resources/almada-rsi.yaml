@@ -1,0 +1,52 @@
+id: almada-rsi
+name: Núcleo Local de Inserção de Almada (RSI)
+shortDescription: Serviço que trata do Rendimento Social de Inserção, em Almada.
+provider:
+  name: Câmara Municipal de Almada
+  type: autarquia
+  url: https://www.cm-almada.pt/
+categories:
+  - dinheiro
+topics:
+  - prestacoes
+scope: concelhio
+locations:
+  - concelho: '1503'
+channels:
+  - type: phone
+    number: '800102040'
+    free: true
+    hours: desconhecido
+    label: Linha Almada Próxima
+  - type: email
+    address: nli-almada@cm-almada.pt
+  - type: presencial
+    address: Rua Marcos Assunção, n.º 4, piso 3, Pragal
+    postalCode: 2805-290
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-almada.pt/intervencao-social/solidariedade-e-inclusao/nucleo-local-de-insercao
+    title: Câmara Municipal de Almada — Núcleo Local de Inserção
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

@@ -1,0 +1,43 @@
+id: santiago-do-cacem-santo-andre-gip
+name: Gabinete de Inserção Profissional de Santo André (GIP)
+shortDescription: Gabinete que ajuda a procurar emprego ou formação, em Vila Nova de Santo André.
+provider:
+  name: Centro Cultural, Desportivo e Recreativo Santo André
+  type: ong
+categories:
+  - trabalho
+scope: concelhio
+locations:
+  - concelho: '1509'
+channels:
+  - type: phone
+    number: '269752920'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '919904978'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: gipsantoandre@hotmail.com
+  - type: presencial
+    address: Bairro Azul, Coletiva C2, R/C, Vila Nova de Santo André
+    postalCode: 7500-100
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.iefp.pt/documents/10181/9270873/Rede+GIP+Alentejo+Portal_18-09-2026.pdf/a7791259-fecf-48cd-8cab-e6bb4b890cff
+    title: IEFP — Rede GIP da região do Alentejo em 2026
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Contacts as in the IEFP list (updated 2026-09-18). The list has no opening hours.

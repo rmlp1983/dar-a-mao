@@ -1,0 +1,50 @@
+id: alcochete-acao-social
+name: Ação social de Alcochete
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Alcochete.
+provider:
+  name: Câmara Municipal de Alcochete
+  type: autarquia
+  url: https://www.cm-alcochete.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1502'
+channels:
+  - type: phone
+    number: '212348646'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '914431630'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: dis.sds@cm-alcochete.pt
+  - type: presencial
+    address: Rua do Mercado, n.º 7, 1.º Dto., Alcochete
+    postalCode: 2890-029
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário.
+  - O mesmo serviço empresta cadeiras de rodas, camas e outras ajudas técnicas a quem tem poucos rendimentos.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-alcochete.pt/Detalhe/rede-social
+    title: Município de Alcochete — Rede Social
+    accessedAt: 2026-12-15
+  - url: https://www.cm-alcochete.pt/Detalhe/habitacao-social
+    title: Município de Alcochete — Habitação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The page does not name the SAAS and has no opening hours.

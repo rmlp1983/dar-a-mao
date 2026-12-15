@@ -1,0 +1,85 @@
+id: montijo-espaco-informacao-mulheres
+name: Espaço Informação Mulheres do Montijo
+shortDescription: Informação e apoio para vítimas de violência doméstica, no Montijo.
+provider:
+  name: Câmara Municipal do Montijo
+  type: autarquia
+  url: https://www.mun-montijo.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - mulheres
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '1507'
+channels:
+  - type: phone
+    number: '212327739'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: phone
+    number: '917060714'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: email
+    address: ddsps@mun-montijo.pt
+  - type: presencial
+    address: Rua José Joaquim Marques, n.º 124, Montijo
+    postalCode: 2870-348
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Se estás em perigo, liga 112.
+  - Liga antes de ir.
+cost: desconhecido
+emergency: false
+available24h: false
+addressIsPublic: true
+sources:
+  - url: https://www.mun-montijo.pt/viver/acao-social/servicos-e-linhas-de-apoio-social/espaco-de-informacao-e-apoio-a-vitima
+    title: Município do Montijo — Espaço de Informação e Apoio à Vítima
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The address is a council office, published on the page.

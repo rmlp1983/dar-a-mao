@@ -1,0 +1,72 @@
+id: barreiro-saas
+name: Atendimento social do Barreiro (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho do Barreiro.
+provider:
+  name: Câmara Municipal do Barreiro
+  type: autarquia
+  url: https://www.cm-barreiro.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1504'
+channels:
+  - type: phone
+    number: '212068214'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+  - type: email
+    address: saas-barreiro@cm-barreiro.pt
+  - type: presencial
+    address: Balcão Social, Rua José Elias Garcia, n.º 25 A, Barreiro
+    postalCode: 2830-349
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:30
+          closes: 12:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:30
+          closes: 17:00
+    requiresAppointment: true
+howToAccess:
+  - Marca antes de ir, por telefone ou por email.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-barreiro.pt/viver/intervencao-social-e-habitacao/servico-de-atendimento-e-acompanhamento-social/
+    title: Município do Barreiro — SAAS
+    accessedAt: 2026-12-15
+  - url: https://www.cm-barreiro.pt/linha-de-apoio-social-camara-municipal-do-barreiro/
+    title: Município do Barreiro — contactos do SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

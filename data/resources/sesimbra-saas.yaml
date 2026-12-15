@@ -1,0 +1,54 @@
+id: sesimbra-saas
+name: Atendimento social de Sesimbra (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Sesimbra.
+provider:
+  name: Câmara Municipal de Sesimbra
+  type: autarquia
+  url: https://www.sesimbra.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1511'
+channels:
+  - type: phone
+    number: '212288204'
+    free: false
+    hours: desconhecido
+    label: Sesimbra
+  - type: phone
+    number: '212288207'
+    free: false
+    hours: desconhecido
+    label: Sesimbra
+  - type: phone
+    number: '212288208'
+    free: false
+    hours: desconhecido
+    label: Sesimbra
+  - type: phone
+    number: '210144587'
+    free: false
+    hours: desconhecido
+    label: Quinta do Conde
+  - type: email
+    address: acao.social@cm-sesimbra.pt
+howToAccess:
+  - Há atendimento em todas as freguesias. Marca antes de ir, por telefone ou por email.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.sesimbra.pt/viver/acao-social/servicos/servico-de-atendimento-e-acompanhamento-social-saas
+    title: Município de Sesimbra — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Page updated 2026-10-09. No addresses or hours on it.

@@ -1,0 +1,49 @@
+id: alcacer-do-sal-saas
+name: Atendimento social de Alcácer do Sal (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Alcácer do Sal.
+provider:
+  name: Câmara Municipal de Alcácer do Sal
+  type: autarquia
+  url: https://cm-alcacerdosal.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1501'
+channels:
+  - type: phone
+    number: '265610040'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '265247026'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '969453946'
+    free: false
+    hours: desconhecido
+    label: Equipa do Rendimento Social de Inserção
+  - type: email
+    address: emergencias.sociais@m-alcacerdosal.pt
+howToAccess:
+  - Marca antes de ir, por telefone.
+  - Em Alcácer, o atendimento é no Edifício dos Serviços Técnicos (antiga Abegoaria Municipal), à segunda e à quarta-feira, das 09:30 às 13:00.
+  - Também há atendimento em Casebres, Comporta, Torrão e Santa Susana, com marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-alcacerdosal.pt/municipio/viver-em-alcacer/acao-social/saas/
+    title: Município de Alcácer do Sal — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Page updated 2025-12-30. It gives no postal code.

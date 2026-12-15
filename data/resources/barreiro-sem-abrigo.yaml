@@ -1,0 +1,49 @@
+id: barreiro-sem-abrigo
+name: Apoio a pessoas em situação de sem-abrigo do Barreiro (NPISA)
+shortDescription: Contacto para pedir ajuda para ti ou para uma pessoa que vive na rua, no Barreiro.
+provider:
+  name: Câmara Municipal do Barreiro
+  type: autarquia
+  url: https://www.cm-barreiro.pt/
+categories:
+  - habitacao
+topics:
+  - sem-abrigo
+audiences:
+  - sem-abrigo
+scope: concelhio
+locations:
+  - concelho: '1504'
+channels:
+  - type: phone
+    number: '212068192'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:30
+  - type: email
+    address: npisa.barreiro@cm-barreiro.pt
+howToAccess:
+  - Liga ou escreve e diz o que sabes sobre a situação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-barreiro.pt/viver/intervencao-social-e-habitacao/intervencao-social/recursos-sociais/npisa-do-barreiro/
+    title: Município do Barreiro — NPISA
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

@@ -1,0 +1,67 @@
+id: seixal-cantinas-sociais
+name: Cantinas sociais do Seixal
+shortDescription: Refeições prontas para levar para casa, grátis ou até 2,50 €, para quem tem poucos rendimentos, no Seixal.
+provider:
+  name: Câmara Municipal do Seixal
+  type: autarquia
+  url: https://www.cm-seixal.pt/
+categories:
+  - alimentacao
+topics:
+  - cantinas-sociais
+scope: concelhio
+locations:
+  - concelho: '1510'
+channels:
+  - type: phone
+    number: '212268150'
+    free: false
+    hours: desconhecido
+    label: Reformados e Idosos da Amora, Cruz de Pau
+  - type: phone
+    number: '212227667'
+    free: false
+    hours: desconhecido
+    label: Reformados, Pensionistas e Idosos de Amora
+  - type: phone
+    number: '212278073'
+    free: false
+    hours: desconhecido
+    label: Centro de Assistência Paroquial de Amora
+  - type: phone
+    number: '212534618'
+    free: false
+    hours: desconhecido
+    label: Corroios
+  - type: phone
+    number: '212559479'
+    free: false
+    hours: desconhecido
+    label: Miratejo
+  - type: phone
+    number: '212121165'
+    free: false
+    hours: desconhecido
+    label: Fernão Ferro
+  - type: phone
+    number: '212222600'
+    free: false
+    hours: desconhecido
+    label: CRIAR-T, Arrentela
+howToAccess:
+  - Podes ir por tua iniciativa. Liga para a cantina mais perto de ti e pergunta se tem lugar.
+  - A instituição avalia a tua situação. Não podes ter outro apoio alimentar ao mesmo tempo.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-seixal.pt/rede-de-cantinas-sociais
+    title: Câmara Municipal do Seixal — Rede de Cantinas Sociais
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Undated page, still linked from the council services list. Names of staff and emails left out.

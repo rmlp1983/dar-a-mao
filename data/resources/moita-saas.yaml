@@ -1,0 +1,73 @@
+id: moita-saas
+name: Atendimento social da Moita (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho da Moita.
+provider:
+  name: Câmara Municipal da Moita
+  type: autarquia
+  url: https://www.cm-moita.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1506'
+channels:
+  - type: phone
+    number: '210126254'
+    free: false
+    hours: desconhecido
+    label: CRIVA, Vale da Amoreira
+  - type: phone
+    number: '936992954'
+    free: false
+    hours: desconhecido
+    label: CRIVA, Vale da Amoreira
+  - type: phone
+    number: '961142184'
+    free: false
+    hours: desconhecido
+    label: RUMO, Moita
+  - type: phone
+    number: '915721688'
+    free: false
+    hours: desconhecido
+    label: Fundação Santa Rafaela Maria, Quinta Fonte da Prata
+  - type: email
+    address: geral@saas.criva.pt
+  - type: email
+    address: acaosocial@rumo.org.pt
+  - type: email
+    address: saas-alhosvedros@fsantarafaelamaria.org
+  - type: presencial
+    address: CRIVA, Avenida Vasco da Gama, edifício do Mercado Municipal, Loja A, Vale da Amoreira
+    postalCode: 2835-205
+    hours: desconhecido
+    requiresAppointment: true
+  - type: presencial
+    address: RUMO, Rua Santos e Silva, 33, Moita
+    postalCode: 2860-416
+    hours: desconhecido
+    requiresAppointment: true
+  - type: presencial
+    address: Fundação Santa Rafaela Maria, Avenida Luís de Camões, Bloco J, Loja 1, Quinta Fonte da Prata
+    postalCode: 2860-270
+    hours: desconhecido
+    requiresAppointment: true
+howToAccess:
+  - Há três locais de atendimento. Liga para o mais perto da tua casa e marca antes de ir.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-moita.pt/viver/acao-social/saasi-moita
+    title: Município da Moita — SAASI Moita
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Page updated 2026-10-08. It does not say which parishes each place serves.

@@ -1,0 +1,44 @@
+id: montijo-apoio-alimentar
+name: Rede de Apoio Alimentar do Montijo
+shortDescription: Cabazes de alimentos para famílias com muito poucos rendimentos, no concelho do Montijo.
+provider:
+  name: Câmara Municipal do Montijo
+  type: autarquia
+  url: https://www.mun-montijo.pt/
+categories:
+  - alimentacao
+topics:
+  - cabazes
+scope: concelhio
+locations:
+  - concelho: '1507'
+channels:
+  - type: phone
+    number: '212327739'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: ddsps@mun-montijo.pt
+  - type: presencial
+    address: Rua José Joaquim Marques, n.º 124, Montijo
+    postalCode: 2870-348
+    hours: desconhecido
+    requiresAppointment: true
+howToAccess:
+  - Marca um atendimento por telefone ou por email.
+  - Leva identificação, comprovativos de rendimentos e de despesas (renda, água, luz, gás) e o último IRS.
+  - Depois da avaliação, dizem-te que instituição te entrega o cabaz.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.mun-montijo.pt/viver/acao-social/servicos-e-linhas-de-apoio-social/rede-de-apoio-alimentar
+    title: Município do Montijo — Rede de Apoio Alimentar
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

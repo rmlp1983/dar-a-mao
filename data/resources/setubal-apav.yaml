@@ -1,0 +1,47 @@
+id: setubal-apav
+name: Apoio à vítima de Setúbal (APAV)
+shortDescription: Apoio a vítimas de crime e de violência, em Setúbal.
+provider:
+  name: APAV — Associação Portuguesa de Apoio à Vítima
+  type: ong
+  url: https://apav.pt/
+categories:
+  - protecao
+topics:
+  - vitimas-crime
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '1512'
+channels:
+  - type: phone
+    number: '265534598'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: apav.setubal@apav.pt
+  - type: presencial
+    address: Edifício da Praça do Brasil, Praça do Brasil, n.º 17, Setúbal
+    postalCode: 2900-285
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Se estás em perigo, liga 112.
+  - Liga antes de ir, para saberes o horário.
+cost: desconhecido
+emergency: false
+available24h: false
+addressIsPublic: true
+sources:
+  - url: https://www.mun-setubal.pt/contactos-solidariedade/
+    title: Município de Setúbal — contactos de solidariedade
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Council page updated 2025-07-31. The address is a council building, published on the page.

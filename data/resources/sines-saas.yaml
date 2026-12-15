@@ -1,0 +1,64 @@
+id: sines-saas
+name: Atendimento social de Sines (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Sines.
+provider:
+  name: Santa Casa da Misericórdia de Sines
+  type: misericordia
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1513'
+channels:
+  - type: phone
+    number: '269630600'
+    free: false
+    hours: desconhecido
+    label: Câmara Municipal, ação social
+  - type: email
+    address: intervencao.social@mun-sines.pt
+  - type: presencial
+    address: Avenida 25 de Abril, n.º 2, Sines
+    postalCode: 7520-107
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 10:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Para marcar por telefone, escolhe a opção 5 e depois a opção 1.
+  - Há atendimento uma vez por mês na Junta de Freguesia de Porto Covo, com marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.sines.pt/pages/1614
+    title: Município de Sines — SAAS
+    accessedAt: 2026-12-15
+  - url: https://www.sines.pt/pages/766
+    title: Município de Sines — Ação Social e Habitação
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The SAAS page only gives contacts of named staff; left out, the council social service contacts are used instead.

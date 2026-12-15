@@ -1,0 +1,56 @@
+id: almada-linha-almada-proxima
+name: Linha Almada Próxima
+shortDescription: Linha grátis para quem vive em Almada e precisa de apoio social urgente ou não sabe a quem pedir ajuda.
+provider:
+  name: Câmara Municipal de Almada
+  type: autarquia
+  url: https://www.cm-almada.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1503'
+channels:
+  - type: phone
+    number: '800102040'
+    free: true
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 10:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 16:30
+  - type: email
+    address: pas@cm-almada.pt
+howToAccess:
+  - Liga ou escreve. A chamada é grátis e o que disseres é confidencial.
+  - Não funciona nos feriados.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-almada.pt/intervencao-social/solidariedade-e-inclusao/almada-solidaria
+    title: Câmara Municipal de Almada — Almada Solidária
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

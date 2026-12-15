@@ -1,0 +1,60 @@
+id: grandola-gip
+name: Gabinete de Inserção Profissional de Grândola (GIP)
+shortDescription: Gabinete que ajuda a procurar emprego ou formação, em Grândola.
+provider:
+  name: Câmara Municipal de Grândola
+  type: autarquia
+  url: https://www.cm-grandola.pt/
+categories:
+  - trabalho
+scope: concelhio
+locations:
+  - concelho: '1505'
+channels:
+  - type: phone
+    number: '269448241'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - fr
+          opens: 14:00
+          closes: 17:00
+  - type: email
+    address: gipgdl@gmail.com
+  - type: presencial
+    address: Rua D. Nuno Álvares Pereira, Grândola
+    postalCode: 7570-281
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - fr
+          opens: 14:00
+          closes: 17:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Fica em frente aos Correios.
+  - Podes também ligar para o 269 450 022.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.iefp.pt/documents/10181/9270873/Rede+GIP+Alentejo+Portal_18-09-2026.pdf/a7791259-fecf-48cd-8cab-e6bb4b890cff
+    title: IEFP — Rede GIP da região do Alentejo em 2026
+    accessedAt: 2026-12-15
+  - url: https://www.cm-grandola.pt/viver/emprego-e-formacao/gabinete-de-insercao-profissional
+    title: Município de Grândola — Gabinete de Inserção Profissional
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Contacts as in the IEFP list (updated 2026-09-18). Opening hours from the council page, which gives another phone number (269 450 022); both kept.
