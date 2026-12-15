@@ -43,16 +43,17 @@ test.describe('questionnaire with JavaScript', () => {
   });
 
   test('says when there is nothing local yet, and keeps national help', async ({ page }) => {
+    // Corvo: the smallest municipality, with no local food support published.
     await startQuiz(page);
     await page.getByRole('link', { name: 'Comida' }).click();
-    await page.getByRole('combobox', { name: 'Concelho' }).fill('Lisboa');
+    await page.getByRole('combobox', { name: 'Concelho' }).fill('Corvo');
     // Wait for the suggestions: on a slow runner Enter would otherwise submit the typed text.
-    await expect(page.getByRole('option', { name: /Lisboa/ }).first()).toBeVisible();
+    await expect(page.getByRole('option', { name: /Corvo/ }).first()).toBeVisible();
     await page.keyboard.press('ArrowDown');
     await page.keyboard.press('Enter');
     await page.getByRole('button', { name: 'Ver ajuda' }).click();
     await expect(page.locator('[data-empty-local]')).toContainText(
-      'Ainda não temos recursos confirmados em Lisboa',
+      'Ainda não temos recursos confirmados em Corvo',
     );
     await expect(page.locator('[data-empty-local] a')).toHaveAttribute('href', '/sugerir-recurso');
   });

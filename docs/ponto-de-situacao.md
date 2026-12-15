@@ -15,6 +15,7 @@ Para retomar o trabalho no dia seguinte. Atualizar este ficheiro no fim de cada 
 | Área Metropolitana do Porto |         23 | sites das 15 câmaras (PR #36)                                                |
 | CPCJ                        |        309 | cndcj.gov.pt/onde-estao (PR #39), com as 6 anteriores cobre os 308 concelhos |
 | Segurança Social            |        327 | seg-social.pt, Canal Presencial, com horários; 306 de 308 concelhos          |
+| Distrito de Lisboa          |         88 | sites das câmaras e da Santa Casa de Lisboa, 16 concelhos                    |
 | Serviços de emprego (IEFP)  |         82 | iefp.pt, uma página por serviço                                              |
 
 Código: os cartões de resultados e o índice de pesquisa estão divididos em parte nacional (no
@@ -29,14 +30,27 @@ primeira utilização). Ver ADR 003, secção "Cartões locais num ficheiro à p
      registo só aparece no concelho onde fica.
    - Os Espaços Cidadão atendem sem marcação, segundo o guia do gov.pt; os registos ainda dizem que
      pode ser preciso marcar.
-2. **Depois, distrito a distrito**, nas páginas de cada câmara, como na Área Metropolitana do Porto:
+2. **Distrito de Lisboa: feito**, com falhas conhecidas:
+   - Alenquer: a página do atendimento social não tem telefone nem morada.
+   - Odivelas: a página não fala do SAAS; o contacto de apoio à vítima é de 2018 e ficou de fora.
+   - Cadaval: a página do SAAS da Misericórdia é de 2023 e ficou de fora.
+   - Faltam os GIP de Alenquer, Amadora, Arruda, Azambuja, Cascais, Lisboa e Odivelas, e o apoio
+     alimentar na maioria dos concelhos.
+3. **Depois, distrito a distrito**, nas páginas de cada câmara, como na Área Metropolitana do Porto:
    ação social/SAAS, CPCJ, GIP, apoio alimentar. Os ficheiros em `data/_a-recolher/` são modelos
    do que procurar em cada concelho.
-3. **Depois de 31/12/2026**: pôr o guia do RSI como `desatualizado`; rever as tarifas sociais da
+4. **Depois de 31/12/2026**: pôr o guia do RSI como `desatualizado`; rever as tarifas sociais da
    água e o aviso do subsídio social de desemprego.
-4. **15/01/2027**: rever o guia da PSU (página do serviço, canal de pedido, documentos).
-5. **Só quando o dono do projeto disser**: deploy na Vercel, registo de dar-a-mao.pt, testes manuais
+5. **15/01/2027**: rever o guia da PSU (página do serviço, canal de pedido, documentos).
+6. **Só quando o dono do projeto disser**: deploy na Vercel, registo de dar-a-mao.pt, testes manuais
    com leitores de ecrã e pessoas reais (`docs/deploy-vercel.md`, `docs/testes-manuais.md`).
+
+## A vigiar: tamanho dos ficheiros
+
+- `/d/cartoes-locais` tem cerca de 280 KB comprimidos. A ADR 003 manda rever o formato perto dos
+  400 KB, por isso convém fazê-lo antes de juntar muitos mais distritos.
+- O pré-cache está em 219 KB de 250 KB. Cresce com as listas de concelhos das páginas de cada
+  necessidade e para quando todos os concelhos estiverem listados.
 
 ## Como repetir a recolha
 
