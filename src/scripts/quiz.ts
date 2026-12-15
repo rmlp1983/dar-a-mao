@@ -7,6 +7,7 @@
  * Location, when asked for, is turned into a municipality on the device and discarded.
  */
 import { annotateOpenNow } from './open-now';
+import { unpackCards, type CardMeta, type PackedCards } from '../lib/card-pack';
 import { GROUP_ORDER, compareRanked, groupOf, type GeoPlace, type Group } from '../lib/results';
 import { NO_PLACE } from '../lib/quiz-codes';
 import { nearestPlace, normalize, searchPlaces } from '../lib/search-concelho';
@@ -72,25 +73,34 @@ function loadPlaces(): Promise<Place[]> {
   return placesPromise;
 }
 
-/** The result cards by file, each loaded once; reset on failure so a retry can work. */
-const cardsPromises = new Map<string, Promise<HTMLElement[]>>();
-/** The cards of one file (data-cards or data-cards-local on #quiz); same files for everyone. */
+/** The national cards, loaded once; reset on failure so a retry can work. */
+let cardsPromise: Promise<HTMLElement[]> | undefined;
+/** Cards from build-time HTML. Inert document: scripts in it never run. */
+const parseCards = (html: string): HTMLElement[] =>
+  $$<HTMLElement>(new DOMParser().parseFromString(html, 'text/html'), 'article[data-result]');
+
+/** The national cards (data-cards on #quiz); the same file for everyone. */
 function loadCards(url: string): Promise<HTMLElement[]> {
-  const cached = cardsPromises.get(url);
-  if (cached) return cached;
-  const promise = fetch(url)
+  cardsPromise ??= fetch(url)
     .then((r) => {
       if (!r.ok) throw new Error(String(r.status));
       return r.text();
     })
-    .then((html) => {
-      // Inert document: scripts in it never run. Same-origin, build-time content.
-      const doc = new DOMParser().parseFromString(html, 'text/html');
-      return $$<HTMLElement>(doc, 'article[data-result]');
-    });
-  cardsPromises.set(url, promise);
-  promise.catch(() => cardsPromises.delete(url));
-  return promise;
+    .then(parseCards);
+  cardsPromise.catch(() => (cardsPromise = undefined));
+  return cardsPromise;
+}
+
+/** The local cards, still packed, loaded once; reset on failure so a retry can work. */
+let localPromise: Promise<PackedCards> | undefined;
+/** Loads every local card (data-cards-local on #quiz); the same file for everyone. */
+function loadLocalCards(url: string): Promise<PackedCards> {
+  localPromise ??= fetch(url).then((r) => {
+    if (!r.ok) throw new Error(String(r.status));
+    return r.json() as Promise<PackedCards>;
+  });
+  localPromise.catch(() => (localPromise = undefined));
+  return localPromise;
 }
 
 /* ---------- state ---------- */
@@ -125,7 +135,7 @@ export function initQuiz(): void {
 
   // Data attributes written at build time: cards URL, [code, id, label] per need, audiences per situation.
   const cardsUrl = root.dataset.cards ?? '/d/cartoes';
-  const localCardsUrl = root.dataset.cardsLocal ?? '/d/cartoes-locais';
+  const localCardsUrl = root.dataset.cardsLocal ?? '/d/cartoes-locais.json';
   const categories = JSON.parse(root.dataset.categories ?? '[]') as Array<[string, string, string]>;
   // Neutral code → category id, and code → label for the summary sentence.
   const catId = new Map(categories.map(([code, id]) => [code, id]));
@@ -151,7 +161,7 @@ export function initQuiz(): void {
   setTimeout(() => {
     loadPlaces().catch(() => undefined);
     loadCards(cardsUrl).catch(() => undefined);
-    loadCards(localCardsUrl).catch(() => undefined);
+    loadLocalCards(localCardsUrl).catch(() => undefined);
   }, 300);
   // On the very first visit the worker does not control the page yet, so it cannot keep that
   // download. Ask once more when it takes over, so local results also work offline later.
@@ -444,7 +454,10 @@ export function initQuiz(): void {
     let localMissing = false;
     if (place) {
       try {
-        cards = [...cards, ...(await loadCards(localCardsUrl))];
+        // Only the cards that serve this place are built, out of all the country's.
+        const here = (m: CardMeta) => groupOf(m, place, byCode) !== null;
+        const local = unpackCards(await loadLocalCards(localCardsUrl), here);
+        cards = [...cards, ...parseCards(local.join(''))];
       } catch {
         localMissing = true;
       }

@@ -2,7 +2,8 @@
 /**
  * F9 — Measures what the service worker downloads in the background after the first
  * visit (ADR 003): the precache list in dist/sw.js plus the hashed assets those pages
- * use. Not part of the 150 KB first-visit budget, but kept under its own limit.
+ * use. Not part of the 150 KB first-visit budget, but kept under its own limit. Also checks
+ * the files with every local service, downloaded on first use.
  * Usage: node scripts/precache-report.mjs [dir]
  */
 import { existsSync, readFileSync, statSync } from 'node:fs';
@@ -11,6 +12,8 @@ import { gzipSync } from 'node:zlib';
 
 /** Limit for everything the service worker downloads in the background, gzipped. */
 const LIMIT_GZ = 250 * 1024;
+/** Limit for each file with all the local services, downloaded on first use, gzipped. */
+const LOCAL_LIMIT_GZ = 300 * 1024;
 // The built folder, and the precache list read from its sw.js.
 const dir = process.argv[2] ?? 'dist';
 const sw = readFileSync(`${dir}/sw.js`, 'utf8');
@@ -65,4 +68,15 @@ console.log(
     `(${precache.length} pages and data ${kb(pages)}, ${assets.size} assets ${kb(files)}); ` +
     `sw.js ${kb(swSize)} (limits ${kb(LIMIT_GZ)} and 3 KB)`,
 );
-if (total > LIMIT_GZ || swSize > 3072) process.exit(1);
+
+// Files with every local service: not precached, but kept small for slow or limited connections.
+let localOk = true;
+for (const name of ['cartoes-locais.json', 'local-cards-en.json', 'pesquisa-locais.json']) {
+  if (!existsSync(`${dir}/d/${name}`)) throw new Error(`missing file: ${dir}/d/${name}`);
+  const size = gz(readFileSync(`${dir}/d/${name}`));
+  if (size > LOCAL_LIMIT_GZ) localOk = false;
+  console.log(
+    `${size <= LOCAL_LIMIT_GZ ? '✓' : '✗'} ${dir}: /d/${name} ${kb(size)} gzip (limit ${kb(LOCAL_LIMIT_GZ)})`,
+  );
+}
+if (total > LIMIT_GZ || swSize > 3072 || !localOk) process.exit(1);
