@@ -16,6 +16,7 @@ Para retomar o trabalho no dia seguinte. Atualizar este ficheiro no fim de cada 
 | CPCJ                        |        309 | cndcj.gov.pt/onde-estao (PR #39), com as 6 anteriores cobre os 308 concelhos |
 | Segurança Social            |        327 | seg-social.pt, Canal Presencial, com horários; 306 de 308 concelhos          |
 | Distrito de Lisboa          |         88 | sites das câmaras e da Santa Casa de Lisboa, 16 concelhos                    |
+| Distrito de Setúbal         |         55 | sites das 13 câmaras; GIP das listas do IEFP                                 |
 | Serviços de emprego (IEFP)  |         82 | iefp.pt, uma página por serviço                                              |
 
 Código: os cartões de resultados e o índice de pesquisa estão divididos em parte nacional (no
@@ -34,15 +35,24 @@ primeira utilização). Ver ADR 003, secção "Cartões locais num ficheiro à p
    - Alenquer: a página do atendimento social não tem telefone nem morada.
    - Odivelas: a página não fala do SAAS; o contacto de apoio à vítima é de 2018 e ficou de fora.
    - Cadaval: a página do SAAS da Misericórdia é de 2023 e ficou de fora.
-   - Faltam os GIP de Alenquer, Amadora, Arruda, Azambuja, Cascais, Lisboa e Odivelas, e o apoio
-     alimentar na maioria dos concelhos.
-3. **Depois, distrito a distrito**, nas páginas de cada câmara, como na Área Metropolitana do Porto:
+   - Faltam GIP em quase todos os concelhos. Estão na lista do IEFP (ver "Como repetir a recolha"),
+     que também serve para rever os telefones dos que já temos.
+   - Falta o apoio alimentar na maioria dos concelhos.
+3. **Distrito de Setúbal: feito**, com falhas conhecidas:
+   - Almada: o site não tem página do SAAS com contactos; ficou a Linha Almada Próxima.
+   - Alcochete e Sines: a lista do IEFP não tem GIP nestes concelhos.
+   - Barreiro: a página das Lojas Comunitárias não tem contactos.
+   - Sesimbra: o guia de recursos (cantinas, apoio alimentar) não tem data e ficou de fora.
+   - Santiago do Cacém: o horário do SAAS vem de um PDF sem data. Confirmar por telefone.
+   - Seixal: a página das cantinas não tem data e a da equipa de rua é de 2017.
+   - Falta o apoio alimentar em todos os concelhos, menos Montijo e Seixal.
+4. **Depois, distrito a distrito**, nas páginas de cada câmara, como na Área Metropolitana do Porto:
    ação social/SAAS, CPCJ, GIP, apoio alimentar. Os ficheiros em `data/_a-recolher/` são modelos
    do que procurar em cada concelho.
-4. **Depois de 31/12/2026**: pôr o guia do RSI como `desatualizado`; rever as tarifas sociais da
+5. **Depois de 31/12/2026**: pôr o guia do RSI como `desatualizado`; rever as tarifas sociais da
    água e o aviso do subsídio social de desemprego.
-5. **15/01/2027**: rever o guia da PSU (página do serviço, canal de pedido, documentos).
-6. **Só quando o dono do projeto disser**: deploy na Vercel, registo de dar-a-mao.pt, testes manuais
+6. **15/01/2027**: rever o guia da PSU (página do serviço, canal de pedido, documentos).
+7. **Só quando o dono do projeto disser**: deploy na Vercel, registo de dar-a-mao.pt, testes manuais
    com leitores de ecrã e pessoas reais (`docs/deploy-vercel.md`, `docs/testes-manuais.md`).
 
 ## A vigiar: tamanho dos ficheiros
@@ -56,7 +66,11 @@ primeira utilização). Ver ADR 003, secção "Cartões locais num ficheiro à p
 
 - **CPCJ:** o mapa carrega um JSON público (recurso `locations` da página `onde-estao`).
 - **Segurança Social:** a lista só aparece num browser; o horário está em "Mostrar mais".
-- **IEFP:** recusa pedidos automáticos com uma página "Request Rejected" e código 200. O verificador de
+- **GIP:** o IEFP publica uma lista em PDF por região, com morada, telefone e email de cada gabinete.
+  Encontrar a versão mais recente com uma pesquisa por "Rede GIP" e a região (a página do IEFP não
+  abriu fora do browser). Ler as páginas do PDF como
+  imagem: ao extrair o texto, as colunas saem trocadas.
+- **IEFP, serviços de emprego:** recusa pedidos automáticos com uma página "Request Rejected" e código 200. O verificador de
   ligações não deteta isto: confirmar no browser.
 
 ## Regras que se mantêm

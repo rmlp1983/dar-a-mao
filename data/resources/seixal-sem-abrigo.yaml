@@ -1,0 +1,44 @@
+id: seixal-sem-abrigo
+name: Apoio a pessoas em situação de sem-abrigo do Seixal
+shortDescription: Equipa que apoia quem vive na rua com roupa, comida e acesso a consultas, no Seixal.
+provider:
+  name: CRIAR-T — Associação de Solidariedade
+  type: ipss
+categories:
+  - habitacao
+topics:
+  - sem-abrigo
+audiences:
+  - sem-abrigo
+scope: concelhio
+locations:
+  - concelho: '1510'
+channels:
+  - type: phone
+    number: '212222600'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: mail@criar-t.org
+  - type: phone
+    number: '212276700'
+    free: false
+    hours: desconhecido
+    label: Câmara Municipal do Seixal
+howToAccess:
+  - Liga e explica a situação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-seixal.pt/nucleo-de-planeamento-para-integracao-das-pessoas-sem-abrigo-equipa-de-rua
+    title: Câmara Municipal do Seixal — Equipa de Rua
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Page from 2017; the CRIAR-T phone is confirmed by the IEFP list of 2026-11-05.

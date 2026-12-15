@@ -1,0 +1,59 @@
+id: seixal-corroios-saas
+name: Atendimento social de Corroios (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Corroios.
+provider:
+  name: CAPA — Centro de Assistência Paroquial de Amora
+  type: ipss
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1510'
+channels:
+  - type: phone
+    number: '938279306'
+    free: false
+    hours: desconhecido
+    label: Miratejo e Junta de Freguesia
+  - type: phone
+    number: '966953905'
+    free: false
+    hours: desconhecido
+    label: Vale de Milhaços
+  - type: email
+    address: gic.caracol@capa-amora.pt
+  - type: presencial
+    address: Rua Adriano Correia de Oliveira, Miratejo
+    postalCode: 2855-227
+    hours: desconhecido
+    requiresAppointment: desconhecido
+  - type: presencial
+    address: Junta de Freguesia de Corroios, Largo do Mercado, n.º 5, Corroios
+    postalCode: 2855-100
+    hours: desconhecido
+    requiresAppointment: desconhecido
+  - type: presencial
+    address: Rua da Igreja, n.º 50, Vale de Milhaços
+    postalCode: 2855-147
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - É para quem vive na freguesia de Corroios, menos Santa Marta de Corroios, Santa Marta do Pinhal e Quinta da Marialva.
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-seixal.pt/servico-de-atendimento-e-acompanhamento-social-do-seixal
+    title: Câmara Municipal do Seixal — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

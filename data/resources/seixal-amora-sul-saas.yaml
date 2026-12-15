@@ -1,0 +1,53 @@
+id: seixal-amora-sul-saas
+name: Atendimento social da Amora, zona sul (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, na zona sul da Amora.
+provider:
+  name: CRIAR-T — Associação de Solidariedade
+  type: ipss
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1510'
+channels:
+  - type: phone
+    number: '212250013'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: mail@criar-t.org
+  - type: presencial
+    address: Rua 25 de Abril, n.º 18 A, Fogueteiro
+    postalCode: 2845-166
+    hours: desconhecido
+    requiresAppointment: desconhecido
+  - type: presencial
+    address: Estrada Foros de Amora, n.º 135, R/C direito, Amora
+    postalCode: 2845-004
+    hours: desconhecido
+    requiresAppointment: desconhecido
+  - type: presencial
+    address: Rua Dr. Emídio Guilherme Garcia Mendes, n.º 47-A, Amora
+    postalCode: 2845-608
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - É para quem vive na zona sul da freguesia de Amora.
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-seixal.pt/servico-de-atendimento-e-acompanhamento-social-do-seixal
+    title: Câmara Municipal do Seixal — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

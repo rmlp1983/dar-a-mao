@@ -1,0 +1,38 @@
+id: sesimbra-espaco-solidario
+name: Espaço Solidário da Quinta do Conde
+shortDescription: Roupa, calçado, móveis e brinquedos para quem tem poucos rendimentos, no concelho de Sesimbra.
+provider:
+  name: Câmara Municipal de Sesimbra
+  type: autarquia
+  url: https://www.sesimbra.pt/
+categories:
+  - dinheiro
+  - habitacao
+topics:
+  - banhos-roupa
+scope: concelhio
+locations:
+  - concelho: '1511'
+channels:
+  - type: phone
+    number: '210144587'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: espaco.cidadania@cm-sesimbra.pt
+howToAccess:
+  - Marca um atendimento para te inscreveres.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.sesimbra.pt/viver/acao-social/servicos/galeria-99
+    title: Município de Sesimbra — Espaço Solidário
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Page from 2015; the phone is confirmed by the SAAS page updated 2026-10-09.

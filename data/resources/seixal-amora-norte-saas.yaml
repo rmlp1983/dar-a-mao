@@ -1,0 +1,43 @@
+id: seixal-amora-norte-saas
+name: Atendimento social da Amora, zona norte (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, na zona norte da Amora.
+provider:
+  name: CAPA — Centro de Assistência Paroquial de Amora
+  type: ipss
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1510'
+channels:
+  - type: phone
+    number: '962232081'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: gic@capa-amora.pt
+  - type: presencial
+    address: Rua Dr. Emídio Guilherme Garcia Mendes, n.º 17, Amora
+    postalCode: 2845-457
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - É para quem vive na zona norte da freguesia de Amora.
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-seixal.pt/servico-de-atendimento-e-acompanhamento-social-do-seixal
+    title: Câmara Municipal do Seixal — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

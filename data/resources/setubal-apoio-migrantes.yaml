@@ -1,0 +1,76 @@
+id: setubal-apoio-migrantes
+name: Setúbal, Etnias e Imigração
+shortDescription: Informação e apoio a migrantes sobre documentos, nacionalidade, saúde e educação, em Setúbal.
+provider:
+  name: Câmara Municipal de Setúbal
+  type: autarquia
+  url: https://www.mun-setubal.pt/
+categories:
+  - migrantes
+audiences:
+  - migrantes
+scope: concelhio
+locations:
+  - concelho: '1512'
+channels:
+  - type: phone
+    number: '265246640'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: email
+    address: dids@mun-setubal.pt
+  - type: presencial
+    address: Rua de Fran Paxeco, n.º 109, 1.º andar, Setúbal
+    postalCode: 2900-376
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    requiresAppointment: desconhecido
+howToAccess:
+  - Podes ir ao local, ligar ou escrever.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.mun-setubal.pt/atividade-municipal/social/
+    title: Município de Setúbal — Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.
