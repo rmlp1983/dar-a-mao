@@ -51,9 +51,10 @@ O endereço do projeto é `dar-a-mao.pt`. Um `.pt` compra-se num registrador acr
    - `www`: um `CNAME` para `cname.vercel-dns.com`.
      Escolhe uma das duas formas como principal; a outra redireciona para ela. A Vercel emite o certificado HTTPS sozinha.
 3. **Atualiza o código num PR.** Muda `site` em [`astro.config.mjs`](../astro.config.mjs) para o domínio novo, e com isso mudam também os URLs canónicos, o `security.txt` e os QR dos cartazes. Atualiza o domínio no [kit de divulgação](divulgacao.md). O workflow semanal deixa de ignorar o domínio antigo quando o retirares de `.github/workflows/weekly.yml`.
-4. **Verifica** os cabeçalhos com o comando da secção 4 e abre `https://<domínio>/.well-known/security.txt`.
-5. **Cartazes já impressos** com o endereço `vercel.app` continuam a funcionar enquanto o projeto existir na Vercel. Não o apagues.
-6. **HSTS `preload`:** só deve ser ativado depois de todos os subdomínios servirem HTTPS. Exige pedido em hstspreload.org e é difícil de desfazer.
+4. **Volta a verificar o domínio no workflow semanal:** retira a linha `--exclude` de `dar-a-mao.pt` de `.github/workflows/weekly.yml`.
+5. **Verifica** os cabeçalhos com o comando da secção 4 e abre `https://<domínio>/.well-known/security.txt`.
+6. **Cartazes já impressos** com o endereço `vercel.app` continuam a funcionar enquanto o projeto existir na Vercel. Não o apagues.
+7. **HSTS `preload`:** só deve ser ativado depois de todos os subdomínios servirem HTTPS. Exige pedido em hstspreload.org e é difícil de desfazer.
 
 ## Limites do plano Hobby
 

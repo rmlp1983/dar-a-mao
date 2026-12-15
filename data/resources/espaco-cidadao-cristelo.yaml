@@ -1,7 +1,7 @@
 id: espaco-cidadao-cristelo
 name: Espaço Cidadão de Cristelo
-shortDescription: Balcão onde um mediador te ajuda a tratar de serviços públicos online, como o Cartão de Cidadão ou as Finanças.
-description: 'O Espaço Cidadão é um balcão de atendimento digital assistido: um mediador ajuda-te a usar os serviços públicos online de várias entidades, num só sítio. Por exemplo, renovar o Cartão de Cidadão, ativar a Chave Móvel Digital ou pedir documentos das Finanças.'
+shortDescription: Balcão onde uma pessoa te ajuda a tratar de serviços públicos, como o Cartão de Cidadão ou a carta de condução.
+description: 'O Espaço Cidadão reúne serviços públicos de várias entidades num só balcão. Uma pessoa ajuda-te a fazer o pedido, passo a passo. Por exemplo, renovar o Cartão de Cidadão, ativar a Chave Móvel Digital ou renovar a carta de condução.'
 provider:
   name: Rede de Espaços Cidadão (ARTE e entidade local)
   type: publico
@@ -33,13 +33,13 @@ sources:
   - url: https://dados.gov.pt/datasets/pontos-de-atendimento-de-servicos-publicos
     title: dados.gov.pt — Pontos de Atendimento de Serviços Públicos (AMA/ARTE, dados de 25/11/2026)
     accessedAt: 2026-12-14
-  - url: https://www.arte.gov.pt/documents/24077/268958/Manual_Referencia_EC.pdf/55928fa7-01ef-4c3e-ac37-2743519c2743
-    title: ARTE — Manual de Referência dos Espaços Cidadão
-    accessedAt: 2026-12-14
+  - url: https://www.gov.pt/guias/atendimento-nos-espacos-cidadao
+    title: gov.pt — Atendimento nos Espaços Cidadão
+    accessedAt: 2026-12-15
 verification:
   status: verificado
   verifiedAt: 2026-12-14
   verifiedBy: rmlp
   method: site-oficial
   nextReviewBy: 2027-06-14
-notes: Generated 2026-12-14 from the AMA/ARTE open dataset (espacos-cidadao.xlsx, 25/11/2026, CC BY), status "Aberto". Description from the ARTE reference manual.
+notes: Generated 2026-12-14 from the AMA/ARTE open dataset (espacos-cidadao.xlsx, 25/11/2026, CC BY), status "Aberto". Description from the gov.pt guide.

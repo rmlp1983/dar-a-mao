@@ -42,8 +42,17 @@ jobs:
           echo "exit=$?" >> "$GITHUB_OUTPUT"
           cat reviews.md >> "$GITHUB_STEP_SUMMARY"
 
+      # aima.gov.pt does not send its intermediate certificate. Browsers fetch it themselves, but lychee
+      # reports every AIMA link as broken. Adding the public Sectigo intermediate keeps TLS checks on.
+      # Remove this step and the file when AIMA fixes its server.
+      - name: Add the certificate missing from aima.gov.pt
+        run: |
+          sudo cp .github/certs/sectigo-ov-r36.crt /usr/local/share/ca-certificates/
+          sudo update-ca-certificates
+
       # Official sites only. Skips template expressions in code (${…}). Accepts 403/429: several public bodies refuse automated
       # requests, and a false "broken" would send curators after working links.
+      # dar-a-mao.pt is skipped until the site is live there: remove that line at launch.
       - name: Links in the data, pages and documentation
         id: lychee
         uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
@@ -55,6 +64,7 @@ jobs:
             --accept 200..=299,403,429
             --exclude '^https?://localhost'
             --exclude 'dar-a-mao\.vercel\.app'
+            --exclude '^https?://dar-a-mao\.pt'
             --exclude '%7B|\$\{'
             --exclude '^https://github\.com/rmlp1983/dar-a-mao/(issues|security)/new'
             --exclude-path data/_a-recolher
@@ -70,7 +80,9 @@ jobs:
           fail: false
           jobSummary: true
 
+      # Only from main: a manual run on another branch tests the checks without touching the issue.
       - name: Open, update or close the weekly issue
+        if: github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ github.token }}
           LINKS_EXIT: ${{ steps.lychee.outputs.exit_code }}
