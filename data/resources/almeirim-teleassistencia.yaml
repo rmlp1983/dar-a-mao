@@ -1,0 +1,39 @@
+id: almeirim-teleassistencia
+name: Teleassistência de Almeirim
+shortDescription: Ajuda à distância, em casa, numa emergência, no concelho de Almeirim.
+provider:
+  name: Câmara Municipal de Almeirim
+  type: autarquia
+  url: https://www.cm-almeirim.pt/
+categories:
+  - idosos
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '1403'
+channels:
+  - type: phone
+    number: '243594128'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '243594145'
+    free: false
+    hours: desconhecido
+howToAccess:
+  - Telefona para a ação social da Câmara, para saberes como pedir.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-almeirim.pt/atividade-municipal/acao-social/teleassistencia-domiciliaria
+    title: Município de Almeirim — Teleassistência Domiciliária
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

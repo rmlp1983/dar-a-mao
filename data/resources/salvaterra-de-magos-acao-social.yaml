@@ -1,0 +1,48 @@
+id: salvaterra-de-magos-acao-social
+name: Ação social de Salvaterra de Magos
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Salvaterra de Magos.
+provider:
+  name: Câmara Municipal de Salvaterra de Magos
+  type: autarquia
+  url: https://www.cm-salvaterrademagos.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1415'
+channels:
+  - type: phone
+    number: '263509536'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: saas@cm-salvaterrademagos.pt
+  - type: email
+    address: accaosocial@cm-salvaterrademagos.pt
+  - type: presencial
+    address: Rua Capitão Salgueiro Maia, n.º 24 (antigo posto da GNR), Salvaterra de Magos
+    postalCode: 2120-072
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-salvaterrademagos.pt/servicos-municipais/accaosocial/loja-social
+    title: Município de Salvaterra de Magos — contactos da Ação Social
+    accessedAt: 2026-12-15
+  - url: https://www.cm-salvaterrademagos.pt/servicos-municipais/accaosocial/balcao-da-inclusao
+    title: Município de Salvaterra de Magos — Balcão da Inclusão
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

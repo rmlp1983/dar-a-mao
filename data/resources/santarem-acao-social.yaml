@@ -1,0 +1,52 @@
+id: santarem-acao-social
+name: Ação social de Santarém
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Santarém.
+provider:
+  name: Câmara Municipal de Santarém
+  type: autarquia
+  url: https://www.cm-santarem.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1416'
+channels:
+  - type: phone
+    number: '243304400'
+    free: false
+    hours: desconhecido
+  - type: presencial
+    address: Antiga Escola Prática de Cavalaria, Praça do Município, Santarém
+    postalCode: 2005-245
+    hours:
+      periods:
+        - days:
+            - tu
+            - we
+          opens: 09:30
+          closes: 12:30
+        - days:
+            - tu
+            - we
+          opens: 14:00
+          closes: 17:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-santarem.pt/servicos-municipais/acao-social-saude/atendimento
+    title: Município de Santarém — Atendimento
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

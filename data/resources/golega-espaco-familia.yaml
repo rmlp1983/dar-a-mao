@@ -1,0 +1,40 @@
+id: golega-espaco-familia
+name: Espaço Família da Golegã
+shortDescription: Roupa, calçado, artigos de bebé e brinquedos para famílias em dificuldade, na Golegã.
+provider:
+  name: Câmara Municipal da Golegã
+  type: autarquia
+  url: https://www.cm-golega.pt/
+categories:
+  - dinheiro
+  - familia
+scope: concelhio
+locations:
+  - concelho: '1412'
+channels:
+  - type: phone
+    number: '249979000'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '961570491'
+    free: false
+    hours: desconhecido
+howToAccess:
+  - Quem faz o pedido é um serviço ou uma entidade local. Fala primeiro com a ação social.
+  - O espaço fica no Mercado Municipal da Golegã.
+  - Está aberto à segunda e à quarta-feira, das 09:30 às 12:00.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-golega.pt/areas-de-atividade/accaosocial/espaco-familia
+    title: Município da Golegã — Espaço Família
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

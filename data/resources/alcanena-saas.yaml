@@ -1,0 +1,45 @@
+id: alcanena-saas
+name: Atendimento social de Alcanena (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Alcanena.
+provider:
+  name: Câmara Municipal de Alcanena
+  type: autarquia
+  url: https://cm-alcanena.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1402'
+channels:
+  - type: phone
+    number: '249891455'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: social@cm-alcanena.pt
+  - type: presencial
+    address: Rua Calouste Gulbenkian, n.º 60, Alcanena
+    postalCode: 2380-069
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - À quarta-feira, o atendimento é das 09:00 às 18:30.
+  - Nos outros dias úteis, é das 09:00 às 12:30 e das 14:00 às 16:00.
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-alcanena.pt/index.php/viver/acao-social
+    title: Município de Alcanena — Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

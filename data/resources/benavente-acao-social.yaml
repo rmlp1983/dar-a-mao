@@ -1,0 +1,49 @@
+id: benavente-acao-social
+name: Ação social de Benavente
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Benavente.
+provider:
+  name: Câmara Municipal de Benavente
+  type: autarquia
+  url: https://www.cm-benavente.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1405'
+channels:
+  - type: phone
+    number: '263519600'
+    free: false
+    hours: desconhecido
+    label: Marcações para Benavente
+  - type: phone
+    number: '263519690'
+    free: false
+    hours: desconhecido
+    label: Marcações para Samora Correia
+  - type: phone
+    number: '962018628'
+    free: false
+    hours: desconhecido
+    label: Marcações
+howToAccess:
+  - Marca antes de ir, por telefone.
+  - Em Benavente, o atendimento é à terça-feira, das 09:30 às 12:30, no Edifício de Educação e Ação Social (antigos CTT).
+  - Em Samora Correia, é à segunda-feira, das 14:30 às 17:30, na extensão da Câmara.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-benavente.pt/index.php/viver/acao-social/
+    title: Município de Benavente — Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Staff emails on the page were left out.

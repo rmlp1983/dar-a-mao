@@ -1,0 +1,78 @@
+id: ferreira-do-zezere-acao-social
+name: Atendimento social de Ferreira do Zêzere (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Ferreira do Zêzere.
+provider:
+  name: Câmara Municipal de Ferreira do Zêzere
+  type: autarquia
+  url: https://cm-ferreiradozezere.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1411'
+channels:
+  - type: phone
+    number: '249360157'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+  - type: phone
+    number: '915497814'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+howToAccess:
+  - O atendimento do SAAS é à segunda, terça e sexta-feira, das 09:00 às 13:00.
+  - Marca antes de ir, se puderes.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-ferreiradozezere.pt/viver/acao-social/loja-social
+    title: Município de Ferreira do Zêzere — SAAS
+    accessedAt: 2026-12-15
+  - url: https://cm-ferreiradozezere.pt/viver/acao-social/gabinete-de-acao-social
+    title: Município de Ferreira do Zêzere — Gabinete de Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The SAAS page has "loja-social" in its address.

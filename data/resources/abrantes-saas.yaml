@@ -1,0 +1,83 @@
+id: abrantes-saas
+name: Atendimento social de Abrantes (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Abrantes.
+provider:
+  name: Câmara Municipal de Abrantes
+  type: autarquia
+  url: https://www.cm-abrantes.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1401'
+channels:
+  - type: phone
+    number: '966919490'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:30
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+  - type: phone
+    number: '241330100'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: saas_sl@cm-abrantes.pt
+  - type: presencial
+    address: Rua Luís de Camões, n.º 36, Abrantes
+    postalCode: 2200-419
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:30
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - No número geral da Câmara, carrega na tecla 5 e depois na tecla 2.
+  - Primeiro falas com uma equipa que vê a tua situação. Depois marcam-te atendimento.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-abrantes.pt/#/pagina?id=662
+    title: Município de Abrantes — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

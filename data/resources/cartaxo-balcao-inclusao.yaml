@@ -1,0 +1,47 @@
+id: cartaxo-balcao-inclusao
+name: Balcão da Inclusão do Cartaxo
+shortDescription: Informação sobre direitos, apoios e serviços para pessoas com deficiência e famílias, em Cartaxo.
+provider:
+  name: Câmara Municipal do Cartaxo
+  type: autarquia
+  url: https://www.cm-cartaxo.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '1406'
+channels:
+  - type: phone
+    number: '243701260'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: asocial@cm-cartaxo.pt
+  - type: presencial
+    address: Rua Marcelino Mesquita, Cartaxo
+    postalCode: 2070-102
+    hours:
+      periods:
+        - days:
+            - we
+          opens: 09:30
+          closes: 12:30
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-cartaxo.pt/servicos-municipais/acao-social-e-apoio-ao-emprego/servicos-de-apoio/balcao-da-inclusao
+    title: Município do Cartaxo — Balcão da Inclusão
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

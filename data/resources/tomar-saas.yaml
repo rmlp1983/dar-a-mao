@@ -1,0 +1,64 @@
+id: tomar-saas
+name: Atendimento social de Tomar (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Tomar.
+provider:
+  name: Câmara Municipal de Tomar
+  type: autarquia
+  url: https://www.cm-tomar.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1418'
+channels:
+  - type: phone
+    number: '249329856'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '910010967'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: atendimentosocial@cm-tomar.pt
+  - type: presencial
+    address: Edifício Escavação, Avenida Marquês de Tomar, r/c direito, Tomar
+    postalCode: 2300-586
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:30
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:30
+          closes: 16:30
+    requiresAppointment: true
+howToAccess:
+  - Marca antes de ir. Numa emergência social, podes ir sem marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-tomar.pt/viver/intervencao-social
+    title: Município de Tomar — Intervenção Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

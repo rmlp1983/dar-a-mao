@@ -1,0 +1,35 @@
+id: abrantes-ajudas-tecnicas
+name: Centro de Ajudas Técnicas de Abrantes
+shortDescription: Empréstimo de material de apoio a pessoas acamadas ou em recuperação, em Abrantes.
+provider:
+  name: Associação Vidas Cruzadas
+  type: ipss
+categories:
+  - deficiencia
+  - idosos
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '1401'
+channels:
+  - type: phone
+    number: '241364572'
+    free: false
+    hours: desconhecido
+howToAccess:
+  - Telefona para saberes que material há e como pedir.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-abrantes.pt/#/pagina?id=545
+    title: Município de Abrantes — Centro de Ajudas Técnicas
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

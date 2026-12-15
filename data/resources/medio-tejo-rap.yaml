@@ -1,0 +1,55 @@
+id: medio-tejo-rap
+name: Apoio psicológico a crianças e jovens vítimas de violência no Médio Tejo (RAP)
+shortDescription: Apoio psicológico a crianças e jovens até aos 21 anos, vítimas de violência doméstica.
+provider:
+  name: Comunidade Intermunicipal do Médio Tejo
+  type: publico
+  url: https://mediotejo.pt/
+categories:
+  - protecao
+  - saude
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '1401'
+  - concelho: '1402'
+  - concelho: '1408'
+  - concelho: '1410'
+  - concelho: '1411'
+  - concelho: '1413'
+  - concelho: '1421'
+  - concelho: '1417'
+  - concelho: '1418'
+  - concelho: '1419'
+  - concelho: '1420'
+channels:
+  - type: phone
+    number: '249730060'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: rap@cimt.pt
+howToAccess:
+  - Telefona ou escreve. A equipa está em Tomar, mas vai ao teu concelho.
+  - Também ajuda em casos de violência no namoro.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://mediotejo.pt/images/2024/Flyer_RAP_2.pdf
+    title: Comunidade Intermunicipal do Médio Tejo — folheto da RAP
+    accessedAt: 2026-12-15
+  - url: https://mediotejo.pt/index.php/areas-de-intervencao/social/maria-iii-rap
+    title: Comunidade Intermunicipal do Médio Tejo — Maria III e RAP
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: 'Verified 2026-12-15 on the official page. Contacts from the regional flyer (2024). The project that funds it runs until 2026-12-31: check again in January 2027.'

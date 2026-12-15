@@ -1,0 +1,43 @@
+id: salvaterra-de-magos-loja-social
+name: Loja Social de Salvaterra de Magos
+shortDescription: Alimentos, higiene, roupa e móveis para famílias em dificuldade, em Salvaterra de Magos.
+provider:
+  name: Câmara Municipal de Salvaterra de Magos
+  type: autarquia
+  url: https://www.cm-salvaterrademagos.pt/
+categories:
+  - dinheiro
+  - alimentacao
+scope: concelhio
+locations:
+  - concelho: '1415'
+channels:
+  - type: phone
+    number: '263509536'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '969770931'
+    free: false
+    hours: desconhecido
+  - type: presencial
+    address: Rua Capitão Salgueiro Maia, n.º 24 (antigo posto da GNR), Salvaterra de Magos
+    postalCode: 2120-072
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Pede este apoio à ação social da Câmara.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-salvaterrademagos.pt/servicos-municipais/accaosocial/loja-social
+    title: Município de Salvaterra de Magos — Loja Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

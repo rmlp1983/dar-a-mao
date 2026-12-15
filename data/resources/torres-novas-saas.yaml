@@ -1,0 +1,66 @@
+id: torres-novas-saas
+name: Atendimento social de Torres Novas (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Torres Novas.
+provider:
+  name: Câmara Municipal de Torres Novas
+  type: autarquia
+  url: https://cm-torresnovas.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1419'
+channels:
+  - type: phone
+    number: '927648626'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '927648612'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '249813258'
+    free: false
+    hours: desconhecido
+    label: Só para quem recebe RSI
+  - type: phone
+    number: '927640292'
+    free: false
+    hours: desconhecido
+    label: Só para quem recebe RSI
+  - type: email
+    address: saas.torresnovas@cm-torresnovas.pt
+  - type: presencial
+    address: Convento do Carmo, Avenida Dr. João Martins de Azevedo, edifício B, 2.º piso, Torres Novas
+    postalCode: 2350-748
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Se recebes RSI, o atendimento é na Rua Alexandre Herculano, n.º 110.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-torresnovas.pt/index.php/viver/acao-social/saas-%E2%80%93-servi%C3%A7o-de-atendimento-e-acompanhamento-social-de-torres-novas
+    title: Município de Torres Novas — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

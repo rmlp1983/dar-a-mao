@@ -1,0 +1,50 @@
+id: abrantes-apoio-consumidor
+name: Centro de Informação ao Consumidor de Abrantes (CIAC)
+shortDescription: Informação e ajuda com problemas de consumo, no concelho de Abrantes.
+provider:
+  name: Câmara Municipal de Abrantes
+  type: autarquia
+  url: https://www.cm-abrantes.pt/
+categories:
+  - direitos
+scope: concelhio
+locations:
+  - concelho: '1401'
+channels:
+  - type: phone
+    number: '241330100'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: ciac@cm-abrantes.pt
+  - type: presencial
+    address: Loja de Cidadão de Abrantes, Rua Nossa Senhora da Conceição, n.º 33, 1.º andar, Abrantes
+    postalCode: 2200-392
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 16:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - No número geral da Câmara, carrega na tecla 8 e depois na tecla 7.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-abrantes.pt/#/pagina?id=240
+    title: Município de Abrantes — CIAC
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

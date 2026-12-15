@@ -1,0 +1,39 @@
+id: ourem-balcao-inclusao
+name: Balcão para a Inclusão de Ourém
+shortDescription: Informação sobre direitos, apoios e serviços para pessoas com deficiência e famílias, em Ourém.
+provider:
+  name: Câmara Municipal de Ourém
+  type: autarquia
+  url: https://www.ourem.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '1421'
+channels:
+  - type: phone
+    number: '249540900'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: rede.social@cm.ourem.pt
+howToAccess:
+  - Marca antes de ir, por telefone ou por email.
+  - O atendimento é à quarta e à sexta-feira.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.ourem.pt/areas-de-acao/intervencao-social-e-educacao/intervencao-social/balcao-para-a-inclusao/
+    title: Município de Ourém — Balcão para a Inclusão
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

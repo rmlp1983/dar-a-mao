@@ -1,0 +1,98 @@
+id: vila-nova-da-barquinha-saas
+name: Atendimento social de Vila Nova da Barquinha (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Vila Nova da Barquinha.
+provider:
+  name: Câmara Municipal de Vila Nova da Barquinha
+  type: autarquia
+  url: https://www.cm-vnbarquinha.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1420'
+channels:
+  - type: phone
+    number: '249720358'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: phone
+    number: '967333370'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: email
+    address: a.social@cm-vnbarquinha.pt
+  - type: presencial
+    address: Centro Cultural, Largo 1.º de Dezembro, Vila Nova da Barquinha
+    postalCode: 2260-403
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    requiresAppointment: true
+howToAccess:
+  - Marca antes de ir.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-vnbarquinha.pt/index.php/servicos/acao-social/saas
+    title: Município de Vila Nova da Barquinha — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

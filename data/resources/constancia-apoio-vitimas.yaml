@@ -1,0 +1,47 @@
+id: constancia-apoio-vitimas
+name: Espaço M de Constância — apoio à vítima
+shortDescription: Apoio social e jurídico a vítimas de violência doméstica, em Constância.
+provider:
+  name: Câmara Municipal de Constância
+  type: autarquia
+  url: https://www.cm-constancia.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '1408'
+channels:
+  - type: phone
+    number: '965228588'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '249730050'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+howToAccess:
+  - O atendimento é à terça e à quinta-feira, das 09:30 às 12:30.
+  - Em situações de emergência, há atendimento nos dias úteis, das 08:30 às 13:00 e das 14:00 às 16:30.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://mediotejo.pt/images/2024/Flye_Maria_III_2.pdf
+    title: Comunidade Intermunicipal do Médio Tejo — contactos dos Espaços M
+    accessedAt: 2026-12-15
+  - url: https://mediotejo.pt/index.php/areas-de-intervencao/social/maria-iii-rap
+    title: Comunidade Intermunicipal do Médio Tejo — Maria III e RAP
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: 'Verified 2026-12-15 on the official page. Contacts from the regional flyer (2024). The project that funds it runs until 2026-12-31: check again in January 2027.'

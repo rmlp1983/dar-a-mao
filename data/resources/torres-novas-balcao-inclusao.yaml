@@ -1,0 +1,76 @@
+id: torres-novas-balcao-inclusao
+name: Balcão da Inclusão de Torres Novas
+shortDescription: Informação sobre direitos, apoios e serviços para pessoas com deficiência e famílias, em Torres Novas.
+provider:
+  name: Câmara Municipal de Torres Novas
+  type: autarquia
+  url: https://cm-torresnovas.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '1419'
+channels:
+  - type: phone
+    number: '249810790'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: email
+    address: dis@cm-torresnovas.pt
+  - type: presencial
+    address: Convento do Carmo, Avenida Dr. João Martins de Azevedo, edifício B, 2.º piso, Torres Novas
+    postalCode: 2350-748
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-torresnovas.pt/index.php/viver/acao-social/balc%C3%A3o-da-inclus%C3%A3o
+    title: Município de Torres Novas — Balcão da Inclusão
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.
