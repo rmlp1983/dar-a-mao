@@ -1,0 +1,56 @@
+id: amadora-saas-alfragide
+name: Atendimento social em Alfragide (Amadora)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, na freguesia de Alfragide.
+provider:
+  name: Junta de Freguesia (Alfragide)
+  type: autarquia
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: freguesia
+locations:
+  - concelho: '1115'
+channels:
+  - type: phone
+    number: '214714924'
+    free: false
+    hours: desconhecido
+  - type: presencial
+    address: Rua Miguel Torga, n.º 2, Alfragide
+    postalCode: 2610-086
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:30
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 16:30
+    requiresAppointment: true
+howToAccess:
+  - Marca antes, na Junta ou por telefone. É para quem vive nesta freguesia.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-amadora.pt/pt/intervencao-social/outros/7084-saas-servico-atendimento-e-acompanhamento-social-do-municipio-da-amadora.html
+    title: Câmara Municipal da Amadora — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Emails are hidden on the page. Offices that only follow RSI families were left out.

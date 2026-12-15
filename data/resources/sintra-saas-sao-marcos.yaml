@@ -1,0 +1,35 @@
+id: sintra-saas-sao-marcos
+name: Atendimento social em São Marcos (Sintra)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em São Marcos.
+provider:
+  name: União de Freguesias de Cacém e São Marcos
+  type: autarquia
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: freguesia
+locations:
+  - concelho: '1111'
+channels:
+  - type: phone
+    number: '214261974'
+    free: false
+    hours: desconhecido
+howToAccess:
+  - Marca antes de ir. É para quem vive nesta zona.
+  - 'Fica em: Av. Cidade de Lisboa, n.º 67 A, Casal do Cotão. Horário: das 10:00 às 16:00.'
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-sintra.pt/sintra/solidariedade-social/servico-de-atendimento-e-acompanhamento-social
+    title: Câmara Municipal de Sintra — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No postal code and no weekdays on the page.

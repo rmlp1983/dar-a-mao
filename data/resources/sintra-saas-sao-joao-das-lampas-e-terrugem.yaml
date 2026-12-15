@@ -1,0 +1,56 @@
+id: sintra-saas-sao-joao-das-lampas-e-terrugem
+name: Atendimento social em São João das Lampas e Terrugem (Sintra)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em São João das Lampas e Terrugem.
+provider:
+  name: União de Freguesias de São João das Lampas e Terrugem
+  type: autarquia
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: freguesia
+locations:
+  - concelho: '1111'
+channels:
+  - type: phone
+    number: '219605600'
+    free: false
+    hours: desconhecido
+  - type: presencial
+    address: Largo Francisco Duarte Prego, n.º 4, Terrugem
+    postalCode: 2705-855
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    requiresAppointment: true
+howToAccess:
+  - Marca antes de ir. É para quem vive nesta zona.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-sintra.pt/sintra/solidariedade-social/servico-de-atendimento-e-acompanhamento-social
+    title: Câmara Municipal de Sintra — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The page gives the hours without weekdays; recorded as Monday to Friday.

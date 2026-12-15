@@ -1,0 +1,61 @@
+id: loures-saas
+name: Ação social de Loures (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade ou em emergência social, em Loures.
+provider:
+  name: Câmara Municipal de Loures
+  type: autarquia
+  url: https://www.cm-loures.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1107'
+channels:
+  - type: phone
+    number: '800100407'
+    free: true
+    hours: desconhecido
+  - type: phone
+    number: '211150785'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '211150978'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: saas-loures@cm-loures.pt
+  - type: presencial
+    address: Casa da Cultura de Sacavém, Urbanização Terraços da Ponte, Parcela P, Sacavém
+    postalCode: 2685-119
+    hours: desconhecido
+    requiresAppointment: false
+    note: Emergência social, zona oriental do concelho. Dias úteis, no horário normal de expediente.
+  - type: presencial
+    address: Associação Luiz Pereira Motta, Praceta António Francisco da Silva Penetra, n.º 6, Loures
+    postalCode: 2670-400
+    hours: desconhecido
+    requiresAppointment: false
+    note: Emergência social, zona norte do concelho. Dias úteis, no horário normal de expediente.
+howToAccess:
+  - Para uma emergência social, podes ir a um destes dois locais sem marcação, nos dias úteis.
+  - Para os outros casos, marca na Junta de Freguesia onde vives.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-loures.pt/AreaConteudo.aspx?DisplayId=1899
+    title: Câmara Municipal de Loures — Emergência Social
+    accessedAt: 2026-12-15
+  - url: https://www.cm-loures.pt/AreaConteudo.aspx?DisplayId=1790
+    title: Câmara Municipal de Loures — Atendimento e Acompanhamento Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

@@ -1,0 +1,41 @@
+id: azambuja-loja-social
+name: Loja Social de Azambuja
+shortDescription: Bens para famílias em dificuldade no concelho de Azambuja.
+provider:
+  name: Câmara Municipal de Azambuja
+  type: autarquia
+  url: https://www.cm-azambuja.pt/
+categories:
+  - dinheiro
+  - habitacao
+topics:
+  - banhos-roupa
+scope: concelhio
+locations:
+  - concelho: '1103'
+channels:
+  - type: phone
+    number: '263400491'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: asocial@cm-azambuja.pt
+  - type: presencial
+    address: Páteo Valverde, Avenida do Valverde, n.º 8 M, Azambuja
+    postalCode: 2050-395
+    hours: desconhecido
+    requiresAppointment: desconhecido
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-azambuja.pt/servicos/acao-social/loja-social
+    title: Câmara Municipal de Azambuja — Loja Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No hours on the page.

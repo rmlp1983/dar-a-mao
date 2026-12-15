@@ -1,0 +1,51 @@
+id: alenquer-loja-social
+name: Loja Social de Alenquer
+shortDescription: Roupa, calçado, móveis e outros bens grátis para quem tem poucos rendimentos, em Alenquer.
+provider:
+  name: Câmara Municipal de Alenquer
+  type: autarquia
+  url: https://www.alenquer.pt/
+categories:
+  - dinheiro
+  - habitacao
+topics:
+  - banhos-roupa
+scope: concelhio
+locations:
+  - concelho: '1101'
+channels:
+  - type: phone
+    number: '961495514'
+    free: false
+    hours: desconhecido
+  - type: presencial
+    address: Avenida 25 de Abril, n.º 2C, Alenquer
+    postalCode: 2580-367
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 15:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - É para quem vive no concelho e tem rendimentos baixos. A Câmara avalia a situação.
+  - Também abre no último sábado de cada mês, das 09:30 às 12:30.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://www.alenquer.pt/servicos/saude--desenvolvimento-social/desenvolvimento-social/familias/loja-social
+    title: Município de Alenquer — Loja Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

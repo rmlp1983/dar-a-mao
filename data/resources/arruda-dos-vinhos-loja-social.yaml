@@ -1,0 +1,40 @@
+id: arruda-dos-vinhos-loja-social
+name: Loja Social de Arruda dos Vinhos
+shortDescription: Roupa, calçado, móveis e outros bens para quem precisa, em Arruda dos Vinhos.
+provider:
+  name: Câmara Municipal de Arruda dos Vinhos
+  type: autarquia
+  url: https://www.cm-arruda.pt/
+categories:
+  - dinheiro
+  - habitacao
+topics:
+  - banhos-roupa
+scope: concelhio
+locations:
+  - concelho: '1102'
+channels:
+  - type: phone
+    number: '962217805'
+    free: false
+    hours: desconhecido
+    label: Gabinete de Ação Social
+  - type: email
+    address: social@cm-arruda.pt
+howToAccess:
+  - Fica no 1.º andar do Terminal Rodoviário, na Av. Eng.º Adriano Brito da Conceição.
+  - Abre à quarta e à sexta-feira, das 10:00 às 12:00.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-arruda.pt/viver/apoio-social-e-saude/apoio-social/loja-social
+    title: Município de Arruda dos Vinhos — Loja Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No postal code on the page.

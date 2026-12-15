@@ -1,0 +1,39 @@
+id: torres-vedras-casi
+name: Atendimento social de Torres Vedras (CASI)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Torres Vedras.
+provider:
+  name: Câmara Municipal de Torres Vedras
+  type: autarquia
+  url: https://www.cm-tvedras.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1113'
+channels:
+  - type: phone
+    number: '261320777'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: casi@cm-tvedras.pt
+howToAccess:
+  - Marca antes, por telefone ou email. Se for urgente, não precisas de marcação.
+  - 'Fica em: Rua 9 de Abril, n.º 15-B, em Torres Vedras. Também há atendimento nas freguesias.'
+  - Atende nos dias úteis. Confirma a hora ao marcar.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-tvedras.pt/desenvolvimento-social/acao-social/centro-de-atendimento-social-integrado-2
+    title: Câmara Municipal de Torres Vedras — Centro de Atendimento Social Integrado
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The page gives two timetables (08:30-16:30 and 09:00-17:00), so no hours are recorded. No postal code.

@@ -1,0 +1,50 @@
+id: odivelas-intervencao-social
+name: Gabinetes de Intervenção Social de Odivelas
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Odivelas.
+provider:
+  name: Câmara Municipal de Odivelas
+  type: autarquia
+  url: https://www.cm-odivelas.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1116'
+channels:
+  - type: phone
+    number: '219320300'
+    free: false
+    hours: desconhecido
+  - type: presencial
+    address: Edifício Maria Lamas, Rua da Memória, n.º 2 A, Odivelas
+    postalCode: 2675-409
+    hours:
+      periods:
+        - days:
+            - tu
+            - we
+            - th
+          opens: 09:00
+          closes: 12:30
+    requiresAppointment: true
+howToAccess:
+  - Marca antes, por telefone ou no local. O dia depende da tua freguesia.
+  - 'Ramada, Caneças, Póvoa de Santo Adrião e Olival Basto: terça-feira.'
+  - 'Odivelas: quarta-feira.'
+  - 'Pontinha e Famões: quinta-feira.'
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-odivelas.pt/areas-de-intervencao/acao-social-e-saude/intervencao-social/programas-e-projetos/outros-servicos
+    title: Câmara Municipal de Odivelas — Gabinete de Intervenção Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The page does not name the SAAS. The victim support contact (page from 2018) was not used.

@@ -1,0 +1,42 @@
+id: cascais-apoio-alimentar
+name: Apoio alimentar em Cascais
+shortDescription: Mercearias sociais e cantinas sociais para quem tem baixos rendimentos no concelho de Cascais.
+provider:
+  name: Câmara Municipal de Cascais
+  type: autarquia
+  url: https://www.cascais.pt/
+categories:
+  - alimentacao
+topics:
+  - mercearias-sociais
+  - cantinas-sociais
+scope: concelhio
+locations:
+  - concelho: '1105'
+channels:
+  - type: phone
+    number: '214815273'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: dris@cm-cascais.pt
+howToAccess:
+  - Liga para saberes qual é a mercearia ou a cantina social mais perto de ti.
+  - Há apoio em várias freguesias, dado por associações do concelho.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://vida.cascais.pt/servico/mercearia-social
+    title: Câmara Municipal de Cascais — Mercearia Social
+    accessedAt: 2026-12-15
+  - url: https://vida.cascais.pt/servico/cantina-social
+    title: Câmara Municipal de Cascais — Cantina Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

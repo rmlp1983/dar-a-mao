@@ -1,0 +1,36 @@
+id: cadaval-atendimento-social
+name: Atendimento social do Cadaval
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho do Cadaval.
+provider:
+  name: Câmara Municipal do Cadaval
+  type: autarquia
+  url: https://www.cm-cadaval.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1104'
+channels:
+  - type: phone
+    number: '262690100'
+    free: false
+    hours: desconhecido
+    label: Câmara Municipal (geral)
+  - type: email
+    address: accao.social@cm-cadaval.pt
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-cadaval.pt/678/atendimentosocial
+    title: Câmara Municipal do Cadaval — Atendimento Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Page updated 18 January 2024. The older page about the Misericórdia do Cadaval service (January 2023) was not used.

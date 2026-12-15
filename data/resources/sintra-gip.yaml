@@ -1,0 +1,42 @@
+id: sintra-gip
+name: Gabinete de Inserção Profissional de Sintra (GIP)
+shortDescription: Gabinete que ajuda a procurar emprego ou formação, em Sintra.
+provider:
+  name: Câmara Municipal de Sintra
+  type: autarquia
+  url: https://cm-sintra.pt/
+categories:
+  - trabalho
+scope: concelhio
+locations:
+  - concelho: '1111'
+channels:
+  - type: phone
+    number: '219236016'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '219236018'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: dsas.gip.sintra@cm-sintra.pt
+  - type: presencial
+    address: Av. Dr. Álvaro de Vasconcelos, n.º 8, 1.º Dto., Portela de Sintra
+    postalCode: 2710-410
+    hours: desconhecido
+    requiresAppointment: true
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-sintra.pt/sintra/solidariedade-social/insercao-profissional
+    title: Câmara Municipal de Sintra — Inserção Profissional
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Second phone from "21 923 60 16/18". No hours on the page.

@@ -1,0 +1,38 @@
+id: oeiras-saasi
+name: Atendimento social de Oeiras (SAASI)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em todo o concelho de Oeiras.
+provider:
+  name: Câmara Municipal de Oeiras
+  type: autarquia
+  url: https://www.oeiras.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1110'
+channels:
+  - type: phone
+    number: '214408305'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: marcacao.saasi@oeiras.pt
+howToAccess:
+  - Marca por telefone ou email. O atendimento é perto de ti, na tua freguesia.
+  - Há atendimento em Algés, Barcarena, Carnaxide, Cruz Quebrada/Dafundo, Caxias, Linda-a-Velha, Oeiras, Paço de Arcos, Porto Salvo e Queijas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.oeiras.pt/-/servico-atendimento-acompanhamento-social-integrado
+    title: Município de Oeiras — SAASI
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The page lists the address of each of the ten desks; bookings all go through one number, so they are one record.

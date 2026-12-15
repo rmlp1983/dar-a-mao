@@ -1,0 +1,44 @@
+id: vila-franca-de-xira-saasi
+name: Atendimento social de Vila Franca de Xira (SAASI)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Vila Franca de Xira.
+provider:
+  name: Câmara Municipal de Vila Franca de Xira
+  type: autarquia
+  url: https://www.cm-vfxira.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1114'
+channels:
+  - type: phone
+    number: '263285600'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: ddsphp@cm-vfxira.pt
+  - type: presencial
+    address: Loja do Munícipe, Praça Bartolomeu Dias, 9, Quinta da Mina, Vila Franca de Xira
+    postalCode: 2600-076
+    hours: desconhecido
+    requiresAppointment: desconhecido
+    note: Para situações de emergência social.
+howToAccess:
+  - O atendimento é na Junta de Freguesia da zona onde vives.
+  - Numa emergência social, vai à Loja do Munícipe.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-vfxira.pt/viver/coesao-social/intervencao-social/servico-de-atendimento-e-acompanhamento-social-saas/servico-de-atendimento-e-acompanhamento-social-integrado-saasi
+    title: Câmara Municipal de Vila Franca de Xira — SAASI
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Municipal pages disagree on the Loja do Munícipe hours (17:30 or 18:30), so none are recorded.

@@ -1,0 +1,41 @@
+id: lisboa-scml-sem-abrigo
+name: Atendimento a pessoas sem-abrigo em Lisboa (UAPSA)
+shortDescription: Atendimento da Santa Casa para quem está sem casa ou em risco social grave em Lisboa.
+provider:
+  name: Santa Casa da Misericórdia de Lisboa
+  type: misericordia
+  url: https://scml.pt/
+categories:
+  - habitacao
+  - alimentacao
+topics:
+  - sem-abrigo
+scope: concelhio
+locations:
+  - concelho: '1106'
+channels:
+  - type: phone
+    number: '213220860'
+    free: false
+    hours: desconhecido
+  - type: presencial
+    address: Cais do Gás, Rua da Cintura do Porto de Lisboa, Lisboa
+    postalCode: 1200-109
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Se não tens onde dormir hoje e o serviço estiver fechado, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://scml.pt/acao-social/populacao-em-risco/
+    title: Santa Casa da Misericórdia de Lisboa — População em risco
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No opening hours on the page. 144 is the national social emergency line, published as lnes-144.

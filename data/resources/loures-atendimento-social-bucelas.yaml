@@ -1,0 +1,39 @@
+id: loures-atendimento-social-bucelas
+name: Atendimento social em Bucelas (Loures)
+shortDescription: Marcação de atendimento social na Junta, para quem vive em Bucelas, no concelho de Loures.
+provider:
+  name: Junta de Freguesia (Bucelas)
+  type: autarquia
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: freguesia
+locations:
+  - concelho: '1107'
+channels:
+  - type: phone
+    number: '219693958'
+    free: false
+    hours: desconhecido
+  - type: presencial
+    address: Largo Espírito Santo, Largo da Igreja, Bucelas
+    postalCode: 2670-655
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Para marcar, liga ou vai à Junta nos dias 1 e 15 de cada mês.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-loures.pt/AreaConteudo.aspx?DisplayId=1897
+    title: Câmara Municipal de Loures — Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Booking desk of the municipal SAAS. No opening hours on the page.

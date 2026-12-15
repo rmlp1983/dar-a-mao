@@ -1,0 +1,55 @@
+id: sobral-de-monte-agraco-sos-alimentar
+name: Sobral SOS Alimentar
+shortDescription: Apoio com comida para quem está em dificuldade no concelho de Sobral de Monte Agraço.
+provider:
+  name: Câmara Municipal de Sobral de Monte Agraço
+  type: autarquia
+  url: https://cm-sobral.pt/
+categories:
+  - alimentacao
+topics:
+  - cabazes
+scope: concelhio
+locations:
+  - concelho: '1112'
+channels:
+  - type: phone
+    number: '261940333'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+    label: Serviços de Ação Social
+  - type: email
+    address: asocial@cm-sobral.pt
+howToAccess:
+  - Fala com os Serviços de Ação Social da Câmara.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-sobral.pt/viver/acao-social/programas-de-apoio-social/sobral-sos-alimentar
+    title: Município de Sobral de Monte Agraço — Sobral SOS Alimentar
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

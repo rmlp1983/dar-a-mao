@@ -1,0 +1,55 @@
+id: torres-vedras-gip
+name: Gabinete de Inserção Profissional de Torres Vedras (GIP)
+shortDescription: Gabinete que ajuda a procurar emprego ou formação, em Torres Vedras.
+provider:
+  name: Câmara Municipal de Torres Vedras
+  type: autarquia
+  url: https://www.cm-tvedras.pt/
+categories:
+  - trabalho
+scope: concelhio
+locations:
+  - concelho: '1113'
+channels:
+  - type: phone
+    number: '261243250'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: gip@cm-tvedras.pt
+  - type: presencial
+    address: União das Freguesias de A dos Cunhados e Maceira, Largo do Mercado, A dos Cunhados
+    postalCode: 2560-904
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+    requiresAppointment: desconhecido
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-tvedras.pt/juventude/gabinete-de-insercao-profissional
+    title: Câmara Municipal de Torres Vedras — Gabinete de Inserção Profissional
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

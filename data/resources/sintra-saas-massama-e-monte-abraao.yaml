@@ -1,0 +1,58 @@
+id: sintra-saas-massama-e-monte-abraao
+name: Atendimento social em Massamá e Monte Abraão (Sintra)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Massamá e Monte Abraão.
+provider:
+  name: União de Freguesias de Massamá e Monte Abraão
+  type: autarquia
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: freguesia
+locations:
+  - concelho: '1111'
+channels:
+  - type: phone
+    number: '210133550'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: geral@uf-massamamabraao.pt
+  - type: presencial
+    address: Rua Dr. Francisco Ribeiro de Spínola, s/n, Massamá
+    postalCode: 2745-872
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+    requiresAppointment: true
+howToAccess:
+  - Marca antes de ir. É para quem vive nesta zona.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-sintra.pt/sintra/solidariedade-social/servico-de-atendimento-e-acompanhamento-social
+    title: Câmara Municipal de Sintra — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The page gives the hours without weekdays; recorded as Monday to Friday.
