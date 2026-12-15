@@ -1,0 +1,54 @@
+id: viseu-saas
+name: Atendimento social de Viseu (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Viseu.
+provider:
+  name: Câmara Municipal de Viseu
+  type: autarquia
+  url: https://www.cm-viseu.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1823'
+channels:
+  - type: phone
+    number: '232452271'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+howToAccess:
+  - Fica na Rua João Mendes, n.º 51, rés do chão, em Viseu.
+  - Marca antes de ir, se puderes.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-viseu.pt/pt/areas-servicos/acao-social/protecao-e-inclusao-social/transferencia-de-competencias-no-dominio-da-acao-social-2023/
+    title: Município de Viseu — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No postal code on the page.

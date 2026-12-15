@@ -1,0 +1,73 @@
+id: sao-joao-da-pesqueira-loja-social
+name: Loja Social de São João da Pesqueira
+shortDescription: Bens doados para pessoas e famílias em dificuldade, em São João da Pesqueira.
+provider:
+  name: Câmara Municipal de São João da Pesqueira
+  type: autarquia
+  url: https://www.sjpesqueira.pt/
+categories:
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '1815'
+channels:
+  - type: phone
+    number: '254489999'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    label: Número geral da Câmara
+  - type: presencial
+    address: Edifício CMAJ, Adro de Santa Maria, n.º 5, São João da Pesqueira
+    postalCode: 5130-333
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    requiresAppointment: desconhecido
+howToAccess:
+  - Podes ir à loja ou telefonar, para saberes como pedir ajuda.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.sjpesqueira.pt/servicos/acao-social-e-habitacao/acao-social-e-inclusao/loja-social
+    title: Município de São João da Pesqueira — Loja Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

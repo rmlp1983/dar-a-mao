@@ -1,0 +1,47 @@
+id: castro-daire-saas
+name: Atendimento social de Castro Daire (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Castro Daire.
+provider:
+  name: Câmara Municipal de Castro Daire
+  type: autarquia
+  url: https://www.cm-castrodaire.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1803'
+channels:
+  - type: phone
+    number: '232382214'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+  - type: email
+    address: saas@cm-castrodaire.pt
+howToAccess:
+  - Marca antes de ir, por telefone ou por email.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-castrodaire.pt/accao-social/servico-de-apoio-e-acompanhamento-social-saas/
+    title: Município de Castro Daire — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

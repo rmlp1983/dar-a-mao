@@ -1,0 +1,40 @@
+id: moimenta-da-beira-saas
+name: Atendimento social de Moimenta da Beira (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Moimenta da Beira.
+provider:
+  name: Câmara Municipal de Moimenta da Beira
+  type: autarquia
+  url: https://www.cm-moimenta.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1807'
+channels:
+  - type: phone
+    number: '254520076'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: saas.moimentadabeira@cm-moimenta.pt
+howToAccess:
+  - O atendimento é à segunda-feira, das 09:30 às 12:30 e das 14:00 às 16:30.
+  - Fica no edifício da Câmara Municipal.
+  - Marca antes de ir, por telefone ou por email.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-moimenta.pt/viver/acao-social/atendimento-e-acompanhamento-social/saas-servico-de-atendimento-e-acompanhamento-social
+    title: Município de Moimenta da Beira — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

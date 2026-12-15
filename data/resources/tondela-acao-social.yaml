@@ -1,0 +1,66 @@
+id: tondela-acao-social
+name: Ação social de Tondela
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Tondela.
+provider:
+  name: Câmara Municipal de Tondela
+  type: autarquia
+  url: https://cm-tondela.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1821'
+channels:
+  - type: phone
+    number: '232811110'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+    label: Número geral da Câmara
+  - type: email
+    address: acao.social@cm-tondela.pt
+  - type: presencial
+    address: Largo da República, n.º 16, Tondela
+    postalCode: 3460-001
+    hours:
+      periods:
+        - days:
+            - mo
+          opens: 09:00
+          closes: 13:00
+    requiresAppointment: true
+howToAccess:
+  - Marca antes de ir, por telefone ou por email.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-tondela.pt/1354/horario-atendimento
+    title: Município de Tondela — Horário de Atendimento
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

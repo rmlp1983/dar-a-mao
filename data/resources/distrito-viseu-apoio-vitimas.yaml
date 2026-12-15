@@ -1,0 +1,59 @@
+id: distrito-viseu-apoio-vitimas
+name: Apoio a vítimas de violência doméstica do distrito de Viseu (NAVVD)
+shortDescription: Apoio psicológico, social e jurídico a vítimas de violência doméstica, no distrito de Viseu.
+provider:
+  name: Casa do Povo de Abraveses
+  type: ipss
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '1823'
+  - concelho: '1801'
+  - concelho: '1802'
+  - concelho: '1803'
+  - concelho: '1805'
+  - concelho: '1806'
+  - concelho: '1807'
+  - concelho: '1808'
+  - concelho: '1809'
+  - concelho: '1810'
+  - concelho: '1811'
+  - concelho: '1812'
+  - concelho: '1814'
+  - concelho: '1815'
+  - concelho: '1816'
+  - concelho: '1817'
+  - concelho: '1818'
+  - concelho: '1819'
+  - concelho: '1820'
+  - concelho: '1821'
+  - concelho: '1822'
+  - concelho: '1824'
+channels:
+  - type: phone
+    number: '916939640'
+    free: false
+    hours: desconhecido
+howToAccess:
+  - Telefona, para saberes onde e quando te podem atender.
+  - 'Em Cinfães e Resende, há outro serviço: a rede Unidas.'
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-castrodaire.pt/accao-social/igualdade-de-genero-e-nao-discriminacao/
+    title: Município de Castro Daire — Igualdade de Género e Não Discriminação
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: Verified 2026-12-15 on the official page. Same phone on the page of the managing entity (Casa do Povo de Abraveses), whose site has no valid HTTPS. Its 2026 plan says the funding (Viseu Dão Lafões and Douro Sul) ends 2026-12-31, so check again in January 2027.

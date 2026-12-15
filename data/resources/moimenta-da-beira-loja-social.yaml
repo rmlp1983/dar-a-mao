@@ -1,0 +1,33 @@
+id: moimenta-da-beira-loja-social
+name: Loja Social de Moimenta da Beira
+shortDescription: Bens doados para pessoas e famílias em dificuldade, em Moimenta da Beira.
+provider:
+  name: Câmara Municipal de Moimenta da Beira
+  type: autarquia
+  url: https://www.cm-moimenta.pt/
+categories:
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '1807'
+channels:
+  - type: phone
+    number: '254520076'
+    free: false
+    hours: desconhecido
+howToAccess:
+  - Telefona para a ação social da Câmara, para saberes onde fica a loja e como pedir ajuda.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-moimenta.pt/viver/acao-social/habitacao-e-inclusao-social/loja-social
+    title: Município de Moimenta da Beira — Loja Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The page has no address or hours for the shop.

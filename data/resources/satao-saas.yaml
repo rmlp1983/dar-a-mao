@@ -1,0 +1,47 @@
+id: satao-saas
+name: Atendimento social de Sátão (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Sátão.
+provider:
+  name: Câmara Municipal de Sátão
+  type: autarquia
+  url: https://www.cm-satao.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1817'
+channels:
+  - type: phone
+    number: '232980000'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 15:30
+    label: Número geral da Câmara
+howToAccess:
+  - O atendimento é à quarta e à sexta-feira, das 09:00 às 13:00.
+  - Telefona antes de ir, para saberes o local e se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-satao.pt/areas-de-atividade/acao-social/servico-de-atendimento-e-acompanhamento-social
+    title: Município de Sátão — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The page has the hours but not the place. General council number.

@@ -1,0 +1,40 @@
+id: penalva-do-castelo-loja-social
+name: Loja Social de Penalva do Castelo
+shortDescription: Roupa, calçado, móveis e brinquedos para famílias em dificuldade, em Penalva do Castelo.
+provider:
+  name: Câmara Municipal de Penalva do Castelo
+  type: autarquia
+  url: https://www.cm-penalvadocastelo.pt/
+categories:
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '1811'
+channels:
+  - type: phone
+    number: '232640020'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: accao.social@cm-penalvadocastelo.pt
+howToAccess:
+  - A loja fica no Edifício do Antigo Ciclo, na Rua D. Manuel I.
+  - Abre à terça e à sexta-feira, das 10:30 às 11:30.
+  - Fala primeiro com a ação social da Câmara.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-penalvadocastelo.pt/viver/servicos-g-acao-social/loja-social/
+    title: Município de Penalva do Castelo — Loja Social
+    accessedAt: 2026-12-15
+  - url: https://www.cm-penalvadocastelo.pt/viver/servicos-g-acao-social/
+    title: Município de Penalva do Castelo — Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

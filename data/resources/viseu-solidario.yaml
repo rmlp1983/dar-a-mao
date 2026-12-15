@@ -1,0 +1,38 @@
+id: viseu-solidario
+name: Viseu Solidário
+shortDescription: 'Apoio da Câmara a famílias em dificuldade: saúde, alimentação, casa e água, em Viseu.'
+provider:
+  name: Câmara Municipal de Viseu
+  type: autarquia
+  url: https://www.cm-viseu.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1823'
+channels:
+  - type: phone
+    number: '232427434'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: accao.social@cmviseu.pt
+howToAccess:
+  - Fica na Rua João Mendes, n.º 51, 2.º andar, em Viseu.
+  - Telefona antes de ir, para saberes se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-viseu.pt/pt/areas-servicos/acao-social/protecao-e-inclusao-social/viseu-solidario/
+    title: Município de Viseu — Viseu Solidário
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No postal code on the page.

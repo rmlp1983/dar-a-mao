@@ -1,0 +1,38 @@
+id: sernancelhe-medicamentos
+name: Apoio aos medicamentos em Sernancelhe
+shortDescription: Ajuda a pagar os medicamentos a pessoas idosas com poucos rendimentos, em Sernancelhe.
+provider:
+  name: Câmara Municipal de Sernancelhe
+  type: autarquia
+  url: https://www.cm-sernancelhe.pt/
+categories:
+  - saude
+  - idosos
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '1818'
+channels:
+  - type: phone
+    number: '254598300'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+howToAccess:
+  - Pede para falar com o Gabinete de Apoio à Saúde.
+  - Há um limite por ano para cada pessoa. Pergunta se tens direito.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-sernancelhe.pt/viver/acao-social/gabinete-de-apoio-a-saude
+    title: Município de Sernancelhe — Gabinete de Apoio à Saúde
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

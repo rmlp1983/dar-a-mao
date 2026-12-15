@@ -1,0 +1,42 @@
+id: carregal-do-sal-acao-social
+name: Câmara Municipal de Carregal do Sal — apoio social
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Carregal do Sal.
+provider:
+  name: Câmara Municipal de Carregal do Sal
+  type: autarquia
+  url: https://www.cm-carregal.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1802'
+channels:
+  - type: phone
+    number: '232960400'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: presencial
+    address: Praça do Município Atílio dos Santos Nunes, Carregal do Sal
+    postalCode: 3430-040
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Pede para falar com a ação social.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-carregal.pt/servicos/acao-social
+    title: Município de Carregal do Sal — Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Only the general council contacts are published.

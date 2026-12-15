@@ -1,0 +1,41 @@
+id: castro-daire-medicamentos
+name: Apoio aos medicamentos em Castro Daire (abem)
+shortDescription: Ajuda a pagar os medicamentos com receita, para pessoas com poucos rendimentos, em Castro Daire.
+provider:
+  name: Câmara Municipal de Castro Daire
+  type: autarquia
+  url: https://www.cm-castrodaire.pt/
+categories:
+  - saude
+scope: concelhio
+locations:
+  - concelho: '1803'
+channels:
+  - type: phone
+    number: '232315870'
+    free: false
+    hours: desconhecido
+  - type: presencial
+    address: Rua Dr. Pio Figueiredo, n.º 42, Castro Daire
+    postalCode: 3600-214
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes, para saberes como pedir ajuda.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-castrodaire.pt/accao-social/programa-abem-rede-solidaria-do-medicamento/
+    title: Município de Castro Daire — Programa abem
+    accessedAt: 2026-12-15
+  - url: https://www.cm-castrodaire.pt/accao-social/cartao-viver-mais/
+    title: Município de Castro Daire — Cartão Viver Mais (contactos do gabinete)
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The contacts are those of the council social service.
