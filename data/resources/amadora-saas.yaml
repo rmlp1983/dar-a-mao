@@ -1,0 +1,63 @@
+id: amadora-saas
+name: Ação social da Amadora (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade ou em emergência social, na Amadora.
+provider:
+  name: Câmara Municipal da Amadora
+  type: autarquia
+  url: https://www.cm-amadora.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1115'
+channels:
+  - type: phone
+    number: '800207632'
+    free: true
+    hours: desconhecido
+    label: Linha Municipal de Ação Social
+  - type: phone
+    number: '214369053'
+    free: false
+    hours: desconhecido
+  - type: presencial
+    address: Praceta Carolina Simões, s/n, Amadora
+    postalCode: 2700-165
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:30
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 16:30
+    requiresAppointment: desconhecido
+howToAccess:
+  - Este local é para atendimento especializado e de emergência social.
+  - Para os outros casos, marca na Junta de Freguesia onde vives.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-amadora.pt/pt/intervencao-social/outros/7084-saas-servico-atendimento-e-acompanhamento-social-do-municipio-da-amadora.html
+    title: Câmara Municipal da Amadora — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

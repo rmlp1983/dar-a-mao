@@ -1,0 +1,49 @@
+id: cascais-vida-cascais-cascais-e-estoril
+name: Centro Vida Cascais — Cascais e Estoril
+shortDescription: Atendimento social e informação sobre habitação, emprego e outros apoios, em Cascais e Estoril.
+provider:
+  name: Câmara Municipal de Cascais
+  type: autarquia
+  url: https://www.cascais.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: freguesia
+locations:
+  - concelho: '1105'
+channels:
+  - type: phone
+    number: '800203186'
+    free: true
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 18:00
+    label: Linha Cascais
+howToAccess:
+  - 'Fica em: R. Catarina Eufémia, n.º 31, casas 9 e 11, Fontainhas, Cascais.'
+  - Atende nos dias úteis, das 09:00 às 13:00 e das 14:00 às 17:00.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://vida.cascais.pt/geral/centros-de-atendimento-integrado-vida-cascais
+    title: Câmara Municipal de Cascais — Centros de Atendimento Integrado Vida Cascais
+    accessedAt: 2026-12-15
+  - url: https://www.cascais.pt/servicos/categoria/10289
+    title: Câmara Municipal de Cascais — Coesão e desenvolvimento social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No postal code on the page. Phone line hours from cascais.pt.

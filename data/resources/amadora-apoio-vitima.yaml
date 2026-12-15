@@ -1,0 +1,45 @@
+id: amadora-apoio-vitima
+name: Atendimento a vítimas de violência da Amadora (SAEVV)
+shortDescription: Atendimento especializado para vítimas de violência doméstica, na Amadora.
+provider:
+  name: Câmara Municipal da Amadora
+  type: autarquia
+  url: https://www.cm-amadora.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+scope: concelhio
+locations:
+  - concelho: '1115'
+channels:
+  - type: phone
+    number: '800207632'
+    free: true
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:30
+howToAccess:
+  - Liga para marcar. A chamada é grátis.
+  - Se estás em perigo, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-amadora.pt/pt/intervencao-social/8191-amadora-tem-servico-de-atendimento-especializado-a-vitimas-de-violencia-saevv.html
+    title: Câmara Municipal da Amadora — SAEVV
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

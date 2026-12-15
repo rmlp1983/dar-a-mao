@@ -1,0 +1,36 @@
+id: cadaval-gip
+name: Gabinete de Inserção Profissional do Cadaval (GIP)
+shortDescription: Gabinete que ajuda a procurar emprego ou formação, no Cadaval.
+provider:
+  name: Câmara Municipal do Cadaval
+  type: autarquia
+  url: https://www.cm-cadaval.pt/
+categories:
+  - trabalho
+scope: concelhio
+locations:
+  - concelho: '1104'
+channels:
+  - type: phone
+    number: '262690161'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: gip@cm-cadaval.pt
+howToAccess:
+  - Fica no edifício da Biblioteca Municipal do Cadaval.
+  - Atende à segunda, quarta e sexta-feira, das 13:30 às 16:00.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-cadaval.pt/730/gip
+    title: Câmara Municipal do Cadaval — GIP
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No postal code on the page.

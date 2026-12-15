@@ -1,0 +1,41 @@
+id: lisboa-scml-atendimento-nova-da-trindade
+name: Atendimento social da Santa Casa — Lisboa Central (Nova da Trindade)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, na zona central de Lisboa.
+provider:
+  name: Santa Casa da Misericórdia de Lisboa
+  type: misericordia
+  url: https://scml.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: freguesia
+locations:
+  - concelho: '1106'
+channels:
+  - type: phone
+    number: '213235600'
+    free: false
+    hours: desconhecido
+  - type: presencial
+    address: Rua Nova da Trindade, 14, Lisboa
+    postalCode: 1200-303
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - 'É para quem vive em: Alvalade, Avenidas Novas, Santa Maria Maior, São Vicente, Penha de França, Arroios e Areeiro.'
+  - Marca por telefone ou no local. Se for urgente, há um técnico de serviço todos os dias.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://scml.pt/acao-social/atendimento-social/
+    title: Santa Casa da Misericórdia de Lisboa — Atendimento Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: 'Verified 2026-12-15 on the official page. No opening hours on the page. Urgent cases: "garantido diariamente por um técnico de permanência".'

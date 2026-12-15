@@ -1,0 +1,37 @@
+id: alenquer-atendimento-social
+name: Atendimento social de Alenquer
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Alenquer.
+provider:
+  name: Câmara Municipal de Alenquer
+  type: autarquia
+  url: https://www.alenquer.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1101'
+channels:
+  - type: email
+    address: acao.social@cm-alenquer.pt
+howToAccess:
+  - 'Marca antes de ir: no Balcão Único de Atendimento da Câmara, por telefone ou por email.'
+  - Leva documentos de identificação e comprovativos de rendimentos e despesas de todas as pessoas da casa.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.alenquer.pt/servicos/saude--desenvolvimento-social/desenvolvimento-social/familias/atendimento-social
+    title: Município de Alenquer — Atendimento Social
+    accessedAt: 2026-12-15
+  - url: https://www.alenquer.pt/servicos/saude--desenvolvimento-social/desenvolvimento-social
+    title: Município de Alenquer — Desenvolvimento Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The page gives no phone number or address for the service.

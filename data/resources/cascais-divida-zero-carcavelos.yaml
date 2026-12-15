@@ -1,0 +1,41 @@
+id: cascais-divida-zero-carcavelos
+name: Gabinete Dívida Zero — Carcavelos
+shortDescription: Ajuda grátis e confidencial para organizar as contas e renegociar dívidas, no concelho de Cascais.
+provider:
+  name: ABLA — Associação de Beneficência Luso-Alemã
+  type: outro
+categories:
+  - dinheiro
+topics:
+  - dividas
+scope: concelhio
+locations:
+  - concelho: '1105'
+channels:
+  - type: phone
+    number: '214549000'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: dividazero@abla.org
+  - type: presencial
+    address: Praceta Infante D. Henrique, 80, Junqueiro, Carcavelos
+    postalCode: 2775-584
+    hours: desconhecido
+    requiresAppointment: true
+howToAccess:
+  - Marca por telefone ou email. Podes ser atendido no local ou por videochamada.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://vida.cascais.pt/servico/gabinete-divida-zero
+    title: Câmara Municipal de Cascais — Gabinetes Dívida Zero
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.
