@@ -1,0 +1,97 @@
+id: castelo-branco-acapo
+name: ACAPO de Castelo Branco — apoio a pessoas cegas ou com baixa visão
+shortDescription: Apoio social, psicologia, mobilidade e produtos de apoio para pessoas com deficiência visual.
+provider:
+  name: ACAPO — Associação dos Cegos e Amblíopes de Portugal
+  type: ipss
+  url: https://www.acapo.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '0502'
+channels:
+  - type: phone
+    number: '272321380'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+  - type: phone
+    number: '961340950'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+  - type: email
+    address: castelobranco@acapo.pt
+  - type: presencial
+    address: Rua Ruivo Godinho, n.º 27 A/B, Castelo Branco
+    postalCode: 6000-275
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-castelobranco.pt/media/13921/guia-de-recursos-regionais-e-locais-castelo-branco-2025-2026.pdf
+    title: Município de Castelo Branco — Guia de Recursos Regionais e Locais 2025-2026
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Contacts from the council resource guide, revised June 2026. A staff email in the guide was left out.

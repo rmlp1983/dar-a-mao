@@ -1,0 +1,44 @@
+id: serta-saas
+name: Atendimento social da Sertã (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho da Sertã.
+provider:
+  name: Câmara Municipal da Sertã
+  type: autarquia
+  url: https://www.cm-serta.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0509'
+channels:
+  - type: phone
+    number: '274600300'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: social@cm-serta.pt
+howToAccess:
+  - O atendimento é na Câmara, à segunda e à sexta-feira, das 09:30 às 12:30 e das 14:00 às 16:00.
+  - Se precisas de alimentos, pede também aqui.
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-serta.pt/viver/acao-social/servico-de-atendimento-e-acompanhamento-social-saas-do-municipio-da-serta
+    title: Município da Sertã — SAAS
+    accessedAt: 2026-12-15
+  - url: https://www.cm-serta.pt/viver/acao-social/banco-alimentar
+    title: Município da Sertã — Banco Alimentar
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

@@ -1,0 +1,105 @@
+id: cova-da-beira-apoio-criancas-vitimas
+name: Apoio psicológico a crianças e jovens vítimas de violência na Cova da Beira (CooLabora)
+shortDescription: Apoio psicológico a crianças e jovens vítimas de violência doméstica ou no namoro.
+provider:
+  name: CooLabora
+  type: outro
+  url: https://coolabora.pt/
+categories:
+  - protecao
+  - saude
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '0503'
+  - concelho: '0501'
+  - concelho: '0504'
+channels:
+  - type: phone
+    number: '963603300'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:30
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 18:00
+  - type: phone
+    number: '275335427'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:30
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 18:00
+  - type: email
+    address: violenciacriancas@coolabora.pt
+  - type: presencial
+    address: Rua Comendador Marcelino, n.º 53, r/c (junto ao Jardim Público), Covilhã
+    postalCode: 6200-136
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:30
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 18:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - É grátis e confidencial.
+  - Também há atendimento em Belmonte, no Fundão e no Tortosendo, em dias certos. Telefona para marcares.
+  - Em perigo imediato, liga 112.
+cost: gratuito
+emergency: false
+available24h: false
+addressIsPublic: true
+sources:
+  - url: https://coolabora.pt/violenciadomesticaedegenero/gabinete-de-apoio/
+    title: CooLabora — Gabinete de Apoio
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

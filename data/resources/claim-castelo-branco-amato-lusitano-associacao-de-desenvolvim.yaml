@@ -12,6 +12,14 @@ scope: concelhio
 locations:
   - concelho: '0502'
 channels:
+  - type: phone
+    number: '272325126'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '914032441'
+    free: false
+    hours: desconhecido
   - type: email
     address: migrantes@amatolusitano-ad.pt
   - type: presencial
@@ -20,7 +28,8 @@ channels:
     hours: desconhecido
     requiresAppointment: desconhecido
 howToAccess:
-  - Escreve por email antes de ir, para saber o horário e se precisas de marcação.
+  - 'O atendimento é de segunda a quinta-feira, das 09:00 às 12:00 e das 14:00 às 17:00.'
+  - 'Telefona antes de ir, para saberes se precisas de marcação.'
 cost: desconhecido
 emergency: false
 available24h: false
@@ -28,10 +37,13 @@ sources:
   - url: https://aima.gov.pt/pt/claim
     title: AIMA — Centros Locais de Apoio à Integração de Migrantes (CLAIM)
     accessedAt: 2026-12-14
+  - url: https://www.amatolusitano-ad.pt/projetos/projetos-cofinanciados-pela-uniao-europeia/claim-centro-local-de-apoio-%C3%A0-integra%C3%A7%C3%A3o-de-migrantes-de-castelo-branco/
+    title: Amato Lusitano — CLAIM de Castelo Branco
+    accessedAt: 2026-12-15
 verification:
   status: verificado
   verifiedAt: 2026-12-14
   verifiedBy: rmlp
   method: site-oficial
   nextReviewBy: 2027-06-14
-notes: Generated 2026-12-14 from the AIMA CLAIM list (name, address, postal code, email exactly as listed). Municipality from the postal locality "Castelo Branco". No phone or hours on the list.
+notes: Generated 2026-12-14 from the AIMA CLAIM list (name, address, postal code, email exactly as listed). Municipality from the postal locality "Castelo Branco". Phone and opening days from the page of the association, read 2026-12-15.

@@ -1,0 +1,44 @@
+id: vila-de-rei-loja-social
+name: Loja Social de Vila de Rei
+shortDescription: Roupa, calçado e outros bens para famílias em dificuldade, em Vila de Rei.
+provider:
+  name: Câmara Municipal de Vila de Rei
+  type: autarquia
+  url: https://www.cm-viladerei.pt/
+categories:
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '0510'
+channels:
+  - type: phone
+    number: '274890010'
+    free: false
+    hours: desconhecido
+  - type: presencial
+    address: Câmara Municipal, piso 0, Largo Família Mattos e Silva Neves, Vila de Rei
+    postalCode: 6110-174
+    hours:
+      periods:
+        - days:
+            - tu
+            - th
+          opens: 09:00
+          closes: 13:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes, para saberes como pedir ajuda.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-viladerei.pt/index.php/viver/acao-social/apoios
+    title: Município de Vila de Rei — Apoios e Serviços
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

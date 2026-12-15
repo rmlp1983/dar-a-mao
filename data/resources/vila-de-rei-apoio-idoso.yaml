@@ -1,0 +1,63 @@
+id: vila-de-rei-apoio-idoso
+name: Comissão de Proteção do Idoso em Risco de Vila de Rei
+shortDescription: Ajuda a pessoas idosas em risco ou a precisar de proteção, em Vila de Rei.
+provider:
+  name: Câmara Municipal de Vila de Rei
+  type: autarquia
+  url: https://www.cm-viladerei.pt/
+categories:
+  - idosos
+  - protecao
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '0510'
+channels:
+  - type: phone
+    number: '274890010'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 16:00
+  - type: email
+    address: cpir@cm-viladerei.pt
+  - type: presencial
+    address: Câmara Municipal, piso 0, Largo Família Mattos e Silva Neves, Vila de Rei
+    postalCode: 6110-174
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 16:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+addressIsPublic: true
+sources:
+  - url: https://www.cm-viladerei.pt/index.php/viver/acao-social/cpir
+    title: Município de Vila de Rei — Comissão de Proteção do Idoso em Risco
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

@@ -1,0 +1,36 @@
+id: castelo-branco-apoio-cuidadores
+name: Unidade de Apoio ao Cuidador Informal de Castelo Branco (UACI)
+shortDescription: Ajuda a quem cuida de uma pessoa dependente em casa, em Castelo Branco.
+provider:
+  name: Associação da Unidade de Apoio ao Cuidador Informal
+  type: outro
+categories:
+  - idosos
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '0502'
+channels:
+  - type: phone
+    number: '965065059'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: uaci.geral@gmail.com
+howToAccess:
+  - Podes ligar das 08:00 às 24:00.
+  - Ensinam-te a cuidar em casa e ajudam-te depois de uma alta do hospital.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-castelobranco.pt/media/13921/guia-de-recursos-regionais-e-locais-castelo-branco-2025-2026.pdf
+    title: Município de Castelo Branco — Guia de Recursos Regionais e Locais 2025-2026
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Contacts from the council resource guide, revised June 2026.

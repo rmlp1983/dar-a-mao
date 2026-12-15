@@ -1,0 +1,36 @@
+id: vila-de-rei-balcao-inclusao
+name: Balcão da Inclusão de Vila de Rei
+shortDescription: Informação sobre direitos, apoios e serviços para pessoas com deficiência e famílias, em Vila de Rei.
+provider:
+  name: Câmara Municipal de Vila de Rei
+  type: autarquia
+  url: https://www.cm-viladerei.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '0510'
+channels:
+  - type: phone
+    number: '274890010'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+howToAccess:
+  - Telefona para a Câmara e pede para falar com o Balcão da Inclusão.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-viladerei.pt/index.php/viver/acao-social/balcao-da-inclusao
+    title: Município de Vila de Rei — Balcão da Inclusão
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

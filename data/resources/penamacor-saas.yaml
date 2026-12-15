@@ -1,0 +1,53 @@
+id: penamacor-saas
+name: Atendimento social de Penamacor (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Penamacor.
+provider:
+  name: Câmara Municipal de Penamacor
+  type: autarquia
+  url: https://www.cm-penamacor.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0507'
+channels:
+  - type: phone
+    number: '277394040'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: gab.social@cm-penamacor.pt
+  - type: presencial
+    address: Rua dos Bombeiros Voluntários, Penamacor
+    postalCode: 6090-571
+    hours:
+      periods:
+        - days:
+            - we
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - we
+          opens: 14:00
+          closes: 16:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - À quarta-feira, podes ir sem marcação.
+  - Nos outros dias úteis, marca antes de ir.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-penamacor.pt/servicos-municipais/acao-social/servico-de-atendimento-e-acompanhamento-social-saas
+    title: Município de Penamacor — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

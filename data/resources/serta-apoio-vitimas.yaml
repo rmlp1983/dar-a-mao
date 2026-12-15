@@ -1,0 +1,49 @@
+id: serta-apoio-vitimas
+name: Espaço M da Sertã — apoio à vítima
+shortDescription: Apoio psicológico e social a vítimas de violência doméstica, na Sertã.
+provider:
+  name: Câmara Municipal da Sertã
+  type: autarquia
+  url: https://www.cm-serta.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '0509'
+channels:
+  - type: phone
+    number: '274600333'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+  - type: email
+    address: espacom@cm-serta.pt
+howToAccess:
+  - Ao telefone, dizem-te onde podes ir.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-serta.pt/viver/acao-social/espaco-m
+    title: Município da Sertã — Espaço M
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

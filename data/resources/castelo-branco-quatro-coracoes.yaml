@@ -1,0 +1,35 @@
+id: castelo-branco-quatro-coracoes
+name: Quatro Corações — Castelo Branco
+shortDescription: Refeições quentes e cabazes de alimentos para quem precisa, em Castelo Branco.
+provider:
+  name: Associação de Apoio Quatro Corações
+  type: outro
+  url: https://4coracoes.org/
+categories:
+  - alimentacao
+scope: concelhio
+locations:
+  - concelho: '0502'
+channels:
+  - type: phone
+    number: '925000545'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: antena.cb@4coracoes.org
+howToAccess:
+  - Telefona ou escreve, para saberes como pedir ajuda.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-castelobranco.pt/media/13921/guia-de-recursos-regionais-e-locais-castelo-branco-2025-2026.pdf
+    title: Município de Castelo Branco — Guia de Recursos Regionais e Locais 2025-2026
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Contacts from the council resource guide, revised June 2026.

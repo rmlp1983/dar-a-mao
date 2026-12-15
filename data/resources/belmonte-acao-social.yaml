@@ -1,0 +1,62 @@
+id: belmonte-acao-social
+name: Câmara Municipal de Belmonte — apoio social
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Belmonte.
+provider:
+  name: Câmara Municipal de Belmonte
+  type: autarquia
+  url: https://www.cm-belmonte.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0501'
+channels:
+  - type: phone
+    number: '275910010'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 16:00
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-belmonte.pt
+  - type: presencial
+    address: Rua Pedro Álvares Cabral, n.º 135, Belmonte
+    postalCode: 6250-088
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 16:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Pede para falar com a ação social.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-belmonte.pt/contactos-uteis/
+    title: Município de Belmonte — Contactos Úteis
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: 'Verified 2026-12-15 on the official page. The council site has no page for the social service: only the general contacts.'

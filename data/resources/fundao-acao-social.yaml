@@ -1,0 +1,64 @@
+id: fundao-acao-social
+name: Ação social do Fundão
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho do Fundão.
+provider:
+  name: Câmara Municipal do Fundão
+  type: autarquia
+  url: https://www.cm-fundao.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0504'
+channels:
+  - type: phone
+    number: '275779060'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: phone
+    number: '961382115'
+    free: false
+    hours: desconhecido
+    label: Emergência social do Fundão (24 horas)
+  - type: email
+    address: acaosocial@cm-fundao.pt
+howToAccess:
+  - Fica no edifício do antigo Casino Fundanense, na Praça do Município.
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-fundao.pt/index.php/acao-social/20-acao-social
+    title: Município do Fundão — Ação Social
+    accessedAt: 2026-12-15
+  - url: https://www.cm-fundao.pt/index.php/acao-social/20-acao-social/75-gabinete-de-apoio-a-familia
+    title: Município do Fundão — Gabinete de Apoio à Família
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

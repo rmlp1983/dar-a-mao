@@ -1,0 +1,52 @@
+id: fundao-teleassistencia
+name: Teleassistência do Fundão
+shortDescription: Ajuda à distância para pessoas idosas ou isoladas, em casa, no concelho do Fundão.
+provider:
+  name: Câmara Municipal do Fundão
+  type: autarquia
+  url: https://www.cm-fundao.pt/
+categories:
+  - idosos
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '0504'
+channels:
+  - type: phone
+    number: '275779060'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+howToAccess:
+  - Pede na ação social, no edifício do antigo Casino Fundanense, na Praça do Município.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-fundao.pt/index.php/acao-social/20-acao-social/78-teleassistencia
+    title: Município do Fundão — Teleassistência
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

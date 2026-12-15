@@ -1,0 +1,60 @@
+id: castelo-branco-cri
+name: Centro de Respostas Integradas de Castelo Branco (CRI)
+shortDescription: Tratamento e apoio a pessoas com problemas de álcool, drogas ou outras dependências.
+provider:
+  name: ICAD — Instituto para os Comportamentos Aditivos e as Dependências
+  type: publico
+  url: https://www.icad.pt/
+categories:
+  - saude
+topics:
+  - dependencias
+scope: concelhio
+locations:
+  - concelho: '0502'
+channels:
+  - type: phone
+    number: '272001050'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 18:00
+  - type: email
+    address: cri.cbranco@icad.min-saude.pt
+  - type: presencial
+    address: Rua Frederico Ulrich, n.º 47, Castelo Branco
+    postalCode: 6000-124
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 18:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-castelobranco.pt/media/13921/guia-de-recursos-regionais-e-locais-castelo-branco-2025-2026.pdf
+    title: Município de Castelo Branco — Guia de Recursos Regionais e Locais 2025-2026
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Contacts from the council resource guide, revised June 2026.

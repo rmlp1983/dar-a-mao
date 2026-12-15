@@ -1,0 +1,90 @@
+id: beira-baixa-apoio-criancas-vitimas
+name: Apoio psicológico a crianças e jovens vítimas de violência na Beira Baixa (RAP)
+shortDescription: Apoio psicológico a crianças e jovens vítimas de violência doméstica, na Beira Baixa.
+provider:
+  name: Amato Lusitano — Associação de Desenvolvimento
+  type: outro
+  url: https://www.amatolusitano-ad.pt/
+categories:
+  - protecao
+  - saude
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '0502'
+  - concelho: '0505'
+  - concelho: '0506'
+  - concelho: '0507'
+  - concelho: '0508'
+  - concelho: '0509'
+  - concelho: '0510'
+  - concelho: '0511'
+channels:
+  - type: phone
+    number: '272321332'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: phone
+    number: '961948967'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: email
+    address: rap.castelobranco@amatolusitano-ad.pt
+howToAccess:
+  - É grátis e confidencial.
+  - Ao telefone, dizem-te onde podes ir.
+  - Em perigo imediato, liga 112.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://www.amatolusitano-ad.pt/projetos/projetos-cofinanciados-pela-uniao-europeia/estrutura-de-atendimento-acompanhamento-e-apoio-especializado-a-vitimas-de-violencia-domestica/
+    title: Amato Lusitano — Estrutura de atendimento a vítimas de violência doméstica
+    accessedAt: 2026-12-15
+  - url: https://www.cm-castelobranco.pt/media/13921/guia-de-recursos-regionais-e-locais-castelo-branco-2025-2026.pdf
+    title: Município de Castelo Branco — Guia de Recursos Regionais e Locais 2025-2026
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: 'Verified 2026-12-15 on the official page. The project that funds it ends on 2026-12-31: check again in January 2027. Service area from the council guide (June 2026).'
