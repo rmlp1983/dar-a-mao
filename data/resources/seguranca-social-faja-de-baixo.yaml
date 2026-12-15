@@ -1,0 +1,45 @@
+id: seguranca-social-faja-de-baixo
+name: Segurança Social da Fajã de Baixo
+shortDescription: Balcão da Segurança Social. Trata de subsídios, abonos, pensões e apoios sociais.
+provider:
+  name: Instituto da Segurança Social dos Açores
+  type: publico
+categories:
+  - dinheiro
+topics:
+  - prestacoes
+scope: concelhio
+locations:
+  - concelho: '4203'
+channels:
+  - type: presencial
+    address: Largo da Igreja Nº11, Fajã de Baixo
+    postalCode: 9500-451
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 08:00
+          closes: 17:00
+    requiresAppointment: desconhecido
+  - type: web
+    url: https://www.seg-social.pt/ptss/pssd/menu/ajuda/contactos-canais-atendimento/servicos-atendimento
+    label: Locais e horários no site da Segurança Social
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.seg-social.pt/ptss/pssd/menu/ajuda/contactos-canais-atendimento/servicos-atendimento
+    title: Segurança Social — Canal Presencial, serviços de atendimento
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Generated 2026-12-15 from the official Segurança Social list, entry "ISSA - FAJÃ DE BAIXO". Municipality from the name.

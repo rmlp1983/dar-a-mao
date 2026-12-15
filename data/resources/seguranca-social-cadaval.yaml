@@ -1,0 +1,70 @@
+id: seguranca-social-cadaval
+name: Segurança Social do Cadaval
+shortDescription: Balcão da Segurança Social. Trata de subsídios, abonos, pensões e apoios sociais.
+provider:
+  name: Instituto da Segurança Social
+  type: publico
+categories:
+  - dinheiro
+topics:
+  - prestacoes
+scope: concelhio
+locations:
+  - concelho: '1104'
+channels:
+  - type: presencial
+    address: R. Dr. José Joyce Damas Mora
+    postalCode: 2550-151
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 16:00
+    requiresAppointment: desconhecido
+  - type: phone
+    number: '210548888'
+    label: Linha de Marcações
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 18:00
+    note: Linha nacional da Segurança Social, para marcar atendimento.
+  - type: web
+    url: https://www.seg-social.pt/ptss/pssd/menu/ajuda/contactos-canais-atendimento/servicos-atendimento
+    label: Locais e horários no site da Segurança Social
+howToAccess:
+  - Podes marcar pela Linha de Marcações ou no site da Segurança Social.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.seg-social.pt/ptss/pssd/menu/ajuda/contactos-canais-atendimento/servicos-atendimento
+    title: Segurança Social — Canal Presencial, serviços de atendimento
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Generated 2026-12-15 from the official Segurança Social list, entry "S. A. CADAVAL". Municipality from the name.

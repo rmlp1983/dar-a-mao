@@ -1,0 +1,61 @@
+id: iefp-evora
+name: Serviço de Emprego de Évora (IEFP)
+shortDescription: Serviço público de emprego. Inscreve-te aqui para procurar trabalho, formação ou pedir apoio no desemprego.
+provider:
+  name: Instituto do Emprego e Formação Profissional
+  type: publico
+categories:
+  - trabalho
+scope: concelhio
+locations:
+  - concelho: '0705'
+channels:
+  - type: phone
+    number: '266093870'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+  - type: presencial
+    address: Rua do Menino Jesus, 43-45
+    postalCode: 7000-601
+    geo:
+      lat: 38.57351
+      lon: -7.90803
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+    requiresAppointment: desconhecido
+  - type: web
+    url: https://iefponline.iefp.pt/
+    label: IEFP online
+howToAccess:
+  - Também podes tratar de muitos assuntos no iefponline, sem sair de casa.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.iefp.pt/detalheservico?id=324817
+    title: IEFP — Serviço de Emprego de Évora
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Generated 2026-12-15 from the office page on iefp.pt (address, phone, hours, GPS). It also serves nearby municipalities, which the page does not list as text, so only its own municipality is set.

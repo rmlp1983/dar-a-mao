@@ -1,0 +1,34 @@
+id: seguranca-social-madalena
+name: Segurança Social da Madalena
+shortDescription: Balcão da Segurança Social. Trata de subsídios, abonos, pensões e apoios sociais.
+provider:
+  name: Instituto da Segurança Social dos Açores
+  type: publico
+categories:
+  - dinheiro
+topics:
+  - prestacoes
+scope: concelhio
+locations:
+  - concelho: '4602'
+channels:
+  - type: web
+    url: https://www.seg-social.pt/ptss/pssd/menu/ajuda/contactos-canais-atendimento/servicos-atendimento
+    label: Locais e horários no site da Segurança Social
+howToAccess:
+  - 'Fica em: Rua 8 de Março, nº 7, Madalena.'
+  - 'Horário: dias úteis, das 08:30 às 16:00.'
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.seg-social.pt/ptss/pssd/menu/ajuda/contactos-canais-atendimento/servicos-atendimento
+    title: Segurança Social — Canal Presencial, serviços de atendimento
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Generated 2026-12-15 from the official Segurança Social list, entry "ISSA - MADALENA". Municipality from the name. No valid postal code at the source, so the address is under howToAccess.
