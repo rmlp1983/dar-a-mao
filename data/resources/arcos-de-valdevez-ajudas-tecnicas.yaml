@@ -1,0 +1,44 @@
+id: arcos-de-valdevez-ajudas-tecnicas
+name: Apoio para ajudas técnicas em Arcos de Valdevez
+shortDescription: Dinheiro para equipamentos e para adaptar a casa de pessoas com deficiência, em Arcos de Valdevez.
+provider:
+  name: Câmara Municipal de Arcos de Valdevez
+  type: autarquia
+  url: https://www.cmav.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '1601'
+channels:
+  - type: phone
+    number: '258520504'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: saas@cmav.pt
+howToAccess:
+  - Marca um atendimento na ação social da Câmara.
+  - Há um limite de rendimento.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cmav.pt/viver/desenvolvimento-humano-e-comunitario/acao-social/apoios-sociais-municipais/apoio-para-a-deficiencia/apoio-economico-para-aquisicao-de-ajudas-tecnicas
+    title: Município de Arcos de Valdevez — Ajudas técnicas
+    accessedAt: 2026-12-15
+  - url: https://www.cmav.pt/viver/desenvolvimento-humano-e-comunitario/acao-social/orgaos-servicos-projetos/atendimento-e-acompanhamento-social
+    title: Município de Arcos de Valdevez — Atendimento e Acompanhamento Social
+    accessedAt: 2026-12-15
+  - url: https://www.cmav.pt/viver/desenvolvimento-humano-e-comunitario/acao-social/apoios-sociais-municipais/apoio-para-a-deficiencia/contactos
+    title: Município de Arcos de Valdevez — Contactos da ação social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The contacts are those of the council social service.

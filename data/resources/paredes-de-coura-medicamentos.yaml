@@ -1,0 +1,40 @@
+id: paredes-de-coura-medicamentos
+name: Apoio aos medicamentos em Paredes de Coura (abem)
+shortDescription: Medicamentos com receita grátis, para pessoas com poucos rendimentos, em Paredes de Coura.
+provider:
+  name: Câmara Municipal de Paredes de Coura
+  type: autarquia
+  url: https://www.paredesdecoura.pt/
+categories:
+  - saude
+scope: concelhio
+locations:
+  - concelho: '1605'
+channels:
+  - type: phone
+    number: '251780100'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@paredesdecoura.pt
+howToAccess:
+  - Pede para falar com a ação social.
+  - Pergunta se tens direito ao programa abem.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.paredesdecoura.pt/wp-content/uploads/2026/03/compra-de-medicamentos.pdf
+    title: Município de Paredes de Coura — Apoio na compra de medicamentos
+    accessedAt: 2026-12-15
+  - url: https://www.paredesdecoura.pt/pessoas/acao-social/
+    title: Município de Paredes de Coura — Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No own contact on the page, so general council contacts.

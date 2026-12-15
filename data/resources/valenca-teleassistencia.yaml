@@ -1,0 +1,48 @@
+id: valenca-teleassistencia
+name: Teleassistência de Valença
+shortDescription: Contacto rápido com uma central de ajuda, para pessoas idosas que vivem em casa, em Valença.
+provider:
+  name: Câmara Municipal de Valença
+  type: autarquia
+  url: https://cm-valenca.pt/
+categories:
+  - idosos
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '1608'
+channels:
+  - type: phone
+    number: '251249488'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '964431029'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '925646490'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: asocial@cm-valenca.pt
+howToAccess:
+  - Telefona para a ação social da Câmara, para saberes como pedir e se tens de pagar.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-valenca.pt/viver/acao-social/apoio-a-idosos/servico-de-teleassistencia/
+    title: Município de Valença — Serviço de Teleassistência
+    accessedAt: 2026-12-15
+  - url: https://cm-valenca.pt/viver/acao-social/balcao-da-inclusao/
+    title: Município de Valença — Balcão da Inclusão
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The contacts are those of the council social service.

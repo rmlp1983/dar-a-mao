@@ -1,0 +1,78 @@
+id: arcos-de-valdevez-apoio-idosos
+name: Comissão de Apoio à População Idosa de Arcos de Valdevez (CAPI)
+shortDescription: Ajuda a pessoas idosas em risco, sozinhas ou maltratadas, em Arcos de Valdevez.
+provider:
+  name: Câmara Municipal de Arcos de Valdevez
+  type: autarquia
+  url: https://www.cmav.pt/
+categories:
+  - idosos
+  - protecao
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '1601'
+channels:
+  - type: phone
+    number: '258520504'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: presencial
+    address: Câmara Municipal, Praça Municipal, Arcos de Valdevez
+    postalCode: 4970-003
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    requiresAppointment: desconhecido
+howToAccess:
+  - Qualquer pessoa pode avisar sobre uma pessoa idosa em risco.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+addressIsPublic: true
+sources:
+  - url: https://www.cmav.pt/viver/desenvolvimento-humano-e-comunitario/acao-social/respostas-sociais-municipais/idosos/comissao-de-apoio-a-populacao-idosa
+    title: Município de Arcos de Valdevez — Comissão de Apoio à População Idosa
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

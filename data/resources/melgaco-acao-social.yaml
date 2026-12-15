@@ -1,0 +1,48 @@
+id: melgaco-acao-social
+name: Ação social de Melgaço
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Melgaço.
+provider:
+  name: Câmara Municipal de Melgaço
+  type: autarquia
+  url: https://www.cm-melgaco.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1603'
+channels:
+  - type: phone
+    number: '251410100'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-melgaco.pt
+  - type: presencial
+    address: Câmara Municipal, Largo Hermenegildo Solheiro, Melgaço
+    postalCode: 4960-551
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Pede para falar com a ação social.
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-melgaco.pt/viver/areas-de-atividade/acao-social/atendimento-psicossocial/
+    title: Município de Melgaço — Atendimento Psicossocial
+    accessedAt: 2026-12-15
+  - url: https://www.cm-melgaco.pt/viver/contactos/
+    title: Município de Melgaço — Contactos
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No own contact on the page, so general council contacts.

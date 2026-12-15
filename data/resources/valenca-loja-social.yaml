@@ -1,0 +1,42 @@
+id: valenca-loja-social
+name: Loja Social de Valença
+shortDescription: Bens novos ou usados, grátis, para pessoas e famílias em dificuldade, em Valença.
+provider:
+  name: Câmara Municipal de Valença
+  type: autarquia
+  url: https://cm-valenca.pt/
+categories:
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '1608'
+channels:
+  - type: phone
+    number: '964431029'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '925646490'
+    free: false
+    hours: desconhecido
+  - type: presencial
+    address: Avenida da Juventude, Bloco A, Valença
+    postalCode: 4930-599
+    hours: desconhecido
+    requiresAppointment: true
+howToAccess:
+  - Tens de marcar antes de ir.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-valenca.pt/viver/acao-social/loja-social/
+    title: Município de Valença — Loja Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

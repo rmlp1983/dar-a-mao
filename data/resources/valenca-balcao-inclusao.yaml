@@ -1,0 +1,89 @@
+id: valenca-balcao-inclusao
+name: Balcão da Inclusão de Valença
+shortDescription: Informação sobre direitos, apoios e serviços para pessoas com deficiência e famílias, em Valença.
+provider:
+  name: Câmara Municipal de Valença
+  type: autarquia
+  url: https://cm-valenca.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '1608'
+channels:
+  - type: phone
+    number: '251249488'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 16:00
+  - type: phone
+    number: '964431029'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 16:00
+  - type: phone
+    number: '925646490'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 16:00
+  - type: email
+    address: asocial@cm-valenca.pt
+  - type: presencial
+    address: Serviço de Ação Social, Avenida da Juventude, Pavilhão A, Valença
+    postalCode: 4930-599
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 16:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-valenca.pt/viver/acao-social/balcao-da-inclusao/
+    title: Município de Valença — Balcão da Inclusão
+    accessedAt: 2026-12-15
+  - url: https://cm-valenca.pt/viver/acao-social/atendimento-e-acompanhamento-social/
+    title: Município de Valença — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Postal code from the second page, same address.

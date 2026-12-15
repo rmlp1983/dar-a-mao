@@ -1,0 +1,50 @@
+id: arcos-de-valdevez-saas
+name: Atendimento social de Arcos de Valdevez (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Arcos de Valdevez.
+provider:
+  name: Câmara Municipal de Arcos de Valdevez
+  type: autarquia
+  url: https://www.cmav.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1601'
+channels:
+  - type: phone
+    number: '258520504'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: saas@cmav.pt
+  - type: presencial
+    address: Praça Municipal, Arcos de Valdevez
+    postalCode: 4970-003
+    hours: desconhecido
+    requiresAppointment: true
+howToAccess:
+  - Tens de marcar antes de ir.
+  - Há ajudas em dinheiro para situações de emergência.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cmav.pt/viver/desenvolvimento-humano-e-comunitario/acao-social/orgaos-servicos-projetos/atendimento-e-acompanhamento-social
+    title: Município de Arcos de Valdevez — Atendimento e Acompanhamento Social
+    accessedAt: 2026-12-15
+  - url: https://www.cmav.pt/viver/desenvolvimento-humano-e-comunitario/acao-social/apoios-sociais-municipais/apoio-para-a-deficiencia/contactos
+    title: Município de Arcos de Valdevez — Contactos da ação social
+    accessedAt: 2026-12-15
+  - url: https://www.cmav.pt/viver/desenvolvimento-humano-e-comunitario/acao-social/apoios-sociais-municipais/apoios-economicos-eventuais
+    title: Município de Arcos de Valdevez — Apoios económicos eventuais
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.
