@@ -1,0 +1,48 @@
+id: carrazeda-de-ansiaes-apoio-vitimas
+name: Gabinete de Apoio à Vítima de Carrazeda de Ansiães
+shortDescription: Apoio a vítimas de violência doméstica, em Carrazeda de Ansiães.
+provider:
+  name: Câmara Municipal de Carrazeda de Ansiães
+  type: autarquia
+  url: https://www.cm-carrazedadeansiaes.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '0403'
+channels:
+  - type: phone
+    number: '273325629'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '935866996'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '939787179'
+    free: false
+    hours: desconhecido
+howToAccess:
+  - O atendimento é à quinta-feira.
+  - Telefona antes, para saberes o local e a hora.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+addressIsPublic: true
+sources:
+  - url: https://www.cm-carrazedadeansiaes.pt/servicos/apoios-sociais/gabinete-de-apoio-a-vitima-17
+    title: Município de Carrazeda de Ansiães — Gabinete de Apoio à Vítima
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: Verified 2026-12-15 on the official page. End of funding not found, so check again in January 2027.

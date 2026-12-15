@@ -1,0 +1,37 @@
+id: carrazeda-de-ansiaes-tuc-tuc-social
+name: Tuc-Tuc Social de Carrazeda de Ansiães
+shortDescription: Transporte e companhia para ir a consultas, serviços e compras, no concelho de Carrazeda de Ansiães.
+provider:
+  name: Câmara Municipal de Carrazeda de Ansiães
+  type: autarquia
+  url: https://www.cm-carrazedadeansiaes.pt/
+categories:
+  - idosos
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '0403'
+channels:
+  - type: phone
+    number: '278669300'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: tuctuc@cspombal.pt
+howToAccess:
+  - É para pessoas com mais de 65 anos, ou que precisam de ajuda por doença ou deficiência.
+  - O serviço fica na Travessa do Calvário, n.º 148. Telefona antes, para marcares.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-carrazedadeansiaes.pt/servicos/apoios-sociais/protocolos-e-avencas/servico-de-acompanhamento-personalizado-senior-tuc-tuc-social
+    title: Município de Carrazeda de Ansiães — Tuc-Tuc Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

@@ -27,6 +27,7 @@ Para retomar o trabalho no dia seguinte. Atualizar este ficheiro no fim de cada 
 | Distrito da Guarda            |         29 | sites das 14 câmaras; CFAD; Cáritas da Guarda; mais 2 CLAIM com telefone                         |
 | Distrito de Viseu             |         43 | sites de 23 das 24 câmaras; NAVVD; Cáritas de Lamego; mais 3 CLAIM com telefone                  |
 | Distrito de Vila Real         |         35 | sites das 14 câmaras; Ministério Público (contactos da RIVD); Cáritas de Vila Real               |
+| Distrito de Bragança          |         32 | sites das 12 câmaras; ASMAB (apoio a vítimas, refeitório); Cáritas de Bragança-Miranda           |
 | Serviços de emprego (IEFP)    |         82 | iefp.pt, uma página por serviço                                                                  |
 | GIP (continente)              |        300 | listas do IEFP, uma por região; com os 31 anteriores são os 331 das listas                       |
 
@@ -162,15 +163,27 @@ primeira utilização). Ver ADR 003, secção "Cartões locais num ficheiro à p
     - Loja Social de Mesão Frio e Banco de Recursos de Vila Pouca de Aguiar: sem morada no site.
     - Radar Social (vários concelhos) e CLDS: ficaram de fora, por serem projetos temporários.
     - CLAIM de Chaves (ADRAT): continua só com email.
-14. **Depois, distrito a distrito**, nas páginas de cada câmara, como na Área Metropolitana do Porto:
+14. **Distrito de Bragança: feito**, com falhas conhecidas:
+    - Freixo de Espada à Cinta e Vila Flor: só há o contacto geral da câmara. Em Bragança, Carrazeda de
+      Ansiães, Miranda do Douro, Mogadouro, Vimioso e Vinhais, a ação social só tem o telefone geral.
+    - Apoio a vítimas: os 4 registos (ASMAB, Carrazeda, Miranda do Douro e GIAV de Mirandela) não dizem
+      até quando há financiamento: **confirmar em janeiro de 2027**. As fontes dão horários diferentes
+      para o núcleo de Bragança. A cobertura do GIAV nos 3 concelhos vem de uma página de 2021.
+    - Alojamento de emergência da ASMAB: ficou de fora, por ser uma casa de acolhimento.
+    - Refeitório Social de Bragança: sem morada nem horário no site.
+    - Torre de Moncorvo, "Cento e 12 Social": ficou de fora, por a página não dizer se ainda funciona.
+    - Radar Social e CLDS (vários concelhos): ficaram de fora, por serem projetos temporários.
+    - CLAIM de Alfândega da Fé, Carrazeda de Ansiães e Macedo de Cavaleiros: continuam só com email e
+      morada.
+15. **Depois, distrito a distrito**, nas páginas de cada câmara, como na Área Metropolitana do Porto:
     ação social/SAAS, CPCJ, GIP, apoio alimentar. Os ficheiros em `data/_a-recolher/` são modelos
     do que procurar em cada concelho.
-15. **Depois de 31/12/2026**: pôr o guia do RSI como `desatualizado`; rever as tarifas sociais da
+16. **Depois de 31/12/2026**: pôr o guia do RSI como `desatualizado`; rever as tarifas sociais da
     água e o aviso do subsídio social de desemprego.
-16. **15/01/2027**: rever o guia da PSU (página do serviço, canal de pedido, documentos).
-17. **15/03/2027**: rever todos os GIP. As autorizações atuais acabam até 30/06/2027 e o IEFP está a
+17. **15/01/2027**: rever o guia da PSU (página do serviço, canal de pedido, documentos).
+18. **15/03/2027**: rever todos os GIP. As autorizações atuais acabam até 30/06/2027 e o IEFP está a
     escolher uma nova rede (candidaturas de 19/11 a 18/12/2026). Moradas e contactos podem mudar.
-18. **Só quando o dono do projeto disser**: deploy na Vercel, registo de dar-a-mao.pt, testes manuais
+19. **Só quando o dono do projeto disser**: deploy na Vercel, registo de dar-a-mao.pt, testes manuais
     com leitores de ecrã e pessoas reais (`docs/deploy-vercel.md`, `docs/testes-manuais.md`).
 
 ## A vigiar: tamanho dos ficheiros

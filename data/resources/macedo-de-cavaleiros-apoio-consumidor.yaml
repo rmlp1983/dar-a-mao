@@ -1,0 +1,75 @@
+id: macedo-de-cavaleiros-apoio-consumidor
+name: Gabinete de Apoio ao Consumidor de Macedo de Cavaleiros
+shortDescription: Ajuda com problemas de consumo e dívidas, em parceria com a DECO, em Macedo de Cavaleiros.
+provider:
+  name: Câmara Municipal de Macedo de Cavaleiros
+  type: autarquia
+  url: https://www.cm-macedodecavaleiros.pt/
+categories:
+  - direitos
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '0405'
+channels:
+  - type: phone
+    number: '278098078'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 13:30
+          closes: 17:00
+  - type: email
+    address: acao.social@cm-macedodecavaleiros.pt
+  - type: presencial
+    address: Edifício Casa do Povo, Rua dos Segadores, n.º 2 A, Macedo de Cavaleiros
+    postalCode: 5340-207
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 13:30
+          closes: 17:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-macedodecavaleiros.pt/informar/acao-social/gabinete-de-apoio-ao-consumidor-e-sobreendividamento
+    title: Município de Macedo de Cavaleiros — Gabinete de Apoio ao Consumidor e Sobreendividamento
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

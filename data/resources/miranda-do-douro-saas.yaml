@@ -1,0 +1,45 @@
+id: miranda-do-douro-saas
+name: Atendimento social de Miranda do Douro (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Miranda do Douro.
+provider:
+  name: Câmara Municipal de Miranda do Douro
+  type: autarquia
+  url: https://www.cm-mdouro.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0406'
+channels:
+  - type: phone
+    number: '273430020'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-mdouro.pt
+  - type: presencial
+    address: Câmara Municipal, Largo D. João III, Miranda do Douro
+    postalCode: 5210-190
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - O atendimento é grátis e confidencial. Também podes pedir ajuda na tua Junta de Freguesia.
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-mdouro.pt/areas-de-intervencao/acao-social/projetos-e-estruturas-de-acao-social
+    title: Município de Miranda do Douro — Projetos e Estruturas de Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Only the general council contacts are published for this service.

@@ -1,0 +1,37 @@
+id: braganca-habitacao-social
+name: Habitação social de Bragança
+shortDescription: Pedido de casa municipal e apoio a obras em casa para quem tem poucos rendimentos, em Bragança.
+provider:
+  name: Câmara Municipal de Bragança
+  type: autarquia
+  url: https://www.cm-braganca.pt/
+categories:
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0402'
+channels:
+  - type: phone
+    number: '273304200'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+howToAccess:
+  - Há um requerimento no site da Câmara. Podes enviá-lo ou entregá-lo na Câmara.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-braganca.pt/servicos/intervencao-social/habitacao-social
+    title: Município de Bragança — Habitação Social
+    accessedAt: 2026-12-15
+  - url: https://www.cm-braganca.pt/servicos/intervencao-social/acao-social
+    title: Município de Bragança — Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The contacts are those of the council social service.

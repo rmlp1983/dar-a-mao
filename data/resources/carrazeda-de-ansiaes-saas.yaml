@@ -1,0 +1,66 @@
+id: carrazeda-de-ansiaes-saas
+name: Atendimento social de Carrazeda de Ansiães (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Carrazeda de Ansiães.
+provider:
+  name: Câmara Municipal de Carrazeda de Ansiães
+  type: autarquia
+  url: https://www.cm-carrazedadeansiaes.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0403'
+channels:
+  - type: phone
+    number: '278610200'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: presencial
+    address: Edifício ESAMA, Rua Jerónimo Barbosa, n.º 118, Carrazeda de Ansiães
+    postalCode: 5140-077
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 13:30
+          closes: 16:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Também há ajuda com alimentos, em situações de emergência.
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-carrazedadeansiaes.pt/servicos/apoios-sociais/servico-de-atendimento-e-acompanhamento-social-saas
+    title: Município de Carrazeda de Ansiães — SAAS
+    accessedAt: 2026-12-15
+  - url: https://www.cm-carrazedadeansiaes.pt/servicos/acao-social-75
+    title: Município de Carrazeda de Ansiães — Ação Social
+    accessedAt: 2026-12-15
+  - url: https://www.cm-carrazedadeansiaes.pt/viver/acao-social/estrategias-de-apoio-a-promocao-do-bem-estar-da-comunidade/subsistencia
+    title: Município de Carrazeda de Ansiães — Subsistência
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

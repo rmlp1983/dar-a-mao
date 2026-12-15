@@ -1,0 +1,45 @@
+id: macedo-de-cavaleiros-oficina-movel
+name: Oficina Móvel de Reparações de Macedo de Cavaleiros
+shortDescription: Pequenas reparações em casa, com mão de obra grátis, em Macedo de Cavaleiros.
+provider:
+  name: Câmara Municipal de Macedo de Cavaleiros
+  type: autarquia
+  url: https://www.cm-macedodecavaleiros.pt/
+categories:
+  - idosos
+  - habitacao
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '0405'
+channels:
+  - type: phone
+    number: '278098078'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: acao.social@cm-macedodecavaleiros.pt
+howToAccess:
+  - É para quem tem o cartão Macedo Cuidar. Pergunta na ação social da Câmara.
+  - Tens de pagar os materiais.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-macedodecavaleiros.pt/informar/acao-social/apoio-social-recursos-e-programas/macedo-cuidar/oficina-movel-de-reparacao
+    title: Município de Macedo de Cavaleiros — Oficina Móvel de Reparação
+    accessedAt: 2026-12-15
+  - url: https://www.cm-macedodecavaleiros.pt/informar/acao-social/apoio-social-recursos-e-programas/macedo-cuidar/cartao-municipal-senior
+    title: Município de Macedo de Cavaleiros — Cartão Municipal Sénior
+    accessedAt: 2026-12-15
+  - url: https://www.cm-macedodecavaleiros.pt/informar/acao-social
+    title: Município de Macedo de Cavaleiros — Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The contacts are those of the council social service.

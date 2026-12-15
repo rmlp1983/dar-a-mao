@@ -1,0 +1,77 @@
+id: vinhais-saas
+name: Atendimento social de Vinhais (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Vinhais.
+provider:
+  name: Câmara Municipal de Vinhais
+  type: autarquia
+  url: https://www.cm-vinhais.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0412'
+channels:
+  - type: phone
+    number: '273770300'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 13:30
+          closes: 16:00
+    label: Número geral da Câmara
+  - type: presencial
+    address: Edifício da Cidadania, Largo do Arrabalde, Vinhais
+    postalCode: 5320-318
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 13:30
+          closes: 16:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Pede para falar com a ação social.
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-vinhais.pt/viver-em-vinhais/acao-social
+    title: Município de Vinhais — Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.
