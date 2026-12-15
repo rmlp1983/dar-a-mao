@@ -1,0 +1,48 @@
+id: freixo-de-espada-a-cinta-acao-social
+name: Câmara Municipal de Freixo de Espada à Cinta — apoio social
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Freixo de Espada à Cinta.
+provider:
+  name: Câmara Municipal de Freixo de Espada à Cinta
+  type: autarquia
+  url: https://www.cm-freixoespadacinta.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0404'
+channels:
+  - type: phone
+    number: '279658160'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-fec.pt
+  - type: presencial
+    address: Praceta do Município, Freixo de Espada à Cinta
+    postalCode: 5180-103
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Pede para falar com a ação social.
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-freixoespadacinta.pt/ver.php?cod=0F0G
+    title: Município de Freixo de Espada à Cinta — Contactos
+    accessedAt: 2026-12-15
+  - url: https://www.cm-freixoespadacinta.pt/ver.php?cod=0E0A0A
+    title: Município de Freixo de Espada à Cinta — Rede Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Only the general council contacts are published.

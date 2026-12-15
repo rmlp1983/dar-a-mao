@@ -1,0 +1,59 @@
+id: miranda-do-douro-apoio-vitimas
+name: Gabinete de Atendimento às Vítimas de Violência Doméstica de Miranda do Douro
+shortDescription: Apoio jurídico, psicológico e social a vítimas de violência doméstica, em Miranda do Douro.
+provider:
+  name: Associação de Socorros Mútuos dos Artistas de Bragança
+  type: ipss
+  url: https://www.asmab.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '0406'
+channels:
+  - type: phone
+    number: '939787179'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '927703025'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: navvd.braganca@asmab.org
+  - type: presencial
+    address: Edifício Antigo Polo da UTAD, Rua D. Dinis, s/n, Miranda do Douro
+    postalCode: 5210-217
+    hours:
+      periods:
+        - days:
+            - tu
+          opens: 10:00
+          closes: 13:00
+        - days:
+            - tu
+          opens: 14:00
+          closes: 16:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+addressIsPublic: true
+sources:
+  - url: https://www.cm-mdouro.pt/areas-de-intervencao/acao-social/projetos-e-estruturas-de-acao-social
+    title: Município de Miranda do Douro — Projetos e Estruturas de Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: Verified 2026-12-15 on the official page. The landline on the page has a digit missing, so it is left out. End of funding not found, so check again in January 2027.

@@ -1,0 +1,41 @@
+id: miranda-do-douro-loja-solidaria
+name: Loja Solidária de Miranda do Douro
+shortDescription: Bens doados para pessoas e famílias em dificuldade, no concelho de Miranda do Douro.
+provider:
+  name: Câmara Municipal de Miranda do Douro
+  type: autarquia
+  url: https://www.cm-mdouro.pt/
+categories:
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '0406'
+channels:
+  - type: phone
+    number: '273096780'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '273430020'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: loja.solidaria@cm-mdouro.pt
+howToAccess:
+  - Fica na Rua 1.º de Maio, em Miranda do Douro.
+  - Abre nos dias úteis, das 09:00 às 12:30 e das 13:30 às 17:00.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-mdouro.pt/areas-de-intervencao/acao-social/projetos-e-estruturas-de-acao-social
+    title: Município de Miranda do Douro — Projetos e Estruturas de Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

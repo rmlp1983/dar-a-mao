@@ -1,0 +1,66 @@
+id: mogadouro-acao-social
+name: Ação social de Mogadouro
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Mogadouro.
+provider:
+  name: Câmara Municipal de Mogadouro
+  type: autarquia
+  url: https://www.mogadouro.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0408'
+channels:
+  - type: phone
+    number: '279340100'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+    label: Número geral da Câmara
+  - type: email
+    address: social@mogadouro.pt
+  - type: presencial
+    address: Paços do Concelho, Largo do Convento de S. Francisco, Mogadouro
+    postalCode: 5200-244
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Pergunta pelos apoios para a renda e para obras em casa.
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.mogadouro.pt/pages/834?poi_id=148
+    title: Município de Mogadouro — Ação Social
+    accessedAt: 2026-12-15
+  - url: https://www.mogadouro.pt/servicos/acao-social-e-saude/apoios-e-beneficios-sociais
+    title: Município de Mogadouro — Apoios e Benefícios Sociais
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

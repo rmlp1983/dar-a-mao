@@ -1,0 +1,52 @@
+id: mirandela-saas
+name: Atendimento social de Mirandela (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Mirandela.
+provider:
+  name: Câmara Municipal de Mirandela
+  type: autarquia
+  url: https://www.cm-mirandela.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0407'
+channels:
+  - type: phone
+    number: '278200295'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: saas@cm-mirandela.pt
+  - type: presencial
+    address: Centro Cívico Dr. Adolfo Mariz, Rua da República, n.º 209, Mirandela
+    postalCode: 5370-347
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+    requiresAppointment: true
+howToAccess:
+  - Tens de marcar antes, por telefone, por email ou no Centro Cívico.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-mirandela.pt/viver/coesao-social-e-saude/acao-social/rede-social-e-planeamento/servico-de-atendimento-e-acompanhamento-social-transferencia-de-competencias
+    title: Município de Mirandela — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

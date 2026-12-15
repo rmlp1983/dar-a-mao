@@ -1,0 +1,63 @@
+id: braganca-asmab-apoio-vitimas
+name: Núcleo de Atendimento às Vítimas de Violência Doméstica do Distrito de Bragança
+shortDescription: Apoio social, psicológico e jurídico a vítimas de violência doméstica, no distrito de Bragança.
+provider:
+  name: Associação de Socorros Mútuos dos Artistas de Bragança
+  type: ipss
+  url: https://www.asmab.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '0401'
+  - concelho: '0402'
+  - concelho: '0403'
+  - concelho: '0404'
+  - concelho: '0405'
+  - concelho: '0406'
+  - concelho: '0407'
+  - concelho: '0408'
+  - concelho: '0409'
+  - concelho: '0410'
+  - concelho: '0411'
+  - concelho: '0412'
+channels:
+  - type: phone
+    number: '273325629'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: navvd.braganca@asmab.org
+  - type: presencial
+    address: Praça Camões, s/n, Bragança
+    postalCode: 5300-107
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+addressIsPublic: true
+sources:
+  - url: https://www.asmab.pt/
+    title: ASMAB — Associação de Socorros Mútuos dos Artistas de Bragança
+    accessedAt: 2026-12-15
+  - url: https://www.cm-carrazedadeansiaes.pt/pages/345
+    title: Município de Carrazeda de Ansiães — Violência Doméstica
+    accessedAt: 2026-12-15
+  - url: https://www.cm-mdouro.pt/areas-de-intervencao/acao-social/projetos-e-estruturas-de-acao-social
+    title: Município de Miranda do Douro — Projetos e Estruturas de Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: 'Verified 2026-12-15 on the official page. Opening hours and postal code differ between the sources: hours left unknown, postal code from the association page. End of funding not found, so check again in January 2027.'

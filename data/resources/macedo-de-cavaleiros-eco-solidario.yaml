@@ -1,0 +1,72 @@
+id: macedo-de-cavaleiros-eco-solidario
+name: Eco-Solidário — loja social de Macedo de Cavaleiros
+shortDescription: Roupa, calçado, brinquedos e artigos para a casa, para famílias em dificuldade, em Macedo de Cavaleiros.
+provider:
+  name: Câmara Municipal de Macedo de Cavaleiros
+  type: autarquia
+  url: https://www.cm-macedodecavaleiros.pt/
+categories:
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '0405'
+channels:
+  - type: phone
+    number: '278098078'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 13:30
+          closes: 17:00
+  - type: presencial
+    address: Antiga Casa do Povo, Rua dos Segadores, n.º 2, Macedo de Cavaleiros
+    postalCode: 5340-217
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 13:30
+          closes: 17:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes, para saberes como pedir ajuda.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-macedodecavaleiros.pt/informar/acao-social/apoio-social-recursos-e-programas/eco-solidario
+    title: Município de Macedo de Cavaleiros — Eco-Solidário
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

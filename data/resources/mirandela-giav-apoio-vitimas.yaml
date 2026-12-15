@@ -1,0 +1,50 @@
+id: mirandela-giav-apoio-vitimas
+name: Gabinete de Apoio à Vítima (GIAV) — Mirandela
+shortDescription: Apoio psicológico, social e jurídico a vítimas de violência doméstica e de género, a qualquer hora.
+provider:
+  name: Liga dos Amigos do Centro de Saúde de Alfândega da Fé
+  type: ipss
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '0401'
+  - concelho: '0403'
+  - concelho: '0407'
+channels:
+  - type: phone
+    number: '910643207'
+    free: false
+    hours: 24h
+  - type: email
+    address: giav@lacsaf.pt
+  - type: presencial
+    address: Centro Cívico, Rua da República, n.º 209, Mirandela
+    postalCode: 5370-347
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Em Mirandela, o atendimento é à sexta-feira. Telefona antes de ir.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+addressIsPublic: true
+sources:
+  - url: https://www.cm-mirandela.pt/viver/coesao-social-e-saude/acao-social/protecao-igualdade-e-justica-social/gabinete-de-apoio-a-vitima
+    title: Município de Mirandela — Gabinete de Apoio à Vítima
+    accessedAt: 2026-12-15
+  - url: https://www.cm-alfandegadafe.pt/pages/1118?news_id=1115
+    title: Município de Alfândega da Fé — Gabinete de Apoio à Vítima
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: Verified 2026-12-15 on the official page. Coverage of the three municipalities comes from a 2021 page. End of funding not found, so check again in January 2027.

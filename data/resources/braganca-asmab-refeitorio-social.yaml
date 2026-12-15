@@ -1,0 +1,35 @@
+id: braganca-asmab-refeitorio-social
+name: Refeitório Social de Bragança
+shortDescription: Refeições diárias para pessoas e famílias em situação de emergência, em Bragança.
+provider:
+  name: Associação de Socorros Mútuos dos Artistas de Bragança
+  type: ipss
+  url: https://www.asmab.pt/
+categories:
+  - alimentacao
+topics:
+  - cantinas-sociais
+scope: concelhio
+locations:
+  - concelho: '0402'
+channels:
+  - type: phone
+    number: '273325629'
+    free: false
+    hours: desconhecido
+howToAccess:
+  - Telefona antes, para saberes como pedir refeições, onde e a que horas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.asmab.pt/
+    title: ASMAB — Associação de Socorros Mútuos dos Artistas de Bragança
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The page gives no address or hours for the canteen itself.

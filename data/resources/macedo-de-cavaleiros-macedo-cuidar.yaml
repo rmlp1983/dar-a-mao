@@ -1,0 +1,45 @@
+id: macedo-de-cavaleiros-macedo-cuidar
+name: Macedo Cuidar — cartão para pessoas com 65 anos ou mais
+shortDescription: Descontos em medicamentos, transporte para tratamentos e água, em Macedo de Cavaleiros.
+provider:
+  name: Câmara Municipal de Macedo de Cavaleiros
+  type: autarquia
+  url: https://www.cm-macedodecavaleiros.pt/
+categories:
+  - idosos
+  - saude
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '0405'
+channels:
+  - type: phone
+    number: '278098078'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: acao.social@cm-macedodecavaleiros.pt
+howToAccess:
+  - Pede o cartão na ação social da Câmara.
+  - Há um cartão com mais apoios para quem tem menos rendimentos.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-macedodecavaleiros.pt/informar/acao-social/apoio-social-recursos-e-programas/macedo-cuidar
+    title: Município de Macedo de Cavaleiros — Macedo Cuidar
+    accessedAt: 2026-12-15
+  - url: https://www.cm-macedodecavaleiros.pt/informar/acao-social/apoio-social-recursos-e-programas/macedo-cuidar/cartao-municipal-senior
+    title: Município de Macedo de Cavaleiros — Cartão Municipal Sénior
+    accessedAt: 2026-12-15
+  - url: https://www.cm-macedodecavaleiros.pt/informar/acao-social
+    title: Município de Macedo de Cavaleiros — Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The contacts are those of the council social service.

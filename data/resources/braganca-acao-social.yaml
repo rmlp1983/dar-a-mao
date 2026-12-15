@@ -1,0 +1,46 @@
+id: braganca-acao-social
+name: Ação social de Bragança
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Bragança.
+provider:
+  name: Câmara Municipal de Bragança
+  type: autarquia
+  url: https://www.cm-braganca.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0402'
+channels:
+  - type: phone
+    number: '273304200'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: presencial
+    address: Balcão Único do Município, Forte S. João de Deus, Bragança
+    postalCode: 5300-263
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Pede para falar com o Serviço de Educação e Ação Social.
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-braganca.pt/servicos/intervencao-social/acao-social
+    title: Município de Bragança — Ação Social
+    accessedAt: 2026-12-15
+  - url: https://www.cm-braganca.pt/servicos/intervencao-social/acao-social/apoio-a-estratos-sociais-desfavorecidos
+    title: Município de Bragança — Apoio a Estratos Sociais Desfavorecidos
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

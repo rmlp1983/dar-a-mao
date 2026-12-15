@@ -1,0 +1,55 @@
+id: mirandela-balcao-inclusao
+name: Balcão da Inclusão de Mirandela
+shortDescription: Informação sobre direitos, apoios e serviços para pessoas com deficiência e famílias, em Mirandela.
+provider:
+  name: Câmara Municipal de Mirandela
+  type: autarquia
+  url: https://www.cm-mirandela.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '0407'
+channels:
+  - type: phone
+    number: '278200295'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: email
+    address: balcaodainclusao@cm-mirandela.pt
+howToAccess:
+  - Fica no Centro Cívico, na Rua da República, em Mirandela.
+  - O atendimento é à segunda-feira, das 09:00 às 12:30, e à quarta-feira, das 14:00 às 17:30.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-mirandela.pt/viver/coesao-social-e-saude/acao-social/apoios-sociais-e-inclusao/balcao-da-inclusao
+    title: Município de Mirandela — Balcão da Inclusão
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

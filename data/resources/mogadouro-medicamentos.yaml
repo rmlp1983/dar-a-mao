@@ -1,0 +1,48 @@
+id: mogadouro-medicamentos
+name: Apoio aos medicamentos em Mogadouro
+shortDescription: Ajuda até 300 € por ano para medicamentos, para pessoas com poucos rendimentos, em Mogadouro.
+provider:
+  name: Câmara Municipal de Mogadouro
+  type: autarquia
+  url: https://www.mogadouro.pt/
+categories:
+  - saude
+scope: concelhio
+locations:
+  - concelho: '0408'
+channels:
+  - type: phone
+    number: '279340100'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+    label: Número geral da Câmara
+  - type: email
+    address: social@mogadouro.pt
+howToAccess:
+  - Pede para falar com a ação social.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.mogadouro.pt/servicos/acao-social-e-saude/apoios-e-beneficios-sociais
+    title: Município de Mogadouro — Apoios e Benefícios Sociais
+    accessedAt: 2026-12-15
+  - url: https://www.mogadouro.pt/pages/834?poi_id=148
+    title: Município de Mogadouro — Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The contacts are those of the council social service.

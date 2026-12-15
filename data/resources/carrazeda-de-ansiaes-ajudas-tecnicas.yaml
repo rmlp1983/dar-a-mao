@@ -1,0 +1,39 @@
+id: carrazeda-de-ansiaes-ajudas-tecnicas
+name: Apoio a pessoas com deficiência em Carrazeda de Ansiães
+shortDescription: Ajuda até 250 € para comprar ou alugar equipamentos e ajudas técnicas, em Carrazeda de Ansiães.
+provider:
+  name: Câmara Municipal de Carrazeda de Ansiães
+  type: autarquia
+  url: https://www.cm-carrazedadeansiaes.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '0403'
+channels:
+  - type: phone
+    number: '278610200'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+howToAccess:
+  - Pede para falar com a ação social.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-carrazedadeansiaes.pt/viver/acao-social/estrategias-de-apoio-a-promocao-do-bem-estar-da-comunidade/deficiencia-e-doencas-cronicas
+    title: Município de Carrazeda de Ansiães — Deficiência e doenças crónicas
+    accessedAt: 2026-12-15
+  - url: https://www.cm-carrazedadeansiaes.pt/servicos/acao-social-75
+    title: Município de Carrazeda de Ansiães — Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The contacts are those of the council social service.
