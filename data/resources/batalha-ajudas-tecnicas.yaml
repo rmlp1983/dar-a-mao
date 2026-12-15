@@ -1,0 +1,42 @@
+id: batalha-ajudas-tecnicas
+name: Banco de Ajudas Técnicas da Batalha
+shortDescription: Andarilhos, cadeiras de rodas e outro material, para quem precisa, no concelho da Batalha.
+provider:
+  name: Câmara Municipal da Batalha
+  type: autarquia
+  url: https://www.cm-batalha.pt/
+categories:
+  - deficiencia
+  - idosos
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '1004'
+channels:
+  - type: phone
+    number: '961385570'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: redesocial@cm-batalha.pt
+howToAccess:
+  - Tens de viver no concelho há pelo menos 1 ano.
+  - 'Há um limite de rendimento: pergunta qual é.'
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-batalha.pt/areas-de-intervencao/acao-e-apoio-social/programas-de-intervencao-social/banco-de-ajudas-tecnicas
+    title: Município da Batalha — Banco de Ajudas Técnicas
+    accessedAt: 2026-12-15
+  - url: https://www.cm-batalha.pt/areas-de-intervencao/acao-e-apoio-social/programas-de-intervencao-social/comparticipacao-de-medicamentos
+    title: Município da Batalha — contactos do Gabinete de Desenvolvimento Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

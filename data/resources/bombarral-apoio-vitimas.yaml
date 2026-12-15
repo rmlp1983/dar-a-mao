@@ -1,0 +1,45 @@
+id: bombarral-apoio-vitimas
+name: Apoio a vítimas de violência doméstica do Bombarral (NILAVD)
+shortDescription: Apoio social, psicológico e jurídico a vítimas de violência doméstica, no Bombarral.
+provider:
+  name: Câmara Municipal do Bombarral
+  type: autarquia
+  url: https://www.cm-bombarral.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '1005'
+channels:
+  - type: phone
+    number: '262609035'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '914818806'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: nilavd@cm-bombarral.pt
+howToAccess:
+  - Podes ser atendido por telefone ou por email.
+  - O apoio psicológico é só com marcação.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-bombarral.pt/servicos/acao-social/nucleo-de-intervencao-local-para-a-area-da-violencia-domestica
+    title: Município do Bombarral — Núcleo de Intervenção Local para a Área da Violência Doméstica
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

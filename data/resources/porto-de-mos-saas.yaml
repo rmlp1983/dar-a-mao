@@ -1,0 +1,45 @@
+id: porto-de-mos-saas
+name: Atendimento social de Porto de Mós (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Porto de Mós.
+provider:
+  name: Câmara Municipal de Porto de Mós
+  type: autarquia
+  url: https://www.municipio-portodemos.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1016'
+channels:
+  - type: phone
+    number: '244499638'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: a.social@municipio-portodemos.pt
+  - type: email
+    address: psicologia@municipio-portodemos.pt
+howToAccess:
+  - Em Porto de Mós, o atendimento é na Central das Artes, à quarta-feira de manhã e à sexta-feira.
+  - Também há atendimento nas freguesias, em dias certos.
+  - Telefona antes de ir.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.municipio-portodemos.pt/pages/1811
+    title: Município de Porto de Mós — SAAS
+    accessedAt: 2026-12-15
+  - url: https://www.municipio-portodemos.pt/pages/922
+    title: Município de Porto de Mós — Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Days read from the timetable image on the page.

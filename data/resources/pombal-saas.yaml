@@ -1,0 +1,82 @@
+id: pombal-saas
+name: Atendimento social de Pombal (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Pombal.
+provider:
+  name: Câmara Municipal de Pombal
+  type: autarquia
+  url: https://www.cm-pombal.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1015'
+channels:
+  - type: phone
+    number: '236210519'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 16:30
+  - type: email
+    address: saas@cm-pombal.pt
+  - type: email
+    address: radarsocial@cm-pombal.pt
+  - type: presencial
+    address: Espaço Pombal Social, Rua Prof. Carlos Alberto Mota Pinto, n.º 41, Pombal
+    postalCode: 3100-492
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 16:30
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-pombal.pt/servicos/desenvolvimento-social-e-saude/servico-de-atendimento-e-acompanhamento-social-saas
+    title: Município de Pombal — SAAS
+    accessedAt: 2026-12-15
+  - url: https://www.cm-pombal.pt/servicos/desenvolvimento-social-e-saude/projetos-de-intervencao-social/radar-social
+    title: Município de Pombal — Radar Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

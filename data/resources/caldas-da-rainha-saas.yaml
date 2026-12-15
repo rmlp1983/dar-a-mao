@@ -1,0 +1,74 @@
+id: caldas-da-rainha-saas
+name: Atendimento social das Caldas da Rainha (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, nas Caldas da Rainha.
+provider:
+  name: Câmara Municipal das Caldas da Rainha
+  type: autarquia
+  url: https://www.mcr.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1006'
+channels:
+  - type: phone
+    number: '262240015'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+  - type: phone
+    number: '927503142'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+  - type: email
+    address: geral.saas@mcr.pt
+  - type: presencial
+    address: Edifício Rainha D. Leonor, Rua Capitão Filipe de Sousa, n.º 2, Caldas da Rainha
+    postalCode: 2500-140
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 10:00
+          closes: 16:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.mcr.pt/viver/acao-social/servicos-e-respostas-a-comunidade/saas
+    title: Município das Caldas da Rainha — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

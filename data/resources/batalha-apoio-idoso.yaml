@@ -1,0 +1,42 @@
+id: batalha-apoio-idoso
+name: Comissão Municipal de Apoio ao Idoso da Batalha (COMAI)
+shortDescription: Ajuda a pessoas com mais de 65 anos isoladas ou vítimas de maus tratos, na Batalha.
+provider:
+  name: Câmara Municipal da Batalha
+  type: autarquia
+  url: https://www.cm-batalha.pt/
+categories:
+  - idosos
+  - protecao
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '1004'
+channels:
+  - type: phone
+    number: '961385570'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: redesocial@cm-batalha.pt
+howToAccess:
+  - Podes pedir ajuda para ti ou avisar sobre outra pessoa.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-batalha.pt/areas-de-intervencao/acao-e-apoio-social/programas-de-intervencao-social/comai-comissao-municipal-de-apoio-ao-idoso
+    title: Município da Batalha — COMAI
+    accessedAt: 2026-12-15
+  - url: https://www.cm-batalha.pt/areas-de-intervencao/acao-e-apoio-social/programas-de-intervencao-social/comparticipacao-de-medicamentos
+    title: Município da Batalha — contactos do Gabinete de Desenvolvimento Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

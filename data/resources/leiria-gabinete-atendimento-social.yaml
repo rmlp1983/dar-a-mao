@@ -1,0 +1,51 @@
+id: leiria-gabinete-atendimento-social
+name: Gabinete de Atendimento Social de Leiria (GAS)
+shortDescription: Informação sobre apoios sociais e ajuda a encontrar o serviço certo, em Leiria.
+provider:
+  name: Câmara Municipal de Leiria
+  type: autarquia
+  url: https://www.cm-leiria.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1009'
+channels:
+  - type: presencial
+    address: Balcão Único de Atendimento, Câmara Municipal, Largo da República, Leiria
+    postalCode: 2414-006
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+    requiresAppointment: desconhecido
+  - type: phone
+    number: '244839500'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+howToAccess:
+  - Vai ao Balcão Único da Câmara, nos dias úteis de manhã.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-leiria.pt/areas-de-atividade/desenvolvimento-social/atendimento-de-proximidade
+    title: Município de Leiria — Atendimento de Proximidade
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

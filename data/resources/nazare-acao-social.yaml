@@ -1,0 +1,71 @@
+id: nazare-acao-social
+name: Ação social da Nazaré
+shortDescription: Atendimento social e psicológico para quem está em dificuldade, no concelho da Nazaré.
+provider:
+  name: Câmara Municipal da Nazaré
+  type: autarquia
+  url: https://www.cm-nazare.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1011'
+channels:
+  - type: phone
+    number: '931114672'
+    free: false
+    hours: desconhecido
+    label: Ação social
+  - type: phone
+    number: '932230749'
+    free: false
+    hours: desconhecido
+    label: Psicologia
+  - type: phone
+    number: '262550010'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: accao.social@cm-nazare.pt
+  - type: presencial
+    address: Antiga Escola Primária, Rua C, Bairro dos Pescadores, Nazaré
+    postalCode: 2450-115
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 10:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 16:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-nazare.pt/servicos/acao-social
+    title: Município da Nazaré — Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

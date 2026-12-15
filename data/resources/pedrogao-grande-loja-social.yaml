@@ -1,0 +1,39 @@
+id: pedrogao-grande-loja-social
+name: Loja Social de Pedrógão Grande
+shortDescription: Roupa, calçado, brinquedos e material escolar para famílias em dificuldade, em Pedrógão Grande.
+provider:
+  name: Câmara Municipal de Pedrógão Grande
+  type: autarquia
+  url: https://www.cm-pedrogaogrande.pt/
+categories:
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '1013'
+channels:
+  - type: phone
+    number: '236480150'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: presencial
+    address: Antiga escola C+S, Avenida Miguel Leitão de Andrada, Pedrógão Grande
+    postalCode: 3270-101
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - 'Fala primeiro com os serviços sociais da Câmara: são eles que tratam do pedido.'
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-pedrogaogrande.pt/viver/acao-social-e-saude/loja-social
+    title: Município de Pedrógão Grande — Loja Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

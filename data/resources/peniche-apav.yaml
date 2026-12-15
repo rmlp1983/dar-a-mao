@@ -1,0 +1,56 @@
+id: peniche-apav
+name: Gabinete de Apoio à Vítima de Peniche (APAV)
+shortDescription: Apoio emocional, jurídico, psicológico e social a vítimas de crime, em Peniche.
+provider:
+  name: APAV — Associação Portuguesa de Apoio à Vítima
+  type: ong
+  url: https://apav.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '1014'
+channels:
+  - type: phone
+    number: '966420143'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: apav.peniche@apav.pt
+  - type: presencial
+    address: Antigo Tribunal de Peniche, Rua da Paz, Peniche
+    postalCode: 2520-328
+    hours:
+      periods:
+        - days:
+            - mo
+          opens: 14:00
+          closes: 17:30
+        - days:
+            - th
+          opens: 09:30
+          closes: 13:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - O apoio é confidencial.
+  - Telefona antes de ir.
+  - Em perigo imediato, liga 112.
+cost: gratuito
+emergency: false
+available24h: false
+addressIsPublic: true
+sources:
+  - url: https://www.cm-peniche.pt/viver/desenvolvimento-social/gabinetes-e-comissoes-de-apoio/gabinete-de-apoio-a-vitima
+    title: Município de Peniche — Gabinete de Apoio à Vítima
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

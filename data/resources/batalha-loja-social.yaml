@@ -1,0 +1,38 @@
+id: batalha-loja-social
+name: Loja Social da Batalha
+shortDescription: Bens de primeira necessidade, grátis, para pessoas e famílias em dificuldade, na Batalha.
+provider:
+  name: Câmara Municipal da Batalha
+  type: autarquia
+  url: https://www.cm-batalha.pt/
+categories:
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '1004'
+channels:
+  - type: phone
+    number: '961385570'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: redesocial@cm-batalha.pt
+howToAccess:
+  - Fala primeiro com a ação social da Câmara, para saberes como pedir ajuda.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-batalha.pt/areas-de-intervencao/acao-e-apoio-social/programas-de-intervencao-social/loja-social
+    title: Município da Batalha — Loja Social
+    accessedAt: 2026-12-15
+  - url: https://www.cm-batalha.pt/areas-de-intervencao/acao-e-apoio-social/programas-de-intervencao-social/comparticipacao-de-medicamentos
+    title: Município da Batalha — contactos do Gabinete de Desenvolvimento Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

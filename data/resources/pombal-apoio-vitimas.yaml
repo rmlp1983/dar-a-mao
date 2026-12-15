@@ -1,0 +1,52 @@
+id: pombal-apoio-vitimas
+name: Gabinete de Apoio às Vítimas de Violência de Pombal — Quebrar o Silêncio
+shortDescription: Apoio a vítimas de violência doméstica, em Pombal.
+provider:
+  name: APEPI — Associação de Pais e Educadores para a Infância
+  type: ipss
+  url: https://www.apepi.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '1015'
+channels:
+  - type: phone
+    number: '969802139'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '236213268'
+    free: false
+    hours: desconhecido
+    label: Número geral da APEPI
+howToAccess:
+  - O atendimento é no edifício da Câmara, no Largo do Cardal, nos dias úteis, das 09:00 às 12:30 e das 14:00 às 17:30.
+  - Também há atendimento na Guia e em São Tiago de Litém, de 15 em 15 dias.
+  - Telefona antes de ir.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+addressIsPublic: true
+sources:
+  - url: https://www.apepi.pt/gab_apoio.html
+    title: APEPI — Gabinete de Apoio às Vítimas de Violência
+    accessedAt: 2026-12-15
+  - url: https://www.apepi.pt/contactos.html
+    title: APEPI — Contactos
+    accessedAt: 2026-12-15
+  - url: https://www.cm-pombal.pt/servicos/desenvolvimento-social-e-saude/c-p-c-j
+    title: Município de Pombal — contactos de interesse
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. An older council page gives 236210549; it was left out.
