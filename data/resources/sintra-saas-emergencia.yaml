@@ -1,0 +1,59 @@
+id: sintra-saas-emergencia
+name: Atendimento social de emergência de Sintra
+shortDescription: Apoio social da Câmara para situações de emergência, no concelho de Sintra.
+provider:
+  name: Câmara Municipal de Sintra
+  type: autarquia
+  url: https://cm-sintra.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1111'
+channels:
+  - type: phone
+    number: '219247117'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 16:30
+  - type: presencial
+    address: Praça Dom Afonso Henriques, Sintra
+    postalCode: 2710-520
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 16:30
+    requiresAppointment: desconhecido
+howToAccess:
+  - Para os outros casos, marca na Junta de Freguesia onde vives.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-sintra.pt/sintra/solidariedade-social/servico-de-atendimento-e-acompanhamento-social
+    title: Câmara Municipal de Sintra — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

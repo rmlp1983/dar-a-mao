@@ -1,0 +1,42 @@
+id: vila-franca-de-xira-vialonga-gip
+name: Gabinete de Inserção Profissional de Vialonga (GIP)
+shortDescription: Gabinete que ajuda a procurar emprego ou formação, em Vialonga.
+provider:
+  name: Câmara Municipal de Vila Franca de Xira
+  type: autarquia
+  url: https://www.cm-vfxira.pt/
+categories:
+  - trabalho
+scope: concelhio
+locations:
+  - concelho: '1114'
+channels:
+  - type: phone
+    number: '219527806'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '969800054'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: gip.vialonga@cm-vfxira.pt
+  - type: presencial
+    address: Centro Comunitário de Vialonga, Rua Antero de Quental, Vialonga
+    postalCode: 2625-690
+    hours: desconhecido
+    requiresAppointment: desconhecido
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-vfxira.pt/viver/coesao-social/inclusao-e-igualdade/gabinete-de-insercao-profissional-de-vialonga-gip-vialonga
+    title: Câmara Municipal de Vila Franca de Xira — GIP Vialonga
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

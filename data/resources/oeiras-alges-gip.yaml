@@ -1,0 +1,55 @@
+id: oeiras-alges-gip
+name: Gabinete de Inserção Profissional de Algés (GIP)
+shortDescription: Gabinete que ajuda a procurar emprego ou formação, em Algés.
+provider:
+  name: Câmara Municipal de Oeiras
+  type: autarquia
+  url: https://www.oeiras.pt/
+categories:
+  - trabalho
+scope: concelhio
+locations:
+  - concelho: '1110'
+channels:
+  - type: phone
+    number: '214114002'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: gip.alges@oeiras.pt
+  - type: presencial
+    address: Palácio Ribamar, Alameda Hermano Patrone, Algés
+    postalCode: 1495-008
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:30
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 16:30
+    requiresAppointment: desconhecido
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.oeiras.pt/emprego2
+    title: Município de Oeiras — Emprego
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

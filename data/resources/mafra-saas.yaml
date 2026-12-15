@@ -1,0 +1,86 @@
+id: mafra-saas
+name: Atendimento social de Mafra (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Mafra.
+provider:
+  name: Câmara Municipal de Mafra
+  type: autarquia
+  url: https://www.cm-mafra.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1109'
+channels:
+  - type: phone
+    number: '800261262'
+    free: true
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+    label: Linha de Apoio Social
+    note: Das 17:00 às 09:00 e ao fim de semana, atende a Proteção Civil.
+  - type: phone
+    number: '261818340'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: disseh_dds@cm-mafra.pt
+  - type: presencial
+    address: Edifício Municipal Boavista, Largo da Boavista, n.º 4, Mafra
+    postalCode: 2640-444
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+    requiresAppointment: true
+howToAccess:
+  - Marca antes de ir. Numa emergência social, não precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-mafra.pt/pages/2444
+    title: Câmara Municipal de Mafra — SAAS
+    accessedAt: 2026-12-15
+  - url: https://www.cm-mafra.pt/pages/575
+    title: Câmara Municipal de Mafra — Linha de Apoio Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

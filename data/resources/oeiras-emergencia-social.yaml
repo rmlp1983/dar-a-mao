@@ -1,0 +1,55 @@
+id: oeiras-emergencia-social
+name: Espaço de Emergência Social de Oeiras
+shortDescription: Atendimento para pessoas e famílias do concelho de Oeiras em emergência social.
+provider:
+  name: Câmara Municipal de Oeiras
+  type: autarquia
+  url: https://www.oeiras.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1110'
+channels:
+  - type: phone
+    number: '214408305'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+  - type: phone
+    number: '915407455'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: marcacao.saasi@oeiras.pt
+howToAccess:
+  - 'Fica em: Rua da Olivença, n.º 11 B, em Algés.'
+  - Atende nos dias úteis, das 09:00 às 12:30 e das 13:30 às 17:00.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.oeiras.pt/-/espaco-de-emergencia-social
+    title: Município de Oeiras — Espaço de Emergência Social
+    accessedAt: 2026-12-15
+  - url: https://www.oeiras.pt/-/servico-atendimento-acompanhamento-social-integrado
+    title: Município de Oeiras — SAASI
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No postal code on the page.

@@ -1,0 +1,71 @@
+id: vila-franca-de-xira-apoio-vitima
+name: Centro de Apoio à Vítima de Vila Franca de Xira
+shortDescription: Apoio social, psicológico e jurídico a vítimas de violência doméstica em Vila Franca de Xira.
+provider:
+  name: Câmara Municipal de Vila Franca de Xira
+  type: autarquia
+  url: https://www.cm-vfxira.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+scope: concelhio
+locations:
+  - concelho: '1114'
+channels:
+  - type: phone
+    number: '926310074'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+  - type: email
+    address: apoiovitima@cm-vfxira.pt
+  - type: presencial
+    address: Loja do Munícipe, Praça Bartolomeu Dias, 9, Quinta da Mina, Vila Franca de Xira
+    postalCode: 2600-076
+    hours: desconhecido
+    requiresAppointment: true
+  - type: presencial
+    address: Loja do Cidadão, Quinta das Drogas da Verdelha, EN10, Edifício Auchan, Piso 3, Alverca do Ribatejo
+    postalCode: 2615-170
+    hours: desconhecido
+    requiresAppointment: true
+  - type: presencial
+    address: Centro Comunitário da Quinta da Piedade, Bairro Municipal da Quinta da Piedade, Póvoa de Santa Iria
+    postalCode: 2625-490
+    hours: desconhecido
+    requiresAppointment: true
+howToAccess:
+  - Marca primeiro por telefone ou email.
+  - Se estás em perigo, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+addressIsPublic: true
+sources:
+  - url: https://www.cm-vfxira.pt/viver/coesao-social/intervencao-social/cav-centro-de-apoio-a-vitima
+    title: Câmara Municipal de Vila Franca de Xira — Centro de Apoio à Vítima
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Public service desks, not a shelter; the council publishes these addresses.

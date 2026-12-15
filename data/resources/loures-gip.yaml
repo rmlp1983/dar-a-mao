@@ -1,0 +1,57 @@
+id: loures-gip
+name: Gabinete de Inserção Profissional de Loures (GIP)
+shortDescription: Gabinete que ajuda a procurar emprego ou formação, em Loures.
+provider:
+  name: Câmara Municipal de Loures
+  type: autarquia
+  url: https://www.cm-loures.pt/
+categories:
+  - trabalho
+scope: concelhio
+locations:
+  - concelho: '1107'
+channels:
+  - type: phone
+    number: '935710086'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: gip@cm-loures.pt
+  - type: presencial
+    address: Casa da Cultura de Sacavém, Urbanização Municipal Terraços da Ponte, Sacavém
+    postalCode: 2685-155
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+    requiresAppointment: true
+howToAccess:
+  - Marca antes de ir. À segunda e à quarta-feira, das 09:00 às 12:00, podes ir sem marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-loures.pt/AreaConteudo.aspx?DisplayId=1917
+    title: Câmara Municipal de Loures — Gabinete de Inserção Profissional
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

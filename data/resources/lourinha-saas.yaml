@@ -1,0 +1,52 @@
+id: lourinha-saas
+name: Atendimento social da Lourinhã (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho da Lourinhã.
+provider:
+  name: Câmara Municipal da Lourinhã
+  type: autarquia
+  url: https://cm-lourinha.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1108'
+channels:
+  - type: phone
+    number: '261410169'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: saas@cm-lourinha.pt
+  - type: presencial
+    address: Praça José Máximo da Costa, Lourinhã
+    postalCode: 2530-850
+    geo:
+      lat: 39.24361
+      lon: -9.31173
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:30
+          closes: 12:00
+    requiresAppointment: true
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-lourinha.pt/saas
+    title: Município da Lourinhã — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

@@ -1,0 +1,40 @@
+id: lourinha-gip
+name: Gabinete de Inserção Profissional da Lourinhã (GIP)
+shortDescription: Gabinete que ajuda a procurar emprego ou formação, na Lourinhã.
+provider:
+  name: Câmara Municipal da Lourinhã
+  type: autarquia
+  url: https://cm-lourinha.pt/
+categories:
+  - trabalho
+scope: concelhio
+locations:
+  - concelho: '1108'
+channels:
+  - type: phone
+    number: '261410126'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '261410187'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: gip@cm-lourinha.pt
+howToAccess:
+  - Fica no edifício dos Antigos Paços do Concelho, na Praça Marquês de Pombal, n.º 11.
+  - 'Horário: das 10:00 às 12:30 e das 14:00 às 16:30.'
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-lourinha.pt/lourinha/economia-e-emprego/ser-trabalhador/gabinete-de-insercao-profissional/sobre-nos
+    title: Município da Lourinhã — Gabinete de Inserção Profissional
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No postal code and no weekdays on the page. Second phone from "261 410 126/187".

@@ -1,0 +1,53 @@
+id: mafra-gip
+name: Gabinete de Inserção Profissional de Mafra (GIP)
+shortDescription: Gabinete que ajuda a procurar emprego ou formação, em Mafra.
+provider:
+  name: Câmara Municipal de Mafra
+  type: autarquia
+  url: https://www.cm-mafra.pt/
+categories:
+  - trabalho
+scope: concelhio
+locations:
+  - concelho: '1109'
+channels:
+  - type: phone
+    number: '261102639'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: gipmafra@cm-mafra.pt
+  - type: presencial
+    address: Edifício Municipal Boavista, Largo da Boavista, n.º 4, Mafra
+    postalCode: 2640-444
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - fr
+          opens: 14:00
+          closes: 17:00
+    requiresAppointment: false
+howToAccess:
+  - Vai sem marcação e tira uma senha. Está fechado à quarta e à quinta-feira.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-mafra.pt/pages/597
+    title: Câmara Municipal de Mafra — Gabinete de Inserção Profissional
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

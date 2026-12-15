@@ -1,0 +1,49 @@
+id: sintra-saas-uniao-de-sintra
+name: Atendimento social na União de Freguesias de Sintra
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Sintra.
+provider:
+  name: União de Freguesias de Sintra
+  type: autarquia
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: freguesia
+locations:
+  - concelho: '1111'
+channels:
+  - type: phone
+    number: '912214495'
+    free: false
+    hours: desconhecido
+  - type: presencial
+    address: Rua Câmara Pestana, n.º 29 A e 29 B, Sintra
+    postalCode: 2710-546
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 15:00
+    requiresAppointment: true
+howToAccess:
+  - Marca antes de ir. É para quem vive nesta zona.
+  - Também há atendimento em São Pedro (Calçada de São Pedro, n.º 58) e na Várzea de Sintra (Caminho do Murtal, n.º 14).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-sintra.pt/sintra/solidariedade-social/servico-de-atendimento-e-acompanhamento-social
+    title: Câmara Municipal de Sintra — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The page gives the hours without weekdays; recorded as Monday to Friday.
