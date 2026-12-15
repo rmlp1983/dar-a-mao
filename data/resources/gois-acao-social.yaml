@@ -1,0 +1,50 @@
+id: gois-acao-social
+name: Ação social de Góis
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Góis.
+provider:
+  name: Câmara Municipal de Góis
+  type: autarquia
+  url: https://www.cm-gois.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0606'
+channels:
+  - type: phone
+    number: '961349683'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '235770110'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: radar.social@cm-gois.pt
+howToAccess:
+  - Também há atendimento em algumas freguesias.
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-gois.pt/viver/desenvolvimento-social/atendimento-do-servico-de-acao-social/espacos-de-atendimento
+    title: Município de Góis — Espaços de atendimento
+    accessedAt: 2026-12-15
+  - url: https://www.cm-gois.pt/viver/desenvolvimento-social/radar-social
+    title: Município de Góis — Radar Social
+    accessedAt: 2026-12-15
+  - url: https://www.cm-gois.pt/viver/desenvolvimento-social/balcao-da-inclusao
+    title: Município de Góis — contactos
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

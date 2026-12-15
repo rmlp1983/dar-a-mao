@@ -1,0 +1,56 @@
+id: miranda-do-corvo-acao-social
+name: Ação social de Miranda do Corvo
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Miranda do Corvo.
+provider:
+  name: Câmara Municipal de Miranda do Corvo
+  type: autarquia
+  url: https://cm-mirandadocorvo.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0609'
+channels:
+  - type: phone
+    number: '239530320'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 08:30
+          closes: 16:00
+    label: Número geral da Câmara
+  - type: phone
+    number: '913395347'
+    free: false
+    hours: desconhecido
+    label: Radar Social
+  - type: email
+    address: radar.social@cm-mirandadocorvo.pt
+howToAccess:
+  - Pede para falar com a ação social.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-mirandadocorvo.pt/atividade-municipal/acao-social/radar-social
+    title: Município de Miranda do Corvo — Radar Social
+    accessedAt: 2026-12-15
+  - url: https://cm-mirandadocorvo.pt/atividade-municipal/acao-social
+    title: Município de Miranda do Corvo — Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No SAAS page on the site. The page says the Radar Social project was planned until 2026-03-31, but still shows its contacts.

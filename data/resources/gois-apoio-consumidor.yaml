@@ -1,0 +1,58 @@
+id: gois-apoio-consumidor
+name: Centro de Informação ao Consumidor de Góis (CIAC)
+shortDescription: Informação e ajuda com problemas de consumo, no concelho de Góis.
+provider:
+  name: Câmara Municipal de Góis
+  type: autarquia
+  url: https://www.cm-gois.pt/
+categories:
+  - direitos
+scope: concelhio
+locations:
+  - concelho: '0606'
+channels:
+  - type: phone
+    number: '235770110'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+  - type: email
+    address: ciac@cm-gois.pt
+  - type: presencial
+    address: Câmara Municipal, Praça da República, Góis
+    postalCode: 3330-310
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - No telefone, pede a extensão 311.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-gois.pt/viver/desenvolvimento-social/ciac-centro-de-informacao-autarquico-ao-consumidor
+    title: Município de Góis — CIAC
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

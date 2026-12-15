@@ -1,0 +1,39 @@
+id: penela-acao-social
+name: Ação social de Penela
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Penela.
+provider:
+  name: Câmara Municipal de Penela
+  type: autarquia
+  url: https://www.cm-penela.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0614'
+channels:
+  - type: phone
+    number: '239560120'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-penela.pt
+howToAccess:
+  - Pede para falar com a ação social ou com o Radar Social.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-penela.pt/artigo-268-0
+    title: Município de Penela — Radar Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The site shows no direct contact for social services.

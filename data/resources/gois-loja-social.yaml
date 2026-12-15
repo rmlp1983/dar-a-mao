@@ -1,0 +1,56 @@
+id: gois-loja-social
+name: Loja Social de Góis
+shortDescription: Bens novos ou usados, grátis, para pessoas e famílias com dificuldades, em Góis.
+provider:
+  name: ADIBER
+  type: ong
+categories:
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '0606'
+channels:
+  - type: phone
+    number: '235772538'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '235778056'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '912173205'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: geral@adiber.pt
+  - type: presencial
+    address: ADIBER, Bairro de São Paulo, Góis
+    postalCode: 3330-304
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 10:00
+          closes: 17:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes como pedir ajuda.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-gois.pt/viver/desenvolvimento-social/loja-social
+    title: Município de Góis — Loja Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

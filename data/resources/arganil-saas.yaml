@@ -1,0 +1,101 @@
+id: arganil-saas
+name: Atendimento social de Arganil (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Arganil.
+provider:
+  name: Câmara Municipal de Arganil
+  type: autarquia
+  url: https://www.cm-arganil.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0601'
+channels:
+  - type: phone
+    number: '235200143'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: phone
+    number: '924438762'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: phone
+    number: '927039050'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: presencial
+    address: Centro de Atividades Juvenis, Rua Frederico Freitas Simões, Arganil
+    postalCode: 3300-051
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - De manhã, das 09:00 às 12:00, podes ir sem marcação.
+  - À tarde, só com marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-arganil.pt/servico-de-atendimento-e-acompanhamento-social-saas/
+    title: Município de Arganil — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Page updated 2026-11-30.

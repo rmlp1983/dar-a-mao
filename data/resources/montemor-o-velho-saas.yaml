@@ -1,0 +1,69 @@
+id: montemor-o-velho-saas
+name: Atendimento social de Montemor-o-Velho (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Montemor-o-Velho.
+provider:
+  name: Câmara Municipal de Montemor-o-Velho
+  type: autarquia
+  url: https://www.cm-montemorvelho.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0610'
+channels:
+  - type: phone
+    number: '239687300'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: presencial
+    address: Edifício do Balcão Único, Largo do Infantário, n.º 5, Montemor-o-Velho
+    postalCode: 3140-850
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Leva o Cartão de Cidadão.
+  - 'Se precisas de refeições, pergunta pelas cantinas sociais: são grátis.'
+  - Numa urgência, podes pedir o apoio de Emergência Social à Câmara ou na tua junta de freguesia.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-montemorvelho.pt/index.php/saas
+    title: Município de Montemor-o-Velho — SAAS
+    accessedAt: 2026-12-15
+  - url: https://www.cm-montemorvelho.pt/index.php/residentes/acao-social
+    title: Município de Montemor-o-Velho — Ação Social
+    accessedAt: 2026-12-15
+  - url: https://www.cm-montemorvelho.pt/index.php/cantinas-sociais
+    title: Município de Montemor-o-Velho — Cantinas sociais
+    accessedAt: 2026-12-15
+  - url: https://www.cm-montemorvelho.pt/index.php/emergencia-social
+    title: Município de Montemor-o-Velho — Emergência Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

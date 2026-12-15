@@ -1,0 +1,46 @@
+id: gois-balcao-inclusao
+name: Balcão da Inclusão de Góis
+shortDescription: Informação sobre direitos, apoios e serviços para pessoas com deficiência e famílias, em Góis.
+provider:
+  name: Câmara Municipal de Góis
+  type: autarquia
+  url: https://www.cm-gois.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '0606'
+channels:
+  - type: phone
+    number: '235770110'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+  - type: email
+    address: balcaodainclusao@cm-gois.pt
+howToAccess:
+  - Marca antes de ir, por telefone ou por email.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-gois.pt/viver/desenvolvimento-social/balcao-da-inclusao
+    title: Município de Góis — Balcão da Inclusão
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

@@ -1,0 +1,41 @@
+id: vila-nova-de-poiares-acao-social
+name: Ação social de Vila Nova de Poiares
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Vila Nova de Poiares.
+provider:
+  name: Câmara Municipal de Vila Nova de Poiares
+  type: autarquia
+  url: https://www.cm-vilanovadepoiares.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0617'
+channels:
+  - type: phone
+    number: '239420850'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+howToAccess:
+  - Pede para falar com a ação social (SAAS).
+  - Se precisas de alimentos ou roupa, pergunta pelo Centro de Recursos Alimentares.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-vilanovadepoiares.pt/683/acao-social
+    title: Município de Vila Nova de Poiares — Ação Social
+    accessedAt: 2026-12-15
+  - url: https://www.cm-vilanovadepoiares.pt/698/centro-de-recursos-alimentares
+    title: Município de Vila Nova de Poiares — Centro de Recursos Alimentares
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The SAAS page is empty. The phone is in the footer of the site (read from the public data of the site).

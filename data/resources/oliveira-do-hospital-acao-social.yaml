@@ -1,0 +1,46 @@
+id: oliveira-do-hospital-acao-social
+name: Ação social de Oliveira do Hospital
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Oliveira do Hospital.
+provider:
+  name: Câmara Municipal de Oliveira do Hospital
+  type: autarquia
+  url: https://www.cm-oliveiradohospital.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0611'
+channels:
+  - type: phone
+    number: '238605250'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: gass@cm-oliveiradohospital.pt
+howToAccess:
+  - Pede para falar com o Gabinete de Ação Social e Saúde.
+  - Se precisas de roupa ou outros bens, pergunta pela Loja Social.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-oliveiradohospital.pt/servicos/acao-social/recrutamento-de-juizes-sociais/
+    title: Município de Oliveira do Hospital — Gabinete de Ação Social e Saúde (email)
+    accessedAt: 2026-12-15
+  - url: https://www.cm-oliveiradohospital.pt/servicos/acao-social/banco-local-de-voluntariado/
+    title: Município de Oliveira do Hospital — telefone
+    accessedAt: 2026-12-15
+  - url: https://www.cm-oliveiradohospital.pt/servicos/acao-social/banco-de-recursos-sociais/
+    title: Município de Oliveira do Hospital — Banco de Recursos Sociais
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No SAAS page on the site.

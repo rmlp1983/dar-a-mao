@@ -1,0 +1,56 @@
+id: baixo-mondego-apoio-vitimas
+name: Apoio a vítimas de violência doméstica do Baixo Mondego
+shortDescription: Apoio a vítimas de violência doméstica, em Cantanhede, Figueira da Foz e Montemor-o-Velho.
+provider:
+  name: Associação Fernão Mendes Pinto
+  type: ipss
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '0602'
+  - concelho: '0605'
+  - concelho: '0610'
+channels:
+  - type: phone
+    number: '935569435'
+    free: false
+    hours: desconhecido
+    label: Cantanhede
+  - type: phone
+    number: '969571784'
+    free: false
+    hours: desconhecido
+    label: Figueira da Foz
+  - type: phone
+    number: '969571742'
+    free: false
+    hours: desconhecido
+    label: Montemor-o-Velho
+  - type: email
+    address: apoioavitima.afmp@gmail.com
+  - type: email
+    address: navvd.afmp.ffoz@gmail.com
+  - type: email
+    address: apoioavitima.afmpmontemor@hotmail.com
+howToAccess:
+  - Ao telefone, dizem-te onde podes ir.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cim-regiaodecoimbra.pt/wp-content/uploads/2025/12/Femact-Guia-de-Contactos-Escolas-PT.pdf
+    title: CIM da Região de Coimbra — Guia de contactos (dezembro de 2025)
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

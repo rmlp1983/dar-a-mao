@@ -1,0 +1,39 @@
+id: cantanhede-acao-social
+name: Ação social de Cantanhede
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Cantanhede.
+provider:
+  name: Câmara Municipal de Cantanhede
+  type: autarquia
+  url: https://www.cm-cantanhede.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0602'
+channels:
+  - type: phone
+    number: '231249043'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: dass@cm-cantanhede.pt
+howToAccess:
+  - O atendimento é na Casa Francisco Pinto, em Cantanhede.
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-cantanhede.pt/mcsite/pagina/844/Contactos
+    title: Município de Cantanhede — Contactos
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The contact list says "updated 2020-10-28"; the phone is also in the current page footer. Its hours and emergency mobile were left out.

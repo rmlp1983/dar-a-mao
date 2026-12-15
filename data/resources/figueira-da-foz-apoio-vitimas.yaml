@@ -1,0 +1,38 @@
+id: figueira-da-foz-apoio-vitimas
+name: Rede de apoio a vítimas de violência doméstica da Figueira da Foz
+shortDescription: Apoio social, psicológico e jurídico a vítimas de violência doméstica, na Figueira da Foz.
+provider:
+  name: Câmara Municipal da Figueira da Foz
+  type: autarquia
+  url: https://www.cm-figfoz.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '0605'
+channels:
+  - type: phone
+    number: '233401860'
+    free: false
+    hours: desconhecido
+howToAccess:
+  - O apoio jurídico é à segunda-feira à tarde, com marcação.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-figfoz.pt/pages/993
+    title: Município da Figueira da Foz — Apoio a Vítimas de Violência Doméstica
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.
