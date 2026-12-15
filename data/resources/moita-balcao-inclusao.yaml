@@ -1,0 +1,38 @@
+id: moita-balcao-inclusao
+name: Balcão da Inclusão da Moita
+shortDescription: Informação sobre direitos e apoios para pessoas com deficiência e as suas famílias, na Moita.
+provider:
+  name: Câmara Municipal da Moita
+  type: autarquia
+  url: https://www.cm-moita.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '1506'
+channels:
+  - type: phone
+    number: '210891000'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: gab.issh@cm-moita.pt
+howToAccess:
+  - Marca antes de ir, por telefone ou por email.
+  - O atendimento é à sexta-feira, das 09:00 às 12:00 e das 14:00 às 17:00.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-moita.pt/viver/acao-social/deficiencia/balcao-da-inclusao
+    title: Município da Moita — Balcão da Inclusão
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

@@ -1,0 +1,35 @@
+id: alcochete-loja-social
+name: Loja Social de Alcochete
+shortDescription: Bens grátis ou a preço solidário para famílias com poucos rendimentos, em Alcochete.
+provider:
+  name: Centro Comunitário Cais do Sal
+  type: ipss
+categories:
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '1502'
+channels:
+  - type: phone
+    number: '212348646'
+    free: false
+    hours: desconhecido
+    label: Ação social da Câmara
+howToAccess:
+  - A Loja fica na Rua do Mercado, em Alcochete.
+  - Abre à terça e à quarta-feira, das 09:30 às 12:30, e à quinta-feira, das 14:00 às 17:00.
+  - Tens de mostrar que a tua família precisa. Liga para a ação social da Câmara para saberes como.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-alcochete.pt/Detalhe/rede-social
+    title: Município de Alcochete — Rede Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The shop has no phone or postal code on the page; the phone is the council social service, on the same page.

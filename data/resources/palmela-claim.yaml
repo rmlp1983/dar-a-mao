@@ -1,0 +1,37 @@
+id: palmela-claim
+name: Apoio a migrantes de Palmela (CLAIM)
+shortDescription: 'Apoio grátis a migrantes: documentos, reagrupamento familiar, nacionalidade e apoios sociais, em Palmela.'
+provider:
+  name: Fundação Santa Rafaela Maria
+  type: ipss
+categories:
+  - migrantes
+audiences:
+  - migrantes
+scope: concelhio
+locations:
+  - concelho: '1508'
+channels:
+  - type: phone
+    number: '967135249'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: claii.fonte.prata@fsantarafaelamaria.org
+howToAccess:
+  - Marca antes de ir, por telefone ou por email.
+  - O atendimento é em Pinhal Novo, Palmela e Poceirão, na 1.ª, 2.ª e 3.ª quinta-feira do mês.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-palmela.pt/viver/intervencao-social/atendimento-social
+    title: Município de Palmela — Atendimento Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

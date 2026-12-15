@@ -1,0 +1,45 @@
+id: moita-barreiro-apoio-vitima
+name: Atendimento a vítimas de violência doméstica do Barreiro e da Moita
+shortDescription: Atendimento para vítimas de violência doméstica, nos concelhos do Barreiro e da Moita.
+provider:
+  name: RUMO — Cooperativa de Solidariedade Social
+  type: ipss
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '1506'
+  - concelho: '1504'
+channels:
+  - type: phone
+    number: '212064920'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '910313180'
+    free: false
+    hours: desconhecido
+    label: Número de emergência do serviço
+  - type: email
+    address: cavbm@rumo.org.pt
+howToAccess:
+  - Se estás em perigo, liga 112.
+  - Liga para marcar e para saberes onde é o atendimento.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-moita.pt/viver/acao-social/planos-de-apoio/centro-de-atendimento-a-vitimas-de-violencia-domestica
+    title: Município da Moita — Centro de Atendimento a Vítimas de Violência Doméstica
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The page also gives an attendance place and timetable in Moita; left out on purpose, to be arranged by phone.

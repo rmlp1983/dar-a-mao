@@ -1,0 +1,40 @@
+id: almada-sem-abrigo
+name: Apoio a pessoas em situação de sem-abrigo de Almada (NPISA)
+shortDescription: Contacto para pedir ajuda para ti ou para uma pessoa que vive na rua, em Almada.
+provider:
+  name: Câmara Municipal de Almada
+  type: autarquia
+  url: https://www.cm-almada.pt/
+categories:
+  - habitacao
+topics:
+  - sem-abrigo
+audiences:
+  - sem-abrigo
+scope: concelhio
+locations:
+  - concelho: '1503'
+channels:
+  - type: phone
+    number: '800102040'
+    free: true
+    hours: desconhecido
+  - type: email
+    address: npisa@cma.m-almada.pt
+howToAccess:
+  - Liga nos dias úteis, no horário de trabalho. A chamada é grátis.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-almada.pt/intervencao-social/solidariedade-e-inclusao/npisa
+    title: Câmara Municipal de Almada — Pessoas em Situação de Sem Abrigo
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.
