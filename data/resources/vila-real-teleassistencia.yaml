@@ -1,0 +1,38 @@
+id: vila-real-teleassistencia
+name: Teleassistência de Vila Real
+shortDescription: Aparelho com botão de alarme para pessoas idosas, no concelho de Vila Real.
+provider:
+  name: Câmara Municipal de Vila Real
+  type: autarquia
+  url: https://www.cm-vilareal.pt/
+categories:
+  - idosos
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '1714'
+channels:
+  - type: phone
+    number: '259308100'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-vilareal.pt
+howToAccess:
+  - Telefona para a ação social da Câmara, para saberes se tens direito.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-vilareal.pt/index.php/component/content/article/saude?catid=12:acao-social&Itemid=101
+    title: Município de Vila Real — Saúde
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

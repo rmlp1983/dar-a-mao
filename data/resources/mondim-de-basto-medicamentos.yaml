@@ -1,0 +1,38 @@
+id: mondim-de-basto-medicamentos
+name: Apoio aos medicamentos em Mondim de Basto
+shortDescription: Ajuda a pagar os medicamentos com receita, para pessoas com poucos rendimentos, em Mondim de Basto.
+provider:
+  name: Câmara Municipal de Mondim de Basto
+  type: autarquia
+  url: https://municipio.mondimdebasto.pt/
+categories:
+  - saude
+scope: concelhio
+locations:
+  - concelho: '1705'
+channels:
+  - type: phone
+    number: '255389300'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+howToAccess:
+  - Pede para falar com a ação social.
+  - 'Há dois apoios: o programa abem e o Mondim Saúde. Pergunta a qual tens direito.'
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://municipio.mondimdebasto.pt/index.php/servicos-municipais/accao-social/rede-solidaria-medicamento.html
+    title: Município de Mondim de Basto — Rede Solidária do Medicamento
+    accessedAt: 2026-12-15
+  - url: https://municipio.mondimdebasto.pt/index.php/servicos-municipais/acao-social-medidas-sociais/mondim-saude.html
+    title: Município de Mondim de Basto — Mondim Saúde
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

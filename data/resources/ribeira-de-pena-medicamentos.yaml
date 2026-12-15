@@ -1,0 +1,35 @@
+id: ribeira-de-pena-medicamentos
+name: Cartão Social Mais de Ribeira de Pena
+shortDescription: Paga metade ou mais dos medicamentos a pessoas com poucos rendimentos, em Ribeira de Pena.
+provider:
+  name: Câmara Municipal de Ribeira de Pena
+  type: autarquia
+  url: https://www.cm-rpena.pt/
+categories:
+  - saude
+scope: concelhio
+locations:
+  - concelho: '1709'
+channels:
+  - type: phone
+    number: '259490500'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+howToAccess:
+  - Pede para falar com a ação social.
+  - Tens de viver no concelho há pelo menos dois anos.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-rpena.pt/servicos-municipais/acao-social/cartao-social-mais-apoios-a-saude
+    title: Município de Ribeira de Pena — Cartão Social Mais
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No own contact on the page, so general council number.

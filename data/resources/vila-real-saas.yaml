@@ -1,0 +1,58 @@
+id: vila-real-saas
+name: Atendimento social de Vila Real (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Vila Real.
+provider:
+  name: Câmara Municipal de Vila Real
+  type: autarquia
+  url: https://www.cm-vilareal.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1714'
+channels:
+  - type: phone
+    number: '259308100'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-vilareal.pt
+  - type: presencial
+    address: Câmara Municipal, Avenida Carvalho Araújo, Vila Real
+    postalCode: 5000-657
+    hours:
+      periods:
+        - days:
+            - mo
+            - we
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - we
+            - fr
+          opens: 13:30
+          closes: 15:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Pede para falar com a ação social.
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-vilareal.pt/index.php/component/content/article/acao-social?catid=12:acao-social&Itemid=101
+    title: Município de Vila Real — Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

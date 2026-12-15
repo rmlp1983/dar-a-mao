@@ -1,0 +1,46 @@
+id: sabrosa-acao-social
+name: Ação social de Sabrosa
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Sabrosa.
+provider:
+  name: Câmara Municipal de Sabrosa
+  type: autarquia
+  url: https://www.sabrosa.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1710'
+channels:
+  - type: phone
+    number: '259937130'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: geral@cm-sabrosa.pt
+  - type: presencial
+    address: Câmara Municipal, Rua do Loreto, Sabrosa
+    postalCode: 5060-328
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.sabrosa.pt/viver/educacao-saude-e-acao-social/acao-social/oficina-social
+    title: Município de Sabrosa — Oficina Social (contactos da ação social)
+    accessedAt: 2026-12-15
+  - url: https://www.sabrosa.pt/viver/educacao-saude-e-acao-social/acao-social
+    title: Município de Sabrosa — Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

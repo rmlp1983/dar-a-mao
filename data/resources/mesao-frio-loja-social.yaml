@@ -1,0 +1,40 @@
+id: mesao-frio-loja-social
+name: Loja Social de Mesão Frio
+shortDescription: Ajuda com bens essenciais para pessoas e famílias em dificuldade, em Mesão Frio.
+provider:
+  name: Câmara Municipal de Mesão Frio
+  type: autarquia
+  url: https://www.cm-mesaofrio.pt/
+categories:
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '1704'
+channels:
+  - type: phone
+    number: '254890100'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: accaosocial@cm-mesaofrio.pt
+howToAccess:
+  - A loja abre das 09:00 às 13:00 e das 14:00 às 17:00.
+  - Fala primeiro com a ação social da Câmara, para saberes onde fica.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-mesaofrio.pt/pages/618
+    title: Município de Mesão Frio — Loja Social
+    accessedAt: 2026-12-15
+  - url: https://www.cm-mesaofrio.pt/pages/797
+    title: Município de Mesão Frio — Gabinete de Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The shop page has no address or phone. The contacts are those of the council social service.

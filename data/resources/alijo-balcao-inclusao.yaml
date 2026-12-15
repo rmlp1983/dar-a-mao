@@ -1,0 +1,37 @@
+id: alijo-balcao-inclusao
+name: Balcão da Inclusão de Alijó
+shortDescription: Informação sobre direitos, apoios e serviços para pessoas com deficiência e famílias, em Alijó.
+provider:
+  name: Câmara Municipal de Alijó
+  type: autarquia
+  url: https://www.cm-alijo.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '1701'
+channels:
+  - type: phone
+    number: '259957100'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+howToAccess:
+  - Pede para falar com o Balcão da Inclusão.
+  - Telefona antes de ir, para saberes se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-alijo.pt/servicos/acao-social/servicos-protocolados/balcao-da-inclusao
+    title: Município de Alijó — Balcão da Inclusão
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No own contact on the page, so general council number.

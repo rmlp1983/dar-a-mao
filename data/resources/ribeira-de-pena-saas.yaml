@@ -1,0 +1,80 @@
+id: ribeira-de-pena-saas
+name: Atendimento social de Ribeira de Pena (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Ribeira de Pena.
+provider:
+  name: Câmara Municipal de Ribeira de Pena
+  type: autarquia
+  url: https://www.cm-rpena.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1709'
+channels:
+  - type: phone
+    number: '259490500'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+    label: Número geral da Câmara
+  - type: presencial
+    address: Câmara Municipal, Praça do Município, Ribeira de Pena
+    postalCode: 4870-152
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Também há cabazes de alimentos para famílias sem rendimentos.
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-rpena.pt/servicos-municipais/acao-social/servico-de-atendimento-e-acompanhamento-social-saas
+    title: Município de Ribeira de Pena — SAAS
+    accessedAt: 2026-12-15
+  - url: https://www.cm-rpena.pt/servicos-municipais/acao-social/apoios-a-subsistencia-e-de-cariz-pontual
+    title: Município de Ribeira de Pena — Apoios à subsistência
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

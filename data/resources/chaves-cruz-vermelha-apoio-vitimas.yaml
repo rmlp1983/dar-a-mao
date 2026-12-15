@@ -1,0 +1,63 @@
+id: chaves-cruz-vermelha-apoio-vitimas
+name: Cruz Vermelha de Chaves — apoio a vítimas de violência doméstica
+shortDescription: Apoio a adultos, crianças e jovens vítimas de violência doméstica, a partir de Chaves.
+provider:
+  name: Cruz Vermelha Portuguesa — Delegação de Chaves
+  type: ong
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '1714'
+  - concelho: '1701'
+  - concelho: '1702'
+  - concelho: '1703'
+  - concelho: '1704'
+  - concelho: '1705'
+  - concelho: '1706'
+  - concelho: '1707'
+  - concelho: '1708'
+  - concelho: '1709'
+  - concelho: '1710'
+  - concelho: '1711'
+  - concelho: '1712'
+  - concelho: '1713'
+channels:
+  - type: phone
+    number: '910258518'
+    free: false
+    hours: desconhecido
+    label: Adultos
+  - type: phone
+    number: '910252164'
+    free: false
+    hours: desconhecido
+    label: Crianças e jovens
+  - type: email
+    address: dchaves.eav.unc@cruzvermelha.org.pt
+  - type: email
+    address: rapchaves@cruzvermelha.org.pt
+howToAccess:
+  - Telefona, para saberes onde e quando te podem atender.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://comarca-vilareal.ministeriopublico.pt/pagina/contactos-rivd-vila-real
+    title: Ministério Público, Comarca de Vila Real — Contactos da RIVD
+    accessedAt: 2026-12-15
+  - url: https://www.chaves.pt/viver/acao-social-educacao-e-cultura/acao-social/rede-intervencao-na-violencia-domestica-e-em-contexto-familiar
+    title: Município de Chaves — Rede de Intervenção na Violência Doméstica
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: Verified 2026-12-15 on the official page. Both sources list it among the victim support structures of the district. End of funding not found, so check again in January 2027.

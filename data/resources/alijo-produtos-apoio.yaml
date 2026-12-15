@@ -1,0 +1,35 @@
+id: alijo-produtos-apoio
+name: Empréstimo de produtos de apoio em Alijó
+shortDescription: Camas articuladas, cadeiras de rodas, andarilhos e canadianas emprestados, em Alijó.
+provider:
+  name: Câmara Municipal de Alijó
+  type: autarquia
+  url: https://www.cm-alijo.pt/
+categories:
+  - idosos
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '1701'
+channels:
+  - type: phone
+    number: '259957100'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+howToAccess:
+  - Há um limite de rendimento. Pede na ação social da Câmara.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-alijo.pt/servicos/acao-social/apoios-e-beneficios-sociais/produtos-de-apoio
+    title: Município de Alijó — Produtos de Apoio
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No own contact on the page, so general council number.

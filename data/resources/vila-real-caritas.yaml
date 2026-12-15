@@ -1,0 +1,41 @@
+id: vila-real-caritas
+name: Cáritas Diocesana de Vila Real — apoio social
+shortDescription: Apoio social para pessoas e famílias em dificuldade, em Vila Real.
+provider:
+  name: Cáritas Diocesana de Vila Real
+  type: ipss
+  url: https://www.caritasvilareal.pt/
+categories:
+  - dinheiro
+  - familia
+scope: concelhio
+locations:
+  - concelho: '1714'
+channels:
+  - type: phone
+    number: '259372020'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: caritas.vilareal@caritas.pt
+  - type: presencial
+    address: Rua da Portela, n.º 8, Quinta da Tapada, Bisalhães
+    postalCode: 5000-312
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.caritasvilareal.pt/contactos/
+    title: Cáritas Diocesana de Vila Real — Contactos
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.
