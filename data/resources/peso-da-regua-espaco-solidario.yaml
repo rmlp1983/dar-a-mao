@@ -1,0 +1,38 @@
+id: peso-da-regua-espaco-solidario
+name: Espaço S — espaço solidário do Peso da Régua
+shortDescription: Alimentos, roupa, móveis e outros bens para famílias em dificuldade, no Peso da Régua.
+provider:
+  name: Câmara Municipal do Peso da Régua
+  type: autarquia
+  url: https://www.cm-pesoregua.pt/
+categories:
+  - dinheiro
+  - alimentacao
+scope: concelhio
+locations:
+  - concelho: '1708'
+channels:
+  - type: phone
+    number: '254320230'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: espaco.solidario@cmpr.pt
+howToAccess:
+  - Fica no Bairro da Azenha. Podes inscrever-te lá ou na ação social da Câmara.
+  - Abre de terça a sexta-feira, das 14:30 às 17:00, e ao sábado, das 10:00 às 12:00 e das 14:00 às 17:00.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-pesoregua.pt/municipio/acao-social/espaco-solidario
+    title: Município do Peso da Régua — Espaço Solidário
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

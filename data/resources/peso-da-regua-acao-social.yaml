@@ -1,0 +1,78 @@
+id: peso-da-regua-acao-social
+name: Ação social do Peso da Régua
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no Peso da Régua.
+provider:
+  name: Câmara Municipal do Peso da Régua
+  type: autarquia
+  url: https://www.cm-pesoregua.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1708'
+channels:
+  - type: phone
+    number: '254320230'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    label: Número geral da Câmara
+  - type: email
+    address: accaosocial@cmpr.pt
+  - type: presencial
+    address: Câmara Municipal, Praça do Município, Peso da Régua
+    postalCode: 5054-003
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-pesoregua.pt/municipio/acao-social/gabinetes-de-apoio/gabinete-de-acao-social-e-habitacao
+    title: Município do Peso da Régua — Gabinete de Ação Social e Habitação
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

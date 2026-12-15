@@ -1,0 +1,35 @@
+id: santa-marta-de-penaguiao-loja-social
+name: Loja Social de Santa Marta de Penaguião
+shortDescription: Roupa, calçado, brinquedos e artigos para a casa, em Santa Marta de Penaguião.
+provider:
+  name: Câmara Municipal de Santa Marta de Penaguião
+  type: autarquia
+  url: https://www.cm-smpenaguiao.pt/
+categories:
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '1711'
+channels:
+  - type: phone
+    number: '254810130'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+howToAccess:
+  - Fica na Alameda 13 de Janeiro, ao lado do Fórum Atividades.
+  - Abre nos dias úteis, das 09:00 às 17:00. Podes ir sempre que precisares.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-smpenaguiao.pt/loja-social/
+    title: Município de Santa Marta de Penaguião — Loja Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

@@ -1,0 +1,68 @@
+id: vila-pouca-de-aguiar-acao-social
+name: Ação social de Vila Pouca de Aguiar
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Vila Pouca de Aguiar.
+provider:
+  name: Câmara Municipal de Vila Pouca de Aguiar
+  type: autarquia
+  url: https://cm-vpaguiar.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1713'
+channels:
+  - type: phone
+    number: '259419100'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: gas@cm-vpaguiar.pt
+  - type: presencial
+    address: Câmara Municipal, Rua Henrique Botelho, Vila Pouca de Aguiar
+    postalCode: 5450-027
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 16:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Pede para falar com a ação social.
+  - Pergunta pelos apoios para a renda, a saúde e as obras em casa.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-vpaguiar.pt/municipio/acao-social/voluntariado/
+    title: Município de Vila Pouca de Aguiar — Voluntariado (email da ação social)
+    accessedAt: 2026-12-15
+  - url: https://cm-vpaguiar.pt/contactos/
+    title: Município de Vila Pouca de Aguiar — Contactos
+    accessedAt: 2026-12-15
+  - url: https://cm-vpaguiar.pt/documentos-categoria/requerimentos-de-atendimento-acao-social/
+    title: Município de Vila Pouca de Aguiar — Requerimentos da ação social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

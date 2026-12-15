@@ -1,0 +1,115 @@
+id: vila-real-apav
+name: APAV Vila Real — apoio a vítimas de crime
+shortDescription: Apoio emocional, jurídico, psicológico e social a vítimas de crime e violência, em Vila Real.
+provider:
+  name: APAV — Associação Portuguesa de Apoio à Vítima
+  type: ipss
+  url: https://apav.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '1714'
+  - concelho: '1701'
+  - concelho: '1702'
+  - concelho: '1703'
+  - concelho: '1704'
+  - concelho: '1705'
+  - concelho: '1706'
+  - concelho: '1707'
+  - concelho: '1708'
+  - concelho: '1709'
+  - concelho: '1710'
+  - concelho: '1711'
+  - concelho: '1712'
+  - concelho: '1713'
+channels:
+  - type: phone
+    number: '259375521'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 10:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: phone
+    number: '259332719'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 10:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: email
+    address: apav.vilareal@apav.pt
+  - type: presencial
+    address: Edifício do Antigo Governo Civil, Largo Conde de Amarante, Vila Real
+    postalCode: 5000-529
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 10:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    requiresAppointment: desconhecido
+howToAccess:
+  - O apoio é grátis e confidencial.
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Em perigo imediato, liga 112.
+cost: gratuito
+emergency: false
+available24h: false
+addressIsPublic: true
+sources:
+  - url: https://comarca-vilareal.ministeriopublico.pt/pagina/contactos-rivd-vila-real
+    title: Ministério Público, Comarca de Vila Real — Contactos da RIVD
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The source lists it as a victim support structure for the Vila Real judicial district.

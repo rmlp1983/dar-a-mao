@@ -1,0 +1,37 @@
+id: chaves-medicamentos
+name: Apoio aos medicamentos em Chaves (abem)
+shortDescription: Ajuda a pagar os medicamentos com receita, para pessoas com poucos rendimentos, em Chaves.
+provider:
+  name: Câmara Municipal de Chaves
+  type: autarquia
+  url: https://www.chaves.pt/
+categories:
+  - saude
+scope: concelhio
+locations:
+  - concelho: '1703'
+channels:
+  - type: phone
+    number: '276340500'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: municipio@chaves.pt
+howToAccess:
+  - Pede para falar com a ação social.
+  - Pergunta se tens direito ao programa abem.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.chaves.pt/viver/acao-social-educacao-e-cultura/acao-social/abem-medicamento-solidario
+    title: Município de Chaves — abem
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

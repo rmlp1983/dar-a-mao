@@ -1,0 +1,49 @@
+id: mondim-de-basto-saas
+name: Atendimento social de Mondim de Basto (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Mondim de Basto.
+provider:
+  name: Câmara Municipal de Mondim de Basto
+  type: autarquia
+  url: https://municipio.mondimdebasto.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1705'
+channels:
+  - type: phone
+    number: '255389300'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+    label: Número geral da Câmara
+  - type: email
+    address: saas@cm-mondimdebasto.pt
+howToAccess:
+  - Fica no edifício da Câmara Municipal.
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://municipio.mondimdebasto.pt/index.php/servicos-municipais/accao-social/servico-atendimento-e-acompanhamento-social.html
+    title: Município de Mondim de Basto — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

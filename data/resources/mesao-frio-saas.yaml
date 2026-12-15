@@ -1,0 +1,68 @@
+id: mesao-frio-saas
+name: Atendimento social de Mesão Frio (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Mesão Frio.
+provider:
+  name: Câmara Municipal de Mesão Frio
+  type: autarquia
+  url: https://www.cm-mesaofrio.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1704'
+channels:
+  - type: phone
+    number: '935721350'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '254890100'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: accaosocial@cm-mesaofrio.pt
+  - type: presencial
+    address: Gabinete de Ação Social, Avenida Dr. Domingos Monteiro, Mesão Frio
+    postalCode: 5040-310
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-mesaofrio.pt/pages/1085
+    title: Município de Mesão Frio — SAAS
+    accessedAt: 2026-12-15
+  - url: https://www.cm-mesaofrio.pt/pages/797
+    title: Município de Mesão Frio — Gabinete de Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

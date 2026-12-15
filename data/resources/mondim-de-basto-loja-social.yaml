@@ -1,0 +1,37 @@
+id: mondim-de-basto-loja-social
+name: Loja Social de Mondim de Basto
+shortDescription: Alimentos, roupa, móveis e eletrodomésticos para famílias em dificuldade, em Mondim de Basto.
+provider:
+  name: Câmara Municipal de Mondim de Basto
+  type: autarquia
+  url: https://municipio.mondimdebasto.pt/
+categories:
+  - dinheiro
+  - alimentacao
+scope: concelhio
+locations:
+  - concelho: '1705'
+channels:
+  - type: phone
+    number: '255389300'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+howToAccess:
+  - A loja fica no edifício da Central de Camionagem.
+  - Abre à terça e à quinta-feira, das 09:00 às 12:00.
+  - Para pedires ajuda, fala primeiro com a ação social da Câmara.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://municipio.mondimdebasto.pt/index.php/servicos-municipais/acao-social-medidas-sociais/loja-social.html
+    title: Município de Mondim de Basto — Loja Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. General council number.

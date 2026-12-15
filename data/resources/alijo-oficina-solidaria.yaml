@@ -1,0 +1,36 @@
+id: alijo-oficina-solidaria
+name: Oficina Solidária de Alijó
+shortDescription: Pequenas reparações em casa, grátis, para quem tem mais dificuldades, no concelho de Alijó.
+provider:
+  name: Câmara Municipal de Alijó
+  type: autarquia
+  url: https://www.cm-alijo.pt/
+categories:
+  - idosos
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1701'
+channels:
+  - type: phone
+    number: '259957100'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+howToAccess:
+  - Faz o pedido no Balcão Único da Câmara.
+  - Tens de pagar os materiais.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-alijo.pt/servicos/acao-social/apoios-e-beneficios-sociais/oficina-solidaria
+    title: Município de Alijó — Oficina Solidária
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No own contact on the page, so general council number.

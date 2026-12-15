@@ -1,0 +1,36 @@
+id: sabrosa-oficina-social
+name: Oficina Social de Sabrosa
+shortDescription: Pequenas reparações em casa para quem tem mais dificuldades, no concelho de Sabrosa.
+provider:
+  name: Câmara Municipal de Sabrosa
+  type: autarquia
+  url: https://www.sabrosa.pt/
+categories:
+  - idosos
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1710'
+channels:
+  - type: phone
+    number: '259937130'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: geral@cm-sabrosa.pt
+howToAccess:
+  - Pede na ação social da Câmara, por telefone ou por email. Outra pessoa pode pedir por ti.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.sabrosa.pt/viver/educacao-saude-e-acao-social/acao-social/oficina-social
+    title: Município de Sabrosa — Oficina Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.
