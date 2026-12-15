@@ -1,0 +1,45 @@
+id: albergaria-a-velha-balcao-inclusao
+name: Balcão da Inclusão de Albergaria-a-Velha
+shortDescription: Informação sobre direitos, apoios e serviços para pessoas com deficiência e famílias, em Albergaria-a-Velha.
+provider:
+  name: Câmara Municipal de Albergaria-a-Velha
+  type: autarquia
+  url: https://www.cm-albergaria.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '0102'
+channels:
+  - type: phone
+    number: '911897362'
+    free: false
+    hours: desconhecido
+  - type: presencial
+    address: Paços do Município, Praça Ferreira Tavares, Albergaria-a-Velha
+    postalCode: 3850-053
+    hours:
+      periods:
+        - days:
+            - th
+          opens: 09:00
+          closes: 12:30
+    requiresAppointment: true
+howToAccess:
+  - Marca antes de ir, por telefone.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-albergaria.pt/viver/cidadania-e-apoio-ao-municipe/atendimento-ao-municipe/balcao-da-inclusao
+    title: Município de Albergaria-a-Velha — Balcão da Inclusão
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

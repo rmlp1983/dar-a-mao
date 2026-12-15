@@ -1,0 +1,39 @@
+id: estarreja-acao-social
+name: Ação social de Estarreja
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Estarreja.
+provider:
+  name: Câmara Municipal de Estarreja
+  type: autarquia
+  url: https://www.cm-estarreja.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0108'
+channels:
+  - type: phone
+    number: '234840600'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: redesocial@cm-estarreja.pt
+howToAccess:
+  - Pede para falar com a ação social.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-estarreja.pt/rede_social
+    title: Município de Estarreja — Rede Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The site has no page for the SAAS.

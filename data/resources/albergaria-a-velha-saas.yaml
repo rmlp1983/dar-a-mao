@@ -1,0 +1,53 @@
+id: albergaria-a-velha-saas
+name: Atendimento social de Albergaria-a-Velha (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Albergaria-a-Velha.
+provider:
+  name: Câmara Municipal de Albergaria-a-Velha
+  type: autarquia
+  url: https://www.cm-albergaria.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0102'
+channels:
+  - type: phone
+    number: '234520190'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '234529300'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: transferencias.acaosocial@cm-albergaria.pt
+  - type: phone
+    number: '234027220'
+    free: false
+    hours: desconhecido
+    label: Radar Social
+  - type: email
+    address: radar.social@cm-albergaria.pt
+howToAccess:
+  - O atendimento é na Câmara Municipal e nas juntas de freguesia, em dias certos.
+  - Telefona para saberes o dia e o local da tua freguesia.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-albergaria.pt/viver/cidadania-e-apoio-ao-municipe/acao-social/rede-e-servicos/servico-de-atendimento-e-acompanhamento-social
+    title: Município de Albergaria-a-Velha — SAAS
+    accessedAt: 2026-12-15
+  - url: https://www.cm-albergaria.pt/viver/cidadania-e-apoio-ao-municipe/acao-social/radar-social
+    title: Município de Albergaria-a-Velha — Radar Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Page updated 2026-10-07; it has the full timetable by parish.

@@ -1,0 +1,37 @@
+id: sao-joao-da-madeira-balcao-inclusao
+name: Balcão da Inclusão de São João da Madeira
+shortDescription: Informação sobre direitos, apoios e serviços para pessoas com deficiência e famílias, em São João da Madeira.
+provider:
+  name: Câmara Municipal de São João da Madeira
+  type: autarquia
+  url: https://www.cm-sjm.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '0116'
+channels:
+  - type: phone
+    number: '256200237'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: balcaoinclusaosjm@cm-sjm.pt
+howToAccess:
+  - O atendimento é no Fórum Municipal. Marca antes de ir.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-sjm.pt/pt/projetos-de-inclusao-social
+    title: Município de São João da Madeira — Projetos de Inclusão Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

@@ -1,0 +1,34 @@
+id: anadia-loja-social
+name: Loja Social de Anadia — Salpicos de Carinho
+shortDescription: Loja solidária da Câmara, para pessoas e famílias com dificuldades, em Anadia.
+provider:
+  name: Câmara Municipal de Anadia
+  type: autarquia
+  url: https://www.cm-anadia.pt/
+categories:
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '0103'
+channels:
+  - type: phone
+    number: '231510486'
+    free: false
+    hours: desconhecido
+howToAccess:
+  - Fica no Mercado Municipal de Anadia.
+  - Marca antes de ir, por telefone.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-anadia.pt/servicos/acao-social/beneficios-sociais
+    title: Município de Anadia — Benefícios Sociais
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Page updated 2026-10-07. It does not list the goods.

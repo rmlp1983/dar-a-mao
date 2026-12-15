@@ -1,0 +1,54 @@
+id: ilhavo-apoio-familia
+name: Gabinete de Apoio à Família de Ílhavo
+shortDescription: Aconselhamento e apoio psicológico grátis para famílias e casais, no concelho de Ílhavo.
+provider:
+  name: Câmara Municipal de Ílhavo
+  type: autarquia
+  url: https://www.cm-ilhavo.pt/
+categories:
+  - familia
+  - saude
+scope: concelhio
+locations:
+  - concelho: '0110'
+channels:
+  - type: phone
+    number: '234329649'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 13:30
+          closes: 16:30
+  - type: email
+    address: gafilhavo@cm-ilhavo.pt
+howToAccess:
+  - O apoio é grátis e confidencial.
+  - Telefona, escreve ou preenche o formulário na página da Câmara.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-ilhavo.pt/viver/areas-de-intervencao/acao-social-e-saude/planos-e-programas-de-apoio/plano-municipal-de-apoio-a-familia/gabinete-de-apoio-a-familia
+    title: Município de Ílhavo — Gabinete de Apoio à Família
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

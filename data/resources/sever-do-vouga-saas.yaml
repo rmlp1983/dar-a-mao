@@ -1,0 +1,80 @@
+id: sever-do-vouga-saas
+name: Atendimento social de Sever do Vouga (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Sever do Vouga.
+provider:
+  name: Câmara Municipal de Sever do Vouga
+  type: autarquia
+  url: https://www.cm-sever.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0117'
+channels:
+  - type: phone
+    number: '234555566'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:00
+        - days:
+            - mo
+            - tu
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+  - type: presencial
+    address: Câmara Municipal, Largo do Município, n.º 150, Sever do Vouga
+    postalCode: 3740-262
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:00
+        - days:
+            - mo
+            - tu
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - No telefone, pede a extensão 556.
+  - Também há atendimento nas freguesias, em dias certos.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-sever.pt/viver/acao-social/apoio-social-direto/servico-de-atendimento-e-acompanhamento-social-saas
+    title: Município de Sever do Vouga — SAAS
+    accessedAt: 2026-12-15
+  - url: https://www.cm-sever.pt/cmsever/uploads/writer_file/document/2371/flyer_saas_2026.pdf
+    title: Município de Sever do Vouga — Folheto do SAAS 2026
+    accessedAt: 2026-12-15
+  - url: https://www.cm-sever.pt/viver/acao-social/inclusao-igualdade-e-direitos/gabinete-de-atendimento-a-vitimas-de-violencia-domestica
+    title: Município de Sever do Vouga — contactos úteis
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

@@ -1,0 +1,57 @@
+id: sever-do-vouga-apoio-vitimas
+name: Apoio a vítimas de violência doméstica de Sever do Vouga
+shortDescription: Atendimento a vítimas de violência doméstica, em Sever do Vouga.
+provider:
+  name: Câmara Municipal de Sever do Vouga
+  type: autarquia
+  url: https://www.cm-sever.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '0117'
+channels:
+  - type: phone
+    number: '910705652'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+  - type: email
+    address: gavseverdovouga@gmail.com
+howToAccess:
+  - Marca antes, se puderes. Ao telefone, dizem-te onde podes ir.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-sever.pt/viver/acao-social/inclusao-igualdade-e-direitos/gabinete-de-atendimento-a-vitimas-de-violencia-domestica
+    title: Município de Sever do Vouga — Gabinete de Atendimento a Vítimas
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

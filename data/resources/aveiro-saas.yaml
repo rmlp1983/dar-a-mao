@@ -1,0 +1,307 @@
+id: aveiro-saas
+name: Atendimento social de Aveiro (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Aveiro.
+provider:
+  name: Câmara Municipal de Aveiro
+  type: autarquia
+  url: https://www.cm-aveiro.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0105'
+channels:
+  - type: phone
+    number: '234377260'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    label: 'Cáritas: todo o concelho'
+  - type: phone
+    number: '234421030'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    label: 'CARDA: todo o concelho'
+  - type: phone
+    number: '234425391'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 13:30
+          closes: 17:00
+    label: Aradas
+  - type: phone
+    number: '234910560'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 13:30
+          closes: 17:00
+    label: Cacia
+  - type: phone
+    number: '234932227'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    label: Eixo e Eirol
+  - type: phone
+    number: '234300720'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+    label: Esgueira
+  - type: phone
+    number: '234426732'
+    free: false
+    hours: desconhecido
+    label: Glória
+  - type: phone
+    number: '234385979'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 13:30
+          closes: 17:00
+    label: Urbanização e Bairro de Santiago
+  - type: phone
+    number: '234385914'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+    label: Vera Cruz
+  - type: phone
+    number: '234940480'
+    free: false
+    hours: desconhecido
+    label: Oliveirinha
+  - type: phone
+    number: '234942024'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 13:30
+          closes: 17:00
+    label: Requeixo, Nossa Senhora de Fátima e Nariz
+  - type: phone
+    number: '234181600'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 13:30
+          closes: 17:00
+    label: Santa Joana
+  - type: phone
+    number: '234340135'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 13:30
+          closes: 17:00
+    label: São Bernardo
+  - type: phone
+    number: '234331133'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 13:30
+          closes: 17:00
+    label: São Jacinto
+howToAccess:
+  - Liga para a equipa da tua freguesia.
+  - Se não sabes qual é, liga para a Cáritas ou para a CARDA.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-aveiro.pt/servicos/acao-social/transferencia-de-competencias
+    title: Município de Aveiro — Transferência de Competências
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Addresses are on the page, without postal codes. For Oliveirinha and Glória the page has incomplete hours.

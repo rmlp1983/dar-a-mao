@@ -1,0 +1,58 @@
+id: mealhada-loja-social
+name: Loja Social Roda Viva da Mealhada
+shortDescription: Alimentos e outros bens para famílias com dificuldades, no concelho da Mealhada.
+provider:
+  name: Câmara Municipal da Mealhada
+  type: autarquia
+  url: https://www.cm-mealhada.pt/
+categories:
+  - alimentacao
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '0111'
+channels:
+  - type: phone
+    number: '231281204'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: rodaviva@cm-mealhada.pt
+  - type: presencial
+    address: Rua do Grupo Desportivo, Mealhada
+    postalCode: 3050-364
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 13:30
+          closes: 17:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes como pedir ajuda.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-mealhada.pt/menu/864/loja_social_roda_viva
+    title: Município da Mealhada — Loja Social Roda Viva
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Page updated 2025-06-23.

@@ -1,0 +1,55 @@
+id: anadia-saas
+name: Atendimento social de Anadia (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Anadia.
+provider:
+  name: Câmara Municipal de Anadia
+  type: autarquia
+  url: https://www.cm-anadia.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0103'
+channels:
+  - type: phone
+    number: '231510486'
+    free: false
+    hours: desconhecido
+    label: Câmara Municipal de Anadia
+  - type: phone
+    number: '925969052'
+    free: false
+    hours: desconhecido
+    label: Sangalhos, Avelãs de Caminho, Amoreira da Gândara, Paredes do Bairro e Ancas
+  - type: email
+    address: acaosocial@cm-anadia.pt
+  - type: presencial
+    address: Centro Cultural de Anadia, Rua do Centro Cultural, n.º 5, Vale Santo, Anadia
+    postalCode: 3780-311
+    hours: desconhecido
+    requiresAppointment: desconhecido
+  - type: presencial
+    address: Misericórdia de Sangalhos, Rua Narciso da Marça, Sangalhos
+    postalCode: 3781-908
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - O local de atendimento depende da tua freguesia.
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-anadia.pt/servicos/acao-social/servico-de-atendimento-e-acompanhamento-social
+    title: Município de Anadia — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Emails with the name of a person were left out. No opening hours.

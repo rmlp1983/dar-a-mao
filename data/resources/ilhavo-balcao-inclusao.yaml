@@ -1,0 +1,37 @@
+id: ilhavo-balcao-inclusao
+name: Balcão da Inclusão de Ílhavo
+shortDescription: Informação sobre direitos, apoios e serviços para pessoas com deficiência e famílias, em Ílhavo.
+provider:
+  name: Câmara Municipal de Ílhavo
+  type: autarquia
+  url: https://www.cm-ilhavo.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '0110'
+channels:
+  - type: phone
+    number: '234329640'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: balcao.inclusao@cm-ilhavo.pt
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-ilhavo.pt/viver/areas-de-intervencao/acao-social-e-saude/balcao-da-inclusao
+    title: Município de Ílhavo — Balcão da Inclusão
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

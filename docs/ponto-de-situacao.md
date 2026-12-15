@@ -19,6 +19,7 @@ Para retomar o trabalho no dia seguinte. Atualizar este ficheiro no fim de cada 
 | Distrito de Setúbal           |         55 | sites das 13 câmaras; GIP das listas do IEFP                                 |
 | Distrito de Braga             |         29 | sites de 11 das 14 câmaras                                                   |
 | Interior do distrito do Porto |         19 | sites de 5 das 7 câmaras; rede Unidas da CIM do Tâmega e Sousa               |
+| Distrito de Aveiro            |         30 | sites de 15 das 19 câmaras; mais 5 CLAIM que já existiam ganharam telefone   |
 | Serviços de emprego (IEFP)    |         82 | iefp.pt, uma página por serviço                                              |
 | GIP (continente)              |        300 | listas do IEFP, uma por região; com os 31 anteriores são os 331 das listas   |
 
@@ -73,15 +74,24 @@ primeira utilização). Ver ADR 003, secção "Cartões locais num ficheiro à p
      de fora.
    - Penafiel: falta o contacto direto do Gabinete Janela Aberta (apoio a vítimas); a Unidas cobre.
    - A Unidas também cobre Celorico de Basto, Castelo de Paiva, Cinfães e Resende.
-6. **Depois, distrito a distrito**, nas páginas de cada câmara, como na Área Metropolitana do Porto:
+6. **Distrito de Aveiro: feito**, com falhas conhecidas:
+   - Ovar: o endereço do site da câmara não responde (não existe no DNS a 15/12). Falta o SAAS.
+   - Estarreja e Castelo de Paiva: os sites não têm página do SAAS; ficou o contacto da ação social.
+   - São João da Madeira: falta o contacto do SAAS e da cantina social (Misericórdia). Há o Radar Social.
+   - Murtosa: o horário do SAAS é uma imagem com telemóveis ao lado do nome das técnicas. Ficou só o
+     contacto geral da câmara.
+   - Águeda: os locais do SAAS estão numa imagem, lida à mão.
+   - Espinho, Santa Maria da Feira e Vale de Cambra: já tinham a ação social. Nada de novo foi
+     acrescentado.
+7. **Depois, distrito a distrito**, nas páginas de cada câmara, como na Área Metropolitana do Porto:
    ação social/SAAS, CPCJ, GIP, apoio alimentar. Os ficheiros em `data/_a-recolher/` são modelos
    do que procurar em cada concelho.
-7. **Depois de 31/12/2026**: pôr o guia do RSI como `desatualizado`; rever as tarifas sociais da
+8. **Depois de 31/12/2026**: pôr o guia do RSI como `desatualizado`; rever as tarifas sociais da
    água e o aviso do subsídio social de desemprego.
-8. **15/01/2027**: rever o guia da PSU (página do serviço, canal de pedido, documentos).
-9. **15/03/2027**: rever todos os GIP. As autorizações atuais acabam até 30/06/2027 e o IEFP está a
-   escolher uma nova rede (candidaturas de 19/11 a 18/12/2026). Moradas e contactos podem mudar.
-10. **Só quando o dono do projeto disser**: deploy na Vercel, registo de dar-a-mao.pt, testes manuais
+9. **15/01/2027**: rever o guia da PSU (página do serviço, canal de pedido, documentos).
+10. **15/03/2027**: rever todos os GIP. As autorizações atuais acabam até 30/06/2027 e o IEFP está a
+    escolher uma nova rede (candidaturas de 19/11 a 18/12/2026). Moradas e contactos podem mudar.
+11. **Só quando o dono do projeto disser**: deploy na Vercel, registo de dar-a-mao.pt, testes manuais
     com leitores de ecrã e pessoas reais (`docs/deploy-vercel.md`, `docs/testes-manuais.md`).
 
 ## A vigiar: tamanho dos ficheiros
