@@ -1,0 +1,43 @@
+id: benavente-gip
+name: Gabinete de Inserção Profissional de Benavente (GIP)
+shortDescription: Gabinete que ajuda a procurar emprego ou formação, no concelho de Benavente.
+provider:
+  name: Junta de Freguesia de Benavente
+  type: autarquia
+categories:
+  - trabalho
+scope: concelhio
+locations:
+  - concelho: '1405'
+channels:
+  - type: phone
+    number: '263589583'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '934770970'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: gipbenavente@gmail.com
+  - type: presencial
+    address: Rua Diário de Notícias, n.º 2, Benavente
+    postalCode: 2130-181
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.iefp.pt/documents/10181/9270873/Rede+GIP+Lisboa+Portal_05-11-2026.pdf/70ebbcd0-9c8c-4f81-a9d9-f14cde0ecff0
+    title: IEFP — Rede GIP da região de Lisboa e Vale do Tejo em 2026
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-03-15
+notes: 'Contacts as in the IEFP list updated 2026-11-05. The list has no opening hours. Early review: the GIP network is replaced by 2027-06-30 at the latest.'
