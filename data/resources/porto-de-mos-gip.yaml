@@ -1,0 +1,39 @@
+id: porto-de-mos-gip
+name: Gabinete de Inserção Profissional de Porto de Mós (GIP)
+shortDescription: Gabinete que ajuda a procurar emprego ou formação, no concelho de Porto de Mós.
+provider:
+  name: Câmara Municipal de Porto de Mós
+  type: autarquia
+categories:
+  - trabalho
+scope: concelhio
+locations:
+  - concelho: '1016'
+channels:
+  - type: phone
+    number: '244499641'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: gip@municipio-portodemos.pt
+  - type: presencial
+    address: Edifício dos Gorjões, Porto de Mós
+    postalCode: 2480-851
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.iefp.pt/documents/10181/9270873/Rede+GIP+Centro+Portal_23-09-2026.pdf/05d02aae-d335-48b8-a15d-f661c0f57273
+    title: IEFP — Rede GIP da região do Centro em 2026
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-03-15
+notes: 'Contacts as in the IEFP list updated 2026-09-23. The list has no opening hours. Early review: the GIP network is replaced by 2027-06-30 at the latest.'

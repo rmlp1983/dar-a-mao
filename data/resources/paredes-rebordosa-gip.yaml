@@ -1,0 +1,39 @@
+id: paredes-rebordosa-gip
+name: Gabinete de Inserção Profissional da Rebordosa (GIP)
+shortDescription: Gabinete que ajuda a procurar emprego ou formação, no concelho de Paredes.
+provider:
+  name: Associação para o Desenvolvimento da Rebordosa
+  type: ong
+categories:
+  - trabalho
+scope: concelhio
+locations:
+  - concelho: '1310'
+channels:
+  - type: phone
+    number: '224153270'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: gip@adrebordosa.pt
+  - type: presencial
+    address: Praça da Comunidade, n.º 149, Rebordosa
+    postalCode: 4585-845
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.iefp.pt/documents/10181/9270873/Rede+GIP+Norte+Portal_23-11-2026.pdf/cde6caa0-7411-4c76-a5c6-4e6ea6add948
+    title: IEFP — Rede GIP da região do Norte em 2026
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-03-15
+notes: 'Contacts as in the IEFP list updated 2026-11-23. The list has no opening hours. Early review: the GIP network is replaced by 2027-06-30 at the latest.'

@@ -1,0 +1,43 @@
+id: mertola-gip
+name: Gabinete de Inserção Profissional de Mértola (GIP)
+shortDescription: Gabinete que ajuda a procurar emprego ou formação, no concelho de Mértola.
+provider:
+  name: Câmara Municipal de Mértola
+  type: autarquia
+categories:
+  - trabalho
+scope: concelhio
+locations:
+  - concelho: '0209'
+channels:
+  - type: phone
+    number: '286610100'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '927991664'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: gip@cm-mertola.pt
+  - type: presencial
+    address: Rua 25 de Abril, n.º 3 e 5, Mértola
+    postalCode: 7750-332
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.iefp.pt/documents/10181/9270873/Rede+GIP+Alentejo+Portal_18-09-2026.pdf/a7791259-fecf-48cd-8cab-e6bb4b890cff
+    title: IEFP — Rede GIP da região do Alentejo em 2026
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-03-15
+notes: 'Contacts as in the IEFP list updated 2026-09-18. The list has no opening hours. Early review: the GIP network is replaced by 2027-06-30 at the latest.'

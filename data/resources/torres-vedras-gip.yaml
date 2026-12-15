@@ -15,6 +15,10 @@ channels:
     number: '261243250'
     free: false
     hours: desconhecido
+  - type: phone
+    number: '261981546'
+    free: false
+    hours: desconhecido
   - type: email
     address: gip@cm-tvedras.pt
   - type: presencial
@@ -46,10 +50,13 @@ sources:
   - url: https://www.cm-tvedras.pt/juventude/gabinete-de-insercao-profissional
     title: Câmara Municipal de Torres Vedras — Gabinete de Inserção Profissional
     accessedAt: 2026-12-15
+  - url: https://www.iefp.pt/documents/10181/9270873/Rede+GIP+Lisboa+Portal_05-11-2026.pdf/70ebbcd0-9c8c-4f81-a9d9-f14cde0ecff0
+    title: IEFP — Rede GIP da região de Lisboa e Vale do Tejo em 2026
+    accessedAt: 2026-12-15
 verification:
   status: verificado
   verifiedAt: 2026-12-15
   verifiedBy: rmlp
   method: site-oficial
-  nextReviewBy: 2027-06-15
-notes: Verified 2026-12-15 on the official page.
+  nextReviewBy: 2027-03-15
+notes: 'Verified 2026-12-15 on the official page. The IEFP list has another phone (added here) and postal code 2560-908. Early review: the GIP network is replaced by 2027-06-30 at the latest.'

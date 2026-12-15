@@ -1,0 +1,43 @@
+id: fornos-de-algodres-gip
+name: Gabinete de Inserção Profissional de Fornos de Algodres (GIP)
+shortDescription: Gabinete que ajuda a procurar emprego ou formação, no concelho de Fornos de Algodres.
+provider:
+  name: APSCDFA — Associação de Promoção Social Cultural e Desportiva de Fornos de Algodres
+  type: ong
+categories:
+  - trabalho
+scope: concelhio
+locations:
+  - concelho: '0905'
+channels:
+  - type: phone
+    number: '271701335'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '911506655'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: gip@apscdfa.pt
+  - type: presencial
+    address: Avenida 25 de Abril, Fornos de Algodres
+    postalCode: 6370-174
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.iefp.pt/documents/10181/9270873/Rede+GIP+Centro+Portal_23-09-2026.pdf/05d02aae-d335-48b8-a15d-f661c0f57273
+    title: IEFP — Rede GIP da região do Centro em 2026
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-03-15
+notes: 'Contacts as in the IEFP list updated 2026-09-23. The list has no opening hours. Early review: the GIP network is replaced by 2027-06-30 at the latest.'

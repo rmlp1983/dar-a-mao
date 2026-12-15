@@ -1,0 +1,39 @@
+id: lagoa-faro-gip
+name: Gabinete de Inserção Profissional de Lagoa (GIP)
+shortDescription: Gabinete que ajuda a procurar emprego ou formação, no concelho de Lagoa.
+provider:
+  name: Câmara Municipal de Lagoa
+  type: autarquia
+categories:
+  - trabalho
+scope: concelhio
+locations:
+  - concelho: '0806'
+channels:
+  - type: phone
+    number: '282380429'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: gip.lagoa@cm-lagoa.pt
+  - type: presencial
+    address: Largo do Município, Câmara Municipal de Lagoa - Unidade de Ação Social, Lagoa
+    postalCode: 8401-851
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.iefp.pt/documents/10181/9270873/Rede+GIP+Algarve+Portal_09-03-2026.pdf/f0d844e4-0894-4003-b134-d1c29efa319e
+    title: IEFP — Rede GIP da região do Algarve em 2026
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-03-15
+notes: 'Contacts as in the IEFP list updated 2026-03-09. The list has no opening hours. Early review: the GIP network is replaced by 2027-06-30 at the latest.'

@@ -1,0 +1,43 @@
+id: porto-academia-jose-moreira-da-silva-gip
+name: Gabinete de Inserção Profissional — Academia José Moreira da Silva, Porto (GIP)
+shortDescription: Gabinete que ajuda a procurar emprego ou formação, no concelho do Porto.
+provider:
+  name: Academia José Moreira da Silva, CEES, CRL
+  type: outro
+categories:
+  - trabalho
+scope: concelhio
+locations:
+  - concelho: '1312'
+channels:
+  - type: phone
+    number: '225180973'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '937100917'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: gipqoop@epesajms.pt
+  - type: presencial
+    address: Complexo Intercooperativo da Cooperativa dos Pedreiros, Rua D. João IV, n.º 1000/6, Porto
+    postalCode: 4000-037
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.iefp.pt/documents/10181/9270873/Rede+GIP+Norte+Portal_23-11-2026.pdf/cde6caa0-7411-4c76-a5c6-4e6ea6add948
+    title: IEFP — Rede GIP da região do Norte em 2026
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-03-15
+notes: 'Contacts as in the IEFP list updated 2026-11-23. The list has no opening hours. Early review: the GIP network is replaced by 2027-06-30 at the latest.'

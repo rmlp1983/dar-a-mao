@@ -29,10 +29,13 @@ sources:
   - url: https://www.cm-pvarzim.pt/contactos/contactos-uteis/servicos-municipais/
     title: Câmara Municipal da Póvoa de Varzim — Serviços municipais
     accessedAt: 2026-12-14
+  - url: https://www.iefp.pt/documents/10181/9270873/Rede+GIP+Norte+Portal_23-11-2026.pdf/cde6caa0-7411-4c76-a5c6-4e6ea6add948
+    title: IEFP — Rede GIP da região do Norte em 2026
+    accessedAt: 2026-12-15
 verification:
   status: verificado
   verifiedAt: 2026-12-14
   verifiedBy: rmlp
   method: site-oficial
-  nextReviewBy: 2027-06-14
-notes: Verified 2026-12-14 on cm-pvarzim.pt (address, phone, email). The short description states what a GIP is (IEFP network of job-search offices); no hours on the page.
+  nextReviewBy: 2027-03-15
+notes: 'Verified 2026-12-14 on cm-pvarzim.pt (address, phone, email). The short description states what a GIP is (IEFP network of job-search offices); no hours on the page. Same phone and email on the IEFP list; it has postal code 4490-438. Early review: the GIP network is replaced by 2027-06-30 at the latest.'
