@@ -1,0 +1,40 @@
+id: melgaco-medicamentos
+name: Apoio aos medicamentos em Melgaço
+shortDescription: Ajuda pontual para medicamentos e tratamentos, para famílias com poucos rendimentos, em Melgaço.
+provider:
+  name: Câmara Municipal de Melgaço
+  type: autarquia
+  url: https://www.cm-melgaco.pt/
+categories:
+  - saude
+scope: concelhio
+locations:
+  - concelho: '1603'
+channels:
+  - type: phone
+    number: '251410100'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-melgaco.pt
+howToAccess:
+  - Pede para falar com a ação social.
+  - Tens de viver no concelho há pelo menos um ano.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-melgaco.pt/viver/areas-de-atividade/acao-social/medidas-de-apoio-social/
+    title: Município de Melgaço — Medidas de Apoio Social
+    accessedAt: 2026-12-15
+  - url: https://www.cm-melgaco.pt/viver/contactos/
+    title: Município de Melgaço — Contactos
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No own contact on the page, so general council contacts.

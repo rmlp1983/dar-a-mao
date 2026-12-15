@@ -1,0 +1,130 @@
+id: vila-praia-de-ancora-apoio-vitimas
+name: Centro de Atendimento a Vítimas de Violência Doméstica de Vila Praia de Âncora
+shortDescription: Apoio psicológico, social e jurídico a vítimas de violência doméstica, no distrito de Viana do Castelo.
+provider:
+  name: Centro Social e Cultural de Vila Praia de Âncora
+  type: ipss
+  url: https://cscvpa.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '1601'
+  - concelho: '1602'
+  - concelho: '1603'
+  - concelho: '1604'
+  - concelho: '1605'
+  - concelho: '1606'
+  - concelho: '1607'
+  - concelho: '1608'
+  - concelho: '1609'
+  - concelho: '1610'
+channels:
+  - type: phone
+    number: '258911328'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: phone
+    number: '963409678'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: phone
+    number: '967353493'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: presencial
+    address: Avenida do Centro Cívico, Vila Praia de Âncora
+    postalCode: 4910-431
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    requiresAppointment: desconhecido
+howToAccess:
+  - O apoio é grátis e confidencial.
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Em perigo imediato, liga 112.
+cost: gratuito
+emergency: false
+available24h: false
+addressIsPublic: true
+sources:
+  - url: https://cscvpa.pt/index.php/servicos/apoio-a-comunidade/centro-de-atendimento-a-vitimas-de-violencia-domestica/
+    title: Centro Social e Cultural de Vila Praia de Âncora — Centro de Atendimento a Vítimas de Violência Doméstica
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: Verified 2026-12-15 on the official page. End of funding not found, so check again in January 2027.

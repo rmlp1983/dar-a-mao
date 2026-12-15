@@ -12,6 +12,14 @@ scope: concelhio
 locations:
   - concelho: '1610'
 channels:
+  - type: phone
+    number: '251708072'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '927480752'
+    free: false
+    hours: desconhecido
   - type: email
     address: claim@cm-vncerveira.pt
   - type: presencial
@@ -20,7 +28,8 @@ channels:
     hours: desconhecido
     requiresAppointment: desconhecido
 howToAccess:
-  - Escreve por email antes de ir, para saber o horário e se precisas de marcação.
+  - 'O atendimento é à segunda-feira, das 09:00 às 12:30 e das 13:30 às 16:30, no Centro Coordenador de Transportes (1.º piso).'
+  - 'Marca antes de ir, por telefone ou por email.'
 cost: desconhecido
 emergency: false
 available24h: false
@@ -28,10 +37,13 @@ sources:
   - url: https://aima.gov.pt/pt/claim
     title: AIMA — Centros Locais de Apoio à Integração de Migrantes (CLAIM)
     accessedAt: 2026-12-14
+  - url: https://www.cm-vncerveira.pt/pages/333
+    title: Município de Vila Nova de Cerveira — Contactos
+    accessedAt: 2026-12-15
 verification:
   status: verificado
   verifiedAt: 2026-12-14
   verifiedBy: rmlp
   method: site-oficial
   nextReviewBy: 2027-06-14
-notes: Generated 2026-12-14 from the AIMA CLAIM list (name, address, postal code, email exactly as listed). Municipality from the postal locality "Campos, Vila Nova de Cerveira" (not a municipality), resolved from the parts of the postal line, the parish table in the generator or the entity name. No phone or hours on the list.
+notes: Generated 2026-12-14 from the AIMA CLAIM list (name, address, postal code, email exactly as listed). Municipality from the postal locality "Campos, Vila Nova de Cerveira" (not a municipality), resolved from the parts of the postal line, the parish table in the generator or the entity name. Phone and opening days from the council page, read 2026-12-15.

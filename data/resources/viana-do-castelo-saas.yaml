@@ -1,0 +1,46 @@
+id: viana-do-castelo-saas
+name: Atendimento social de Viana do Castelo (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Viana do Castelo.
+provider:
+  name: Câmara Municipal de Viana do Castelo
+  type: autarquia
+  url: https://www.cm-viana-castelo.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1609'
+channels:
+  - type: phone
+    number: '258809300'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: cmviana@cm-viana-castelo.pt
+  - type: presencial
+    address: Câmara Municipal, Passeio das Mordomas da Romaria, Viana do Castelo
+    postalCode: 4904-877
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Pede para falar com a ação social.
+  - Cada zona do concelho tem a sua equipa. Pergunta onde és atendido.
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-viana-castelo.pt/areas-de-atividade/coesao-social/atendimento-e-acompanhamento-social
+    title: Município de Viana do Castelo — Atendimento e Acompanhamento Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No own contact on the page, so general council contacts.

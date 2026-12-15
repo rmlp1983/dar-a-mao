@@ -1,0 +1,41 @@
+id: ponte-de-lima-ajudas-tecnicas
+name: Banco de Ajudas Técnicas de Ponte de Lima
+shortDescription: Camas articuladas, cadeiras de rodas e colchões emprestados, grátis, em Ponte de Lima.
+provider:
+  name: Câmara Municipal de Ponte de Lima
+  type: autarquia
+  url: https://www.cm-pontedelima.pt/
+categories:
+  - idosos
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '1607'
+channels:
+  - type: phone
+    number: '258900400'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-pontedelima.pt
+howToAccess:
+  - Pede aos profissionais de saúde da tua zona, por exemplo no centro de saúde.
+  - É para pessoas com poucos rendimentos.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-pontedelima.pt/servicos/acao-social-e-educacao/acao-social/desenvolvimento-social/banco-de-ajudas-tecnicas
+    title: Município de Ponte de Lima — Banco de Ajudas Técnicas
+    accessedAt: 2026-12-15
+  - url: https://www.cm-pontedelima.pt/servicos/acao-social-e-educacao/acao-social/questoes-frequentes-faqs
+    title: Município de Ponte de Lima — Questões frequentes
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No own contact on the page, so general council contacts.

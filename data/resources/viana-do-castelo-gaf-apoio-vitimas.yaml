@@ -1,0 +1,93 @@
+id: viana-do-castelo-gaf-apoio-vitimas
+name: Núcleo de Atendimento a Vítimas de Violência Doméstica do GAF
+shortDescription: Apoio social, jurídico e psicológico a vítimas de violência doméstica, no distrito de Viana do Castelo.
+provider:
+  name: GAF — Gabinete de Atendimento à Família
+  type: ipss
+  url: https://www.gaf.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '1601'
+  - concelho: '1602'
+  - concelho: '1603'
+  - concelho: '1604'
+  - concelho: '1605'
+  - concelho: '1606'
+  - concelho: '1607'
+  - concelho: '1608'
+  - concelho: '1609'
+  - concelho: '1610'
+channels:
+  - type: phone
+    number: '258829138'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 18:00
+  - type: email
+    address: geral@gaf.pt
+  - type: presencial
+    address: Rua da Bandeira, n.º 342, Viana do Castelo
+    postalCode: 4900-561
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 18:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - O apoio é confidencial.
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+addressIsPublic: true
+sources:
+  - url: https://www.gaf.pt/pt/navvd
+    title: GAF — Núcleo de Atendimento a Vítimas de Violência Doméstica
+    accessedAt: 2026-12-15
+  - url: https://www.gaf.pt/pt/contactos
+    title: GAF — Contactos
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: Verified 2026-12-15 on the official page. End of funding not found, so check again in January 2027.

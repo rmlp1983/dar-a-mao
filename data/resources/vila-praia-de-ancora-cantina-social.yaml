@@ -1,0 +1,43 @@
+id: vila-praia-de-ancora-cantina-social
+name: Cantina Social de Vila Praia de Âncora
+shortDescription: Almoço e jantar, todos os dias, para pessoas e famílias em dificuldade.
+provider:
+  name: Centro Social e Cultural de Vila Praia de Âncora
+  type: ipss
+  url: https://cscvpa.pt/
+categories:
+  - alimentacao
+topics:
+  - cantinas-sociais
+scope: concelhio
+locations:
+  - concelho: '1602'
+channels:
+  - type: phone
+    number: '258911328'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '961779428'
+    free: false
+    hours: desconhecido
+howToAccess:
+  - Tens de te inscrever antes, com documentos de identificação, rendimentos e despesas.
+  - As refeições são das 12:00 às 12:15 e das 19:00 às 19:15, na Avenida do Centro Cívico.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cscvpa.pt/index.php/servicos/apoio-a-comunidade/cantina-social/
+    title: Centro Social e Cultural de Vila Praia de Âncora — Cantina Social
+    accessedAt: 2026-12-15
+  - url: https://cscvpa.pt/index.php/contactos/
+    title: Centro Social e Cultural de Vila Praia de Âncora — Contactos
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The page has no date, so the source does not prove how recent the hours are.

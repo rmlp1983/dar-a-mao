@@ -1,0 +1,57 @@
+id: caminha-saas
+name: Atendimento social de Caminha (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Caminha.
+provider:
+  name: Câmara Municipal de Caminha
+  type: autarquia
+  url: https://www.cm-caminha.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1602'
+channels:
+  - type: phone
+    number: '258710300'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: acaosocial@cm-caminha.pt
+  - type: presencial
+    address: Câmara Municipal, Largo Calouste Gulbenkian, Caminha
+    postalCode: 4910-113
+    hours:
+      periods:
+        - days:
+            - we
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - we
+          opens: 14:00
+          closes: 17:00
+    requiresAppointment: true
+howToAccess:
+  - Tens de marcar antes de ir.
+  - À quinta-feira, o atendimento é em Vila Praia de Âncora, na Rua 31 de Janeiro (Centro Coordenador de Transportes), das 09:00 às 13:00 e das 14:00 às 17:00.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-caminha.pt/viver/servicos-municipais/coesao-social/programas-de-apoio-e-acompanhamento-social/servico-de-atendimento-e-acompanhamento-social-saas
+    title: Município de Caminha — SAAS
+    accessedAt: 2026-12-15
+  - url: https://www.cm-caminha.pt/viver/servicos-municipais/coesao-social/programas-de-apoio-e-acompanhamento-social/programa-abem-rede-solidaria-do-medicamento
+    title: Município de Caminha — Programa abem
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The SAAS page gives contacts under staff names, so the council social service contacts are used.

@@ -1,0 +1,42 @@
+id: vila-praia-de-ancora-apoio-criancas-vitimas
+name: Apoio psicológico a crianças e jovens vítimas de violência doméstica — Vila Praia de Âncora
+shortDescription: Apoio psicológico a crianças e jovens vítimas de violência doméstica, a partir de Vila Praia de Âncora.
+provider:
+  name: Centro Social e Cultural de Vila Praia de Âncora
+  type: ipss
+  url: https://cscvpa.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '1602'
+channels:
+  - type: phone
+    number: '914046542'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '914046857'
+    free: false
+    hours: desconhecido
+howToAccess:
+  - Telefona, para saberes onde e quando te podem atender.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cscvpa.pt/index.php/servicos/apoio-a-comunidade/projetos/recomecar-perto/
+    title: Centro Social e Cultural de Vila Praia de Âncora — Recomeçar+Perto
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: Verified 2026-12-15 on the official page. Funded by the Pessoas 2030 programme, end date not found, so check again in January 2027.

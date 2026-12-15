@@ -1,0 +1,34 @@
+id: ponte-de-lima-loja-social
+name: Loja Social de Ponte de Lima
+shortDescription: Loja solidária para pessoas e famílias em dificuldade, em Ponte de Lima.
+provider:
+  name: Conferência de S. Vicente de Paulo «Beato Francisco Pacheco»
+  type: outro
+categories:
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '1607'
+channels:
+  - type: phone
+    number: '258900400'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+howToAccess:
+  - Abre à segunda e à quinta-feira, das 14:00 às 17:00.
+  - Telefona para a Câmara, para saberes onde fica e como pedir ajuda.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-pontedelima.pt/servicos/acao-social-e-educacao/acao-social/loja-social
+    title: Município de Ponte de Lima — Loja Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The page has only the opening hours and the council contacts.

@@ -28,6 +28,7 @@ Para retomar o trabalho no dia seguinte. Atualizar este ficheiro no fim de cada 
 | Distrito de Viseu             |         43 | sites de 23 das 24 câmaras; NAVVD; Cáritas de Lamego; mais 3 CLAIM com telefone                  |
 | Distrito de Vila Real         |         35 | sites das 14 câmaras; Ministério Público (contactos da RIVD); Cáritas de Vila Real               |
 | Distrito de Bragança          |         32 | sites das 12 câmaras; ASMAB (apoio a vítimas, refeitório); Cáritas de Bragança-Miranda           |
+| Distrito de Viana do Castelo  |         32 | sites das 10 câmaras; GAF; Centro Social e Cultural de Vila Praia de Âncora                      |
 | Serviços de emprego (IEFP)    |         82 | iefp.pt, uma página por serviço                                                                  |
 | GIP (continente)              |        300 | listas do IEFP, uma por região; com os 31 anteriores são os 331 das listas                       |
 
@@ -175,15 +176,27 @@ primeira utilização). Ver ADR 003, secção "Cartões locais num ficheiro à p
     - Radar Social e CLDS (vários concelhos): ficaram de fora, por serem projetos temporários.
     - CLAIM de Alfândega da Fé, Carrazeda de Ansiães e Macedo de Cavaleiros: continuam só com email e
       morada.
-15. **Depois, distrito a distrito**, nas páginas de cada câmara, como na Área Metropolitana do Porto:
+15. **Distrito de Viana do Castelo: feito**, com falhas conhecidas:
+    - Melgaço, Paredes de Coura, Ponte de Lima e Viana do Castelo: a ação social só tem o contacto
+      geral da câmara. Em Caminha, os telefones diretos estão no nome de técnicas: ficou o geral.
+    - Apoio a vítimas: os 3 registos (GAF e Centro Social e Cultural de Vila Praia de Âncora) não dizem
+      até quando há financiamento: **confirmar em janeiro de 2027**.
+    - Comunidade de Inserção do GAF: ficou de fora, por ser alojamento a que só se chega encaminhado
+      por outro serviço.
+    - Loja Social de Ponte de Lima: sem morada nem telefone próprios no site.
+    - Cantina Social de Vila Praia de Âncora: a página não tem data. Confirmar o horário por telefone.
+    - Banco de Ajudas Técnicas de Vila Praia de Âncora: página vazia.
+    - Radar Social e CLDS (vários concelhos): ficaram de fora, por serem projetos temporários.
+    - CLAIM da Cáritas de Viana do Castelo: continua só com email e morada.
+16. **Depois, distrito a distrito**, nas páginas de cada câmara, como na Área Metropolitana do Porto:
     ação social/SAAS, CPCJ, GIP, apoio alimentar. Os ficheiros em `data/_a-recolher/` são modelos
     do que procurar em cada concelho.
-16. **Depois de 31/12/2026**: pôr o guia do RSI como `desatualizado`; rever as tarifas sociais da
+17. **Depois de 31/12/2026**: pôr o guia do RSI como `desatualizado`; rever as tarifas sociais da
     água e o aviso do subsídio social de desemprego.
-17. **15/01/2027**: rever o guia da PSU (página do serviço, canal de pedido, documentos).
-18. **15/03/2027**: rever todos os GIP. As autorizações atuais acabam até 30/06/2027 e o IEFP está a
+18. **15/01/2027**: rever o guia da PSU (página do serviço, canal de pedido, documentos).
+19. **15/03/2027**: rever todos os GIP. As autorizações atuais acabam até 30/06/2027 e o IEFP está a
     escolher uma nova rede (candidaturas de 19/11 a 18/12/2026). Moradas e contactos podem mudar.
-19. **Só quando o dono do projeto disser**: deploy na Vercel, registo de dar-a-mao.pt, testes manuais
+20. **Só quando o dono do projeto disser**: deploy na Vercel, registo de dar-a-mao.pt, testes manuais
     com leitores de ecrã e pessoas reais (`docs/deploy-vercel.md`, `docs/testes-manuais.md`).
 
 ## A vigiar: tamanho dos ficheiros

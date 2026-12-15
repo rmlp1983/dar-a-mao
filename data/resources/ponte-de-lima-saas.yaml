@@ -1,0 +1,46 @@
+id: ponte-de-lima-saas
+name: Atendimento social de Ponte de Lima (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Ponte de Lima.
+provider:
+  name: Câmara Municipal de Ponte de Lima
+  type: autarquia
+  url: https://www.cm-pontedelima.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1607'
+channels:
+  - type: phone
+    number: '258900400'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-pontedelima.pt
+  - type: presencial
+    address: Câmara Municipal, Praça da Rainha, n.º 20, Ponte de Lima
+    postalCode: 4990-062
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Pede para falar com a ação social.
+  - Pode haver ajuda para medicamentos, renda, água e luz.
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-pontedelima.pt/servicos/acao-social-e-educacao/acao-social/rede-social/servico-de-atendimento-e-acompanhamento-social
+    title: Município de Ponte de Lima — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No own contact on the page, so general council contacts.

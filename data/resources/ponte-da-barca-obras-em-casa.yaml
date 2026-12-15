@@ -1,0 +1,53 @@
+id: ponte-da-barca-obras-em-casa
+name: Apoio a obras em casa em Ponte da Barca
+shortDescription: Ajuda para reparar casas em mau estado de famílias com poucos rendimentos, em Ponte da Barca.
+provider:
+  name: Câmara Municipal de Ponte da Barca
+  type: autarquia
+  url: https://www.cmpb.pt/
+categories:
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1606'
+channels:
+  - type: phone
+    number: '258488272'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+howToAccess:
+  - Telefona para a ação social da Câmara, para saberes se tens direito.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cmpb.pt/servicos-e-informacoes/acao-social-e-apoio-a-familia/acao-social/apoio-a-habitacao/estratos-sociais-desfavorecidos
+    title: Município de Ponte da Barca — Apoio à Habitação Degradada
+    accessedAt: 2026-12-15
+  - url: https://www.cmpb.pt/servicos-e-informacoes/acao-social-e-apoio-a-familia/acao-social/gabinete-de-acao-social
+    title: Município de Ponte da Barca — Gabinete de Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The contacts are those of the council social service.
