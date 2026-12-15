@@ -1,0 +1,43 @@
+id: pedrogao-grande-saas
+name: Atendimento social de Pedrógão Grande (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Pedrógão Grande.
+provider:
+  name: Câmara Municipal de Pedrógão Grande
+  type: autarquia
+  url: https://www.cm-pedrogaogrande.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1013'
+channels:
+  - type: phone
+    number: '236480150'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: radarsocial@cm-pedrogaogrande.pt
+howToAccess:
+  - O atendimento é de segunda a quinta-feira, das 09:00 às 12:30 e das 14:00 às 16:30.
+  - Marca antes de ir, se puderes.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-pedrogaogrande.pt/viver/acao-social-e-saude/servico-de-atendimento-e-acompanhamento-social-saas/horario-de-funcionamento
+    title: Município de Pedrógão Grande — SAAS, horário
+    accessedAt: 2026-12-15
+  - url: https://www.cm-pedrogaogrande.pt/viver/acao-social-e-saude/radar-social
+    title: Município de Pedrógão Grande — Radar Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

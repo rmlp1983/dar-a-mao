@@ -1,0 +1,59 @@
+id: ansiao-apoio-vitimas
+name: Gabinete de Apoio às Vítimas de Violência Doméstica de Ansião (GAV)
+shortDescription: Apoio social, psicológico e jurídico a vítimas de violência doméstica, em Ansião.
+provider:
+  name: Câmara Municipal de Ansião
+  type: autarquia
+  url: https://www.cm-ansiao.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '1003'
+channels:
+  - type: phone
+    number: '917891729'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: email
+    address: gasocial@cm-ansiao.pt
+howToAccess:
+  - O apoio é confidencial.
+  - O atendimento é na Rua Combatentes da Grande Guerra, n.º 32, em Ansião.
+  - Em perigo imediato, liga 112.
+cost: gratuito
+emergency: false
+available24h: false
+addressIsPublic: true
+sources:
+  - url: https://www.cm-ansiao.pt/municipes/areas-de-atividade/acao-social/poi/gav-gabinete-de-apoio-as-vitimas-de-violencia-domestica-de-ansiao
+    title: Município de Ansião — GAV
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

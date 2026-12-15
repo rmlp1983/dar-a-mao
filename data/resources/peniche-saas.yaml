@@ -1,0 +1,80 @@
+id: peniche-saas
+name: Atendimento social de Peniche (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Peniche.
+provider:
+  name: Câmara Municipal de Peniche
+  type: autarquia
+  url: https://www.cm-peniche.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1014'
+channels:
+  - type: phone
+    number: '262780112'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 16:00
+  - type: email
+    address: saas.peniche@cm-peniche.pt
+  - type: presencial
+    address: Antiga Cooperativa dos Pescadores, Rua Marquês de Pombal, n.º 21, Peniche
+    postalCode: 2520-476
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 16:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-peniche.pt/viver/desenvolvimento-social/gabinetes-e-comissoes-de-apoio/servico-de-atendimento-e-acompanhamento-social-saas
+    title: Município de Peniche — SAAS
+    accessedAt: 2026-12-15
+  - url: https://www.cm-peniche.pt/viver/desenvolvimento-social/gabinetes-e-comissoes-de-apoio/claim-centro-local-de-apoio-ao-migrante
+    title: Município de Peniche — morada do Setor de Intervenção Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

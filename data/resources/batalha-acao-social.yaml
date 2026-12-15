@@ -1,0 +1,46 @@
+id: batalha-acao-social
+name: Ação social da Batalha
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho da Batalha.
+provider:
+  name: Câmara Municipal da Batalha
+  type: autarquia
+  url: https://www.cm-batalha.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1004'
+channels:
+  - type: phone
+    number: '961385570'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: redesocial@cm-batalha.pt
+  - type: presencial
+    address: Câmara Municipal, Rua Infante D. Fernando, Batalha
+    postalCode: 2440-118
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-batalha.pt/areas-de-intervencao/acao-e-apoio-social/programas-de-intervencao-social/comparticipacao-de-medicamentos
+    title: Município da Batalha — contactos do Gabinete de Desenvolvimento Social
+    accessedAt: 2026-12-15
+  - url: https://www.cm-batalha.pt/areas-de-intervencao/acao-e-apoio-social/rede-social
+    title: Município da Batalha — Rede Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

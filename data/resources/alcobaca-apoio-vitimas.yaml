@@ -1,0 +1,41 @@
+id: alcobaca-apoio-vitimas
+name: Gabinete de Apoio a Vítimas de Violência Doméstica de Alcobaça
+shortDescription: Apoio a vítimas de violência doméstica, no concelho de Alcobaça.
+provider:
+  name: Câmara Municipal de Alcobaça
+  type: autarquia
+  url: https://cm-alcobaca.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '1001'
+channels:
+  - type: email
+    address: gavvd.alcobaca@cm-alcobaca.pt
+  - type: phone
+    number: '262580899'
+    free: false
+    hours: desconhecido
+    label: Ação social da Câmara
+howToAccess:
+  - Escreve ou telefona para marcar.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-alcobaca.pt/50109/contactos
+    title: Município de Alcobaça — Contactos
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

@@ -1,0 +1,41 @@
+id: figueiro-dos-vinhos-acao-social
+name: Ação social de Figueiró dos Vinhos
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Figueiró dos Vinhos.
+provider:
+  name: Câmara Municipal de Figueiró dos Vinhos
+  type: autarquia
+  url: https://www.cm-figueirodosvinhos.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1008'
+channels:
+  - type: phone
+    number: '236552315'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '913900554'
+    free: false
+    hours: desconhecido
+howToAccess:
+  - O atendimento é na antiga Escola Primária n.º 2, Avenida José Malhoa, em Figueiró dos Vinhos.
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-figueirodosvinhos.pt/index.php/viver/acao-social
+    title: Município de Figueiró dos Vinhos — Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: 'Verified 2026-12-15 on the official page. Radar Social left out: the page says the project was due to end on 2026-03-31.'

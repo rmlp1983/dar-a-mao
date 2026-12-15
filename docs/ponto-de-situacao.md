@@ -21,6 +21,7 @@ Para retomar o trabalho no dia seguinte. Atualizar este ficheiro no fim de cada 
 | Interior do distrito do Porto |         19 | sites de 5 das 7 câmaras; rede Unidas da CIM do Tâmega e Sousa                          |
 | Distrito de Aveiro            |         30 | sites de 15 das 19 câmaras; mais 5 CLAIM que já existiam ganharam telefone              |
 | Distrito de Coimbra           |         28 | sites de 16 das 17 câmaras; guia da CIM da Região de Coimbra; mais 4 CLAIM com telefone |
+| Distrito de Leiria            |         33 | sites das 16 câmaras; Associação Mulher Século XXI; APEPI; mais 5 CLAIM com telefone    |
 | Serviços de emprego (IEFP)    |         82 | iefp.pt, uma página por serviço                                                         |
 | GIP (continente)              |        300 | listas do IEFP, uma por região; com os 31 anteriores são os 331 das listas              |
 
@@ -92,15 +93,22 @@ primeira utilização). Ver ADR 003, secção "Cartões locais num ficheiro à p
    - Miranda do Corvo, Oliveira do Hospital e Tábua: os sites não têm página do SAAS; ficou a ação social.
    - Cantanhede: a lista de contactos é de 2020; o telefone também está no rodapé atual do site.
    - Lousã: o email do SAAS na página tem um "ç" e pode estar errado; ficou de fora.
-8. **Depois, distrito a distrito**, nas páginas de cada câmara, como na Área Metropolitana do Porto:
+8. **Distrito de Leiria: feito**, com falhas conhecidas:
+   - Castanheira de Pera e Marinha Grande: só há o contacto geral da câmara.
+   - Pedrógão Grande: o SAAS só tem horário; o telefone é o geral da câmara.
+   - Caldas da Rainha: o site não tem página do gabinete de apoio à vítima.
+   - Alcobaça: sem página do SAAS; ficou a ação social, com os contactos da lista geral.
+   - Figueiró dos Vinhos: o Radar Social ficou de fora, porque a página diz que acabava em 31/03/2026.
+   - CLAIM de Alcobaça, Castanheira de Pera, Marinha Grande e Pombal: continuam só com email.
+9. **Depois, distrito a distrito**, nas páginas de cada câmara, como na Área Metropolitana do Porto:
    ação social/SAAS, CPCJ, GIP, apoio alimentar. Os ficheiros em `data/_a-recolher/` são modelos
    do que procurar em cada concelho.
-9. **Depois de 31/12/2026**: pôr o guia do RSI como `desatualizado`; rever as tarifas sociais da
-   água e o aviso do subsídio social de desemprego.
-10. **15/01/2027**: rever o guia da PSU (página do serviço, canal de pedido, documentos).
-11. **15/03/2027**: rever todos os GIP. As autorizações atuais acabam até 30/06/2027 e o IEFP está a
+10. **Depois de 31/12/2026**: pôr o guia do RSI como `desatualizado`; rever as tarifas sociais da
+    água e o aviso do subsídio social de desemprego.
+11. **15/01/2027**: rever o guia da PSU (página do serviço, canal de pedido, documentos).
+12. **15/03/2027**: rever todos os GIP. As autorizações atuais acabam até 30/06/2027 e o IEFP está a
     escolher uma nova rede (candidaturas de 19/11 a 18/12/2026). Moradas e contactos podem mudar.
-12. **Só quando o dono do projeto disser**: deploy na Vercel, registo de dar-a-mao.pt, testes manuais
+13. **Só quando o dono do projeto disser**: deploy na Vercel, registo de dar-a-mao.pt, testes manuais
     com leitores de ecrã e pessoas reais (`docs/deploy-vercel.md`, `docs/testes-manuais.md`).
 
 ## A vigiar: tamanho dos ficheiros

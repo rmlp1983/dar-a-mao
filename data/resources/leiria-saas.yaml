@@ -1,0 +1,73 @@
+id: leiria-saas
+name: Atendimento social de Leiria (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Leiria.
+provider:
+  name: Câmara Municipal de Leiria
+  type: autarquia
+  url: https://www.cm-leiria.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1009'
+channels:
+  - type: phone
+    number: '244872300'
+    free: false
+    hours: desconhecido
+    label: Leiria, Pousos, Barreira e Cortes
+  - type: phone
+    number: '244033432'
+    free: false
+    hours: desconhecido
+    label: Marrazes e Barosa
+  - type: phone
+    number: '964588856'
+    free: false
+    hours: desconhecido
+    label: Arrabal, Azoia, Caranguejeira, Colmeias e Memória
+  - type: phone
+    number: '964588854'
+    free: false
+    hours: desconhecido
+    label: Bidoeira de Cima, Maceira, Santa Catarina da Serra e Chainça
+  - type: phone
+    number: '964588849'
+    free: false
+    hours: desconhecido
+    label: Parceiros, Santa Eufémia e Boa Vista
+  - type: phone
+    number: '926278899'
+    free: false
+    hours: desconhecido
+    label: Amor, Milagres, Ortigosa, Regueira de Pontes e Souto da Carpalhosa
+  - type: phone
+    number: '967777369'
+    free: false
+    hours: desconhecido
+    label: Bajouca, Carreira, Coimbrão, Monte Real, Carvide e Monte Redondo
+  - type: email
+    address: saas@cm-leiria.pt
+howToAccess:
+  - Telefona para o número da tua freguesia.
+  - 'O atendimento é perto de ti, em dias certos: pergunta o dia e o local.'
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-leiria.pt/areas-de-atividade/desenvolvimento-social/atendimento-de-proximidade
+    title: Município de Leiria — Atendimento de Proximidade
+    accessedAt: 2026-12-15
+  - url: https://www.cm-leiria.pt/cmleiria/uploads/writer_file/document/12347/20260102_contactos_saas.pdf
+    title: Município de Leiria — Equipas do SAAS (janeiro de 2026)
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The list also has mobiles for each Leiria, Marrazes and Barosa area; only the team landlines were kept there.

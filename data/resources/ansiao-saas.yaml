@@ -1,0 +1,123 @@
+id: ansiao-saas
+name: Atendimento social de Ansião (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Ansião.
+provider:
+  name: Câmara Municipal de Ansião
+  type: autarquia
+  url: https://www.cm-ansiao.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1003'
+channels:
+  - type: phone
+    number: '236095905'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+  - type: phone
+    number: '913620189'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+  - type: phone
+    number: '910370886'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+    label: Radar Social
+  - type: email
+    address: saas@cm-ansiao.pt
+  - type: presencial
+    address: Rua Combatentes da Grande Guerra, n.º 42, Ansião
+    postalCode: 3240-133
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-ansiao.pt/municipes/areas-de-atividade/acao-social/poi/servico-de-atendimento-e-de-acompanhamento-social-saas
+    title: Município de Ansião — SAAS
+    accessedAt: 2026-12-15
+  - url: https://www.cm-ansiao.pt/municipes/areas-de-atividade/acao-social/poi/radar-social
+    title: Município de Ansião — Radar Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

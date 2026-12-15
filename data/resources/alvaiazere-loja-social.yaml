@@ -1,0 +1,43 @@
+id: alvaiazere-loja-social
+name: Loja de Apoio Social de Alvaiázere (LASA)
+shortDescription: Alimentos, roupa, material escolar e outros bens para famílias em dificuldade, em Alvaiázere.
+provider:
+  name: Câmara Municipal de Alvaiázere
+  type: autarquia
+  url: https://www.cm-alvaiazere.pt/
+categories:
+  - dinheiro
+  - alimentacao
+scope: concelhio
+locations:
+  - concelho: '1002'
+channels:
+  - type: phone
+    number: '236650622'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '915698668'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: acao.social@cm-alvaiazere.pt
+howToAccess:
+  - Telefona para o Gabinete de Ação Social da Câmara, para saberes como pedir ajuda.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-alvaiazere.pt/viver/acao-social-e-saude/apoios-sociais-e-solidariedade/lasa-loja-de-apoio-social
+    title: Município de Alvaiázere — LASA
+    accessedAt: 2026-12-15
+  - url: https://www.cm-alvaiazere.pt/viver/acao-social-e-saude/apoios-sociais-e-solidariedade/banco-de-voluntariado
+    title: Município de Alvaiázere — contactos do Gabinete de Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

@@ -1,0 +1,49 @@
+id: ansiao-protecao-idosos
+name: Comissão de Proteção de Idosos de Ansião (CPIA)
+shortDescription: Ajuda a pessoas idosas isoladas, sozinhas ou vítimas de maus tratos, em Ansião.
+provider:
+  name: Câmara Municipal de Ansião
+  type: autarquia
+  url: https://www.cm-ansiao.pt/
+categories:
+  - idosos
+  - protecao
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '1003'
+channels:
+  - type: phone
+    number: '917891729'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:30
+  - type: email
+    address: gasocial@cm-ansiao.pt
+howToAccess:
+  - O atendimento é na Rua Combatentes da Grande Guerra, n.º 32, em Ansião.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+addressIsPublic: true
+sources:
+  - url: https://www.cm-ansiao.pt/municipes/areas-de-atividade/acao-social/poi/protecao-de-idosos-de-ansiao-cpia
+    title: Município de Ansião — CPIA
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

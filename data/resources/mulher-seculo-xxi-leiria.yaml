@@ -1,0 +1,149 @@
+id: mulher-seculo-xxi-leiria
+name: Centro de Atendimento às Vítimas de Violência Doméstica do Distrito de Leiria
+shortDescription: Apoio a vítimas de violência doméstica, em todo o distrito de Leiria.
+provider:
+  name: Associação Mulher Século XXI
+  type: ong
+  url: https://www.ams21.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '1001'
+  - concelho: '1002'
+  - concelho: '1003'
+  - concelho: '1004'
+  - concelho: '1005'
+  - concelho: '1006'
+  - concelho: '1007'
+  - concelho: '1008'
+  - concelho: '1009'
+  - concelho: '1010'
+  - concelho: '1011'
+  - concelho: '1012'
+  - concelho: '1013'
+  - concelho: '1014'
+  - concelho: '1015'
+  - concelho: '1016'
+channels:
+  - type: phone
+    number: '244821728'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:30
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 18:00
+  - type: phone
+    number: '964854462'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:30
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 18:00
+  - type: phone
+    number: '910908368'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:30
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 18:00
+  - type: phone
+    number: '800210340'
+    free: true
+    hours: desconhecido
+    label: Linha de Apoio à Vítima Idosa
+  - type: email
+    address: geral@mulherseculoxxi.com
+  - type: presencial
+    address: Largo Rainha Santa Isabel, n.º 1, r/c direito, Leiria
+    postalCode: 2410-165
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:30
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 18:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir.
+  - Também há apoio psicológico para crianças e jovens dos 4 aos 18 anos.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+addressIsPublic: true
+sources:
+  - url: https://www.ams21.pt/contactos
+    title: Associação Mulher Século XXI — Contactos
+    accessedAt: 2026-12-15
+  - url: https://www.ams21.pt/apoio-e-protecao
+    title: Associação Mulher Século XXI — Apoio e Proteção
+    accessedAt: 2026-12-15
+  - url: https://www.cig.gov.pt/ong/mulher-seculo-xxi-associacao-de-desenvolvimento-e-apoio-as-mulheres/
+    title: CIG — Associação Mulher Século XXI
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: 'Verified 2026-12-15 on the official page. Postal code from the CIG page: the association page shows it with a digit missing.'

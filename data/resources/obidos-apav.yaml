@@ -1,0 +1,56 @@
+id: obidos-apav
+name: Gabinete de Apoio à Vítima de Óbidos (APAV)
+shortDescription: Apoio emocional, jurídico, psicológico e social a vítimas de crime, em Óbidos.
+provider:
+  name: APAV — Associação Portuguesa de Apoio à Vítima
+  type: ong
+  url: https://apav.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '1012'
+channels:
+  - type: phone
+    number: '966420143'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: apav.obidos@apav.pt
+  - type: presencial
+    address: Rua da Raposeira, n.º 6, Óbidos
+    postalCode: 2510-115
+    hours:
+      periods:
+        - days:
+            - tu
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - tu
+          opens: 14:00
+          closes: 17:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - O apoio é confidencial.
+  - Nos outros dias, o apoio é por telefone ou online.
+  - Em perigo imediato, liga 112.
+cost: gratuito
+emergency: false
+available24h: false
+addressIsPublic: true
+sources:
+  - url: https://www.cm-obidos.pt/viver/comunidade-e-inclusao/coesao-social/atendimento-social-e-cidadania/apoios-aos-municipes
+    title: Município de Óbidos — Apoio aos Munícipes
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

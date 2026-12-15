@@ -1,0 +1,53 @@
+id: pombal-teleassistencia
+name: Teleassistência de Pombal
+shortDescription: Aparelho com botão de emergência para pessoas idosas isoladas ou dependentes, em Pombal.
+provider:
+  name: Câmara Municipal de Pombal
+  type: autarquia
+  url: https://www.cm-pombal.pt/
+categories:
+  - idosos
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '1015'
+channels:
+  - type: phone
+    number: '236210519'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 16:30
+howToAccess:
+  - É para quem tem 65 anos ou mais e vive no concelho.
+  - 'Há um limite de rendimento: pergunta qual é.'
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-pombal.pt/servicos/desenvolvimento-social-e-saude/gabinetes-e-programas-de-apoio/teleassistencia-domiciliaria
+    title: Município de Pombal — Teleassistência Domiciliária
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.
