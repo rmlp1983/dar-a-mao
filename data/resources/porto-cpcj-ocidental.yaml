@@ -1,0 +1,51 @@
+id: porto-cpcj-ocidental
+name: CPCJ de Porto Ocidental
+shortDescription: Comissão que protege crianças e jovens em perigo. Podes contactá-la se uma criança está em risco.
+description: A Comissão de Proteção de Crianças e Jovens intervém quando uma criança ou jovem está em perigo. Qualquer pessoa pode comunicar uma situação. Se o perigo for imediato, liga 112.
+provider:
+  name: Comissão de Proteção de Crianças e Jovens de Porto Ocidental
+  type: publico
+categories:
+  - familia
+  - protecao
+topics:
+  - criancas-perigo
+audiences:
+  - criancas
+  - jovens
+scope: concelhio
+locations:
+  - concelho: '1312'
+channels:
+  - type: phone
+    number: '226198080'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: cpcj.portoocidental@cnpdpcj.pt
+  - type: presencial
+    address: Rua dos Manjericos, 45
+    postalCode: 4000-800
+    geo:
+      lat: 41.14465
+      lon: -8.6012
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Liga ou escreve antes de ir, para saber o horário.
+  - Porto tem várias comissões. Se não souberes qual é a tua, contacta uma delas e pergunta.
+cost: desconhecido
+emergency: false
+available24h: false
+addressIsPublic: true
+sources:
+  - url: https://www.cndcj.gov.pt/onde-estao
+    title: Comissão Nacional dos Direitos das Crianças e Jovens — Onde estão as CPCJ
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Generated 2026-12-15 from the official CNDCJ map of CPCJs (name, address, phone, email). No hours on the map. Address published by the official source. The map does not say which freguesias each commission covers, so all list the whole concelho.

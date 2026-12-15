@@ -1,0 +1,50 @@
+id: olhao-cpcj
+name: CPCJ de Olhão
+shortDescription: Comissão que protege crianças e jovens em perigo. Podes contactá-la se uma criança está em risco.
+description: A Comissão de Proteção de Crianças e Jovens intervém quando uma criança ou jovem está em perigo. Qualquer pessoa pode comunicar uma situação. Se o perigo for imediato, liga 112.
+provider:
+  name: Comissão de Proteção de Crianças e Jovens de Olhão
+  type: publico
+categories:
+  - familia
+  - protecao
+topics:
+  - criancas-perigo
+audiences:
+  - criancas
+  - jovens
+scope: concelhio
+locations:
+  - concelho: '0810'
+channels:
+  - type: phone
+    number: '289700154'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: cpcj.olhao@cnpdpcj.pt
+  - type: presencial
+    address: Largo Sebastião Martins Mestre
+    postalCode: 8700-349
+    geo:
+      lat: 37.02504
+      lon: -7.84163
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Liga ou escreve antes de ir, para saber o horário.
+cost: desconhecido
+emergency: false
+available24h: false
+addressIsPublic: true
+sources:
+  - url: https://www.cndcj.gov.pt/onde-estao
+    title: Comissão Nacional dos Direitos das Crianças e Jovens — Onde estão as CPCJ
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Generated 2026-12-15 from the official CNDCJ map of CPCJs (name, address, phone, email). No hours on the map. Address published by the official source.
