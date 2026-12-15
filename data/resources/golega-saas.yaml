@@ -1,0 +1,69 @@
+id: golega-saas
+name: Atendimento social da Golegã (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho da Golegã.
+provider:
+  name: Câmara Municipal da Golegã
+  type: autarquia
+  url: https://www.cm-golega.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1412'
+channels:
+  - type: phone
+    number: '249979000'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '961570491'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: saas@cm-golega.pt
+  - type: presencial
+    address: Edifício Equuspolis, Rua D. João IV, Golegã
+    postalCode: 2150-169
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 16:00
+    requiresAppointment: true
+howToAccess:
+  - Marca antes de ir, por telefone ou por email.
+  - À segunda-feira também há atendimento na Azinhaga, das 10:00 às 12:30, e no Pombalinho, das 14:30 às 16:30.
+  - Se precisas de alimentos, pede também aqui.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-golega.pt/areas-de-atividade/accaosocial/servico-de-atendimento-e-acompanhamento-saas
+    title: Município da Golegã — SAAS
+    accessedAt: 2026-12-15
+  - url: https://www.cm-golega.pt/areas-de-atividade/accaosocial/apoios-alimentares
+    title: Município da Golegã — Apoios Alimentares
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

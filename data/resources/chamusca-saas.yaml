@@ -1,0 +1,56 @@
+id: chamusca-saas
+name: Atendimento social da Chamusca (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho da Chamusca.
+provider:
+  name: Câmara Municipal da Chamusca
+  type: autarquia
+  url: https://www.cm-chamusca.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1407'
+channels:
+  - type: phone
+    number: '800100116'
+    free: true
+    hours: desconhecido
+  - type: phone
+    number: '249769608'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '249769600'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: acao.social@cm-chamusca.pt
+  - type: presencial
+    address: Centro de Inclusão Social, Rua Sousa Girão, n.º 18, Chamusca
+    postalCode: 2140-141
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - À segunda e à quarta-feira, o atendimento é das 10:00 às 16:00.
+  - À terça, quinta e sexta-feira, é das 10:00 às 13:00 e das 14:00 às 16:00.
+  - Se precisas de alimentos, pede também aqui.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-chamusca.pt/areas-de-intervencao/acao-social/atendimento-integrado/apoios-sociais
+    title: Município da Chamusca — Apoios Sociais
+    accessedAt: 2026-12-15
+  - url: https://www.cm-chamusca.pt/areas-de-intervencao/acao-social/atendimento-integrado/apoios-sociais/programas-de-ajuda-alimentar
+    title: Município da Chamusca — Programas de Ajuda Alimentar
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

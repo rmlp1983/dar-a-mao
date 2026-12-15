@@ -1,0 +1,57 @@
+id: alcanena-apoio-vitimas
+name: Espaço M de Alcanena — apoio à vítima
+shortDescription: Apoio a vítimas de violência doméstica, em Alcanena.
+provider:
+  name: Câmara Municipal de Alcanena
+  type: autarquia
+  url: https://cm-alcanena.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '1402'
+channels:
+  - type: phone
+    number: '249891455'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '249101326'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:30
+  - type: email
+    address: espaco-m@cm-alcanena.pt
+howToAccess:
+  - O atendimento é à quarta-feira, das 09:00 às 12:30.
+  - Ao telefone, dizem-te onde podes ir.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-alcanena.pt/index.php/viver/acao-social/emiva
+    title: Município de Alcanena — Apoio à Vítima, Espaço M
+    accessedAt: 2026-12-15
+  - url: https://mediotejo.pt/images/2024/Flye_Maria_III_2.pdf
+    title: Comunidade Intermunicipal do Médio Tejo — contactos dos Espaços M
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

@@ -1,0 +1,82 @@
+id: santarem-apav
+name: Apoio à vítima de Santarém e da Lezíria do Tejo (APAV)
+shortDescription: Apoio a vítimas de crime e de violência, em Santarém e na região.
+provider:
+  name: APAV — Associação Portuguesa de Apoio à Vítima
+  type: ong
+  url: https://apav.pt/
+categories:
+  - protecao
+topics:
+  - vitimas-crime
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '1416'
+  - concelho: '1405'
+  - concelho: '1406'
+  - concelho: '1409'
+  - concelho: '1412'
+  - concelho: '1415'
+channels:
+  - type: phone
+    number: '243356505'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '961039168'
+    free: false
+    hours: desconhecido
+    label: Equipa móvel da Lezíria do Tejo
+  - type: phone
+    number: '969770931'
+    free: false
+    hours: desconhecido
+    label: Salvaterra de Magos
+  - type: email
+    address: apav.santarem@apav.pt
+  - type: email
+    address: emav.leziriatejo@apav.pt
+  - type: presencial
+    address: Antiga Escola Prática de Cavalaria, Praça do Município, Santarém
+    postalCode: 2005-245
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Marca antes de ir, por telefone ou por email.
+  - 'Coruche: segunda-feira, das 14:00 às 17:00. Cartaxo: terça-feira, das 09:00 às 12:30.'
+  - 'Golegã: quarta-feira, das 10:00 às 12:00.'
+  - 'Benavente: quinta-feira, das 14:00 às 17:00. Salvaterra de Magos: quinta-feira, das 09:30 às 12:30.'
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+addressIsPublic: true
+sources:
+  - url: https://www.cm-santarem.pt/servicos-municipais/acao-social-saude/atendimento
+    title: Município de Santarém — Atendimento
+    accessedAt: 2026-12-15
+  - url: https://www.cm-golega.pt/areas-de-atividade/accaosocial/associacao-portuguesa-de-apoio-a-vitima-apav
+    title: Município da Golegã — APAV
+    accessedAt: 2026-12-15
+  - url: https://www.cm-coruche.pt/atividade-municipal/acao-social/saude
+    title: Município de Coruche — APAV
+    accessedAt: 2026-12-15
+  - url: https://www.cm-cartaxo.pt/servicos-municipais/acao-social-e-apoio-ao-emprego/servicos-de-apoio/gabinete-de-apoio-a-vitima
+    title: Município do Cartaxo — Gabinete de Apoio à Vítima
+    accessedAt: 2026-12-15
+  - url: https://www.cm-salvaterrademagos.pt/servicos-municipais/accaosocial/gabinete-de-atendimento-e-apoio-a-vitima
+    title: Município de Salvaterra de Magos — Apoio à Vítima
+    accessedAt: 2026-12-15
+  - url: https://www.cm-benavente.pt/index.php/viver/acao-social/protocolos-e-parcerias/
+    title: Município de Benavente — Protocolos e Parcerias
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

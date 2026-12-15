@@ -1,0 +1,79 @@
+id: macao-apoio-vitimas
+name: Espaço M de Mação — apoio à vítima
+shortDescription: Apoio social, psicológico e jurídico a vítimas de violência doméstica, em Mação.
+provider:
+  name: Câmara Municipal de Mação
+  type: autarquia
+  url: https://www.cm-macao.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '1413'
+channels:
+  - type: phone
+    number: '241571541'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: phone
+    number: '927989019'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+howToAccess:
+  - Ao telefone, dizem-te onde podes ir.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://mediotejo.pt/images/2024/Flye_Maria_III_2.pdf
+    title: Comunidade Intermunicipal do Médio Tejo — contactos dos Espaços M
+    accessedAt: 2026-12-15
+  - url: https://mediotejo.pt/index.php/areas-de-intervencao/social/maria-iii-rap
+    title: Comunidade Intermunicipal do Médio Tejo — Maria III e RAP
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: 'Verified 2026-12-15 on the official page. Contacts from the regional flyer (2024). The project that funds it runs until 2026-12-31: check again in January 2027.'

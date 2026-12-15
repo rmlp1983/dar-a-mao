@@ -1,0 +1,47 @@
+id: macao-acao-social
+name: Ação social de Mação
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Mação.
+provider:
+  name: Câmara Municipal de Mação
+  type: autarquia
+  url: https://www.cm-macao.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1413'
+channels:
+  - type: phone
+    number: '241571541'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+  - type: email
+    address: sas@cm-macao.pt
+howToAccess:
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-macao.pt/index.php/servicos/acao-social/servico-de-accao-social
+    title: Município de Mação — Serviço de Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

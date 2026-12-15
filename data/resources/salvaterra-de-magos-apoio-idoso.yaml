@@ -1,0 +1,37 @@
+id: salvaterra-de-magos-apoio-idoso
+name: Equipa de Proteção ao Idoso de Salvaterra de Magos (EPI)
+shortDescription: Ajuda a pessoas com mais de 60 anos em risco, em Salvaterra de Magos.
+provider:
+  name: Câmara Municipal de Salvaterra de Magos
+  type: autarquia
+  url: https://www.cm-salvaterrademagos.pt/
+categories:
+  - idosos
+  - protecao
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '1415'
+channels:
+  - type: phone
+    number: '263509536'
+    free: false
+    hours: desconhecido
+howToAccess:
+  - Telefona para a ação social da Câmara.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-salvaterrademagos.pt/servicos-municipais/accaosocial/epi
+    title: Município de Salvaterra de Magos — Equipa de Proteção ao Idoso
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

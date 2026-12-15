@@ -1,0 +1,78 @@
+id: vila-nova-da-barquinha-apoio-vitimas
+name: Espaço M de Vila Nova da Barquinha — apoio à vítima
+shortDescription: Apoio a vítimas de violência doméstica, em Vila Nova da Barquinha.
+provider:
+  name: Câmara Municipal de Vila Nova da Barquinha
+  type: autarquia
+  url: https://www.cm-vnbarquinha.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '1420'
+channels:
+  - type: phone
+    number: '249720358'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: phone
+    number: '967333370'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: email
+    address: espacom.vnb@cm-vnbarquinha.pt
+howToAccess:
+  - Ao telefone, dizem-te onde podes ir.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-vnbarquinha.pt/index.php/servicos/acao-social/espaco-m
+    title: Município de Vila Nova da Barquinha — Espaço M
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

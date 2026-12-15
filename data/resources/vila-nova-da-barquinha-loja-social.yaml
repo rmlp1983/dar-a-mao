@@ -1,0 +1,42 @@
+id: vila-nova-da-barquinha-loja-social
+name: Loja Social de Vila Nova da Barquinha
+shortDescription: Roupa, alimentos, banho e lavagem de roupa para quem está em dificuldade, em V. N. da Barquinha.
+provider:
+  name: Câmara Municipal de Vila Nova da Barquinha
+  type: autarquia
+  url: https://www.cm-vnbarquinha.pt/
+categories:
+  - dinheiro
+  - alimentacao
+scope: concelhio
+locations:
+  - concelho: '1420'
+channels:
+  - type: phone
+    number: '249720358'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '967333370'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: a.social@cm-vnbarquinha.pt
+howToAccess:
+  - Na Moita do Norte, abre de terça a quinta-feira, das 09:00 às 12:30 e das 14:00 às 17:30.
+  - Na Praia do Ribatejo, abre à terça-feira, no mesmo horário, e à quarta-feira, das 09:00 às 12:30.
+  - Telefona antes, para saberes como pedir ajuda.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-vnbarquinha.pt/index.php/servicos/acao-social/loja-social
+    title: Município de Vila Nova da Barquinha — Loja Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

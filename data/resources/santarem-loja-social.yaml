@@ -1,0 +1,32 @@
+id: santarem-loja-social
+name: Loja Social de Santarém
+shortDescription: Roupa, artigos para a casa e brinquedos para famílias em dificuldade, em Santarém.
+provider:
+  name: RELIS — Fundação da Liberdade
+  type: ipss
+categories:
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '1416'
+channels:
+  - type: phone
+    number: '243304949'
+    free: false
+    hours: desconhecido
+howToAccess:
+  - Marca primeiro um atendimento. Depois encaminham-te para a loja.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-santarem.pt/servicos-municipais/acao-social-saude/acao-social/casa-solidaria
+    title: Município de Santarém — Loja Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

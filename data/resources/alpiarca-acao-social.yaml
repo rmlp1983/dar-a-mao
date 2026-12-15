@@ -1,0 +1,42 @@
+id: alpiarca-acao-social
+name: Ação social de Alpiarça
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Alpiarça.
+provider:
+  name: Câmara Municipal de Alpiarça
+  type: autarquia
+  url: https://www.cm-alpiarca.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1404'
+channels:
+  - type: phone
+    number: '800202868'
+    free: true
+    hours: desconhecido
+    label: Linha verde da Câmara
+  - type: phone
+    number: '243559100'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+howToAccess:
+  - Telefona para a Câmara e pede para falar com a ação social.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-alpiarca.pt/areas-de-atividade/acao-social
+    title: Município de Alpiarça — Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Only the general council numbers are published; Radar Social ended on 2026-03-31.

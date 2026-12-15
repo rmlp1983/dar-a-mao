@@ -1,0 +1,80 @@
+id: torres-novas-apoio-vitimas
+name: Espaço M de Torres Novas — apoio à vítima
+shortDescription: Apoio a vítimas de violência doméstica, em Torres Novas.
+provider:
+  name: Câmara Municipal de Torres Novas
+  type: autarquia
+  url: https://cm-torresnovas.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '1419'
+channels:
+  - type: phone
+    number: '249810790'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 13:30
+          closes: 17:00
+  - type: email
+    address: espacom@cm-torresnovas.pt
+  - type: presencial
+    address: Convento do Carmo, Avenida Dr. João Martins de Azevedo, edifício B, 2.º piso, Torres Novas
+    postalCode: 2350-748
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 13:30
+          closes: 17:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+addressIsPublic: true
+sources:
+  - url: https://cm-torresnovas.pt/index.php/viver/acao-social/espa%C3%A7o-m-estrutura-de-atendimento-de-apoio-%C3%A0-v%C3%ADtima
+    title: Município de Torres Novas — Espaço M
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

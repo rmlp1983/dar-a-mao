@@ -1,0 +1,38 @@
+id: sardoal-loja-social
+name: Loja Social do Sardoal
+shortDescription: Roupa e outros bens para famílias em dificuldade, no Sardoal.
+provider:
+  name: Câmara Municipal do Sardoal
+  type: autarquia
+  url: https://www.cm-sardoal.pt/
+categories:
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '1417'
+channels:
+  - type: phone
+    number: '241850000'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '926513181'
+    free: false
+    hours: desconhecido
+howToAccess:
+  - A loja fica na Rua das Olarias e abre à terça e à quinta-feira, das 09:30 às 12:00.
+  - 'Tens de te registar. Telefona antes de ir: a loja pode estar fechada.'
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-sardoal.pt/viver/acao-social
+    title: Município de Sardoal — Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

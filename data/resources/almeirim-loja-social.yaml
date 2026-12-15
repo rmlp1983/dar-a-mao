@@ -1,0 +1,44 @@
+id: almeirim-loja-social
+name: Loja Social de Almeirim
+shortDescription: Roupa, calçado, brinquedos e outros bens, grátis, para famílias em dificuldade, em Almeirim.
+provider:
+  name: Câmara Municipal de Almeirim
+  type: autarquia
+  url: https://www.cm-almeirim.pt/
+categories:
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '1403'
+channels:
+  - type: phone
+    number: '243594128'
+    free: false
+    hours: desconhecido
+  - type: presencial
+    address: Rua de Coruche, n.º 121-E, Almeirim
+    postalCode: 2080-094
+    hours:
+      periods:
+        - days:
+            - mo
+            - we
+          opens: 09:30
+          closes: 11:00
+    requiresAppointment: true
+howToAccess:
+  - Marca antes de ir, no Gabinete de Ação Social.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-almeirim.pt/atividade-municipal/acao-social/loja-social-de-almeirim
+    title: Município de Almeirim — Loja Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

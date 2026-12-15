@@ -22,6 +22,7 @@ Para retomar o trabalho no dia seguinte. Atualizar este ficheiro no fim de cada 
 | Distrito de Aveiro            |         30 | sites de 15 das 19 câmaras; mais 5 CLAIM que já existiam ganharam telefone              |
 | Distrito de Coimbra           |         28 | sites de 16 das 17 câmaras; guia da CIM da Região de Coimbra; mais 4 CLAIM com telefone |
 | Distrito de Leiria            |         33 | sites das 16 câmaras; Associação Mulher Século XXI; APEPI; mais 5 CLAIM com telefone    |
+| Distrito de Santarém          |         52 | sites das 21 câmaras; folhetos da CIM do Médio Tejo; mais 6 CLAIM com telefone          |
 | Serviços de emprego (IEFP)    |         82 | iefp.pt, uma página por serviço                                                         |
 | GIP (continente)              |        300 | listas do IEFP, uma por região; com os 31 anteriores são os 331 das listas              |
 
@@ -100,15 +101,25 @@ primeira utilização). Ver ADR 003, secção "Cartões locais num ficheiro à p
    - Alcobaça: sem página do SAAS; ficou a ação social, com os contactos da lista geral.
    - Figueiró dos Vinhos: o Radar Social ficou de fora, porque a página diz que acabava em 31/03/2026.
    - CLAIM de Alcobaça, Castanheira de Pera, Marinha Grande e Pombal: continuam só com email.
-9. **Depois, distrito a distrito**, nas páginas de cada câmara, como na Área Metropolitana do Porto:
-   ação social/SAAS, CPCJ, GIP, apoio alimentar. Os ficheiros em `data/_a-recolher/` são modelos
-   do que procurar em cada concelho.
-10. **Depois de 31/12/2026**: pôr o guia do RSI como `desatualizado`; rever as tarifas sociais da
+9. **Distrito de Santarém: feito**, com falhas conhecidas:
+   - Alpiarça e Constância: só há o contacto geral da câmara.
+   - Almeirim, Alpiarça, Chamusca e Rio Maior: não encontrámos página de apoio à vítima.
+   - Espaços M de Constância, Mação e Tomar e RAP: os contactos vêm de folhetos de 2024 da CIM do
+     Médio Tejo. O projeto que os paga acaba em 31/12/2026: **confirmar em janeiro de 2027**.
+   - Coruche: o email da ação social aparece com "ç" no site e ficou de fora.
+   - Benavente: os emails são de pessoas e ficaram de fora.
+   - Radar Social (vários concelhos): ficou de fora. Em Alpiarça acabou em 31/03/2026 e, nos outros,
+     não há confirmação de que continue.
+   - CLAIM de Abrantes, Alcanena, Almeirim, Alpiarça e Coruche: continuam só com email.
+10. **Depois, distrito a distrito**, nas páginas de cada câmara, como na Área Metropolitana do Porto:
+    ação social/SAAS, CPCJ, GIP, apoio alimentar. Os ficheiros em `data/_a-recolher/` são modelos
+    do que procurar em cada concelho.
+11. **Depois de 31/12/2026**: pôr o guia do RSI como `desatualizado`; rever as tarifas sociais da
     água e o aviso do subsídio social de desemprego.
-11. **15/01/2027**: rever o guia da PSU (página do serviço, canal de pedido, documentos).
-12. **15/03/2027**: rever todos os GIP. As autorizações atuais acabam até 30/06/2027 e o IEFP está a
+12. **15/01/2027**: rever o guia da PSU (página do serviço, canal de pedido, documentos).
+13. **15/03/2027**: rever todos os GIP. As autorizações atuais acabam até 30/06/2027 e o IEFP está a
     escolher uma nova rede (candidaturas de 19/11 a 18/12/2026). Moradas e contactos podem mudar.
-13. **Só quando o dono do projeto disser**: deploy na Vercel, registo de dar-a-mao.pt, testes manuais
+14. **Só quando o dono do projeto disser**: deploy na Vercel, registo de dar-a-mao.pt, testes manuais
     com leitores de ecrã e pessoas reais (`docs/deploy-vercel.md`, `docs/testes-manuais.md`).
 
 ## A vigiar: tamanho dos ficheiros

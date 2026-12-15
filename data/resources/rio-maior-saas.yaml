@@ -1,0 +1,58 @@
+id: rio-maior-saas
+name: Atendimento social de Rio Maior (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Rio Maior.
+provider:
+  name: Câmara Municipal de Rio Maior
+  type: autarquia
+  url: https://www.cm-riomaior.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1414'
+channels:
+  - type: phone
+    number: '243999315'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '968027787'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: saas.riomaior@cm-riomaior.pt
+  - type: presencial
+    address: Loja do Cidadão, Praça do Comércio, n.º 1 e 1-A, Rio Maior
+    postalCode: 2040-251
+    hours:
+      periods:
+        - days:
+            - mo
+            - we
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - we
+          opens: 14:00
+          closes: 16:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-riomaior.pt/viver-rio-maior/acao-social/atendimento
+    title: Município de Rio Maior — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.
