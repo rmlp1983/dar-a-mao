@@ -18,6 +18,7 @@ Para retomar o trabalho no dia seguinte. Atualizar este ficheiro no fim de cada 
 | Distrito de Lisboa          |         88 | sites das câmaras e da Santa Casa de Lisboa, 16 concelhos                    |
 | Distrito de Setúbal         |         55 | sites das 13 câmaras; GIP das listas do IEFP                                 |
 | Serviços de emprego (IEFP)  |         82 | iefp.pt, uma página por serviço                                              |
+| GIP (continente)            |        300 | listas do IEFP, uma por região; com os 31 anteriores são os 331 das listas   |
 
 Código: os cartões de resultados e o índice de pesquisa estão divididos em parte nacional (no
 pré-cache, 206,6 KB de 250 KB) e parte local (um só ficheiro igual para todos, descarregado na
@@ -25,7 +26,14 @@ primeira utilização). Ver ADR 003, secção "Cartões locais num ficheiro à p
 
 ## Próximos passos (por ordem)
 
-1. **Redes nacionais: feitas** (CPCJ, Segurança Social, IEFP). Ficou por fazer:
+1. **Redes nacionais: feitas** (CPCJ, Segurança Social, IEFP, GIP). Ficou por fazer:
+   - GIP: as listas não têm horários. Só 213 dos 278 concelhos do continente têm GIP.
+     Não há lista para a Madeira e os Açores nessa página.
+   - GIP sem telefone: Felgueiras (o número da lista está errado). Sousel ficou só com os telemóveis,
+     pela mesma razão. Perafita e Lavra têm o mesmo telefone na lista: confirmar.
+   - Loures, Mafra, Torres Vedras, Vialonga, Sintra, Póvoa de Varzim e Algés: a lista do IEFP e o
+     site da câmara não dizem o mesmo. As diferenças estão nas `notes` de cada registo.
+   - Faltam os GIP Inclusivos e os GIP Imigrantes, que têm listas próprias na mesma página.
    - Alcochete e Mesão Frio não têm balcão na lista da Segurança Social.
    - Cada serviço do IEFP serve vários concelhos, mas a página não os lista em texto. Por agora, cada
      registo só aparece no concelho onde fica.
@@ -35,8 +43,6 @@ primeira utilização). Ver ADR 003, secção "Cartões locais num ficheiro à p
    - Alenquer: a página do atendimento social não tem telefone nem morada.
    - Odivelas: a página não fala do SAAS; o contacto de apoio à vítima é de 2018 e ficou de fora.
    - Cadaval: a página do SAAS da Misericórdia é de 2023 e ficou de fora.
-   - Faltam GIP em quase todos os concelhos. Estão na lista do IEFP (ver "Como repetir a recolha"),
-     que também serve para rever os telefones dos que já temos.
    - Falta o apoio alimentar na maioria dos concelhos.
 3. **Distrito de Setúbal: feito**, com falhas conhecidas:
    - Almada: o site não tem página do SAAS com contactos; ficou a Linha Almada Próxima.
@@ -52,7 +58,9 @@ primeira utilização). Ver ADR 003, secção "Cartões locais num ficheiro à p
 5. **Depois de 31/12/2026**: pôr o guia do RSI como `desatualizado`; rever as tarifas sociais da
    água e o aviso do subsídio social de desemprego.
 6. **15/01/2027**: rever o guia da PSU (página do serviço, canal de pedido, documentos).
-7. **Só quando o dono do projeto disser**: deploy na Vercel, registo de dar-a-mao.pt, testes manuais
+7. **15/03/2027**: rever todos os GIP. As autorizações atuais acabam até 30/06/2027 e o IEFP está a
+   escolher uma nova rede (candidaturas de 19/11 a 18/12/2026). Moradas e contactos podem mudar.
+8. **Só quando o dono do projeto disser**: deploy na Vercel, registo de dar-a-mao.pt, testes manuais
    com leitores de ecrã e pessoas reais (`docs/deploy-vercel.md`, `docs/testes-manuais.md`).
 
 ## A vigiar: tamanho dos ficheiros
@@ -67,9 +75,9 @@ primeira utilização). Ver ADR 003, secção "Cartões locais num ficheiro à p
 - **CPCJ:** o mapa carrega um JSON público (recurso `locations` da página `onde-estao`).
 - **Segurança Social:** a lista só aparece num browser; o horário está em "Mostrar mais".
 - **GIP:** o IEFP publica uma lista em PDF por região, com morada, telefone e email de cada gabinete.
-  Encontrar a versão mais recente com uma pesquisa por "Rede GIP" e a região (a página do IEFP não
-  abriu fora do browser). Ler as páginas do PDF como
-  imagem: ao extrair o texto, as colunas saem trocadas.
+  As ligações estão em iefp.pt/gabinetes-de-insercao-profissional, em "Rede GIP" (a página só abre num
+  browser). Ao extrair o texto do PDF, as colunas saem trocadas: usar a posição das palavras e as
+  linhas da tabela, ou ler as páginas como imagem.
 - **IEFP, serviços de emprego:** recusa pedidos automáticos com uma página "Request Rejected" e código 200. O verificador de
   ligações não deteta isto: confirmar no browser.
 
