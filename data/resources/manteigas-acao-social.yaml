@@ -1,0 +1,47 @@
+id: manteigas-acao-social
+name: Câmara Municipal de Manteigas — apoio social
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Manteigas.
+provider:
+  name: Câmara Municipal de Manteigas
+  type: autarquia
+  url: https://cm-manteigas.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0908'
+channels:
+  - type: phone
+    number: '275980000'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-manteigas.pt
+  - type: presencial
+    address: Rua 1.º de Maio, Manteigas
+    postalCode: 6260-101
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Pede para falar com a ação social.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-manteigas.pt/contactos/
+    title: Município de Manteigas — Contactos
+    accessedAt: 2026-12-15
+  - url: https://cm-manteigas.pt/servicos/educacao-e-acao-social/
+    title: Município de Manteigas — Educação e Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Only the general council contacts are published.

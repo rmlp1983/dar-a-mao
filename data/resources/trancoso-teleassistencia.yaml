@@ -1,0 +1,34 @@
+id: trancoso-teleassistencia
+name: Teleassistência de Trancoso
+shortDescription: Ajuda à distância, em casa, para pessoas idosas ou com incapacidade, em Trancoso.
+provider:
+  name: Câmara Municipal de Trancoso
+  type: autarquia
+  url: https://www.cm-trancoso.pt/
+categories:
+  - idosos
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '0913'
+channels:
+  - type: phone
+    number: '271829127'
+    free: false
+    hours: desconhecido
+howToAccess:
+  - Telefona para a ação social da Câmara, para saberes como pedir.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-trancoso.pt/municipio/acao-social/projeto-teleassistencia/
+    title: Município de Trancoso — Projeto Teleassistência
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

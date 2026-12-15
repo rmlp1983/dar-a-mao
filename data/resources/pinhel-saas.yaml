@@ -1,0 +1,91 @@
+id: pinhel-saas
+name: Atendimento social de Pinhel (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Pinhel.
+provider:
+  name: Câmara Municipal de Pinhel
+  type: autarquia
+  url: https://www.cm-pinhel.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0910'
+channels:
+  - type: phone
+    number: '271410000'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    label: Número geral da Câmara
+  - type: phone
+    number: '961254516'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: email
+    address: dics.pinhel@cm-pinhel.pt
+  - type: presencial
+    address: Avenida Frederico Ulrich, n.º 5, Pinhel
+    postalCode: 6400-378
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-pinhel.pt/areas-de-acao/acao-social/
+    title: Município de Pinhel — Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

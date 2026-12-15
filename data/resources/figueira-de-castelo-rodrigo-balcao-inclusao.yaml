@@ -1,0 +1,57 @@
+id: figueira-de-castelo-rodrigo-balcao-inclusao
+name: Balcão da Inclusão de Figueira de Castelo Rodrigo
+shortDescription: Informação sobre direitos e apoios para pessoas com deficiência e as suas famílias.
+provider:
+  name: Câmara Municipal de Figueira de Castelo Rodrigo
+  type: autarquia
+  url: https://www.cm-fcr.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '0904'
+channels:
+  - type: phone
+    number: '271319000'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:30
+          closes: 12:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:30
+          closes: 17:00
+    label: Número geral da Câmara
+  - type: email
+    address: balcaodainclusaofcr@cm-fcr.pt
+howToAccess:
+  - Fica na Rua de São Francisco, n.º 1, no edifício do Departamento Técnico.
+  - Marca antes de ir, por telefone ou por email.
+  - Se és uma pessoa surda, podes pedir atendimento por videochamada.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-fcr.pt/balcao-da-inclusao/
+    title: Município de Figueira de Castelo Rodrigo — Balcão da Inclusão
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

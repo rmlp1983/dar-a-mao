@@ -1,0 +1,100 @@
+id: vila-nova-de-foz-coa-acao-social
+name: Ação social de Vila Nova de Foz Côa
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Vila Nova de Foz Côa.
+provider:
+  name: Câmara Municipal de Vila Nova de Foz Côa
+  type: autarquia
+  url: https://www.cm-fozcoa.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0914'
+channels:
+  - type: phone
+    number: '279760400'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    label: Número geral da Câmara
+  - type: phone
+    number: '968490474'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: presencial
+    address: Palacete Verde, Avenida Cidade Nova, Vila Nova de Foz Côa
+    postalCode: 5150-566
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-fozcoa.pt/index.php/divulgacao/noticias2/1448-servicos-sociais-do-municipio-de-vila-nova-de-foz-coa-novas-instalacoes
+    title: Município de Vila Nova de Foz Côa — Serviços Sociais, novas instalações
+    accessedAt: 2026-12-15
+  - url: https://www.cm-fozcoa.pt/index.php/servicos-municipais/acao-social/apoio-a-natalidade-e-adocao
+    title: Município de Vila Nova de Foz Côa — Apoio à Natalidade e Adoção
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

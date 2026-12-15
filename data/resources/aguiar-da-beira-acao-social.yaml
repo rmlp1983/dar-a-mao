@@ -1,0 +1,81 @@
+id: aguiar-da-beira-acao-social
+name: Atendimento social de Aguiar da Beira
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Aguiar da Beira.
+provider:
+  name: Câmara Municipal de Aguiar da Beira
+  type: autarquia
+  url: https://www.cm-aguiardabeira.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0901'
+channels:
+  - type: phone
+    number: '232689100'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: email
+    address: a.social@cm-aguiardabeira.pt
+  - type: presencial
+    address: Paços do Concelho, Avenida da Liberdade, n.º 21, Aguiar da Beira
+    postalCode: 3570-018
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - No Espaço Solidário, também podes pedir roupa e calçado, de graça.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-aguiardabeira.pt/acao-social/servicos-e-programas-municipais/atendimento-e-acompanhamento-social
+    title: Município de Aguiar da Beira — Atendimento e Acompanhamento Social
+    accessedAt: 2026-12-15
+  - url: https://www.cm-aguiardabeira.pt/contactosab
+    title: Município de Aguiar da Beira — Contactos
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

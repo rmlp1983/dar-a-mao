@@ -1,0 +1,37 @@
+id: seia-oficina-domiciliaria
+name: Oficina Domiciliária de Seia
+shortDescription: Pequenas reparações em casa, grátis, para quem tem 65 anos ou mais, no concelho de Seia.
+provider:
+  name: Câmara Municipal de Seia
+  type: autarquia
+  url: https://cm-seia.pt/
+categories:
+  - idosos
+  - habitacao
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '0912'
+channels:
+  - type: phone
+    number: '800210246'
+    free: true
+    hours: desconhecido
+howToAccess:
+  - Precisas do Cartão Sénior Municipal.
+  - Podes pedir até três reparações por ano.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-seia.pt/viver/acao-social/apoio-a-habitacao/oficina-domiciliaria/
+    title: Município de Seia — Oficina Domiciliária
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

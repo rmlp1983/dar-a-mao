@@ -24,6 +24,7 @@ Para retomar o trabalho no dia seguinte. Atualizar este ficheiro no fim de cada 
 | Distrito de Leiria            |         33 | sites das 16 câmaras; Associação Mulher Século XXI; APEPI; mais 5 CLAIM com telefone             |
 | Distrito de Santarém          |         52 | sites das 21 câmaras; folhetos da CIM do Médio Tejo; mais 6 CLAIM com telefone                   |
 | Distrito de Castelo Branco    |         33 | sites das câmaras; guia de recursos de Castelo Branco (junho de 2026); mais 3 CLAIM com telefone |
+| Distrito da Guarda            |         29 | sites das 14 câmaras; CFAD; Cáritas da Guarda; mais 2 CLAIM com telefone                         |
 | Serviços de emprego (IEFP)    |         82 | iefp.pt, uma página por serviço                                                                  |
 | GIP (continente)              |        300 | listas do IEFP, uma por região; com os 31 anteriores são os 331 das listas                       |
 
@@ -121,15 +122,27 @@ primeira utilização). Ver ADR 003, secção "Cartões locais num ficheiro à p
       **confirmar em janeiro de 2027**.
     - Radar Social (vários concelhos) e CLDS: ficaram de fora, por serem projetos temporários.
     - CLAIM de Belmonte e da Covilhã (dois): continuam só com email.
-11. **Depois, distrito a distrito**, nas páginas de cada câmara, como na Área Metropolitana do Porto:
+11. **Distrito da Guarda: feito**, com falhas conhecidas:
+    - Guarda: a página de ação social da câmara está vazia (site em atualização). Só há o contacto
+      geral.
+    - Gouveia e Manteigas: só há o contacto geral da câmara. A Loja Social de Gouveia não tem morada
+      nem horário no site.
+    - Apoio a vítimas (CFAD, os 14 concelhos): é um projeto financiado e não encontrámos a data do fim:
+      **confirmar em janeiro de 2027**. O site não publica o horário.
+    - Seia: a equipa de apoio a vítimas do Elo Comum e a loja Entrelaços não têm contactos no site.
+    - Trancoso: o guia de 2026 tem um contacto local de apoio a vítimas, de uma fase anterior do
+      projeto. Ficou de fora.
+    - Radar Social (vários concelhos) e CLDS: ficaram de fora, por serem projetos temporários.
+    - CLAIM de Fornos de Algodres, Guarda, Pinhel e Vila Nova de Foz Côa: continuam só com email.
+12. **Depois, distrito a distrito**, nas páginas de cada câmara, como na Área Metropolitana do Porto:
     ação social/SAAS, CPCJ, GIP, apoio alimentar. Os ficheiros em `data/_a-recolher/` são modelos
     do que procurar em cada concelho.
-12. **Depois de 31/12/2026**: pôr o guia do RSI como `desatualizado`; rever as tarifas sociais da
+13. **Depois de 31/12/2026**: pôr o guia do RSI como `desatualizado`; rever as tarifas sociais da
     água e o aviso do subsídio social de desemprego.
-13. **15/01/2027**: rever o guia da PSU (página do serviço, canal de pedido, documentos).
-14. **15/03/2027**: rever todos os GIP. As autorizações atuais acabam até 30/06/2027 e o IEFP está a
+14. **15/01/2027**: rever o guia da PSU (página do serviço, canal de pedido, documentos).
+15. **15/03/2027**: rever todos os GIP. As autorizações atuais acabam até 30/06/2027 e o IEFP está a
     escolher uma nova rede (candidaturas de 19/11 a 18/12/2026). Moradas e contactos podem mudar.
-15. **Só quando o dono do projeto disser**: deploy na Vercel, registo de dar-a-mao.pt, testes manuais
+16. **Só quando o dono do projeto disser**: deploy na Vercel, registo de dar-a-mao.pt, testes manuais
     com leitores de ecrã e pessoas reais (`docs/deploy-vercel.md`, `docs/testes-manuais.md`).
 
 ## A vigiar: tamanho dos ficheiros

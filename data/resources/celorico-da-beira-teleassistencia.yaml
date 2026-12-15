@@ -1,0 +1,56 @@
+id: celorico-da-beira-teleassistencia
+name: Teleassistência de Celorico da Beira
+shortDescription: Botão de alarme em casa, grátis, para pessoas idosas isoladas, em Celorico da Beira.
+provider:
+  name: Câmara Municipal de Celorico da Beira
+  type: autarquia
+  url: https://www.cm-celoricodabeira.pt/
+categories:
+  - idosos
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '0903'
+channels:
+  - type: phone
+    number: '271747400'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 16:00
+    label: Número geral da Câmara
+  - type: email
+    address: accaosocial@cm-celoricodabeira.pt
+howToAccess:
+  - Pede na ação social da Câmara.
+  - O alarme liga à GNR, que pode enviar ajuda.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-celoricodabeira.pt/areas-e-servicos/gabinete_acao_social_saude_familia/teleassistencia_eguard/
+    title: Município de Celorico da Beira — Eguard
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

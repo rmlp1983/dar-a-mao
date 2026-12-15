@@ -1,0 +1,48 @@
+id: gouveia-acao-social
+name: Ação social de Gouveia
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Gouveia.
+provider:
+  name: Câmara Municipal de Gouveia
+  type: autarquia
+  url: https://www.cm-gouveia.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0906'
+channels:
+  - type: phone
+    number: '238490210'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-gouveia.pt
+  - type: presencial
+    address: Avenida 25 de Abril, Gouveia
+    postalCode: 6290-554
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Pede para falar com a ação social.
+  - Pergunta pelos apoios para a renda, a farmácia, os óculos e a água.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-gouveia.pt/apoios-sociais/
+    title: Município de Gouveia — Apoios Sociais
+    accessedAt: 2026-12-15
+  - url: https://www.cm-gouveia.pt/contactos/
+    title: Município de Gouveia — Contactos
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Only the general council contacts are published.

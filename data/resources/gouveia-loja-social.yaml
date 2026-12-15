@@ -1,0 +1,40 @@
+id: gouveia-loja-social
+name: Loja Social de Gouveia
+shortDescription: Alimentos, roupa e calçado para famílias em dificuldade, no concelho de Gouveia.
+provider:
+  name: Câmara Municipal de Gouveia
+  type: autarquia
+  url: https://www.cm-gouveia.pt/
+categories:
+  - dinheiro
+  - alimentacao
+scope: concelhio
+locations:
+  - concelho: '0906'
+channels:
+  - type: phone
+    number: '238490210'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-gouveia.pt
+howToAccess:
+  - Telefona para a Câmara, para saberes onde fica a loja e como pedir ajuda.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-gouveia.pt/loja-social/
+    title: Município de Gouveia — Loja Social
+    accessedAt: 2026-12-15
+  - url: https://www.cm-gouveia.pt/contactos/
+    title: Município de Gouveia — Contactos
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The page has no address or hours for the shop.
