@@ -1,0 +1,39 @@
+id: nisa-oficina-movel
+name: Oficina Móvel Social de Nisa
+shortDescription: Pequenas reparações em casa, para pessoas idosas, com deficiência ou com poucos rendimentos, em Nisa.
+provider:
+  name: Câmara Municipal de Nisa
+  type: autarquia
+  url: https://www.cm-nisa.pt/
+categories:
+  - idosos
+  - deficiencia
+  - habitacao
+audiences:
+  - idosos
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '1212'
+channels:
+  - type: phone
+    number: '800245245'
+    free: true
+    hours: desconhecido
+howToAccess:
+  - Liga para pedires uma reparação. A chamada é grátis.
+  - Se não tens o Cartão do Idoso, pedem-te documentos dos teus rendimentos.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-nisa.pt/index.php/areas-atividades/acaosocial/nisa-social
+    title: Município de Nisa — Nisa Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

@@ -1,0 +1,41 @@
+id: nisa-teleassistencia
+name: Teleassistência de Nisa
+shortDescription: Ajuda à distância em emergências e contra a solidão, para pessoas idosas ou com deficiência, em Nisa.
+provider:
+  name: Câmara Municipal de Nisa
+  type: autarquia
+  url: https://www.cm-nisa.pt/
+categories:
+  - idosos
+  - deficiencia
+audiences:
+  - idosos
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '1212'
+channels:
+  - type: phone
+    number: '245410000'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-nisa.pt
+howToAccess:
+  - Pede para falar com a ação social.
+  - Pedem-te documentos dos teus rendimentos e um atestado de residência.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-nisa.pt/index.php/areas-atividades/acaosocial/nisa-social
+    title: Município de Nisa — Nisa Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No own contact on the page, so general council contacts.

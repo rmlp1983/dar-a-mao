@@ -1,0 +1,46 @@
+id: nisa-acao-social
+name: Ação social de Nisa
+shortDescription: Apoio da Câmara a pessoas e famílias com poucos rendimentos, no concelho de Nisa.
+provider:
+  name: Câmara Municipal de Nisa
+  type: autarquia
+  url: https://www.cm-nisa.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1212'
+channels:
+  - type: phone
+    number: '245410000'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-nisa.pt
+  - type: presencial
+    address: Câmara Municipal, Praça do Município, Nisa
+    postalCode: 6050-358
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Pede para falar com a ação social.
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Há um fundo para despesas de saúde e reparações em casa.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-nisa.pt/index.php/areas-atividades/acaosocial/nisa-social
+    title: Município de Nisa — Nisa Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No own contact on the page, so general council contacts.

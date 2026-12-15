@@ -1,0 +1,42 @@
+id: marvao-fundo-emergencia
+name: Fundo Municipal de Emergência Social de Marvão
+shortDescription: Ajuda em dinheiro, por pouco tempo, para famílias em situação difícil, incluindo medicamentos, em Marvão.
+provider:
+  name: Câmara Municipal de Marvão
+  type: autarquia
+  url: https://www.cm-marvao.pt/
+categories:
+  - dinheiro
+  - saude
+scope: concelhio
+locations:
+  - concelho: '1210'
+channels:
+  - type: phone
+    number: '245909130'
+    free: false
+    hours: desconhecido
+    label: 'Geral da Câmara: tecla 4, depois tecla 3'
+  - type: email
+    address: acao.social@cm-marvao.pt
+howToAccess:
+  - Pede para falar com a ação social.
+  - Há um limite de rendimento.
+  - Pergunta quando abrem as candidaturas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-marvao.pt/wp-content/uploads/2026/02/Guia-social-Versao-Final-1.pdf
+    title: Município de Marvão — Guia Social
+    accessedAt: 2026-12-15
+  - url: https://www.cm-marvao.pt/atividade-municipal/acao-social/familia-e-comunidade/fundo-municipal-de-emergencia-social/
+    title: Município de Marvão — Fundo Municipal de Emergência Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The contacts are those of the council social service.

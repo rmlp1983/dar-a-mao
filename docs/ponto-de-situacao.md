@@ -4,33 +4,34 @@ Para retomar o trabalho no dia seguinte. Atualizar este ficheiro no fim de cada 
 
 ## O que está publicado no `main`
 
-| Dados                         | Quantidade | Fonte                                                                                            |
-| ----------------------------- | ---------: | ------------------------------------------------------------------------------------------------ |
-| Linhas e serviços nacionais   |         12 | sites oficiais (PR #22)                                                                          |
-| Guias de apoios               |         10 | seg-social.pt, gov.pt, DL 166/2026 (PSU)                                                         |
-| Documentos comuns             |          4 | gov.pt, SNS24 (PR #32)                                                                           |
-| Serviços locais Gaia/Porto    |         40 | cm-gaia.pt, cm-porto.pt, AIMA (PR #33)                                                           |
-| Lojas e Espaços Cidadão       |      1 240 | ARTE, dados.gov.pt, CC BY 4.0 (PR #34), 252 de 308 concelhos                                     |
-| CLAIM (apoio a migrantes)     |        149 | aima.gov.pt/pt/claim (PR #37, substitui #35)                                                     |
-| Área Metropolitana do Porto   |         23 | sites das 15 câmaras (PR #36)                                                                    |
-| CPCJ                          |        309 | cndcj.gov.pt/onde-estao (PR #39), com as 6 anteriores cobre os 308 concelhos                     |
-| Segurança Social              |        327 | seg-social.pt, Canal Presencial, com horários; 306 de 308 concelhos                              |
-| Distrito de Lisboa            |         88 | sites das câmaras e da Santa Casa de Lisboa, 16 concelhos                                        |
-| Distrito de Setúbal           |         55 | sites das 13 câmaras; GIP das listas do IEFP                                                     |
-| Distrito de Braga             |         29 | sites de 11 das 14 câmaras                                                                       |
-| Interior do distrito do Porto |         19 | sites de 5 das 7 câmaras; rede Unidas da CIM do Tâmega e Sousa                                   |
-| Distrito de Aveiro            |         30 | sites de 15 das 19 câmaras; mais 5 CLAIM que já existiam ganharam telefone                       |
-| Distrito de Coimbra           |         28 | sites de 16 das 17 câmaras; guia da CIM da Região de Coimbra; mais 4 CLAIM com telefone          |
-| Distrito de Leiria            |         33 | sites das 16 câmaras; Associação Mulher Século XXI; APEPI; mais 5 CLAIM com telefone             |
-| Distrito de Santarém          |         52 | sites das 21 câmaras; folhetos da CIM do Médio Tejo; mais 6 CLAIM com telefone                   |
-| Distrito de Castelo Branco    |         33 | sites das câmaras; guia de recursos de Castelo Branco (junho de 2026); mais 3 CLAIM com telefone |
-| Distrito da Guarda            |         29 | sites das 14 câmaras; CFAD; Cáritas da Guarda; mais 2 CLAIM com telefone                         |
-| Distrito de Viseu             |         43 | sites de 23 das 24 câmaras; NAVVD; Cáritas de Lamego; mais 3 CLAIM com telefone                  |
-| Distrito de Vila Real         |         35 | sites das 14 câmaras; Ministério Público (contactos da RIVD); Cáritas de Vila Real               |
-| Distrito de Bragança          |         32 | sites das 12 câmaras; ASMAB (apoio a vítimas, refeitório); Cáritas de Bragança-Miranda           |
-| Distrito de Viana do Castelo  |         32 | sites das 10 câmaras; GAF; Centro Social e Cultural de Vila Praia de Âncora                      |
-| Serviços de emprego (IEFP)    |         82 | iefp.pt, uma página por serviço                                                                  |
-| GIP (continente)              |        300 | listas do IEFP, uma por região; com os 31 anteriores são os 331 das listas                       |
+| Dados                         | Quantidade | Fonte                                                                                                   |
+| ----------------------------- | ---------: | ------------------------------------------------------------------------------------------------------- |
+| Linhas e serviços nacionais   |         12 | sites oficiais (PR #22)                                                                                 |
+| Guias de apoios               |         10 | seg-social.pt, gov.pt, DL 166/2026 (PSU)                                                                |
+| Documentos comuns             |          4 | gov.pt, SNS24 (PR #32)                                                                                  |
+| Serviços locais Gaia/Porto    |         40 | cm-gaia.pt, cm-porto.pt, AIMA (PR #33)                                                                  |
+| Lojas e Espaços Cidadão       |      1 240 | ARTE, dados.gov.pt, CC BY 4.0 (PR #34), 252 de 308 concelhos                                            |
+| CLAIM (apoio a migrantes)     |        149 | aima.gov.pt/pt/claim (PR #37, substitui #35)                                                            |
+| Área Metropolitana do Porto   |         23 | sites das 15 câmaras (PR #36)                                                                           |
+| CPCJ                          |        309 | cndcj.gov.pt/onde-estao (PR #39), com as 6 anteriores cobre os 308 concelhos                            |
+| Segurança Social              |        327 | seg-social.pt, Canal Presencial, com horários; 306 de 308 concelhos                                     |
+| Distrito de Lisboa            |         88 | sites das câmaras e da Santa Casa de Lisboa, 16 concelhos                                               |
+| Distrito de Setúbal           |         55 | sites das 13 câmaras; GIP das listas do IEFP                                                            |
+| Distrito de Braga             |         29 | sites de 11 das 14 câmaras                                                                              |
+| Interior do distrito do Porto |         19 | sites de 5 das 7 câmaras; rede Unidas da CIM do Tâmega e Sousa                                          |
+| Distrito de Aveiro            |         30 | sites de 15 das 19 câmaras; mais 5 CLAIM que já existiam ganharam telefone                              |
+| Distrito de Coimbra           |         28 | sites de 16 das 17 câmaras; guia da CIM da Região de Coimbra; mais 4 CLAIM com telefone                 |
+| Distrito de Leiria            |         33 | sites das 16 câmaras; Associação Mulher Século XXI; APEPI; mais 5 CLAIM com telefone                    |
+| Distrito de Santarém          |         52 | sites das 21 câmaras; folhetos da CIM do Médio Tejo; mais 6 CLAIM com telefone                          |
+| Distrito de Castelo Branco    |         33 | sites das câmaras; guia de recursos de Castelo Branco (junho de 2026); mais 3 CLAIM com telefone        |
+| Distrito da Guarda            |         29 | sites das 14 câmaras; CFAD; Cáritas da Guarda; mais 2 CLAIM com telefone                                |
+| Distrito de Viseu             |         43 | sites de 23 das 24 câmaras; NAVVD; Cáritas de Lamego; mais 3 CLAIM com telefone                         |
+| Distrito de Vila Real         |         35 | sites das 14 câmaras; Ministério Público (contactos da RIVD); Cáritas de Vila Real                      |
+| Distrito de Bragança          |         32 | sites das 12 câmaras; ASMAB (apoio a vítimas, refeitório); Cáritas de Bragança-Miranda                  |
+| Distrito de Viana do Castelo  |         32 | sites das 10 câmaras; GAF; Centro Social e Cultural de Vila Praia de Âncora                             |
+| Distrito de Portalegre        |         36 | sites das 15 câmaras; APAV; Cáritas de Portalegre; guias do Município de Marvão e do Ministério Público |
+| Serviços de emprego (IEFP)    |         82 | iefp.pt, uma página por serviço                                                                         |
+| GIP (continente)              |        300 | listas do IEFP, uma por região; com os 31 anteriores são os 331 das listas                              |
 
 Código: os cartões de resultados e o índice de pesquisa estão divididos em parte nacional (no
 pré-cache, 206,6 KB de 250 KB) e parte local (um só ficheiro igual para todos, descarregado na
@@ -188,15 +189,31 @@ primeira utilização). Ver ADR 003, secção "Cartões locais num ficheiro à p
     - Banco de Ajudas Técnicas de Vila Praia de Âncora: página vazia.
     - Radar Social e CLDS (vários concelhos): ficaram de fora, por serem projetos temporários.
     - CLAIM da Cáritas de Viana do Castelo: continua só com email e morada.
-16. **Depois, distrito a distrito**, nas páginas de cada câmara, como na Área Metropolitana do Porto:
+16. **Distrito de Portalegre: feito**, com falhas conhecidas:
+    - Campo Maior, Castelo de Vide, Elvas, Gavião, Nisa, Ponte de Sor, Portalegre e Sousel: a ação
+      social só tem o contacto geral da câmara. Em Portalegre, a parte da página com o local, o
+      horário e os contactos do SAAS está vazia.
+    - SAAS de Elvas: a página diz Praça da República, o regulamento de 2025 diz Paços do Concelho.
+      Ficou a morada da página. Confirmar por telefone.
+    - Apoio a vítimas: os 2 registos (APAV e Cruz Vermelha) não dizem até quando há financiamento:
+      **confirmar em janeiro de 2027**. Na Cruz Vermelha, as fontes dão dois telefones fixos
+      diferentes: ficou só o telemóvel, igual nas duas.
+    - Apoio psicológico e linha direta da ação social de Gavião: ficaram de fora, por terem números
+      diferentes na mesma página ou no nome de uma pessoa.
+    - Loja Social de Sousel: o código postal no site não está completo, por isso a morada só aparece
+      no texto.
+    - Roupeiro Social de Avis e Loja Social de Portalegre: páginas antigas. Confirmar por telefone.
+    - Radar Social e CLDS (vários concelhos): ficaram de fora, por serem projetos temporários.
+    - CLAIM de Elvas e da Cáritas de Portalegre: continuam só com email e morada.
+17. **Depois, distrito a distrito**, nas páginas de cada câmara, como na Área Metropolitana do Porto:
     ação social/SAAS, CPCJ, GIP, apoio alimentar. Os ficheiros em `data/_a-recolher/` são modelos
     do que procurar em cada concelho.
-17. **Depois de 31/12/2026**: pôr o guia do RSI como `desatualizado`; rever as tarifas sociais da
+18. **Depois de 31/12/2026**: pôr o guia do RSI como `desatualizado`; rever as tarifas sociais da
     água e o aviso do subsídio social de desemprego.
-18. **15/01/2027**: rever o guia da PSU (página do serviço, canal de pedido, documentos).
-19. **15/03/2027**: rever todos os GIP. As autorizações atuais acabam até 30/06/2027 e o IEFP está a
+19. **15/01/2027**: rever o guia da PSU (página do serviço, canal de pedido, documentos).
+20. **15/03/2027**: rever todos os GIP. As autorizações atuais acabam até 30/06/2027 e o IEFP está a
     escolher uma nova rede (candidaturas de 19/11 a 18/12/2026). Moradas e contactos podem mudar.
-20. **Só quando o dono do projeto disser**: deploy na Vercel, registo de dar-a-mao.pt, testes manuais
+21. **Só quando o dono do projeto disser**: deploy na Vercel, registo de dar-a-mao.pt, testes manuais
     com leitores de ecrã e pessoas reais (`docs/deploy-vercel.md`, `docs/testes-manuais.md`).
 
 ## A vigiar: tamanho dos ficheiros

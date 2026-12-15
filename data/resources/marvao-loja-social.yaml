@@ -1,0 +1,40 @@
+id: marvao-loja-social
+name: Loja Social de Marvão
+shortDescription: Roupa, calçado, brinquedos, produtos de higiene e alimentos, para quem precisa, no concelho de Marvão.
+provider:
+  name: Lar de São Salvador da Aramenha
+  type: ipss
+categories:
+  - alimentacao
+  - familia
+scope: concelhio
+locations:
+  - concelho: '1210'
+channels:
+  - type: phone
+    number: '961024727'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: lar.s.aramenha@sapo.pt
+  - type: presencial
+    address: Rua Doutor António de Matos Magalhães, Escusa
+    postalCode: 7330-313
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-marvao.pt/wp-content/uploads/2026/02/Guia-social-Versao-Final-1.pdf
+    title: Município de Marvão — Guia Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

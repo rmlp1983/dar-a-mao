@@ -1,0 +1,40 @@
+id: marvao-balcao-inclusao
+name: Balcão da Inclusão de Marvão
+shortDescription: Informação sobre direitos, apoios e serviços para pessoas com deficiência e famílias, em Marvão.
+provider:
+  name: Câmara Municipal de Marvão
+  type: autarquia
+  url: https://www.cm-marvao.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '1210'
+channels:
+  - type: phone
+    number: '245909130'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+howToAccess:
+  - O atendimento é à terça e à quinta-feira, das 09:00 às 12:30, na antiga Escola Primária de Marvão (Centro Municipal de Proteção Civil).
+  - Telefona antes de ir, para saberes se precisas de marcação.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-marvao.pt/balcao-municipal-da-inclusao-inaugurado/
+    title: Município de Marvão — Balcão Municipal da Inclusão
+    accessedAt: 2026-12-15
+  - url: https://www.cm-marvao.pt/wp-content/uploads/2026/02/Guia-social-Versao-Final-1.pdf
+    title: Município de Marvão — Guia Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No own contact on the page, so general council contacts.

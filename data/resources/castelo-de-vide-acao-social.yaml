@@ -1,0 +1,83 @@
+id: castelo-de-vide-acao-social
+name: Atendimento social de Castelo de Vide
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Castelo de Vide.
+provider:
+  name: Câmara Municipal de Castelo de Vide
+  type: autarquia
+  url: https://www.cm-castelo-vide.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1205'
+channels:
+  - type: phone
+    number: '245908220'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 13:30
+          closes: 17:00
+    label: Número geral da Câmara
+  - type: email
+    address: cm.castvide@mail.telepac.pt
+  - type: presencial
+    address: Câmara Municipal, Rua Bartolomeu Álvares da Santa, Castelo de Vide
+    postalCode: 7320-117
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 13:30
+          closes: 17:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Pede para falar com a ação social.
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Há ajudas em dinheiro para situações de emergência.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-castelo-vide.pt/servicos-municipais/acao-social/familia-e-comunidade/atendimento-e-acompanhamento-social
+    title: Município de Castelo de Vide — Atendimento e acompanhamento social
+    accessedAt: 2026-12-15
+  - url: https://www.cm-castelo-vide.pt/municipio/contactos
+    title: Município de Castelo de Vide — Contactos
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No own contact on the page, so general council contacts.

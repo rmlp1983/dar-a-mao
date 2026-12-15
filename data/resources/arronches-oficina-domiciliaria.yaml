@@ -1,0 +1,39 @@
+id: arronches-oficina-domiciliaria
+name: Oficina Domiciliária de Arronches
+shortDescription: Pequenas reparações em casa, com mão de obra grátis, para pessoas idosas ou com deficiência, em Arronches.
+provider:
+  name: Câmara Municipal de Arronches
+  type: autarquia
+  url: https://cm-arronches.pt/
+categories:
+  - idosos
+  - deficiencia
+  - habitacao
+audiences:
+  - idosos
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '1202'
+channels:
+  - type: phone
+    number: '245580084'
+    free: false
+    hours: desconhecido
+howToAccess:
+  - Pede por telefone ou na Câmara.
+  - Podes pedir se tens 65 anos ou mais e poucos rendimentos, se tens uma deficiência, ou se vives em isolamento ou dependência.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-arronches.pt/menu/279/oficina-domiciliaria
+    title: Município de Arronches — Oficina Domiciliária
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

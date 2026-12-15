@@ -1,0 +1,48 @@
+id: campo-maior-acao-social
+name: Ação social de Campo Maior
+shortDescription: Informação e apoio da Câmara a pessoas e famílias com dificuldades, no concelho de Campo Maior.
+provider:
+  name: Câmara Municipal de Campo Maior
+  type: autarquia
+  url: https://www.cm-campo-maior.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1204'
+channels:
+  - type: phone
+    number: '268680300'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 16:00
+    label: Número geral da Câmara
+howToAccess:
+  - Pede para falar com a ação social.
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - A Câmara fica na Praça da República, em Campo Maior.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-campo-maior.pt/areas-intervencao/social
+    title: Município de Campo Maior — Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No own contact on the page, so general council contacts.
