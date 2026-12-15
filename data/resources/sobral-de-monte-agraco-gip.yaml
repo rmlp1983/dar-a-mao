@@ -15,6 +15,8 @@ channels:
     number: '261942728'
     free: false
     hours: desconhecido
+  - type: email
+    address: gip@cm-sobral.pt
   - type: presencial
     address: Estação de Camionagem, Av. Marquês de Pombal, Sobral de Monte Agraço
     postalCode: 2590-041
@@ -27,10 +29,13 @@ sources:
   - url: https://cm-sobral.pt/viver/empreendedorismo/gabinete-de-insercao-profissional--gip
     title: Município de Sobral de Monte Agraço — GIP
     accessedAt: 2026-12-15
+  - url: https://www.iefp.pt/documents/10181/9270873/Rede+GIP+Lisboa+Portal_05-11-2026.pdf/70ebbcd0-9c8c-4f81-a9d9-f14cde0ecff0
+    title: IEFP — Rede GIP da região de Lisboa e Vale do Tejo em 2026
+    accessedAt: 2026-12-15
 verification:
   status: verificado
   verifiedAt: 2026-12-15
   verifiedBy: rmlp
   method: site-oficial
-  nextReviewBy: 2027-06-15
-notes: Verified 2026-12-15 on the official page.
+  nextReviewBy: 2027-03-15
+notes: 'Verified 2026-12-15 on the official page. Email from the IEFP list. Early review: the GIP network is replaced by 2027-06-30 at the latest.'
