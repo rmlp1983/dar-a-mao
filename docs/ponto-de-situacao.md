@@ -53,6 +53,6 @@ primeira utilização). Ver ADR 003, secção "Cartões locais num ficheiro à p
 - Nada do questionário vai para o URL ou para a rede (ADR 002).
 - Os dados de concelhos continuam a vir da CAOP.
 - Commits com muitos ficheiros: no Windows o lint-staged falha com mais de ~1 000 ficheiros;
-  fazer commits de 90 (com nomes compridos, 200 já falha).
+  fazer commits de 50 (com nomes compridos, 90 já falha).
 - PRs empilhados: ao fundir um com `--delete-branch`, o GitHub fecha o PR seguinte. Fundir sem
   apagar o ramo, mudar a base do seguinte para `main` e só depois apagar o ramo.
