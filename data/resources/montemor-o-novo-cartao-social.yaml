@@ -1,0 +1,41 @@
+id: montemor-o-novo-cartao-social
+name: Cartão Social Mor Solidário de Montemor-o-Novo
+shortDescription: Descontos na água, em taxas e em serviços da Câmara, para quem tem poucos rendimentos, em Montemor-o-Novo.
+provider:
+  name: Câmara Municipal de Montemor-o-Novo
+  type: autarquia
+  url: https://www.cm-montemornovo.pt/
+categories:
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '0706'
+channels:
+  - type: phone
+    number: '266898100'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-montemornovo.pt
+howToAccess:
+  - Pede para falar com a ação social.
+  - O atendimento na Câmara é à segunda-feira, das 09:00 às 12:30, e à quinta-feira, das 14:00 às 17:30.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-montemornovo.pt/municipe/areas-de-acao/acao-social/apoio-a-familia-e-comunidade/
+    title: Município de Montemor-o-Novo — Apoio à Família e Comunidade
+    accessedAt: 2026-12-15
+  - url: https://www.cm-montemornovo.pt/municipe/areas-de-acao/acao-social/morsolidario/
+    title: Município de Montemor-o-Novo — MorSolidário
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No own contact on the page, so general council contacts.

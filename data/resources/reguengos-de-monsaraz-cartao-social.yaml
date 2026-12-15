@@ -1,0 +1,38 @@
+id: reguengos-de-monsaraz-cartao-social
+name: Cartão Social do Munícipe de Reguengos de Monsaraz
+shortDescription: Loja social, ajuda em saúde e em emergências e reparações em casa, para quem tem dificuldades, em Reguengos.
+provider:
+  name: Câmara Municipal de Reguengos de Monsaraz
+  type: autarquia
+  url: https://www.cm-reguengos-monsaraz.pt/
+categories:
+  - dinheiro
+  - saude
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0711'
+channels:
+  - type: phone
+    number: '266508170'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: gas@cm-reguengos-monsaraz.pt
+howToAccess:
+  - Pede o cartão por email ou no Serviço de Ação Social.
+  - É para pessoas idosas, com deficiência ou reformadas por invalidez, e para famílias com poucos rendimentos.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-reguengos-monsaraz.pt/servicos/apoio-social/cartao-social-do-municipe/
+    title: Município de Reguengos de Monsaraz — Cartão Social do Munícipe
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

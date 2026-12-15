@@ -1,0 +1,43 @@
+id: portel-cartao-idoso
+name: Cartão Municipal do Idoso de Portel
+shortDescription: Ajuda em despesas de saúde e descontos em taxas da Câmara, para pessoas com 65 anos ou mais, em Portel.
+provider:
+  name: Câmara Municipal de Portel
+  type: autarquia
+  url: https://www.cm-portel.pt/
+categories:
+  - idosos
+  - saude
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '0709'
+channels:
+  - type: phone
+    number: '266619030'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@portel.pt
+howToAccess:
+  - Pede o cartão na Loja do Munícipe.
+  - Há mais apoios para quem tem poucos rendimentos.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-portel.pt/municipe/areas-de-acao/acao-social/cartao-municipal-do-idoso/
+    title: Município de Portel — Cartão Municipal do Idoso
+    accessedAt: 2026-12-15
+  - url: https://www.cm-portel.pt/municipe/areas-de-acao/acao-social/
+    title: Município de Portel — Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No own contact on the page, so general council contacts.

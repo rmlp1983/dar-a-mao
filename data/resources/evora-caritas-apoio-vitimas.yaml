@@ -1,0 +1,48 @@
+id: evora-caritas-apoio-vitimas
+name: Núcleo de Atendimento a Vítimas de Violência Doméstica da Cáritas de Évora
+shortDescription: Apoio a vítimas de violência doméstica, em Évora.
+provider:
+  name: Cáritas Arquidiocesana de Évora
+  type: ipss
+  url: https://caritasevora.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '0705'
+channels:
+  - type: phone
+    number: '266739890'
+    free: false
+    hours: desconhecido
+    label: Número geral da Cáritas
+  - type: phone
+    number: '966026774'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: nav@caritasevora.pt
+howToAccess:
+  - Telefona, para marcares um atendimento.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-evora.pt/wp-content/uploads/2022/08/cartaz-violencia-dizer-Nao.pdf
+    title: Município de Évora — Dizer não à violência doméstica
+    accessedAt: 2026-12-15
+  - url: https://www.caritasevora.pt/contactos/
+    title: Cáritas de Évora — Contactos
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: Verified 2026-12-15 on the official page. End of funding not found, so check again in January 2027. The poster is from 2022.

@@ -30,6 +30,7 @@ Para retomar o trabalho no dia seguinte. Atualizar este ficheiro no fim de cada 
 | Distrito de Bragança          |         32 | sites das 12 câmaras; ASMAB (apoio a vítimas, refeitório); Cáritas de Bragança-Miranda                  |
 | Distrito de Viana do Castelo  |         32 | sites das 10 câmaras; GAF; Centro Social e Cultural de Vila Praia de Âncora                             |
 | Distrito de Portalegre        |         36 | sites das 15 câmaras; APAV; Cáritas de Portalegre; guias do Município de Marvão e do Ministério Público |
+| Distrito de Évora             |         45 | sites das 14 câmaras; Cáritas de Évora; Habévora; guia de recursos de Vila Viçosa                       |
 | Serviços de emprego (IEFP)    |         82 | iefp.pt, uma página por serviço                                                                         |
 | GIP (continente)              |        300 | listas do IEFP, uma por região; com os 31 anteriores são os 331 das listas                              |
 
@@ -205,15 +206,31 @@ primeira utilização). Ver ADR 003, secção "Cartões locais num ficheiro à p
     - Roupeiro Social de Avis e Loja Social de Portalegre: páginas antigas. Confirmar por telefone.
     - Radar Social e CLDS (vários concelhos): ficaram de fora, por serem projetos temporários.
     - CLAIM de Elvas e da Cáritas de Portalegre: continuam só com email e morada.
-17. **Depois, distrito a distrito**, nas páginas de cada câmara, como na Área Metropolitana do Porto:
+17. **Distrito de Évora: feito**, com falhas conhecidas:
+    - Alandroal, Arraiolos, Borba, Mora, Mourão, Portel e Redondo: a ação social só tem o contacto
+      geral da câmara. Em Borba, o email próprio está no nome de uma técnica: ficou o geral.
+    - Apoio a vítimas: os 2 registos (Cáritas de Évora e Associação Ser Mulher) não dizem até quando há
+      financiamento e vêm de um cartaz de 2022: **confirmar em janeiro de 2027**. Fora de Évora e de
+      Reguengos de Monsaraz, não há no site das câmaras um contacto local para vítimas.
+    - Vila Viçosa: a página e o folheto do SAAS dão horas de fecho diferentes. Ficou só a hora de
+      abertura e o telefone para marcar.
+    - Cruz Vermelha (Évora, Estremoz, Redondo, Santiago Maior): o site só dá contactos, sem dizer que
+      apoio social há em cada uma.
+    - Centro de atendimento para pessoas com deficiência de Montemor-o-Novo: página de 2022, sem
+      horário no registo. Confirmar por telefone.
+    - Candidaturas ao Programa de Melhoramento das Condições de Habitabilidade de Évora: a página fala
+      só de 2019, por isso ficou de fora.
+    - Banco Alimentar de Évora: ficou de fora, por apoiar instituições e não pessoas diretamente.
+    - Radar Social e CLDS (vários concelhos): ficaram de fora, por serem projetos temporários.
+18. **Depois, distrito a distrito**, nas páginas de cada câmara, como na Área Metropolitana do Porto:
     ação social/SAAS, CPCJ, GIP, apoio alimentar. Os ficheiros em `data/_a-recolher/` são modelos
     do que procurar em cada concelho.
-18. **Depois de 31/12/2026**: pôr o guia do RSI como `desatualizado`; rever as tarifas sociais da
+19. **Depois de 31/12/2026**: pôr o guia do RSI como `desatualizado`; rever as tarifas sociais da
     água e o aviso do subsídio social de desemprego.
-19. **15/01/2027**: rever o guia da PSU (página do serviço, canal de pedido, documentos).
-20. **15/03/2027**: rever todos os GIP. As autorizações atuais acabam até 30/06/2027 e o IEFP está a
+20. **15/01/2027**: rever o guia da PSU (página do serviço, canal de pedido, documentos).
+21. **15/03/2027**: rever todos os GIP. As autorizações atuais acabam até 30/06/2027 e o IEFP está a
     escolher uma nova rede (candidaturas de 19/11 a 18/12/2026). Moradas e contactos podem mudar.
-21. **Só quando o dono do projeto disser**: deploy na Vercel, registo de dar-a-mao.pt, testes manuais
+22. **Só quando o dono do projeto disser**: deploy na Vercel, registo de dar-a-mao.pt, testes manuais
     com leitores de ecrã e pessoas reais (`docs/deploy-vercel.md`, `docs/testes-manuais.md`).
 
 ## A vigiar: tamanho dos ficheiros

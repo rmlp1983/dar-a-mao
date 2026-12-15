@@ -1,0 +1,40 @@
+id: borba-medicamentos
+name: Apoio aos medicamentos em Borba (abem)
+shortDescription: Ajuda a pagar os medicamentos com receita, para pessoas com poucos rendimentos, em Borba.
+provider:
+  name: Câmara Municipal de Borba
+  type: autarquia
+  url: https://www.cm-borba.pt/
+categories:
+  - saude
+scope: concelhio
+locations:
+  - concelho: '0703'
+channels:
+  - type: phone
+    number: '268891630'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-borba.pt
+howToAccess:
+  - Inscreve-te na ação social da Câmara, das 09:00 às 13:00.
+  - Pergunta se tens direito ao programa abem.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-borba.pt/municipe/areas-de-acao/acao-social/projetos-sociais/programa-abem-rede-solidaria-do-medicamento/
+    title: Município de Borba — Programa abem
+    accessedAt: 2026-12-15
+  - url: https://www.cm-borba.pt/municipe/areas-de-acao/acao-social/balcao-da-inclusao/
+    title: Município de Borba — Balcão da Inclusão
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The page gives an email under a staff name, so the general council contacts are used.

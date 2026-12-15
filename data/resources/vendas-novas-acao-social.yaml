@@ -1,0 +1,56 @@
+id: vendas-novas-acao-social
+name: Serviço de Desenvolvimento Social de Vendas Novas
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Vendas Novas.
+provider:
+  name: Câmara Municipal de Vendas Novas
+  type: autarquia
+  url: https://www.cm-vendasnovas.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0712'
+channels:
+  - type: phone
+    number: '265809390'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: email
+    address: social@cm-vendasnovas.pt
+howToAccess:
+  - Fica na Rua S. Domingos Sávio, junto ao Jardim Público.
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-vendasnovas.pt/municipe/areas-de-acao/accao-social/servico-de-intervencao-social/
+    title: Município de Vendas Novas — Serviço de Desenvolvimento Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

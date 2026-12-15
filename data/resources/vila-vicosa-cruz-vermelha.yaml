@@ -1,0 +1,43 @@
+id: vila-vicosa-cruz-vermelha
+name: 'Cruz Vermelha de Vila Viçosa: apoio social'
+shortDescription: Alimentos, roupa, móveis, medicamentos e material escolar, para quem precisa, em Vila Viçosa.
+provider:
+  name: Cruz Vermelha Portuguesa — Delegação de Vila Viçosa
+  type: ong
+  url: https://www.cruzvermelha.pt/
+categories:
+  - alimentacao
+  - saude
+  - familia
+scope: concelhio
+locations:
+  - concelho: '0714'
+channels:
+  - type: phone
+    number: '268889490'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: dvilavicosa@cruzvermelha.org.pt
+  - type: presencial
+    address: Rua Dr. Couto Jardim, n.º 1, Vila Viçosa
+    postalCode: 7160-263
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Também alugam cadeiras de rodas, camas articuladas e outras ajudas técnicas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-vilavicosa.pt/wp-content/uploads/2025/07/Guia-de-Recursos-DIGITAL-1.pdf
+    title: Município de Vila Viçosa — Guia de Recursos
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

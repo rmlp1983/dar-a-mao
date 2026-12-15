@@ -1,0 +1,51 @@
+id: evora-centro-convivio
+name: Centro de Convívio da Câmara de Évora
+shortDescription: Convívio, refeições e atividades, sobretudo para pessoas idosas que vivem isoladas, em Évora.
+provider:
+  name: Câmara Municipal de Évora
+  type: autarquia
+  url: https://www.cm-evora.pt/
+categories:
+  - idosos
+  - alimentacao
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '0705'
+channels:
+  - type: phone
+    number: '266777067'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:30
+          closes: 17:00
+  - type: email
+    address: cconvivio@cm-evora.pt
+howToAccess:
+  - Fica na Rua do Fragoso, n.º 8, 1.º andar, e abre nos dias úteis, das 09:30 às 17:00.
+  - Telefona antes de ir, para saberes se há vagas e como te podes inscrever.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-evora.pt/municipe/areas-de-acao/acao-social/centro-de-convivio-da-cme/contactos-e-horario-centro-de-convivio/
+    title: Município de Évora — Contactos e horário do Centro de Convívio
+    accessedAt: 2026-12-15
+  - url: https://www.cm-evora.pt/municipe/areas-de-acao/acao-social/centro-de-convivio-da-cme/servicos-prestados-aos-socios-e-utentes/
+    title: Município de Évora — Serviços do Centro de Convívio
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

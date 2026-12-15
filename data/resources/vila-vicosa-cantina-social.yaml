@@ -1,0 +1,53 @@
+id: vila-vicosa-cantina-social
+name: Cantina Social de Vila Viçosa
+shortDescription: Refeições para pessoas e famílias em dificuldade, no concelho de Vila Viçosa.
+provider:
+  name: Santa Casa da Misericórdia de Vila Viçosa
+  type: misericordia
+categories:
+  - alimentacao
+topics:
+  - cantinas-sociais
+scope: concelhio
+locations:
+  - concelho: '0714'
+channels:
+  - type: phone
+    number: '268980299'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 18:00
+  - type: email
+    address: geral@scmvilavicosa.com
+howToAccess:
+  - Telefona, para saberes quem tem direito e como pedir.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-vilavicosa.pt/wp-content/uploads/2025/07/Guia-de-Recursos-DIGITAL-1.pdf
+    title: Município de Vila Viçosa — Guia de Recursos
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

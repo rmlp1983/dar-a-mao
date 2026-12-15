@@ -1,0 +1,36 @@
+id: reguengos-de-monsaraz-medicamentos
+name: Apoio aos medicamentos em Reguengos de Monsaraz (abem)
+shortDescription: Ajuda a pagar os medicamentos com receita, para pessoas com poucos rendimentos, em Reguengos de Monsaraz.
+provider:
+  name: Câmara Municipal de Reguengos de Monsaraz
+  type: autarquia
+  url: https://www.cm-reguengos-monsaraz.pt/
+categories:
+  - saude
+scope: concelhio
+locations:
+  - concelho: '0711'
+channels:
+  - type: phone
+    number: '266508170'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: gas@cm-reguengos-monsaraz.pt
+howToAccess:
+  - Pede o cartão por email ou no Serviço de Ação Social.
+  - Há um limite de rendimento.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-reguengos-monsaraz.pt/servicos/apoio-social/rede-solidaria-do-medicamento-abem/
+    title: Município de Reguengos de Monsaraz — abem
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

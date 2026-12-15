@@ -1,0 +1,39 @@
+id: mourao-ajudas-tecnicas
+name: Banco Municipal de Ajudas Técnicas de Mourão
+shortDescription: Empréstimo de equipamentos para quem tem dificuldade em andar ou cuidar de si, em Mourão.
+provider:
+  name: Câmara Municipal de Mourão
+  type: autarquia
+  url: https://www.cm-mourao.pt/
+categories:
+  - deficiencia
+  - idosos
+audiences:
+  - deficiencia
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '0708'
+channels:
+  - type: phone
+    number: '266560010'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+howToAccess:
+  - Pede para falar com a ação social.
+  - Pergunta que equipamentos há e como fazer o pedido.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-mourao.pt/municipe/areas-de-acao/acao-social/
+    title: Município de Mourão — Serviço de Sustentabilidade e Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

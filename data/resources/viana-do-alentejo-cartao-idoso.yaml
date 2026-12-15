@@ -1,0 +1,46 @@
+id: viana-do-alentejo-cartao-idoso
+name: Cartão Social do Reformado, Pensionista e Idoso de Viana do Alentejo
+shortDescription: Descontos em taxas da Câmara e pequenas reparações em casa, para pessoas idosas e reformadas.
+provider:
+  name: Câmara Municipal de Viana do Alentejo
+  type: autarquia
+  url: https://www.cm-vianadoalentejo.pt/
+categories:
+  - idosos
+  - habitacao
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '0713'
+channels:
+  - type: phone
+    number: '266930011'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '967979943'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: acaosocial@cm-vianadoalentejo.pt
+howToAccess:
+  - Pede o cartão na Câmara.
+  - Com o cartão, podes pedir reparações à Oficina Domiciliária.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-vianadoalentejo.pt/municipe/areas-de-acao/acao-social/cartao-social-do-reformado-pensionista-e-idoso/
+    title: Município de Viana do Alentejo — Cartão Social do Reformado, Pensionista e Idoso
+    accessedAt: 2026-12-15
+  - url: https://www.cm-vianadoalentejo.pt/municipe/areas-de-acao/acao-social/loja-social-do-concelho-de-viana-do-alentejo/
+    title: Município de Viana do Alentejo — Loja Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The contacts are those of the council social service.
