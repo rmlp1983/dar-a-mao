@@ -1,0 +1,69 @@
+id: vila-de-rei-apoio-vitimas
+name: Espaço M de Vila de Rei — apoio à vítima
+shortDescription: Apoio a vítimas de violência doméstica, em Vila de Rei.
+provider:
+  name: Câmara Municipal de Vila de Rei
+  type: autarquia
+  url: https://www.cm-viladerei.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '0510'
+channels:
+  - type: phone
+    number: '912514347'
+    free: false
+    hours: desconhecido
+    label: Atendimento permanente
+  - type: phone
+    number: '919636872'
+    free: false
+    hours: desconhecido
+    label: Atendimento permanente
+  - type: email
+    address: espacom@cm-viladerei.pt
+  - type: presencial
+    address: Câmara Municipal, piso 0, Largo Família Mattos e Silva Neves, Vila de Rei
+    postalCode: 6110-174
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+addressIsPublic: true
+sources:
+  - url: https://www.cm-viladerei.pt/index.php/viver/acao-social/espaco-m
+    title: Município de Vila de Rei — Espaço M
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

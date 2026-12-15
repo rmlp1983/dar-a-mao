@@ -1,0 +1,99 @@
+id: castelo-branco-saas
+name: Atendimento social de Castelo Branco (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Castelo Branco.
+provider:
+  name: Câmara Municipal de Castelo Branco
+  type: autarquia
+  url: https://www.cm-castelobranco.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0502'
+channels:
+  - type: phone
+    number: '272330100'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: phone
+    number: '967112281'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: email
+    address: saas@cm-castelobranco.pt
+  - type: presencial
+    address: Rua Cadetes de Toledo, lote 5, r/c, Castelo Branco
+    postalCode: 6000-156
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    requiresAppointment: true
+howToAccess:
+  - Marca antes de ir, por telefone ou por email.
+  - Também há atendimento nas freguesias, em dias certos. Pergunta pelo dia da tua.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-castelobranco.pt/municipe/areas-de-acao/acao-social/saas/
+    title: Município de Castelo Branco — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

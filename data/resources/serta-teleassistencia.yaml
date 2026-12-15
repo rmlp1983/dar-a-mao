@@ -1,0 +1,38 @@
+id: serta-teleassistencia
+name: Teleassistência da Sertã
+shortDescription: Botão de alarme em casa para pessoas idosas isoladas, no concelho da Sertã.
+provider:
+  name: Câmara Municipal da Sertã
+  type: autarquia
+  url: https://www.cm-serta.pt/
+categories:
+  - idosos
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '0509'
+channels:
+  - type: phone
+    number: '274600300'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: social@cm-serta.pt
+howToAccess:
+  - Telefona para a ação social da Câmara, para saberes como pedir.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-serta.pt/viver/acao-social/teleassistencia
+    title: Município da Sertã — Teleassistência
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

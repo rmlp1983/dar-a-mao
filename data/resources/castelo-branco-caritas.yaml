@@ -1,0 +1,79 @@
+id: castelo-branco-caritas
+name: Cáritas Interparoquial de Castelo Branco
+shortDescription: Comida, roupa, móveis, medicamentos e apoio social para quem está em dificuldade.
+provider:
+  name: Cáritas Interparoquial de Castelo Branco
+  type: ipss
+categories:
+  - alimentacao
+  - dinheiro
+  - saude
+scope: concelhio
+locations:
+  - concelho: '0502'
+channels:
+  - type: phone
+    number: '272346587'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:30
+          closes: 17:30
+  - type: phone
+    number: '960464670'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:30
+          closes: 17:30
+  - type: email
+    address: gascaritas@sapo.pt
+howToAccess:
+  - Fica na Rua Vaz Preto, n.º 35, em Castelo Branco.
+  - Também podem ajudar a pagar a renda, a luz, a água ou o gás, e emprestam cadeiras de rodas e camas articuladas.
+  - Telefona antes de ir, para saberes se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-castelobranco.pt/media/13921/guia-de-recursos-regionais-e-locais-castelo-branco-2025-2026.pdf
+    title: Município de Castelo Branco — Guia de Recursos Regionais e Locais 2025-2026
+    accessedAt: 2026-12-15
+  - url: https://www.cm-castelobranco.pt/municipe/areas-de-acao/acao-social/parcerias/
+    title: Município de Castelo Branco — Parcerias
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Contacts from the council resource guide, revised June 2026. The guide and the council page give different postal codes, so the address is only in the text.

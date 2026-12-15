@@ -1,0 +1,37 @@
+id: covilha-acao-social
+name: Ação social da Covilhã
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho da Covilhã.
+provider:
+  name: Câmara Municipal da Covilhã
+  type: autarquia
+  url: https://www.cm-covilha.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0503'
+channels:
+  - type: phone
+    number: '275330600'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+howToAccess:
+  - Telefona para a Câmara e pede para falar com a ação social.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-covilha.pt/?cix=840&tab=792&curr=817&lang=1
+    title: Município da Covilhã — Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Only the general council number is published. The local desks (GLAS) on the page refer to a 2016-2018 programme, so their hours were left out.

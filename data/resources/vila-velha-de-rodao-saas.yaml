@@ -1,0 +1,46 @@
+id: vila-velha-de-rodao-saas
+name: Atendimento social de Vila Velha de Ródão (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Vila Velha de Ródão.
+provider:
+  name: Câmara Municipal de Vila Velha de Ródão
+  type: autarquia
+  url: https://www.cm-vvrodao.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0511'
+channels:
+  - type: phone
+    number: '963445880'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '272540300'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+howToAccess:
+  - O atendimento é na primeira e na terceira quarta-feira de cada mês, das 09:00 às 12:30.
+  - A ação social fica no edifício da Biblioteca Municipal, na Rua de Santana.
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-vvrodao.pt/viver/viver-em-rodao/a%C3%A7%C3%A3o-social/saas-servi%C3%A7o-de-atendimento-e-acompanhamento-social/
+    title: Município de Vila Velha de Ródão — SAAS
+    accessedAt: 2026-12-15
+  - url: https://www.cm-vvrodao.pt/viver/viver-em-rodao/a%C3%A7%C3%A3o-social/
+    title: Município de Vila Velha de Ródão — Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

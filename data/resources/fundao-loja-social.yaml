@@ -1,0 +1,73 @@
+id: fundao-loja-social
+name: Loja Social do Fundão
+shortDescription: Alimentos, roupa, móveis e outros bens para famílias em dificuldade, no Fundão.
+provider:
+  name: Câmara Municipal do Fundão
+  type: autarquia
+  url: https://www.cm-fundao.pt/
+categories:
+  - dinheiro
+  - alimentacao
+scope: concelhio
+locations:
+  - concelho: '0504'
+channels:
+  - type: phone
+    number: '275774087'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: phone
+    number: '275779060'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+howToAccess:
+  - A loja fica na Rua da Cale, n.º 109, no Fundão.
+  - Telefona antes, para saberes como pedir ajuda.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-fundao.pt/index.php/acao-social/20-acao-social/76-loja-social-do-fundao
+    title: Município do Fundão — Loja Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

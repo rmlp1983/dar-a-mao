@@ -1,0 +1,96 @@
+id: castelo-branco-cruz-vermelha
+name: Cruz Vermelha de Castelo Branco — apoio social
+shortDescription: Comida, roupa e atendimento social para quem está em dificuldade, em Castelo Branco.
+provider:
+  name: Cruz Vermelha Portuguesa — Delegação de Castelo Branco
+  type: ong
+categories:
+  - alimentacao
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '0502'
+channels:
+  - type: phone
+    number: '272342394'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 13:30
+          closes: 18:00
+  - type: phone
+    number: '939846918'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 13:30
+          closes: 18:00
+  - type: email
+    address: dcastelobranco@cruzvermelha.org.pt
+  - type: presencial
+    address: Largo de São João, n.º 1, Castelo Branco
+    postalCode: 6000-103
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 13:30
+          closes: 18:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Também alugam camas articuladas e cadeiras de rodas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-castelobranco.pt/media/13921/guia-de-recursos-regionais-e-locais-castelo-branco-2025-2026.pdf
+    title: Município de Castelo Branco — Guia de Recursos Regionais e Locais 2025-2026
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Contacts from the council resource guide, revised June 2026.

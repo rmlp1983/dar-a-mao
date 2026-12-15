@@ -1,0 +1,36 @@
+id: vila-velha-de-rodao-loja-social
+name: Loja Social de Vila Velha de Ródão
+shortDescription: Alimentos, roupa, calçado e brinquedos para famílias em dificuldade, em Vila Velha de Ródão.
+provider:
+  name: Câmara Municipal de Vila Velha de Ródão
+  type: autarquia
+  url: https://www.cm-vvrodao.pt/
+categories:
+  - dinheiro
+  - alimentacao
+scope: concelhio
+locations:
+  - concelho: '0511'
+channels:
+  - type: phone
+    number: '272540300'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+howToAccess:
+  - A loja fica na Rua de Santana, n.º 933, r/c, e abre nos dias úteis, das 10:00 às 12:00.
+  - Se precisares de ir a outra hora, telefona para a Câmara.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-vvrodao.pt/viver/viver-em-rodao/a%C3%A7%C3%A3o-social/loja-social/
+    title: Município de Vila Velha de Ródão — Loja Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

@@ -1,0 +1,48 @@
+id: fundao-apoio-vitimas
+name: Gabinete pela Igualdade e de Apoio à Vítima do Fundão (GIAV)
+shortDescription: Apoio social, psicológico e jurídico a vítimas de violência doméstica, no Fundão.
+provider:
+  name: Câmara Municipal do Fundão
+  type: autarquia
+  url: https://www.cm-fundao.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '0504'
+channels:
+  - type: phone
+    number: '966398185'
+    free: false
+    hours: desconhecido
+    label: Linha de apoio a vítimas
+  - type: phone
+    number: '275773108'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '961382115'
+    free: false
+    hours: desconhecido
+    label: Emergência social do Fundão (24 horas)
+howToAccess:
+  - Marca antes de ir. Numa emergência, atendem-te com prioridade.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-fundao.pt/index.php/acao-social/20-acao-social/373-giav-gabinete-pela-igualdade-e-de-apoio-a-vitima
+    title: Município do Fundão — GIAV
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.
