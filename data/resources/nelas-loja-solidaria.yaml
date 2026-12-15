@@ -1,0 +1,55 @@
+id: nelas-loja-solidaria
+name: Loja Solidária de Nelas
+shortDescription: Bens dados ou emprestados a pessoas e famílias em dificuldade, no concelho de Nelas.
+provider:
+  name: Câmara Municipal de Nelas
+  type: autarquia
+  url: https://www.cm-nelas.pt/
+categories:
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '1809'
+channels:
+  - type: phone
+    number: '232944842'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+  - type: email
+    address: geral.accaosocial@cm-nelas.pt
+howToAccess:
+  - Fala primeiro com a ação social da Câmara, para saberes como pedir.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-nelas.pt/viver/acao-social/loja-solidaria-do-concelho-de-nelas/
+    title: Município de Nelas — Loja Solidária
+    accessedAt: 2026-12-15
+  - url: https://www.cm-nelas.pt/viver/acao-social/
+    title: Município de Nelas — Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The contacts are those of the council social service.

@@ -1,0 +1,42 @@
+id: viseu-apoio-vitimas
+name: Câmara de Viseu — apoio a vítimas de violência doméstica
+shortDescription: Apoio social e ajuda para encontrar casa, para vítimas de violência doméstica, em Viseu.
+provider:
+  name: Câmara Municipal de Viseu
+  type: autarquia
+  url: https://www.cm-viseu.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '1823'
+channels:
+  - type: phone
+    number: '232427434'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: accao.social@cmviseu.pt
+howToAccess:
+  - Fica na Rua João Mendes, n.º 51, 2.º andar, em Viseu.
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+addressIsPublic: true
+sources:
+  - url: https://www.cm-viseu.pt/pt/areas-servicos/acao-social/violencia-domestica-2/
+    title: Município de Viseu — Violência Doméstica
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

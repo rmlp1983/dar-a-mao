@@ -1,0 +1,38 @@
+id: sernancelhe-saas
+name: Atendimento social de Sernancelhe (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Sernancelhe.
+provider:
+  name: Câmara Municipal de Sernancelhe
+  type: autarquia
+  url: https://www.cm-sernancelhe.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1818'
+channels:
+  - type: phone
+    number: '254598300'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+howToAccess:
+  - Pede para falar com a ação social.
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-sernancelhe.pt/viver/acao-social/respostas-de-acao-social
+    title: Município de Sernancelhe — Respostas de Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No own contact for the service, so general council number.

@@ -1,0 +1,39 @@
+id: penedono-medicamentos
+name: Apoio aos medicamentos em Penedono (abem)
+shortDescription: Ajuda a pagar os medicamentos com receita, para pessoas com poucos rendimentos, em Penedono.
+provider:
+  name: Câmara Municipal de Penedono
+  type: autarquia
+  url: https://www.cm-penedono.pt/
+categories:
+  - saude
+scope: concelhio
+locations:
+  - concelho: '1812'
+channels:
+  - type: phone
+    number: '254509030'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '960402870'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: acaosocialcmpenedono@gmail.com
+howToAccess:
+  - Há um limite de rendimento. Telefona, para saberes se tens direito.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-penedono.pt/servicos/apoio-social/programa-abem
+    title: Município de Penedono — Programa abem
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

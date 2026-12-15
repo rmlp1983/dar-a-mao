@@ -1,0 +1,33 @@
+id: vila-nova-de-paiva-loja-social
+name: Loja Social de Vila Nova de Paiva
+shortDescription: Bens para pessoas e famílias em dificuldade, em Vila Nova de Paiva.
+provider:
+  name: Câmara Municipal de Vila Nova de Paiva
+  type: autarquia
+  url: https://www.cm-vnpaiva.pt/
+categories:
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '1822'
+channels:
+  - type: phone
+    number: '232601328'
+    free: false
+    hours: desconhecido
+howToAccess:
+  - Telefona para a ação social, para saberes que documentos tens de entregar.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-vnpaiva.pt/viver/acao-social-e-educacao/acao-social/loja-social
+    title: Município de Vila Nova de Paiva — Loja Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

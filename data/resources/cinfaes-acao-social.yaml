@@ -1,0 +1,37 @@
+id: cinfaes-acao-social
+name: Câmara Municipal de Cinfães — apoio social
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Cinfães.
+provider:
+  name: Câmara Municipal de Cinfães
+  type: autarquia
+  url: https://cm-cinfaes.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1804'
+channels:
+  - type: phone
+    number: '255560560'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+howToAccess:
+  - Pede para falar com a ação social.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-cinfaes.pt/contactos
+    title: Município de Cinfães — Contactos
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No page or contact for the social service on the council site, so general number only.

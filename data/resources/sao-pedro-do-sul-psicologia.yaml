@@ -1,0 +1,50 @@
+id: sao-pedro-do-sul-psicologia
+name: Gabinete de Psicologia de São Pedro do Sul
+shortDescription: Apoio psicológico gratuito, no concelho de São Pedro do Sul.
+provider:
+  name: Câmara Municipal de São Pedro do Sul
+  type: autarquia
+  url: https://www.cm-spsul.pt/
+categories:
+  - saude
+scope: concelhio
+locations:
+  - concelho: '1816'
+channels:
+  - type: phone
+    number: '937880057'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+  - type: phone
+    number: '232720140'
+    free: false
+    hours: desconhecido
+    label: Câmara, extensão 481
+  - type: email
+    address: gabinetedepsicologia@cm-spsul.pt
+howToAccess:
+  - Fica no Centro Cultural, na Rua de Camões.
+  - Telefona antes de ir, para saberes se precisas de marcação.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-spsul.pt/viver/area-social-desporto-educacao-e-cultura/acao-social-e-saude/gabinetes-de-apoio/gabinete-de-psicologia
+    title: Município de São Pedro do Sul — Gabinete de Psicologia
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

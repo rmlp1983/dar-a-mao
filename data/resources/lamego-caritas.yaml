@@ -1,0 +1,41 @@
+id: lamego-caritas
+name: Cáritas Diocesana de Lamego — apoio social
+shortDescription: Apoio social para pessoas e famílias em dificuldade, em Lamego.
+provider:
+  name: Cáritas Diocesana de Lamego
+  type: ipss
+  url: https://lamego.caritas.pt/
+categories:
+  - dinheiro
+  - familia
+scope: concelhio
+locations:
+  - concelho: '1805'
+channels:
+  - type: phone
+    number: '254688512'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: caritas@diocese-lamego.pt
+  - type: presencial
+    address: Travessa dos Loureiros, Lamego
+    postalCode: 5100-180
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://lamego.caritas.pt/contactos/
+    title: Cáritas Diocesana de Lamego — Contactos
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

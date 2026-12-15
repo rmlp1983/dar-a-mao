@@ -1,0 +1,34 @@
+id: viseu-medicamentos
+name: Apoio aos medicamentos em Viseu (abem)
+shortDescription: Ajuda a pagar os medicamentos com receita, para pessoas com poucos rendimentos, em Viseu.
+provider:
+  name: Câmara Municipal de Viseu
+  type: autarquia
+  url: https://www.cm-viseu.pt/
+categories:
+  - saude
+scope: concelhio
+locations:
+  - concelho: '1823'
+channels:
+  - type: phone
+    number: '232427434'
+    free: false
+    hours: desconhecido
+howToAccess:
+  - Há limites de rendimento. Telefona, para saberes se tens direito.
+  - Fica na Rua João Mendes, n.º 51, 2.º andar, em Viseu.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-viseu.pt/pt/areas-servicos/acao-social/protecao-e-inclusao-social/programa-abem-rede-solidaria-do-medicamento/
+    title: Município de Viseu — Programa abem
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

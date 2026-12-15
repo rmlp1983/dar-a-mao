@@ -1,0 +1,65 @@
+id: resende-acao-social
+name: Ação social de Resende
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Resende.
+provider:
+  name: Câmara Municipal de Resende
+  type: autarquia
+  url: https://cm-resende.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1813'
+channels:
+  - type: phone
+    number: '254240930'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: phone
+    number: '926508800'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 13:30
+          closes: 17:00
+    label: Rendimento Social de Inserção
+  - type: email
+    address: nli-resende@cm-resende.pt
+howToAccess:
+  - Pede para falar com a ação social.
+  - Se recebes o Rendimento Social de Inserção, usa o telemóvel ou o email.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-resende.pt/acao-social-e-emprego/nucleo-local-de-insercao/
+    title: Município de Resende — Núcleo Local de Inserção
+    accessedAt: 2026-12-15
+  - url: https://cm-resende.pt/acao-social-e-emprego/gabinete-de-apoio-a-vitima/
+    title: Município de Resende — Gabinete de Apoio à Vítima
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No own contact for the social service, so general number plus the local RSI team.

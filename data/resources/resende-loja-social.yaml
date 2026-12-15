@@ -1,0 +1,39 @@
+id: resende-loja-social
+name: Loja Social de Resende
+shortDescription: Roupa, alimentos, brinquedos e ajudas técnicas, de graça, para famílias em dificuldade, em Resende.
+provider:
+  name: Câmara Municipal de Resende
+  type: autarquia
+  url: https://cm-resende.pt/
+categories:
+  - dinheiro
+  - alimentacao
+scope: concelhio
+locations:
+  - concelho: '1813'
+channels:
+  - type: phone
+    number: '254240930'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+howToAccess:
+  - A loja fica no Fórum Municipal e abre das 09:00 às 12:30.
+  - Pede para falar com a ação social.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-resende.pt/acao-social-e-emprego/loja-social/
+    title: Município de Resende — Loja Social
+    accessedAt: 2026-12-15
+  - url: https://cm-resende.pt/acao-social-e-emprego/gabinete-de-apoio-a-vitima/
+    title: Município de Resende — Gabinete de Apoio à Vítima
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. General council number from the second page. The shop page does not say which days it opens.

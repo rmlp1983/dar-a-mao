@@ -1,0 +1,45 @@
+id: armamar-saas
+name: Atendimento social de Armamar (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Armamar.
+provider:
+  name: Câmara Municipal de Armamar
+  type: autarquia
+  url: https://www.cm-armamar.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1801'
+channels:
+  - type: phone
+    number: '254850800'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: saas@cm-armamar.pt
+  - type: presencial
+    address: Câmara Municipal, Praça da República, Armamar
+    postalCode: 5110-127
+    hours: desconhecido
+    requiresAppointment: true
+howToAccess:
+  - Marca antes de ir, por telefone, por email ou na Câmara.
+  - O dia do atendimento depende da freguesia onde vives.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-armamar.pt/viver/acao-social-e-educacao/acao-social/saas
+    title: Município de Armamar — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

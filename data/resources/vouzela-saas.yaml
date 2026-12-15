@@ -1,0 +1,78 @@
+id: vouzela-saas
+name: Atendimento social de Vouzela (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Vouzela.
+provider:
+  name: Câmara Municipal de Vouzela
+  type: autarquia
+  url: https://www.cm-vouzela.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1824'
+channels:
+  - type: phone
+    number: '232740075'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '962030153'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '232740578'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+    label: Ação social da Câmara
+  - type: email
+    address: saas@cm-vouzela.pt
+  - type: presencial
+    address: Alameda D. Duarte de Almeida, Vouzela
+    postalCode: 3670-250
+    hours:
+      periods:
+        - days:
+            - mo
+            - we
+          opens: 09:00
+          closes: 12:30
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-vouzela.pt/viver/acao-social/servico-de-atendimento-e-de-acompanhamento-social-saas/
+    title: Município de Vouzela — SAAS
+    accessedAt: 2026-12-15
+  - url: https://www.cm-vouzela.pt/viver/acao-social/atendimento-social/
+    title: Município de Vouzela — Atendimento Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

@@ -1,0 +1,43 @@
+id: penalva-do-castelo-acao-social
+name: Ação social de Penalva do Castelo
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Penalva do Castelo.
+provider:
+  name: Câmara Municipal de Penalva do Castelo
+  type: autarquia
+  url: https://www.cm-penalvadocastelo.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1811'
+channels:
+  - type: phone
+    number: '232640020'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: accao.social@cm-penalvadocastelo.pt
+  - type: presencial
+    address: Avenida Castendo, Penalva do Castelo
+    postalCode: 3550-185
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-penalvadocastelo.pt/viver/servicos-g-acao-social/
+    title: Município de Penalva do Castelo — Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

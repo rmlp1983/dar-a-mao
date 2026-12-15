@@ -1,0 +1,64 @@
+id: resende-apoio-vitimas
+name: Gabinete de Apoio à Vítima de Resende
+shortDescription: Apoio a vítimas de violência doméstica, em Resende.
+provider:
+  name: Câmara Municipal de Resende
+  type: autarquia
+  url: https://cm-resende.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '1813'
+channels:
+  - type: phone
+    number: '967138967'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 13:30
+          closes: 17:00
+  - type: phone
+    number: '254240930'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: apoiovitima@cm-resende.pt
+howToAccess:
+  - Fica no 1.º piso do Palácio da Justiça, em Resende.
+  - Abre nos dias úteis, das 09:00 às 12:30 e das 13:30 às 17:00.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+addressIsPublic: true
+sources:
+  - url: https://cm-resende.pt/acao-social-e-emprego/gabinete-de-apoio-a-vitima/
+    title: Município de Resende — Gabinete de Apoio à Vítima
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.
