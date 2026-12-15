@@ -1,0 +1,130 @@
+id: oliveira-do-bairro-saas
+name: Atendimento social de Oliveira do Bairro (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Oliveira do Bairro.
+provider:
+  name: Câmara Municipal de Oliveira do Bairro
+  type: autarquia
+  url: https://www.cm-olb.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0114'
+channels:
+  - type: phone
+    number: '234732146'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+          opens: 09:00
+          closes: 12:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+          opens: 14:00
+          closes: 16:30
+    label: Câmara Municipal
+  - type: phone
+    number: '234730402'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 16:30
+    label: Misericórdia de Oliveira do Bairro
+  - type: phone
+    number: '936472730'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 16:30
+    label: Bustos (Associação de Beneficência e Cultura)
+  - type: email
+    address: saas.olb@cm-olb.pt
+  - type: presencial
+    address: Paços do Concelho, Praça do Município, Oliveira do Bairro
+    postalCode: 3770-851
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+          opens: 09:00
+          closes: 12:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+          opens: 14:00
+          closes: 16:30
+    requiresAppointment: desconhecido
+  - type: presencial
+    address: Travessa da Misericórdia, Oliveira do Bairro
+    postalCode: 3770-215
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 16:30
+    requiresAppointment: desconhecido
+  - type: presencial
+    address: Rua 18 de Fevereiro, n.º 137-B, Bustos
+    postalCode: 3770-018
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 16:30
+    requiresAppointment: desconhecido
+howToAccess:
+  - Há três locais de atendimento. Telefona para saberes qual é o da tua freguesia.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-olb.pt/viver/acao-social-idade-maior-e-migrantes/acao-social/servico-de-atendimento-e-acompanhamento-social-saas
+    title: Município de Oliveira do Bairro — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

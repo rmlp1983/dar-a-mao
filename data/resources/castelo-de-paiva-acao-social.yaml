@@ -1,0 +1,50 @@
+id: castelo-de-paiva-acao-social
+name: Ação social de Castelo de Paiva
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Castelo de Paiva.
+provider:
+  name: Câmara Municipal de Castelo de Paiva
+  type: autarquia
+  url: https://www.cm-castelo-paiva.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0106'
+channels:
+  - type: phone
+    number: '255689500'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: gab.social@cm-castelo-paiva.pt
+  - type: presencial
+    address: Câmara Municipal, Largo do Conde, n.º 1, Castelo de Paiva
+    postalCode: 4550-102
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Pede para falar com a ação social. O Radar Social tem a extensão 3011.
+  - Se precisas de roupa ou outros bens, pergunta pela Loja Social.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-castelo-paiva.pt/pt/radar-social
+    title: Município de Castelo de Paiva — Radar Social
+    accessedAt: 2026-12-15
+  - url: https://www.cm-castelo-paiva.pt/pt/habitacao-social
+    title: Município de Castelo de Paiva — Habitação Social
+    accessedAt: 2026-12-15
+  - url: https://www.cm-castelo-paiva.pt/pt/loja-social
+    title: Município de Castelo de Paiva — Loja Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The site has no page for the SAAS.

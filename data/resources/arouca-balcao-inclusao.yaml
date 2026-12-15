@@ -1,0 +1,59 @@
+id: arouca-balcao-inclusao
+name: Balcão da Inclusão de Arouca
+shortDescription: Informação sobre direitos, apoios e serviços para pessoas com deficiência e famílias, em Arouca.
+provider:
+  name: Câmara Municipal de Arouca
+  type: autarquia
+  url: https://www.cm-arouca.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '0104'
+channels:
+  - type: phone
+    number: '969755053'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: balcaodainclusao@cm-arouca.pt
+  - type: presencial
+    address: Avenida 25 de Abril, n.º 22-B, Arouca
+    postalCode: 4540-102
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    requiresAppointment: true
+howToAccess:
+  - Marca antes de ir, por telefone ou por email.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-arouca.pt/municipio/areas-de-atuacao/acao-social/balcao-da-inclusao-de-arouca/
+    title: Município de Arouca — Balcão da Inclusão
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

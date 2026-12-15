@@ -1,0 +1,37 @@
+id: sever-do-vouga-balcao-inclusao
+name: Balcão da Inclusão de Sever do Vouga
+shortDescription: Informação sobre direitos, apoios e serviços para pessoas com deficiência e famílias, em Sever do Vouga.
+provider:
+  name: Câmara Municipal de Sever do Vouga
+  type: autarquia
+  url: https://www.cm-sever.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '0117'
+channels:
+  - type: phone
+    number: '234555566'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: balcaodainclusao@cm-sever.pt
+howToAccess:
+  - Marca antes de ir. No telefone, pede a extensão 553.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-sever.pt/viver/acao-social/apoio-social-direto/balcao-de-inclusao
+    title: Município de Sever do Vouga — Balcão de Inclusão
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

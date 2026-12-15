@@ -1,0 +1,76 @@
+id: mealhada-saas
+name: Atendimento social da Mealhada (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho da Mealhada.
+provider:
+  name: Câmara Municipal da Mealhada
+  type: autarquia
+  url: https://www.cm-mealhada.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0111'
+channels:
+  - type: phone
+    number: '231281204'
+    free: false
+    hours: desconhecido
+    label: Mealhada, Ventosa do Bairro, Antes, Luso e Vacariça
+  - type: phone
+    number: '231947770'
+    free: false
+    hours: desconhecido
+    label: Pampilhosa, Barcouço e Casal Comba
+  - type: phone
+    number: '914006892'
+    free: false
+    hours: desconhecido
+    label: Pampilhosa, Barcouço e Casal Comba
+  - type: presencial
+    address: Rua Dr. José Cerveira Lebre, n.º 31, Mealhada
+    postalCode: 3050-340
+    hours:
+      periods:
+        - days:
+            - mo
+          opens: 09:30
+          closes: 12:00
+        - days:
+            - mo
+          opens: 14:00
+          closes: 16:30
+    requiresAppointment: true
+  - type: presencial
+    address: Centro Comunitário de Canedo, Rua de S. Lourenço, n.º 1, Canedo, Pampilhosa
+    postalCode: 3050-401
+    hours:
+      periods:
+        - days:
+            - mo
+          opens: 10:00
+          closes: 13:00
+        - days:
+            - mo
+          opens: 15:00
+          closes: 18:00
+    requiresAppointment: true
+howToAccess:
+  - Marca sempre antes de ir, por telefone.
+  - Há atendimento noutras freguesias, em dias certos.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-mealhada.pt/menu/858/servico_atendimento_e_acompanhamento_social_(saas)
+    title: Município da Mealhada — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

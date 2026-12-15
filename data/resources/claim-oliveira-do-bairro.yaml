@@ -12,6 +12,14 @@ scope: concelhio
 locations:
   - concelho: '0114'
 channels:
+  - type: phone
+    number: '234732188'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '969778924'
+    free: false
+    hours: desconhecido
   - type: email
     address: claim@cm-olb.pt
   - type: presencial
@@ -20,7 +28,8 @@ channels:
     hours: desconhecido
     requiresAppointment: desconhecido
 howToAccess:
-  - Escreve por email antes de ir, para saber o horário e se precisas de marcação.
+  - 'Marca antes de ir, por telefone ou por email.'
+  - 'O atendimento é à segunda, terça e quinta-feira, das 09:00 às 12:00 e das 14:00 às 16:00.'
 cost: desconhecido
 emergency: false
 available24h: false
@@ -28,10 +37,13 @@ sources:
   - url: https://aima.gov.pt/pt/claim
     title: AIMA — Centros Locais de Apoio à Integração de Migrantes (CLAIM)
     accessedAt: 2026-12-14
+  - url: https://www.cm-olb.pt/viver/acao-social-idade-maior-e-migrantes/migrantes/centro-local-de-apoio-a-integracao-de-migrantes
+    title: Município de Oliveira do Bairro — CLAIM
+    accessedAt: 2026-12-15
 verification:
   status: verificado
   verifiedAt: 2026-12-14
   verifiedBy: rmlp
   method: site-oficial
   nextReviewBy: 2027-06-14
-notes: Generated 2026-12-14 from the AIMA CLAIM list (name, address, postal code, email exactly as listed). Municipality from the postal locality "Oliveira do Bairro". No phone or hours on the list.
+notes: Generated 2026-12-14 from the AIMA CLAIM list (name, address, postal code, email exactly as listed). Municipality from the postal locality "Oliveira do Bairro". Phone and opening days from the council page, read 2026-12-15.

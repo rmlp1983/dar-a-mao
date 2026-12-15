@@ -1,0 +1,35 @@
+id: estarreja-centro-recursos
+name: Estar(reja) Solidária — Centro de Recursos
+shortDescription: Roupa, móveis, artigos de bebé e outros bens doados, para famílias carenciadas de Estarreja.
+provider:
+  name: Câmara Municipal de Estarreja
+  type: autarquia
+  url: https://www.cm-estarreja.pt/
+categories:
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '0108'
+channels:
+  - type: phone
+    number: '234840600'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: centro.recursos@cm-estarreja.pt
+howToAccess:
+  - Telefona para saberes como podes receber ajuda.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-estarreja.pt/centro_de_recursos_sociais
+    title: Município de Estarreja — Centro de Recursos Sociais
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

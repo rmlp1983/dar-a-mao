@@ -1,0 +1,57 @@
+id: sao-joao-da-madeira-apoio-vitimas
+name: Aurora — apoio a vítimas de violência de São João da Madeira
+shortDescription: Atendimento a vítimas de violência doméstica e de género, em São João da Madeira.
+provider:
+  name: Câmara Municipal de São João da Madeira
+  type: autarquia
+  url: https://www.cm-sjm.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '0116'
+channels:
+  - type: phone
+    number: '966754024'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: email
+    address: aurora@cm-sjm.pt
+howToAccess:
+  - Fora do horário, podes deixar uma mensagem de voz.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-sjm.pt/pt/aurora
+    title: Município de São João da Madeira — Aurora
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

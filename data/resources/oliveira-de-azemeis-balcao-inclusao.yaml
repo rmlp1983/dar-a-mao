@@ -1,0 +1,55 @@
+id: oliveira-de-azemeis-balcao-inclusao
+name: Balcão da Inclusão de Oliveira de Azeméis
+shortDescription: Informação sobre direitos, apoios e serviços para pessoas com deficiência e famílias, em Oliveira de Azeméis.
+provider:
+  name: Câmara Municipal de Oliveira de Azeméis
+  type: autarquia
+  url: https://www.cm-oaz.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '0113'
+channels:
+  - type: phone
+    number: '256600600'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '969411147'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: balcaodeinclusao@cm-oaz.pt
+  - type: presencial
+    address: Rua dos Bombeiros Voluntários, n.º 17, 1.º andar, Oliveira de Azeméis
+    postalCode: 3720-216
+    hours:
+      periods:
+        - days:
+            - th
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - th
+          opens: 14:00
+          closes: 17:30
+    requiresAppointment: true
+howToAccess:
+  - Marca antes de ir. No 256 600 600, pede a extensão 2128.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-oaz.pt/acao_social.352/deficiencia.559/.a921.html
+    title: Município de Oliveira de Azeméis — Balcão da Inclusão
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

@@ -1,0 +1,44 @@
+id: murtosa-saas
+name: Atendimento social da Murtosa (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho da Murtosa.
+provider:
+  name: Câmara Municipal da Murtosa
+  type: autarquia
+  url: https://www.cm-murtosa.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0112'
+channels:
+  - type: phone
+    number: '234830100'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-murtosa.pt
+howToAccess:
+  - Pede para falar com o atendimento social (SAAS).
+  - Sem marcação, há atendimento em Pardelhas à quinta-feira de manhã e na Torreira à quarta-feira de manhã.
+  - Nos outros dias, marca antes de ir.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-murtosa.pt/pages/1141
+    title: Município da Murtosa — SAAS
+    accessedAt: 2026-12-15
+  - url: https://www.cm-murtosa.pt/
+    title: Município da Murtosa — contactos gerais
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: 'Verified 2026-12-15 on the official page. The timetable is in an image on the page, read by eye. It lists mobile phones next to the names of the staff: left out.'

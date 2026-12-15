@@ -1,0 +1,50 @@
+id: oliveira-do-bairro-apoio-vitimas
+name: Espaço de Apoio à Vítima de Oliveira do Bairro (EAV)
+shortDescription: Apoio a vítimas de violência doméstica, em Oliveira do Bairro.
+provider:
+  name: Câmara Municipal de Oliveira do Bairro
+  type: autarquia
+  url: https://www.cm-olb.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '0114'
+channels:
+  - type: phone
+    number: '234732187'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+  - type: email
+    address: eav@cm-olb.pt
+howToAccess:
+  - O apoio é grátis e confidencial.
+  - O atendimento é nos Paços do Concelho.
+  - Em perigo imediato, liga 112.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-olb.pt/viver/acao-social-idade-maior-e-migrantes/acao-social/respostas-sociais/eav-espaco-de-apoio-a-vitima
+    title: Município de Oliveira do Bairro — Espaço de Apoio à Vítima
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

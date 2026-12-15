@@ -1,0 +1,75 @@
+id: ilhavo-saas
+name: Atendimento Social Integrado de Ílhavo
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Ílhavo.
+provider:
+  name: Câmara Municipal de Ílhavo
+  type: autarquia
+  url: https://www.cm-ilhavo.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0110'
+channels:
+  - type: phone
+    number: '234329640'
+    free: false
+    hours: desconhecido
+    label: São Salvador (cidade de Ílhavo)
+  - type: phone
+    number: '965198615'
+    free: false
+    hours: desconhecido
+    label: São Salvador (cidade de Ílhavo)
+  - type: phone
+    number: '234329430'
+    free: false
+    hours: desconhecido
+    label: Gafanhas e Costa Nova
+  - type: phone
+    number: '934215733'
+    free: false
+    hours: desconhecido
+    label: Gafanhas e Costa Nova
+  - type: email
+    address: csl.coordenacao@cm-ilhavo.pt
+  - type: presencial
+    address: Câmara Municipal, Avenida 25 de Abril, Ílhavo
+    postalCode: 3830-044
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - fr
+          opens: 09:00
+          closes: 12:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+          opens: 14:00
+          closes: 17:00
+    requiresAppointment: desconhecido
+    note: Freguesia de São Salvador
+howToAccess:
+  - Nas Gafanhas e na Costa Nova há atendimento em dias certos. Telefona para saberes quando e onde.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-ilhavo.pt/viver/areas-de-intervencao/acao-social-e-saude/atendimento-social-integrado
+    title: Município de Ílhavo — Atendimento Social Integrado
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

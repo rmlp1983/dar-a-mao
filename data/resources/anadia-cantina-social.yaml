@@ -1,0 +1,33 @@
+id: anadia-cantina-social
+name: Cantina social de Anadia
+shortDescription: Uma refeição por dia para pessoas e famílias em situação grave de carência, em Anadia.
+provider:
+  name: Centro Social, Cultural e Recreativo da Freguesia de Avelãs de Cima
+  type: ipss
+categories:
+  - alimentacao
+scope: concelhio
+locations:
+  - concelho: '0103'
+channels:
+  - type: phone
+    number: '231510240'
+    free: false
+    hours: desconhecido
+howToAccess:
+  - Podes comer na instituição ou em casa.
+  - Telefona para saberes como pedir.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-anadia.pt/servicos/acao-social/beneficios-sociais
+    title: Município de Anadia — Benefícios Sociais
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Page updated 2026-10-07.
