@@ -1,0 +1,34 @@
+id: seguranca-social-faja-da-ovelha
+name: Segurança Social da Fajã da Ovelha
+shortDescription: Balcão da Segurança Social. Trata de subsídios, abonos, pensões e apoios sociais.
+provider:
+  name: Instituto de Segurança Social da Madeira
+  type: publico
+categories:
+  - dinheiro
+topics:
+  - prestacoes
+scope: concelhio
+locations:
+  - concelho: '3101'
+channels:
+  - type: web
+    url: https://www.seg-social.pt/ptss/pssd/menu/ajuda/contactos-canais-atendimento/servicos-atendimento
+    label: Locais e horários no site da Segurança Social
+howToAccess:
+  - 'Fica em: Estrada Regional 222, n.º 125, Fajã da Ovelha, Calheta.'
+  - 'Horário: dias úteis, das 09:00 às 13:00.'
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.seg-social.pt/ptss/pssd/menu/ajuda/contactos-canais-atendimento/servicos-atendimento
+    title: Segurança Social — Canal Presencial, serviços de atendimento
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Generated 2026-12-15 from the official Segurança Social list, entry "SL DA FAJÃ DA OVELHA". Municipality from the name. No valid postal code at the source, so the address is under howToAccess.

@@ -1,0 +1,45 @@
+id: seguranca-social-funchal-edificio-elias-garcia
+name: Segurança Social do Funchal (Edifício Elias Garcia)
+shortDescription: Balcão da Segurança Social. Trata de subsídios, abonos, pensões e apoios sociais.
+provider:
+  name: Instituto de Segurança Social da Madeira
+  type: publico
+categories:
+  - dinheiro
+topics:
+  - prestacoes
+scope: concelhio
+locations:
+  - concelho: '3103'
+channels:
+  - type: presencial
+    address: Rua Elias Garcia, n.º 14
+    postalCode: 9054-503
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 08:30
+          closes: 17:00
+    requiresAppointment: desconhecido
+  - type: web
+    url: https://www.seg-social.pt/ptss/pssd/menu/ajuda/contactos-canais-atendimento/servicos-atendimento
+    label: Locais e horários no site da Segurança Social
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.seg-social.pt/ptss/pssd/menu/ajuda/contactos-canais-atendimento/servicos-atendimento
+    title: Segurança Social — Canal Presencial, serviços de atendimento
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Generated 2026-12-15 from the official Segurança Social list, entry "EDIFÍCIO ELIAS GARCIA". Municipality from the name.
