@@ -1,0 +1,73 @@
+id: lousada-apoio-deficiencia
+name: Serviço de Informação para Pessoas com Deficiência de Lousada (SIM-PD)
+shortDescription: Informação sobre direitos, apoios e serviços para pessoas com deficiência e famílias, em Lousada.
+provider:
+  name: Câmara Municipal de Lousada
+  type: autarquia
+  url: https://www.cm-lousada.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '1305'
+channels:
+  - type: phone
+    number: '255820500'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: phone
+    number: '255820551'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: email
+    address: sim-pd@cm-lousada.pt
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-lousada.pt/servicos/cidadania-e-apoio-social/acao-social/pessoas-com-deficiencia-ou-incapacidade
+    title: Município de Lousada — Pessoas com deficiência ou incapacidade
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

@@ -1,0 +1,70 @@
+id: amarante-apoio-vitimas
+name: Bem-me-quer — apoio a vítimas de violência doméstica de Amarante
+shortDescription: Apoio social, psicológico e jurídico a vítimas de violência doméstica, em Amarante.
+provider:
+  name: Câmara Municipal de Amarante
+  type: autarquia
+  url: https://www.cm-amarante.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '1301'
+channels:
+  - type: phone
+    number: '255420233'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+  - type: email
+    address: bemmequer@cm-amarante.pt
+  - type: presencial
+    address: Casa da Portela, Rua Dr. Miguel Pinto Martins, n.º 35, Amarante
+    postalCode: 4600-090
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - O apoio é grátis e confidencial.
+  - Em perigo imediato, liga 112.
+cost: gratuito
+emergency: false
+available24h: false
+addressIsPublic: true
+sources:
+  - url: https://www.cm-amarante.pt/servicos/acao-social/violencia-domestica/
+    title: Município de Amarante — Violência Doméstica
+    accessedAt: 2026-12-15
+  - url: https://www.cm-amarante.pt/servicos/acao-social/rede-social/radar-social/
+    title: Município de Amarante — Radar Social (morada)
+    accessedAt: 2026-12-15
+  - url: https://cimtamegaesousa.pt/pt/viver-unidas
+    title: CIM do Tâmega e Sousa — Unidas
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

@@ -1,0 +1,80 @@
+id: pacos-de-ferreira-apoio-vitimas
+name: Gabinete de Apoio à Vítima de Paços de Ferreira (APAV)
+shortDescription: Apoio emocional, jurídico e social a vítimas de crime e às suas famílias, em Paços de Ferreira.
+provider:
+  name: APAV — Associação Portuguesa de Apoio à Vítima
+  type: ong
+  url: https://apav.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+  - vitimas-crime
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '1309'
+channels:
+  - type: phone
+    number: '255860777'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+  - type: email
+    address: apav.pacosdeferreira@apav.pt
+  - type: presencial
+    address: Praça da República, n.º 46, Paços de Ferreira
+    postalCode: 4590-527
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+addressIsPublic: true
+sources:
+  - url: https://cm-pacosdeferreira.pt/2808/gabinete-de-apoio-a-vitima
+    title: Município de Paços de Ferreira — Gabinete de Apoio à Vítima
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Page updated 2024-10-30.

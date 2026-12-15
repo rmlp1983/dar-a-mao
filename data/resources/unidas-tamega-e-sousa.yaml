@@ -1,0 +1,59 @@
+id: unidas-tamega-e-sousa
+name: Unidas — apoio a vítimas de violência do Douro, Tâmega e Sousa
+shortDescription: Apoio social, psicológico e jurídico a vítimas de violência, em 11 concelhos do Douro, Tâmega e Sousa.
+provider:
+  name: Comunidade Intermunicipal do Tâmega e Sousa
+  type: autarquia
+  url: https://cimtamegaesousa.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: regional
+locations:
+  - concelho: '1301'
+  - concelho: '1302'
+  - concelho: '0106'
+  - concelho: '0305'
+  - concelho: '1804'
+  - concelho: '1303'
+  - concelho: '1305'
+  - concelho: '1307'
+  - concelho: '1309'
+  - concelho: '1311'
+  - concelho: '1813'
+channels:
+  - type: phone
+    number: '255718345'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+howToAccess:
+  - O apoio é grátis e confidencial.
+  - Podes pedir ajuda em qualquer um dos 11 concelhos, mesmo que vivas noutro.
+  - Os concelhos são Amarante, Baião, Castelo de Paiva, Celorico de Basto, Cinfães, Felgueiras, Lousada, Marco de Canaveses, Paços de Ferreira, Penafiel e Resende.
+  - Em perigo imediato, liga 112.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://cimtamegaesousa.pt/pt/viver-unidas
+    title: CIM do Tâmega e Sousa — Unidas
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

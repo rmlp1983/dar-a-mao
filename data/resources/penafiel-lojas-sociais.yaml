@@ -1,0 +1,56 @@
+id: penafiel-lojas-sociais
+name: Lojas sociais de Penafiel
+shortDescription: Balcões e lojas sociais de associações das freguesias, no concelho de Penafiel.
+provider:
+  name: Associações do concelho de Penafiel
+  type: ipss
+categories:
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '1311'
+channels:
+  - type: phone
+    number: '255724364'
+    free: false
+    hours: desconhecido
+    label: Galegos
+  - type: phone
+    number: '255752382'
+    free: false
+    hours: desconhecido
+    label: Lagares e Figueira
+  - type: phone
+    number: '255941313'
+    free: false
+    hours: desconhecido
+    label: Luzim e Vila Cova
+  - type: phone
+    number: '255610510'
+    free: false
+    hours: desconhecido
+    label: Rio de Moinhos
+  - type: phone
+    number: '255616633'
+    free: false
+    hours: desconhecido
+    label: Oldrões
+howToAccess:
+  - Liga para a loja mais perto de ti. Pergunta o horário e como podes receber ajuda.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-penafiel.pt/areas-de-intervencao/acao-social-educacao-e-saude/acao-social/familia-e-inclusao-social/atendimento-e-apoio-social/balcoes-de-apoio/balcoes-e-lojas-sociais-do-concelho
+    title: Município de Penafiel — Balcões e Lojas Sociais do Concelho
+    accessedAt: 2026-12-15
+  - url: https://www.cm-penafiel.pt/areas-de-intervencao/acao-social-educacao-e-saude/acao-social/familia-e-inclusao-social/rede-e-respostas-sociais/respostas-sociais-no-concelho-de-penafiel
+    title: Município de Penafiel — Respostas Sociais no Concelho
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The shop list gives the Lagares phone for Galegos; the phones of Galegos and Lagares come from the council list of social services. Names of people and their mobiles were left out.

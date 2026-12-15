@@ -1,0 +1,49 @@
+id: penafiel-apoio-migrantes
+name: Balcão Móvel para Migrantes de Penafiel
+shortDescription: Informação e ajuda a migrantes, com ou sem documentos em dia, no concelho de Penafiel.
+provider:
+  name: Câmara Municipal de Penafiel
+  type: autarquia
+  url: https://www.cm-penafiel.pt/
+categories:
+  - migrantes
+audiences:
+  - migrantes
+scope: concelhio
+locations:
+  - concelho: '1311'
+channels:
+  - type: phone
+    number: '255710714'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: balcao.migrante@cm-penafiel.pt
+  - type: presencial
+    address: Praceta da Alegria, Edifício dos Correios, 1.º Dto., Penafiel
+    postalCode: 4560-455
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+          opens: 09:00
+          closes: 17:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Podes combinar outro horário, se precisares.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-penafiel.pt/areas-de-intervencao/acao-social-educacao-e-saude/acao-social/familia-e-inclusao-social/atendimento-e-apoio-social/balcoes-de-apoio/balcao-movel-para-a-inclusao-da-populacao-migrante
+    title: Município de Penafiel — Balcão Móvel para a Inclusão da População Migrante
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

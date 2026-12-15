@@ -1,0 +1,42 @@
+id: penafiel-balcao-inclusao
+name: Balcão da Inclusão de Penafiel
+shortDescription: Informação sobre direitos, apoios e serviços para pessoas com deficiência e famílias, em Penafiel.
+provider:
+  name: Câmara Municipal de Penafiel
+  type: autarquia
+  url: https://www.cm-penafiel.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '1311'
+channels:
+  - type: phone
+    number: '255710724'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: inclusao.penafiel@cm-penafiel.pt
+  - type: presencial
+    address: Rua Conde Ferreira, n.º 41, Penafiel
+    postalCode: 4560-483
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-penafiel.pt/areas-de-intervencao/acao-social-educacao-e-saude/acao-social/familia-e-inclusao-social/atendimento-e-apoio-social/balcoes-de-apoio/balcao-da-inclusao
+    title: Município de Penafiel — Balcão da Inclusão
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No opening hours on the page.
