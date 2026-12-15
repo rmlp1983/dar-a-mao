@@ -1,0 +1,39 @@
+id: montemor-o-novo-saas
+name: Atendimento social de Montemor-o-Novo (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Montemor-o-Novo.
+provider:
+  name: Santa Casa da Misericórdia de Montemor-o-Novo
+  type: misericordia
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0706'
+channels:
+  - type: phone
+    number: '266898410'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: saas.misericordia@gmail.com
+howToAccess:
+  - O atendimento é na Rua das Oficinas, n.º 14.
+  - Abre à segunda, quarta e sexta-feira, das 09:00 às 12:30, e à terça e quinta-feira, das 13:30 às 17:00.
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-montemornovo.pt/municipe/areas-de-acao/acao-social/apoio-a-familia-e-comunidade/
+    title: Município de Montemor-o-Novo — Apoio à Família e Comunidade
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

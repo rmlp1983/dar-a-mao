@@ -1,0 +1,56 @@
+id: vendas-novas-psicologia
+name: Gabinete Municipal de Psicologia de Vendas Novas
+shortDescription: Apoio psicológico, sobretudo para quem tem poucos rendimentos, no concelho de Vendas Novas.
+provider:
+  name: Câmara Municipal de Vendas Novas
+  type: autarquia
+  url: https://www.cm-vendasnovas.pt/
+categories:
+  - saude
+scope: concelhio
+locations:
+  - concelho: '0712'
+channels:
+  - type: phone
+    number: '265809390'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: email
+    address: psicologia@cm-vendasnovas.pt
+howToAccess:
+  - Pede o apoio no Serviço de Desenvolvimento Social ou por email.
+  - Depois, entram em contacto contigo para marcar.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-vendasnovas.pt/municipe/areas-de-acao/accao-social/gabinete-municipal-de-psicologia/
+    title: Município de Vendas Novas — Gabinete Municipal de Psicologia
+    accessedAt: 2026-12-15
+  - url: https://www.cm-vendasnovas.pt/municipe/areas-de-acao/accao-social/servico-de-intervencao-social/
+    title: Município de Vendas Novas — Serviço de Desenvolvimento Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

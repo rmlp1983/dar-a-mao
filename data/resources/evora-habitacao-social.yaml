@@ -1,0 +1,41 @@
+id: evora-habitacao-social
+name: Habévora — habitação social de Évora
+shortDescription: Atendimento sobre casas da Câmara e rendas sociais, no concelho de Évora.
+provider:
+  name: Habévora, E.M.
+  type: publico
+  url: https://www.habevora.pt/
+categories:
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0705'
+channels:
+  - type: phone
+    number: '266777120'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: geral@habevora.pt
+  - type: presencial
+    address: Rua Diogo Cão, n.º 19, rés do chão, Évora
+    postalCode: 7000-872
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Pergunta como te podes candidatar a uma casa.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.habevora.pt/contactos.html
+    title: Habévora — Contactos
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

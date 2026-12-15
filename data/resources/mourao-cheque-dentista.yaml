@@ -1,0 +1,38 @@
+id: mourao-cheque-dentista
+name: Cheque Dentista Sénior+ de Mourão
+shortDescription: Ajuda a pagar despesas com o dentista, para pessoas idosas, no concelho de Mourão.
+provider:
+  name: Câmara Municipal de Mourão
+  type: autarquia
+  url: https://www.cm-mourao.pt/
+categories:
+  - saude
+  - idosos
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '0708'
+channels:
+  - type: phone
+    number: '266560010'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+howToAccess:
+  - Pede para falar com a ação social.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-mourao.pt/municipe/areas-de-acao/acao-social/
+    title: Município de Mourão — Serviço de Sustentabilidade e Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

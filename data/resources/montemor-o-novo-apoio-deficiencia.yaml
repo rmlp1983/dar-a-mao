@@ -1,0 +1,36 @@
+id: montemor-o-novo-apoio-deficiencia
+name: Centro de atendimento para pessoas com deficiência de Montemor-o-Novo
+shortDescription: Informação, orientação e apoio a pessoas com deficiência, no concelho de Montemor-o-Novo.
+provider:
+  name: Comunidade Sócio-Terapêutica Casa João Cidade
+  type: ipss
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '0706'
+channels:
+  - type: phone
+    number: '266891568'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: joaocidade.caaapd@gmail.com
+howToAccess:
+  - Telefona, para saberes onde e quando te podem atender.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-montemornovo.pt/municipe/areas-de-acao/acao-social/apoio-a-pessoas-com-deficiencia/
+    title: Município de Montemor-o-Novo — Apoio a Pessoas com Deficiência
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The page is from 2022, so the opening hours are left out.

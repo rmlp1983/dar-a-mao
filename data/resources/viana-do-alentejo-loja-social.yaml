@@ -1,0 +1,41 @@
+id: viana-do-alentejo-loja-social
+name: Loja Social de Viana do Alentejo
+shortDescription: Roupa, brinquedos, móveis, eletrodomésticos e alimentos, para famílias com dificuldades, em Viana do Alentejo.
+provider:
+  name: Câmara Municipal de Viana do Alentejo
+  type: autarquia
+  url: https://www.cm-vianadoalentejo.pt/
+categories:
+  - alimentacao
+  - familia
+scope: concelhio
+locations:
+  - concelho: '0713'
+channels:
+  - type: phone
+    number: '266930011'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '967979943'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: acaosocial@cm-vianadoalentejo.pt
+howToAccess:
+  - Fica no edifício do Cineteatro Vianense e abre à segunda-feira, das 14:00 às 17:00.
+  - Telefona antes de ir, para saberes como pedir ajuda.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-vianadoalentejo.pt/municipe/areas-de-acao/acao-social/loja-social-do-concelho-de-viana-do-alentejo/
+    title: Município de Viana do Alentejo — Loja Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

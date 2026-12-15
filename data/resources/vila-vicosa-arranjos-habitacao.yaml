@@ -1,0 +1,62 @@
+id: vila-vicosa-arranjos-habitacao
+name: Apoio a pequenos arranjos em casa em Vila Viçosa
+shortDescription: Ajuda para reparar telhados, paredes, portas ou janelas, para famílias com dificuldades, em Vila Viçosa.
+provider:
+  name: Câmara Municipal de Vila Viçosa
+  type: autarquia
+  url: https://www.cm-vilavicosa.pt/
+categories:
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0714'
+channels:
+  - type: phone
+    number: '964494072'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 16:00
+    label: Marcações da ação social
+  - type: phone
+    number: '268889310'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-vilavicosa.pt
+howToAccess:
+  - Pede para falar com a ação social.
+  - Há um limite de rendimento.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-vilavicosa.pt/municipe/areas-de-acao/acao-social/habitacao-social-e-apoio-a-arranjos-habitacionais/
+    title: Município de Vila Viçosa — Apoio a arranjos habitacionais
+    accessedAt: 2026-12-15
+  - url: https://www.cm-vilavicosa.pt/wp-content/uploads/2025/07/Apoio-Social-folheto.pdf
+    title: Município de Vila Viçosa — Apoios sociais
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The contacts are those of the council social service.

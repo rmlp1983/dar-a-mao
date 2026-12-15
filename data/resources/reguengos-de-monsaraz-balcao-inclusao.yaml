@@ -1,0 +1,59 @@
+id: reguengos-de-monsaraz-balcao-inclusao
+name: Balcão da Inclusão de Reguengos de Monsaraz
+shortDescription: Informação sobre direitos, apoios e serviços para pessoas com deficiência e famílias, em Reguengos de Monsaraz.
+provider:
+  name: Câmara Municipal de Reguengos de Monsaraz
+  type: autarquia
+  url: https://www.cm-reguengos-monsaraz.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '0711'
+channels:
+  - type: phone
+    number: '266508170'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: gas@cm-reguengos-monsaraz.pt
+  - type: presencial
+    address: Serviço de Ação Social, Avenida Dr. Joaquim Rojão (antiga Estação da CP), Reguengos de Monsaraz
+    postalCode: 7200-396
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 16:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-reguengos-monsaraz.pt/servicos/direitos-e-cidadania/balcao-da-inclusao/
+    title: Município de Reguengos de Monsaraz — Balcão da Inclusão
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

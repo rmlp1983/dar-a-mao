@@ -1,0 +1,57 @@
+id: vendas-novas-espaco-solidario
+name: Espaço Solidário de Vendas Novas
+shortDescription: Roupa, brinquedos, móveis, eletrodomésticos e ajudas técnicas, para quem tem poucos rendimentos, em Vendas Novas.
+provider:
+  name: Câmara Municipal de Vendas Novas
+  type: autarquia
+  url: https://www.cm-vendasnovas.pt/
+categories:
+  - familia
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '0712'
+channels:
+  - type: phone
+    number: '265809390'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: email
+    address: social@cm-vendasnovas.pt
+howToAccess:
+  - Tens de te inscrever antes, no Serviço de Desenvolvimento Social.
+  - Há um limite de rendimento.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-vendasnovas.pt/municipe/areas-de-acao/accao-social/projetos-solidarios/espaco-solidario/
+    title: Município de Vendas Novas — Espaço Solidário
+    accessedAt: 2026-12-15
+  - url: https://www.cm-vendasnovas.pt/municipe/areas-de-acao/accao-social/servico-de-intervencao-social/
+    title: Município de Vendas Novas — Serviço de Desenvolvimento Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

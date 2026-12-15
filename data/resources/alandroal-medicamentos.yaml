@@ -1,0 +1,38 @@
+id: alandroal-medicamentos
+name: Apoio aos medicamentos em Alandroal (abem)
+shortDescription: Ajuda a pagar os medicamentos com receita, para pessoas com poucos rendimentos, em Alandroal.
+provider:
+  name: Câmara Municipal de Alandroal
+  type: autarquia
+  url: https://www.cm-alandroal.pt/
+categories:
+  - saude
+scope: concelhio
+locations:
+  - concelho: '0701'
+channels:
+  - type: phone
+    number: '268440040'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-alandroal.pt
+howToAccess:
+  - Pede para falar com a ação social.
+  - Pergunta se tens direito ao programa abem.
+  - O pedido entrega-se no Balcão Único da Câmara.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-alandroal.pt/municipe/balcao-unico/requerimentos-acao-social/
+    title: Município de Alandroal — Requerimentos de ação social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No own contact on the page, so general council contacts.

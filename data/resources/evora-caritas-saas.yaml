@@ -1,0 +1,75 @@
+id: evora-caritas-saas
+name: Atendimento social da Cáritas de Évora (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, para quem vive na Malagueira e na Horta das Figueiras, em Évora.
+provider:
+  name: Cáritas Arquidiocesana de Évora
+  type: ipss
+  url: https://caritasevora.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0705'
+channels:
+  - type: phone
+    number: '266761613'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:30
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+  - type: presencial
+    address: Rua dos Mercadores, n.º 43-A, Évora
+    postalCode: 7000-530
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:30
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-evora.pt/municipe/areas-de-acao/acao-social/servico-de-atendimento-e-acompanhamento-social/
+    title: Município de Évora — Serviço de Atendimento e Acompanhamento Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

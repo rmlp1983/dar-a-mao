@@ -1,0 +1,49 @@
+id: arraiolos-acao-social
+name: Ação social de Arraiolos
+shortDescription: Informação e apoio da Câmara a pessoas e famílias com dificuldades, no concelho de Arraiolos.
+provider:
+  name: Câmara Municipal de Arraiolos
+  type: autarquia
+  url: https://www.cm-arraiolos.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0702'
+channels:
+  - type: phone
+    number: '266490240'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-arraiolos.pt
+  - type: presencial
+    address: Câmara Municipal, Praça do Município, n.º 27, Arraiolos
+    postalCode: 7040-027
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Pede para falar com a ação social.
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Pergunta pelo Cartão Social do Munícipe.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-arraiolos.pt/acao-social-e-saude/
+    title: Município de Arraiolos — Ação Social e Saúde
+    accessedAt: 2026-12-15
+  - url: https://www.cm-arraiolos.pt/municipe/cartao-do-municipe/
+    title: Município de Arraiolos — Cartão Social do Munícipe
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No own contact on the page, so general council contacts.

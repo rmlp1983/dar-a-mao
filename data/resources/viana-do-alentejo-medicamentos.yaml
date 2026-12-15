@@ -1,0 +1,43 @@
+id: viana-do-alentejo-medicamentos
+name: Apoio aos medicamentos em Viana do Alentejo (abem)
+shortDescription: Ajuda a pagar os medicamentos com receita, para pessoas com poucos rendimentos, em Viana do Alentejo.
+provider:
+  name: Câmara Municipal de Viana do Alentejo
+  type: autarquia
+  url: https://www.cm-vianadoalentejo.pt/
+categories:
+  - saude
+scope: concelhio
+locations:
+  - concelho: '0713'
+channels:
+  - type: phone
+    number: '266930011'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '967979943'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: acaosocial@cm-vianadoalentejo.pt
+howToAccess:
+  - As candidaturas são em setembro, todos os anos.
+  - Há um limite de rendimento.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-vianadoalentejo.pt/municipe/areas-de-acao/acao-social/programa-abem-rede-solidaria-do-medicamento/
+    title: Município de Viana do Alentejo — Programa abem
+    accessedAt: 2026-12-15
+  - url: https://www.cm-vianadoalentejo.pt/municipe/areas-de-acao/acao-social/loja-social-do-concelho-de-viana-do-alentejo/
+    title: Município de Viana do Alentejo — Loja Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The contacts are those of the council social service.

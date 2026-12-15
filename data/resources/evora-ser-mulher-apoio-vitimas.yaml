@@ -1,0 +1,44 @@
+id: evora-ser-mulher-apoio-vitimas
+name: Apoio a vítimas de violência doméstica da Associação Ser Mulher
+shortDescription: Apoio social, psicológico e jurídico a vítimas de violência doméstica, em Évora e Reguengos de Monsaraz.
+provider:
+  name: Associação Ser Mulher
+  type: ipss
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '0705'
+  - concelho: '0711'
+channels:
+  - type: phone
+    number: '967039526'
+    free: false
+    hours: desconhecido
+howToAccess:
+  - O apoio é grátis.
+  - Telefona, para marcares um atendimento.
+  - Em Reguengos de Monsaraz, o atendimento é na primeira terça-feira de cada mês, das 14:30 às 17:00, no Serviço de Ação Social. Também podes marcar pelo 266 508 170.
+  - Se vives noutro concelho do distrito de Évora, telefona e pergunta onde te podem atender.
+  - Em perigo imediato, liga 112.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-evora.pt/wp-content/uploads/2022/08/cartaz-violencia-dizer-Nao.pdf
+    title: Município de Évora — Dizer não à violência doméstica
+    accessedAt: 2026-12-15
+  - url: https://www.cm-reguengos-monsaraz.pt/servicos/direitos-e-cidadania/apoio-a-vitimas-de-violencia-domestica/
+    title: Município de Reguengos de Monsaraz — Apoio a vítimas de violência doméstica
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: Verified 2026-12-15 on the official page. End of funding not found, so check again in January 2027. The poster is from 2022.

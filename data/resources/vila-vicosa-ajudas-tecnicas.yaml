@@ -1,0 +1,66 @@
+id: vila-vicosa-ajudas-tecnicas
+name: Banco de Ajudas Técnicas de Vila Viçosa
+shortDescription: Empréstimo de cadeiras de rodas, camas articuladas, andarilhos e outro material, em Vila Viçosa.
+provider:
+  name: Câmara Municipal de Vila Viçosa
+  type: autarquia
+  url: https://www.cm-vilavicosa.pt/
+categories:
+  - deficiencia
+  - idosos
+audiences:
+  - deficiencia
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '0714'
+channels:
+  - type: phone
+    number: '964494072'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 16:00
+    label: Marcações da ação social
+  - type: phone
+    number: '268889310'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-vilavicosa.pt
+howToAccess:
+  - Pede para falar com a ação social.
+  - É grátis para quem tem o Cartão Municipal de Apoio Social. As outras pessoas deixam uma caução.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-vilavicosa.pt/municipe/areas-de-acao/acao-social/material-ortopedico-banco-de-ajudas-tecnicas/
+    title: Município de Vila Viçosa — Banco de Ajudas Técnicas
+    accessedAt: 2026-12-15
+  - url: https://www.cm-vilavicosa.pt/wp-content/uploads/2025/07/Apoio-Social-folheto.pdf
+    title: Município de Vila Viçosa — Apoios sociais
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The contacts are those of the council social service.

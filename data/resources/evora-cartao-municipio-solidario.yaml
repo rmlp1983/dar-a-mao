@@ -1,0 +1,60 @@
+id: evora-cartao-municipio-solidario
+name: Cartão Município Solidário de Évora
+shortDescription: Ajuda em despesas de saúde e de educação e descontos da Câmara, para famílias com dificuldades, em Évora.
+provider:
+  name: Câmara Municipal de Évora
+  type: autarquia
+  url: https://www.cm-evora.pt/
+categories:
+  - dinheiro
+  - saude
+  - familia
+scope: concelhio
+locations:
+  - concelho: '0705'
+channels:
+  - type: phone
+    number: '266777000'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:30
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+    label: Número geral da Câmara
+  - type: email
+    address: saas-evora@cm-evora.pt
+howToAccess:
+  - Pede para falar com a ação social.
+  - Há um limite de rendimento.
+  - O cartão é grátis e conta para toda a família.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-evora.pt/municipe/areas-de-acao/acao-social/cartao-municipio-solidario/
+    title: Município de Évora — Cartão Município Solidário
+    accessedAt: 2026-12-15
+  - url: https://www.cm-evora.pt/municipe/areas-de-acao/acao-social/servico-de-atendimento-e-acompanhamento-social/
+    title: Município de Évora — Serviço de Atendimento e Acompanhamento Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The contacts are those of the council social service.
