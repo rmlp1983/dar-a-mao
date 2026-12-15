@@ -1,0 +1,42 @@
+id: guimaraes-balcao-inclusao
+name: Balcão da Inclusão de Guimarães
+shortDescription: Informação sobre direitos, apoios e serviços para pessoas com deficiência e famílias, em Guimarães.
+provider:
+  name: Câmara Municipal de Guimarães
+  type: autarquia
+  url: https://www.cm-guimaraes.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '0308'
+channels:
+  - type: phone
+    number: '253421255'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: balcaodainclusao@cm-guimaraes.pt
+  - type: presencial
+    address: Largo Cónego José Maria Gomes, Guimarães
+    postalCode: 4804-534
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-guimaraes.pt/areas-de-intervencao/acao-social-e-comunidade/grupos-estrategicos/deficiencia/balcao-da-inclusao
+    title: Município de Guimarães — Balcão da Inclusão
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Page updated 2026-11-02. No opening hours.

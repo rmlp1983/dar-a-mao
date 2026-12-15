@@ -1,0 +1,38 @@
+id: braga-apoio-pessoa-idosa
+name: Gabinete de Apoio à Pessoa Idosa de Braga (GAPI)
+shortDescription: Informação, visitas a casa e teleassistência para pessoas idosas, no concelho de Braga.
+provider:
+  name: Câmara Municipal de Braga
+  type: autarquia
+  url: https://www.cm-braga.pt/
+categories:
+  - idosos
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '0303'
+channels:
+  - type: phone
+    number: '253203150'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: gapi@cm-braga.pt
+howToAccess:
+  - O atendimento presencial é no Balcão Único da Câmara, à segunda, terça e quarta-feira, das 09:00 às 17:30.
+  - À quinta e à sexta-feira, a equipa vai a casa das pessoas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-braga.pt/pt/1101/viver/accao-social/intervencao-social/informacao-e-orientacao-social/item/item-1-6202
+    title: Câmara Municipal de Braga — Gabinete de Apoio à Pessoa Idosa
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

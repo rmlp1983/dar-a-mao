@@ -1,0 +1,86 @@
+id: fafe-saas
+name: Atendimento social de Fafe (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Fafe.
+provider:
+  name: Câmara Municipal de Fafe
+  type: autarquia
+  url: https://www.cm-fafe.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0307'
+channels:
+  - type: phone
+    number: '253592012'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+          opens: 14:00
+          closes: 19:00
+        - days:
+            - tu
+            - we
+            - th
+          opens: 14:00
+          closes: 17:00
+    label: CERCIFAF
+  - type: phone
+    number: '253130014'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+          opens: 14:00
+          closes: 19:00
+        - days:
+            - tu
+            - we
+            - th
+          opens: 14:00
+          closes: 17:00
+    label: Cruz Vermelha de Fafe
+  - type: phone
+    number: '253700400'
+    free: false
+    hours: desconhecido
+    label: Câmara Municipal de Fafe
+howToAccess:
+  - 'Há dois locais de atendimento: Rua de Damão, n.º 5 (CERCIFAF) e Avenida da Granja, n.º 97 (Cruz Vermelha).'
+  - O local depende da tua freguesia. Telefona antes de ir.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-fafe.pt/coesao-social/saas
+    title: Município de Fafe — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The page gives no postal codes.

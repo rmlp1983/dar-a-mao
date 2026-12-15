@@ -1,0 +1,41 @@
+id: vizela-atendimento-misericordia
+name: Gabinete de Atendimento Social da Misericórdia de Vizela (GAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Vizela.
+provider:
+  name: Santa Casa da Misericórdia de Vizela
+  type: misericordia
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0314'
+channels:
+  - type: phone
+    number: '253585064'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: gaas@santacasamisericordiavizela.pt
+  - type: presencial
+    address: Avenida Bombeiros Voluntários, Vizela
+    postalCode: 4815-901
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-vizela.pt/areas-de-atividade/acao-social/acao-social-no-concelho
+    title: Município de Vizela — Ação Social no Concelho
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No opening hours on the page.

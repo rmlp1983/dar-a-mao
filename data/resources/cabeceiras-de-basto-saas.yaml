@@ -1,0 +1,46 @@
+id: cabeceiras-de-basto-saas
+name: Atendimento social de Cabeceiras de Basto (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Cabeceiras de Basto.
+provider:
+  name: Câmara Municipal de Cabeceiras de Basto
+  type: autarquia
+  url: https://cabeceirasdebasto.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0304'
+channels:
+  - type: phone
+    number: '800200010'
+    free: true
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: presencial
+    address: Praça da República, n.º 467, Cabeceiras de Basto
+    postalCode: 4860-355
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Pede para falar com a ação social.
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cabeceirasdebasto.pt/37256
+    title: Município de Cabeceiras de Basto — contactos
+    accessedAt: 2026-12-15
+  - url: https://cabeceirasdebasto.pt/files/42/42952.pdf
+    title: Município de Cabeceiras de Basto — Carta Social 2025-2029
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: 'Verified 2026-12-15 on the official page. The Carta Social confirms that the council runs the SAAS. The site has no contact of its own for it: phone and address are the general ones.'

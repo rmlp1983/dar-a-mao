@@ -1,0 +1,50 @@
+id: esposende-acao-social
+name: Atendimento social de Esposende
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Esposende.
+provider:
+  name: Câmara Municipal de Esposende
+  type: autarquia
+  url: https://www.municipio.esposende.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0306'
+channels:
+  - type: phone
+    number: '253960100'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '962020398'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: accaosocial@cm-esposende.pt
+  - type: presencial
+    address: Rua Narciso Ferreira, n.º 108, R/C, Esposende
+    postalCode: 4740-281
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.municipio.esposende.pt/areas-de-intervencao/galeria-21
+    title: Município de Esposende — Coesão Social
+    accessedAt: 2026-12-15
+  - url: https://www.municipio.esposende.pt/areas-de-intervencao/coesao-social/atendimento-e-apoio-social/galeria
+    title: Município de Esposende — Atendimento e Acompanhamento Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Page updated 2026-11-25. No opening hours.

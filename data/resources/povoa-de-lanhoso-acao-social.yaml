@@ -1,0 +1,37 @@
+id: povoa-de-lanhoso-acao-social
+name: Atendimento social da Póvoa de Lanhoso
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho da Póvoa de Lanhoso.
+provider:
+  name: Câmara Municipal da Póvoa de Lanhoso
+  type: autarquia
+  url: https://povoadelanhoso.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0309'
+channels:
+  - type: phone
+    number: '253639794'
+    free: false
+    hours: desconhecido
+howToAccess:
+  - 'O atendimento é na Câmara Municipal: terça e sexta-feira, das 09:30 às 12:30, e quinta-feira, das 09:30 às 12:30 e das 14:30 às 17:00.'
+  - A Câmara atende só algumas freguesias. Liga para saberes quem atende a tua.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://povoadelanhoso.pt/atividade-municipal/acao-social-saude/servico-atendimento-acompanhamento-social/
+    title: Município da Póvoa de Lanhoso — Atendimento e Acompanhamento Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Page lists nine parishes served by the council. Emails with the name of a person were left out. No date on the page.

@@ -1,0 +1,37 @@
+id: vila-nova-de-famalicao-balcao-inclusao
+name: Balcão da Inclusão de Vila Nova de Famalicão
+shortDescription: Informação sobre direitos, apoios e transporte para pessoas com deficiência, em Famalicão.
+provider:
+  name: Câmara Municipal de Vila Nova de Famalicão
+  type: autarquia
+  url: https://www.famalicao.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '0312'
+channels:
+  - type: phone
+    number: '252320940'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: balcaodainclusao@famalicao.pt
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.famalicao.pt/residentes/desenvolvimento-social/acao-social/saude/deficiencia/balcao-da-inclusao
+    title: Município de Vila Nova de Famalicão — Balcão da Inclusão
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No opening hours on the page.

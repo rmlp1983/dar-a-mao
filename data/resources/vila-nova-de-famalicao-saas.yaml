@@ -1,0 +1,68 @@
+id: vila-nova-de-famalicao-saas
+name: Atendimento social de Vila Nova de Famalicão (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Vila Nova de Famalicão.
+provider:
+  name: Câmara Municipal de Vila Nova de Famalicão
+  type: autarquia
+  url: https://www.famalicao.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0312'
+channels:
+  - type: phone
+    number: '252320940'
+    free: false
+    hours: desconhecido
+    label: 'Câmara: cidade, Gavião, Ribeirão, Lousado, Fradelos e outras'
+  - type: phone
+    number: '252501700'
+    free: false
+    hours: desconhecido
+    label: Antas, Abade de Vermoim e Calendário
+  - type: phone
+    number: '252900731'
+    free: false
+    hours: desconhecido
+    label: Bairro, Delães, Landim, Ruivães, Seide e outras
+  - type: phone
+    number: '252928009'
+    free: false
+    hours: desconhecido
+    label: Castelões, Joane, Riba de Ave, Requião, Pedome e outras
+  - type: phone
+    number: '252916040'
+    free: false
+    hours: desconhecido
+    label: Arnoso, Cruz, Louro, Nine, Vale São Cosme e outras
+  - type: presencial
+    address: Rua Camilo Castelo Branco, n.º 94, 1.º Esq., Vila Nova de Famalicão
+    postalCode: 4760-127
+    hours: desconhecido
+    requiresAppointment: true
+howToAccess:
+  - Liga para a equipa da tua freguesia e marca atendimento.
+  - Se não sabes qual é, liga para a Câmara.
+  - Muitas equipas também atendem nas juntas de freguesia.
+  - É também aqui que podes pedir apoio alimentar.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.famalicao.pt/cmvilanovadefamalicao/uploads/writer_file/document/2733/equipas_saas_contactos_2026.pdf
+    title: Município de Vila Nova de Famalicão — Equipas do SAAS em 2026
+    accessedAt: 2026-12-15
+  - url: https://www.famalicao.pt/residentes/desenvolvimento-social/acao-social/acompanhamento/gabinetes-de-acompanhamento-social
+    title: Município de Vila Nova de Famalicão — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Contacts from the 2026 PDF; the web page is older and has other phones for two teams. Emails with the name of a person were left out.
