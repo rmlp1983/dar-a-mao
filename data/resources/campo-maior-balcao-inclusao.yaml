@@ -1,0 +1,48 @@
+id: campo-maior-balcao-inclusao
+name: Balcão da Inclusão de Campo Maior
+shortDescription: Informação sobre direitos, apoios e serviços para pessoas com deficiência e famílias, em Campo Maior.
+provider:
+  name: Câmara Municipal de Campo Maior
+  type: autarquia
+  url: https://www.cm-campo-maior.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '1204'
+channels:
+  - type: phone
+    number: '268680300'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 16:00
+    label: Número geral da Câmara
+  - type: email
+    address: balcao.inclusao@cm-campo-maior.pt
+howToAccess:
+  - O atendimento é na Câmara Municipal, na Praça da República, nos dias úteis, das 09:00 às 16:00.
+  - Telefona antes de ir, para saberes se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-campo-maior.pt/social/balcao-da-inclusao-campo-maior
+    title: Município de Campo Maior — Balcão da Inclusão
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

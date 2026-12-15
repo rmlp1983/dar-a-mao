@@ -1,0 +1,41 @@
+id: elvas-apoio-alimentacao
+name: Apoio à alimentação em Elvas
+shortDescription: Cabaz de alimentos, todos os meses, para quem tem muito poucos rendimentos, no concelho de Elvas.
+provider:
+  name: Câmara Municipal de Elvas
+  type: autarquia
+  url: https://cm-elvas.pt/
+categories:
+  - alimentacao
+scope: concelhio
+locations:
+  - concelho: '1207'
+channels:
+  - type: phone
+    number: '268639740'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-elvas.pt
+howToAccess:
+  - Pede para falar com a ação social.
+  - Há um limite de rendimento.
+  - A Câmara diz-te a hora e o local para receberes o cabaz.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-elvas.pt/municipio/servicos-municipais/acao-social/
+    title: Município de Elvas — Apoios sociais
+    accessedAt: 2026-12-15
+  - url: https://cm-elvas.pt/contactos/
+    title: Município de Elvas — Contactos
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No own contact on the page, so general council contacts.

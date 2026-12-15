@@ -1,0 +1,40 @@
+id: marvao-saas
+name: Atendimento social de Marvão (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Marvão.
+provider:
+  name: Câmara Municipal de Marvão
+  type: autarquia
+  url: https://www.cm-marvao.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1210'
+channels:
+  - type: phone
+    number: '245909130'
+    free: false
+    hours: desconhecido
+    label: 'Geral da Câmara: tecla 4, depois tecla 3'
+  - type: email
+    address: acao.social@cm-marvao.pt
+howToAccess:
+  - O atendimento é na antiga Escola Primária de Marvão, das 09:00 às 13:00 e das 14:00 às 16:00.
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-marvao.pt/wp-content/uploads/2026/02/Guia-social-Versao-Final-1.pdf
+    title: Município de Marvão — Guia Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

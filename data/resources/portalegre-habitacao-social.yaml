@@ -1,0 +1,65 @@
+id: portalegre-habitacao-social
+name: Habitação social de Portalegre
+shortDescription: Atendimento sobre casas da Câmara e rendas sociais, no concelho de Portalegre.
+provider:
+  name: Câmara Municipal de Portalegre
+  type: autarquia
+  url: https://www.cm-portalegre.pt/
+categories:
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1214'
+channels:
+  - type: phone
+    number: '245307421'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+  - type: phone
+    number: '245307400'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: presencial
+    address: Rua Guilherme Gomes Fernandes, n.º 28, Portalegre
+    postalCode: 7300-186
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+    requiresAppointment: desconhecido
+howToAccess:
+  - O atendimento é só de manhã.
+  - Telefona antes de ir, para saberes se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-portalegre.pt/municipes/habitacao-social/
+    title: Município de Portalegre — Habitação Social
+    accessedAt: 2026-12-15
+  - url: https://www.cm-portalegre.pt/municipes/acao-social/servico-de-atendimento-de-acompanhamento-social-saas/
+    title: Município de Portalegre — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

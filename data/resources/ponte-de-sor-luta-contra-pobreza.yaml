@@ -1,0 +1,44 @@
+id: ponte-de-sor-luta-contra-pobreza
+name: Apoio a famílias com dificuldades em Ponte de Sor
+shortDescription: Ajuda para a renda, arranjos em casa e outras despesas básicas, no concelho de Ponte de Sor.
+provider:
+  name: Câmara Municipal de Ponte de Sor
+  type: autarquia
+  url: https://www.cm-pontedesor.pt/
+categories:
+  - dinheiro
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1213'
+channels:
+  - type: phone
+    number: '242291580'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-pontedesor.pt
+howToAccess:
+  - Pede para falar com a ação social.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-pontedesor.pt/viver/accao-social/luta-contra-a-pobreza/
+    title: Município de Ponte de Sor — Luta contra a Pobreza
+    accessedAt: 2026-12-15
+  - url: https://www.cm-pontedesor.pt/atendimento-e-acompanhamento-social/
+    title: Município de Ponte de Sor — Atendimento e Acompanhamento Social
+    accessedAt: 2026-12-15
+  - url: https://www.cm-pontedesor.pt/claim/
+    title: Município de Ponte de Sor — CLAIM
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No own contact on the page, so general council contacts.

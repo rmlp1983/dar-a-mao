@@ -1,0 +1,37 @@
+id: alter-do-chao-saas
+name: Atendimento social de Alter do Chão (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Alter do Chão.
+provider:
+  name: Câmara Municipal de Alter do Chão
+  type: autarquia
+  url: https://cm-alter-chao.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1201'
+channels:
+  - type: phone
+    number: '245610014'
+    free: false
+    hours: desconhecido
+howToAccess:
+  - Marca antes de ir, por telefone.
+  - O atendimento é no Jardim do Álamo, nos dias úteis, das 09:00 às 12:30 e das 13:30 às 17:00. À quarta-feira é só das 14:00 às 17:00.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-alter-chao.pt/viver/servicos-municipais/acao-social/servico-atendimento-e-projetos/
+    title: Município de Alter do Chão — Serviço de Atendimento e Acompanhamento Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

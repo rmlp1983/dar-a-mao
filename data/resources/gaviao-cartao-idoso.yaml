@@ -1,0 +1,43 @@
+id: gaviao-cartao-idoso
+name: Cartão Municipal do Idoso de Gavião
+shortDescription: Descontos na água e pequenas reparações em casa, para pessoas idosas com poucos rendimentos, em Gavião.
+provider:
+  name: Câmara Municipal de Gavião
+  type: autarquia
+  url: https://cm-gaviao.pt/
+categories:
+  - idosos
+  - habitacao
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '1209'
+channels:
+  - type: phone
+    number: '241639070'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: phone
+    number: '800202030'
+    free: true
+    hours: desconhecido
+    label: Linha Amiga, para pedir reparações
+howToAccess:
+  - Pede o cartão na ação social da Câmara.
+  - Depois de teres o cartão, liga para a Linha Amiga para pedires uma reparação. A chamada é grátis.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-gaviao.pt/viver/acao-social/
+    title: Município de Gavião — Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

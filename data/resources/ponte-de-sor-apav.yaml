@@ -1,0 +1,79 @@
+id: ponte-de-sor-apav
+name: Gabinete de Apoio à Vítima do Alto Alentejo Oeste (APAV)
+shortDescription: Apoio psicológico, jurídico e social a vítimas de crime e de violência, no oeste do distrito de Portalegre.
+provider:
+  name: APAV — Associação Portuguesa de Apoio à Vítima
+  type: ipss
+  url: https://apav.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '1213'
+  - concelho: '1201'
+  - concelho: '1203'
+  - concelho: '1206'
+  - concelho: '1208'
+  - concelho: '1209'
+  - concelho: '1212'
+  - concelho: '1215'
+channels:
+  - type: phone
+    number: '242094732'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: email
+    address: apav.altoalentejo@apav.pt
+  - type: presencial
+    address: Rua de Santo António, n.º 20, Ponte de Sor
+    postalCode: 7400-245
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    requiresAppointment: desconhecido
+howToAccess:
+  - O apoio é grátis e confidencial.
+  - Telefona antes de ir. Também há atendimento, uma vez por semana, nos outros concelhos.
+  - 'Segunda-feira: Fronteira (Centro Cultural), das 09:30 às 13:00, e Sousel (CPCJ, Largo do Jardim), das 14:00 às 17:30.'
+  - 'Terça-feira: Avis (Biblioteca Municipal), das 10:00 às 13:00.'
+  - 'Quarta-feira: Alter do Chão (Casa do Álamo), das 09:30 às 13:00, e Crato (Arquivo Municipal), das 14:00 às 17:30.'
+  - 'Quinta-feira: Gavião (Câmara Municipal), das 09:30 às 13:00, e Nisa (antiga Escola C+S), das 14:00 às 17:30.'
+  - Em perigo imediato, liga 112.
+cost: gratuito
+emergency: false
+available24h: false
+addressIsPublic: true
+sources:
+  - url: https://contactos.apav.pt/
+    title: APAV — Contactos
+    accessedAt: 2026-12-15
+  - url: https://cm-crato.pt/viver/acao-social/apav/
+    title: Município do Crato — APAV
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: Verified 2026-12-15 on the official page. End of funding not found, so check again in January 2027.

@@ -1,0 +1,35 @@
+id: portalegre-loja-social
+name: Loja Social de Portalegre
+shortDescription: Roupa, móveis, eletrodomésticos, brinquedos e alimentos, grátis, para quem precisa, no concelho de Portalegre.
+provider:
+  name: Câmara Municipal de Portalegre
+  type: autarquia
+  url: https://www.cm-portalegre.pt/
+categories:
+  - alimentacao
+  - familia
+scope: concelhio
+locations:
+  - concelho: '1214'
+channels:
+  - type: phone
+    number: '245307419'
+    free: false
+    hours: desconhecido
+howToAccess:
+  - Telefona antes de ir, para falares com a equipa.
+  - Fica na Rua Dr. Galeano Tavares e abre nos dias úteis, das 09:00 às 12:30 e das 13:30 às 17:00.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-portalegre.pt/municipes/acao-social/loja-social/
+    title: Município de Portalegre — Loja Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

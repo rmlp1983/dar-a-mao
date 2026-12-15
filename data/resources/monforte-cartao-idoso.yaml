@@ -1,0 +1,41 @@
+id: monforte-cartao-idoso
+name: Cartão Municipal do Idoso de Monforte
+shortDescription: Ajuda nos medicamentos e desconto na água, para pessoas idosas com poucos rendimentos, em Monforte.
+provider:
+  name: Câmara Municipal de Monforte
+  type: autarquia
+  url: https://cm-monforte.pt/
+categories:
+  - idosos
+  - saude
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '1211'
+channels:
+  - type: phone
+    number: '245578060'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: sass@cm-monforte.pt
+howToAccess:
+  - Pede para falar com a ação social.
+  - Podes pedir se tens 65 anos ou mais e vives no concelho há mais de 2 anos.
+  - Há um limite de rendimento.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-monforte.pt/servicos/acao-social-e-habitacao/
+    title: Município de Monforte — Ação Social e Habitação
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The contacts are those of the council social service.

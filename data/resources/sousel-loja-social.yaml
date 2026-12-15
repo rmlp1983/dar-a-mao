@@ -1,0 +1,41 @@
+id: sousel-loja-social
+name: Loja Social de Sousel
+shortDescription: Roupa, móveis, eletrodomésticos, brinquedos e alimentos, grátis, para quem precisa, no concelho de Sousel.
+provider:
+  name: Câmara Municipal de Sousel
+  type: autarquia
+  url: https://cm-sousel.pt/
+categories:
+  - alimentacao
+  - familia
+scope: concelhio
+locations:
+  - concelho: '1215'
+channels:
+  - type: phone
+    number: '268550100'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-sousel.pt
+howToAccess:
+  - Fala primeiro com a ação social da Câmara.
+  - Fica na Rua Pedro Louceiro, n.º 17, e abre nos dias úteis, das 09:00 às 12:30 e das 13:30 às 17:00.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-sousel.pt/sou-municipe/acao-social/
+    title: Município de Sousel — Ação Social
+    accessedAt: 2026-12-15
+  - url: https://cm-sousel.pt/souservicos/contactos-uteis/
+    title: Município de Sousel — Contactos
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No own contact on the page, so general council contacts.

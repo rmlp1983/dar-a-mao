@@ -1,0 +1,55 @@
+id: monforte-acao-social
+name: Ação social de Monforte
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Monforte.
+provider:
+  name: Câmara Municipal de Monforte
+  type: autarquia
+  url: https://cm-monforte.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1211'
+channels:
+  - type: phone
+    number: '245578060'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: sass@cm-monforte.pt
+  - type: presencial
+    address: Edifício SCE, Rua Sérgio Rui Pedrosa Palma Madeira, Monforte
+    postalCode: 7450-135
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 15:55
+    requiresAppointment: desconhecido
+howToAccess:
+  - Pede para falar com a ação social.
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Há ajudas em dinheiro para quem tem poucos rendimentos.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-monforte.pt/servicos/acao-social-e-habitacao/
+    title: Município de Monforte — Ação Social e Habitação
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

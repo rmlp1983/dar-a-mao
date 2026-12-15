@@ -1,0 +1,40 @@
+id: sousel-medicamentos
+name: Apoio aos medicamentos em Sousel (Sou Saúde)
+shortDescription: Ajuda a pagar medicamentos, no concelho de Sousel.
+provider:
+  name: Câmara Municipal de Sousel
+  type: autarquia
+  url: https://cm-sousel.pt/
+categories:
+  - saude
+scope: concelhio
+locations:
+  - concelho: '1215'
+channels:
+  - type: phone
+    number: '268550100'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-sousel.pt
+howToAccess:
+  - Pede para falar com a ação social.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-sousel.pt/sou-municipe/acao-social/
+    title: Município de Sousel — Ação Social
+    accessedAt: 2026-12-15
+  - url: https://cm-sousel.pt/souservicos/contactos-uteis/
+    title: Município de Sousel — Contactos
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No own contact on the page, so general council contacts.

@@ -1,0 +1,48 @@
+id: portalegre-cruz-vermelha-apoio-vitimas
+name: Núcleo de Atendimento a Vítimas de Violência Doméstica do Distrito de Portalegre
+shortDescription: Apoio a vítimas de violência doméstica, no este do distrito de Portalegre.
+provider:
+  name: Cruz Vermelha Portuguesa — Delegação de Portalegre
+  type: ong
+  url: https://www.cruzvermelha.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '1214'
+  - concelho: '1202'
+  - concelho: '1204'
+  - concelho: '1205'
+  - concelho: '1207'
+  - concelho: '1210'
+  - concelho: '1211'
+channels:
+  - type: phone
+    number: '963043719'
+    free: false
+    hours: desconhecido
+howToAccess:
+  - Telefona, para saberes onde e quando te podem atender.
+  - Em Marvão, o atendimento é à sexta-feira, das 10:00 às 13:00, na antiga escola primária.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-marvao.pt/wp-content/uploads/2026/02/Guia-social-Versao-Final-1.pdf
+    title: Município de Marvão — Guia Social
+    accessedAt: 2026-12-15
+  - url: https://comarca-portalegre.ministeriopublico.pt/sites/default/files/documentos/guia_de_recursos_area_violencia_domestica.pdf
+    title: Ministério Público de Portalegre — Guia de recursos na área da violência doméstica
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: Verified 2026-12-15 on the official page. The two sources give different landlines, so only the mobile number, the same in both, is used. Check again in January 2027.
