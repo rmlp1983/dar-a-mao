@@ -1,0 +1,63 @@
+id: seguranca-social-vila-nova-de-famalicao
+name: Segurança Social de Vila Nova de Famalicão
+shortDescription: Balcão da Segurança Social com atendimento de ação social.
+provider:
+  name: Instituto da Segurança Social
+  type: publico
+categories:
+  - dinheiro
+topics:
+  - prestacoes
+scope: concelhio
+locations:
+  - concelho: '0312'
+channels:
+  - type: presencial
+    address: Alameda Luis de Camões, R/C - CV, Santo Adrião
+    postalCode: 4760-100
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+    requiresAppointment: desconhecido
+  - type: phone
+    number: '210548888'
+    label: Linha de Marcações
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 18:00
+    note: Linha nacional da Segurança Social, para marcar atendimento.
+  - type: web
+    url: https://www.seg-social.pt/ptss/pssd/menu/ajuda/contactos-canais-atendimento/servicos-atendimento
+    label: Locais e horários no site da Segurança Social
+howToAccess:
+  - Podes marcar pela Linha de Marcações ou no site da Segurança Social.
+  - Neste local só há atendimento de ação social.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.seg-social.pt/ptss/pssd/menu/ajuda/contactos-canais-atendimento/servicos-atendimento
+    title: Segurança Social — Canal Presencial, serviços de atendimento
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: 'Generated 2026-12-15 from the official Segurança Social list, entry "S. A. VILA NOVA DE FAMALICÃO". Municipality from the name. Source notes: Apenas atendimento de Ação Social'
