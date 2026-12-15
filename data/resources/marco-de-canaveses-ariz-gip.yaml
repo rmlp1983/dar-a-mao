@@ -1,0 +1,39 @@
+id: marco-de-canaveses-ariz-gip
+name: Gabinete de Inserção Profissional de Ariz (GIP)
+shortDescription: Gabinete que ajuda a procurar emprego ou formação, no concelho do Marco de Canaveses.
+provider:
+  name: Câmara Municipal do Marco de Canaveses
+  type: autarquia
+categories:
+  - trabalho
+scope: concelhio
+locations:
+  - concelho: '1307'
+channels:
+  - type: phone
+    number: '255582432'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: gip.bemviver@cm-marco-canaveses.pt
+  - type: presencial
+    address: Rua da Feira Nova, n.º 370, Ariz
+    postalCode: 4625-003
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.iefp.pt/documents/10181/9270873/Rede+GIP+Norte+Portal_23-11-2026.pdf/cde6caa0-7411-4c76-a5c6-4e6ea6add948
+    title: IEFP — Rede GIP da região do Norte em 2026
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-03-15
+notes: 'Contacts as in the IEFP list updated 2026-11-23. The list has no opening hours. Early review: the GIP network is replaced by 2027-06-30 at the latest.'

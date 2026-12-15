@@ -1,0 +1,39 @@
+id: oliveira-do-bairro-gip
+name: Gabinete de Inserção Profissional de Oliveira do Bairro (GIP)
+shortDescription: Gabinete que ajuda a procurar emprego ou formação, no concelho de Oliveira do Bairro.
+provider:
+  name: Câmara Municipal de Oliveira do Bairro
+  type: autarquia
+categories:
+  - trabalho
+scope: concelhio
+locations:
+  - concelho: '0114'
+channels:
+  - type: phone
+    number: '234732100'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: gip@cm-olb.pt
+  - type: presencial
+    address: Praça do Município, Oliveira do Bairro
+    postalCode: 3770-851
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.iefp.pt/documents/10181/9270873/Rede+GIP+Centro+Portal_23-09-2026.pdf/05d02aae-d335-48b8-a15d-f661c0f57273
+    title: IEFP — Rede GIP da região do Centro em 2026
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-03-15
+notes: 'Contacts as in the IEFP list updated 2026-09-23. The list has no opening hours. Early review: the GIP network is replaced by 2027-06-30 at the latest.'
