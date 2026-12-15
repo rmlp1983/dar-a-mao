@@ -1,0 +1,97 @@
+id: soure-balcao-inclusao
+name: Balcão da Inclusão de Soure
+shortDescription: Informação sobre direitos, apoios e serviços para pessoas com deficiência e famílias, em Soure.
+provider:
+  name: Câmara Municipal de Soure
+  type: autarquia
+  url: https://cm-soure.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '0615'
+channels:
+  - type: phone
+    number: '239507194'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+  - type: phone
+    number: '960404495'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+  - type: email
+    address: cidadania@cm-soure.pt
+  - type: presencial
+    address: Rua Evaristo Carvalho Pai, n.º 5, Soure
+    postalCode: 3130-239
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-soure.pt/balcao-da-inclusao/
+    title: Município de Soure — Balcão da Inclusão
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

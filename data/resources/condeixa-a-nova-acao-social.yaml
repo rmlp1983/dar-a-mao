@@ -1,0 +1,39 @@
+id: condeixa-a-nova-acao-social
+name: Ação social de Condeixa-a-Nova
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Condeixa-a-Nova.
+provider:
+  name: Câmara Municipal de Condeixa-a-Nova
+  type: autarquia
+  url: https://cm-condeixa.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0604'
+channels:
+  - type: phone
+    number: '239940142'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: accao_social@cm-condeixa.pt
+howToAccess:
+  - O atendimento é à terça e à sexta-feira de manhã.
+  - Telefona antes de ir.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-condeixa.pt/autarquia/apoio-ao-municipe/acao-social/
+    title: Município de Condeixa-a-Nova — Ação Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

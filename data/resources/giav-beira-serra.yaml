@@ -1,0 +1,80 @@
+id: giav-beira-serra
+name: GIAV Beira Serra — apoio a vítimas de violência doméstica
+shortDescription: Apoio a vítimas de violência doméstica, em Arganil, Góis, Oliveira do Hospital e Tábua.
+provider:
+  name: ADIBER
+  type: ong
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '0601'
+  - concelho: '0606'
+  - concelho: '0611'
+  - concelho: '0616'
+channels:
+  - type: phone
+    number: '911708135'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: phone
+    number: '235772538'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: email
+    address: igualdade@adiber.pt
+howToAccess:
+  - Marca antes, por telefone ou por email.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cim-regiaodecoimbra.pt/wp-content/uploads/2025/12/Femact-Guia-de-Contactos-Escolas-PT.pdf
+    title: CIM da Região de Coimbra — Guia de contactos (dezembro de 2025)
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

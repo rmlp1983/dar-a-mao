@@ -1,0 +1,39 @@
+id: penacova-saas
+name: Atendimento social de Penacova (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Penacova.
+provider:
+  name: Câmara Municipal de Penacova
+  type: autarquia
+  url: https://cm-penacova.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0613'
+channels:
+  - type: phone
+    number: '239470318'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: dases@cm-penacova.pt
+howToAccess:
+  - Em Penacova, o atendimento é à segunda-feira, das 09:30 às 13:00 e das 14:00 às 16:30, no edifício das Piscinas Municipais.
+  - Nas outras freguesias há atendimento uma vez por mês. Telefona para saberes o dia.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-penacova.pt/viver/acao-social-e-saude/servico-de-atendimento-e-acompanhamento-social-saas
+    title: Município de Penacova — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

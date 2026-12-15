@@ -1,0 +1,54 @@
+id: seis-em-rede-dueceira
+name: 6 em Rede — apoio a vítimas de violência doméstica (Dueceira)
+shortDescription: Apoio a vítimas de violência doméstica, na Lousã e em cinco concelhos vizinhos.
+provider:
+  name: Dueceira
+  type: ong
+  url: https://www.dueceira.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '0607'
+  - concelho: '0609'
+  - concelho: '0612'
+  - concelho: '0613'
+  - concelho: '0614'
+  - concelho: '0617'
+channels:
+  - type: phone
+    number: '927057059'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '927057333'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '937987145'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: riavvd.dueceira@gmail.com
+howToAccess:
+  - Serve Lousã, Miranda do Corvo, Pampilhosa da Serra, Penacova, Penela e Vila Nova de Poiares.
+  - Ao telefone, dizem-te onde podes ir.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cim-regiaodecoimbra.pt/wp-content/uploads/2025/12/Femact-Guia-de-Contactos-Escolas-PT.pdf
+    title: CIM da Região de Coimbra — Guia de contactos (dezembro de 2025)
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

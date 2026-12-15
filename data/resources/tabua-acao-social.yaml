@@ -1,0 +1,56 @@
+id: tabua-acao-social
+name: Ação social de Tábua
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Tábua.
+provider:
+  name: Câmara Municipal de Tábua
+  type: autarquia
+  url: https://cm-tabua.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0616'
+channels:
+  - type: phone
+    number: '235410340'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 16:00
+  - type: phone
+    number: '913452658'
+    free: false
+    hours: desconhecido
+howToAccess:
+  - O gabinete fica no rés do chão da Câmara Municipal e atende das 09:00 às 16:00.
+  - Se precisas de roupa, artigos de bebé ou alimentos numa urgência, pergunta pela Loja Social.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-tabua.pt/viver/acao-social/area-de-acao-social/
+    title: Município de Tábua — Área de Ação Social
+    accessedAt: 2026-12-15
+  - url: https://cm-tabua.pt/viver/acao-social/plano-municipal-para-a-igualdade/
+    title: Município de Tábua — contactos do Gabinete de Ação Social
+    accessedAt: 2026-12-15
+  - url: https://cm-tabua.pt/viver/acao-social/loja-social-espaco-casa-e-familia/
+    title: Município de Tábua — Loja Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No SAAS page on the site.

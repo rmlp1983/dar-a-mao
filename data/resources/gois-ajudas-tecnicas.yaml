@@ -1,0 +1,65 @@
+id: gois-ajudas-tecnicas
+name: Banco de Ajudas Técnicas de Góis
+shortDescription: Empréstimo de camas articuladas, cadeiras de rodas e andarilhos, no concelho de Góis.
+provider:
+  name: Câmara Municipal de Góis
+  type: autarquia
+  url: https://www.cm-gois.pt/
+categories:
+  - deficiencia
+  - idosos
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '0606'
+channels:
+  - type: phone
+    number: '235770110'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+    label: Câmara Municipal de Góis
+  - type: phone
+    number: '961349683'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+    label: Câmara Municipal de Góis
+  - type: phone
+    number: '235778032'
+    free: false
+    hours: desconhecido
+    label: Centro Social Rocha Barros
+howToAccess:
+  - Telefona para saberes que material há e como pedir.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-gois.pt/viver/desenvolvimento-social/banco-de-ajudas-tecnicas
+    title: Município de Góis — Banco de Ajudas Técnicas
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

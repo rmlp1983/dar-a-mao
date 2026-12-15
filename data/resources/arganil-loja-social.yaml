@@ -1,0 +1,33 @@
+id: arganil-loja-social
+name: Loja Social de Arganil
+shortDescription: Resposta solidária com bens para pessoas e famílias em dificuldade, em Arganil.
+provider:
+  name: Câmara Municipal de Arganil
+  type: autarquia
+  url: https://www.cm-arganil.pt/
+categories:
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '0601'
+channels:
+  - type: phone
+    number: '235200143'
+    free: false
+    hours: desconhecido
+howToAccess:
+  - Telefona para a ação social da Câmara, para saberes como pedir ajuda. A loja abre nos dias úteis, das 14:30 às 16:30.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-arganil.pt/municipio/areas-de-intervencao/acao-social/loja-social/
+    title: Município de Arganil — Loja Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

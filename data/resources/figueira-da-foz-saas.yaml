@@ -1,0 +1,63 @@
+id: figueira-da-foz-saas
+name: Atendimento social da Figueira da Foz (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, na Figueira da Foz.
+provider:
+  name: Câmara Municipal da Figueira da Foz
+  type: autarquia
+  url: https://www.cm-figfoz.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0605'
+channels:
+  - type: phone
+    number: '233401860'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '961955930'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '233401863'
+    free: false
+    hours: desconhecido
+    label: Radar Social
+  - type: phone
+    number: '968660216'
+    free: false
+    hours: desconhecido
+    label: Radar Social (WhatsApp)
+  - type: presencial
+    address: Paço de Tavarede, Largo do Paço, n.º 2, Tavarede
+    postalCode: 3080-621
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Marca antes de ir, por telefone.
+  - Há atendimento nas juntas de freguesia, em dias certos.
+  - Se precisas de alimentos, pergunta no atendimento pelo Cartão Social.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-figfoz.pt/pages/1385
+    title: Município da Figueira da Foz — SAAS
+    accessedAt: 2026-12-15
+  - url: https://www.cm-figfoz.pt/pages/1373
+    title: Município da Figueira da Foz — Radar Social
+    accessedAt: 2026-12-15
+  - url: https://www.cm-figfoz.pt/pages/1384
+    title: Município da Figueira da Foz — Distribuição alimentar
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Phones listed next to the names of staff were left out.

@@ -1,0 +1,57 @@
+id: soure-saas
+name: Atendimento social de Soure (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Soure.
+provider:
+  name: Câmara Municipal de Soure
+  type: autarquia
+  url: https://cm-soure.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0615'
+channels:
+  - type: phone
+    number: '239506550'
+    free: false
+    hours: desconhecido
+    label: Radar Social
+  - type: email
+    address: radar.social@cm-soure.pt
+  - type: presencial
+    address: Serviços de Ação Social e Saúde, Praça de S. Tiago, Soure
+    postalCode: 3130-257
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Podes marcar por telefone ou no local.
+  - Fica junto à Biblioteca Municipal.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-soure.pt/servico-de-atendimento-e-acompanhamento-social-de-soure/
+    title: Município de Soure — SAAS
+    accessedAt: 2026-12-15
+  - url: https://cm-soure.pt/radar-social/
+    title: Município de Soure — Radar Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The SAAS page has no phone; the phone and email are the Radar Social ones.

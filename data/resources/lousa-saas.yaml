@@ -1,0 +1,59 @@
+id: lousa-saas
+name: Atendimento social da Lousã (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho da Lousã.
+provider:
+  name: Câmara Municipal da Lousã
+  type: autarquia
+  url: https://cm-lousa.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0607'
+channels:
+  - type: phone
+    number: '239990370'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: email
+    address: projeto.radar@cm-lousa.pt
+howToAccess:
+  - O atendimento é na Praça Cândido dos Reis, lote 3, rés do chão.
+  - Marca antes de ir.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-lousa.pt/atividades-municipais/acao-social/nova-pagina-formulario/
+    title: Município da Lousã — SAAS
+    accessedAt: 2026-12-15
+  - url: https://cm-lousa.pt/atividades-municipais/acao-social/radar-social/
+    title: Município da Lousã — Radar Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: 'Verified 2026-12-15 on the official page. The SAAS email on the page has a "ç", so it may be misspelt: left out. The email here is the Radar Social one. No postal code.'

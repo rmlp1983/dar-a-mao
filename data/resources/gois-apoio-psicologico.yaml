@@ -1,0 +1,75 @@
+id: gois-apoio-psicologico
+name: Apoio psicológico de Góis
+shortDescription: Serviço de apoio psicológico da Câmara, para quem vive no concelho de Góis.
+provider:
+  name: Câmara Municipal de Góis
+  type: autarquia
+  url: https://www.cm-gois.pt/
+categories:
+  - saude
+topics:
+  - saude-mental
+scope: concelhio
+locations:
+  - concelho: '0606'
+channels:
+  - type: phone
+    number: '962048248'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+  - type: phone
+    number: '235770110'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+  - type: email
+    address: psicologia@cm-gois.pt
+howToAccess:
+  - Faz o pedido à assistente social ou com a ficha que está na página da Câmara.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-gois.pt/viver/desenvolvimento-social/atendimento-do-servico-de-apoio-psicologico
+    title: Município de Góis — Apoio Psicológico
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

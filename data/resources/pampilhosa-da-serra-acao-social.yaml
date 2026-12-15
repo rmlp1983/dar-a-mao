@@ -1,0 +1,53 @@
+id: pampilhosa-da-serra-acao-social
+name: Ação social da Pampilhosa da Serra
+shortDescription: Atendimento social e psicológico para quem vive no concelho da Pampilhosa da Serra.
+provider:
+  name: Câmara Municipal da Pampilhosa da Serra
+  type: autarquia
+  url: https://www.cm-pampilhosadaserra.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0612'
+channels:
+  - type: phone
+    number: '235590349'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '935905011'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '936158445'
+    free: false
+    hours: desconhecido
+    label: Radar Social
+  - type: presencial
+    address: Câmara Municipal, Rua Rangel de Lima, Pampilhosa da Serra
+    postalCode: 3320-229
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-pampilhosadaserra.pt/viver-na-pampilhosa/acao-social/gabinete-de-acao-social
+    title: Município de Pampilhosa da Serra — Gabinete de Ação Social
+    accessedAt: 2026-12-15
+  - url: https://www.cm-pampilhosadaserra.pt/viver-na-pampilhosa/acao-social/projeto-radar-social
+    title: Município de Pampilhosa da Serra — Radar Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.
