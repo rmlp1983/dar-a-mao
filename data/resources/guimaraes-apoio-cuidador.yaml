@@ -1,0 +1,42 @@
+id: guimaraes-apoio-cuidador
+name: Gabinete de Apoio ao Cuidador de Guimarães
+shortDescription: Apoio a quem cuida de um familiar ou amigo dependente, no concelho de Guimarães.
+provider:
+  name: Câmara Municipal de Guimarães
+  type: autarquia
+  url: https://www.cm-guimaraes.pt/
+categories:
+  - familia
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '0308'
+channels:
+  - type: phone
+    number: '253421255'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: gabineteapoiocuidador@cm-guimaraes.pt
+  - type: presencial
+    address: Rua Camilo Castelo Branco, n.º 1, R/C, Guimarães
+    postalCode: 4810-435
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - O gabinete fica na Cruz Vermelha de Guimarães.
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-guimaraes.pt/areas-de-intervencao/acao-social-e-comunidade/grupos-estrategicos/cuidador/programa-guimaraes-concelho-cuidador
+    title: Município de Guimarães — Programa Guimarães Concelho Cuidador
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No opening hours on the page.

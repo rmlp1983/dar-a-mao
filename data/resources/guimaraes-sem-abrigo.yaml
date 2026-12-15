@@ -1,0 +1,44 @@
+id: guimaraes-sem-abrigo
+name: Apoio a pessoas em situação de sem-abrigo de Guimarães (NPISA)
+shortDescription: Ajuda a encontrar sítio para dormir, refeições, banho e roupa lavada, em Guimarães.
+provider:
+  name: Câmara Municipal de Guimarães
+  type: autarquia
+  url: https://www.cm-guimaraes.pt/
+categories:
+  - habitacao
+  - alimentacao
+topics:
+  - sem-abrigo
+  - banhos-roupa
+  - cantinas-sociais
+audiences:
+  - sem-abrigo
+scope: concelhio
+locations:
+  - concelho: '0308'
+channels:
+  - type: phone
+    number: '253421255'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: npisa.guimaraes@cm-guimaraes.pt
+howToAccess:
+  - Podes pedir ajuda para ti ou avisar que outra pessoa precisa.
+  - O telefone funciona nos dias úteis.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-guimaraes.pt/areas-de-intervencao/acao-social-e-comunidade/grupos-estrategicos/pessoas-em-situacao-de-sem-abrigo
+    title: Município de Guimarães — Pessoas em Situação de Sem-Abrigo
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Shelter addresses on the site are not published here.

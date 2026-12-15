@@ -1,0 +1,56 @@
+id: povoa-de-lanhoso-loja-social
+name: Eco Loja Comunitária da Póvoa de Lanhoso
+shortDescription: Bens para famílias com poucos rendimentos e trocas para toda a gente, na Póvoa de Lanhoso.
+provider:
+  name: Câmara Municipal da Póvoa de Lanhoso
+  type: autarquia
+  url: https://povoadelanhoso.pt/
+categories:
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '0309'
+channels:
+  - type: phone
+    number: '253639700'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '253639794'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: loja.social@mun-planhoso.pt
+  - type: presencial
+    address: Rua dos Moinhos Novos, n.º 503, Póvoa de Lanhoso
+    postalCode: 4830-538
+    hours:
+      periods:
+        - days:
+            - tu
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - th
+          opens: 14:30
+          closes: 18:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - No 253 639 794, pede a extensão 420.
+  - Os serviços sociais podem pedir dados sobre a tua situação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://povoadelanhoso.pt/municipio/espacos-municipais/loja-social/
+    title: Município da Póvoa de Lanhoso — Eco Loja Comunitária
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Page updated 2026-09-28.

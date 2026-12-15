@@ -1,0 +1,44 @@
+id: vieira-do-minho-acao-social
+name: Radar Social de Vieira do Minho
+shortDescription: Equipa que ajuda pessoas e famílias em dificuldade a chegar aos apoios certos, em Vieira do Minho.
+provider:
+  name: Câmara Municipal de Vieira do Minho
+  type: autarquia
+  url: https://cm-vminho.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0311'
+channels:
+  - type: phone
+    number: '253649270'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: radar.social@cm-vminho.pt
+  - type: presencial
+    address: Praça Dr. Guilherme de Abreu, Vieira do Minho
+    postalCode: 4850-527
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Podes pedir ajuda para ti ou avisar que outra pessoa precisa.
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-vminho.pt/pt/municipio/comunidade/radar-social/
+    title: Município de Vieira do Minho — Radar Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The site has no contact for the SAAS. No opening hours on the page.

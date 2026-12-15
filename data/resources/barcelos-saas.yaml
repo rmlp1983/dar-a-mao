@@ -1,0 +1,121 @@
+id: barcelos-saas
+name: Atendimento social de Barcelos (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Barcelos.
+provider:
+  name: Câmara Municipal de Barcelos
+  type: autarquia
+  url: https://www.cm-barcelos.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0302'
+channels:
+  - type: phone
+    number: '253816196'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+    label: 'GASC: cidade, Barcelinhos, Alvelos, Carvalhal, Cristelo e outras'
+  - type: phone
+    number: '253812436'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+    label: 'APAC: Arcozelo, Galegos, Lama, Manhente, Oliveira, Ucha e outras'
+  - type: phone
+    number: '253822583'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+    label: 'C. S. de Arcozelo: Perelhal, Fragoso, Lijó, Roriz, Silva e outras'
+  - type: phone
+    number: '961579399'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+    label: 'Moinhos de Vento: Pousa, Martim, Várzea, Moure, Viatodos e outras'
+howToAccess:
+  - Há quatro equipas. Cada uma atende algumas freguesias.
+  - Se não sabes qual é a tua, liga para qualquer uma. A lista das freguesias está na página da Câmara.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-barcelos.pt/viver/acao-social/servico-de-atendimento-e-acompanhamento-social-saas/
+    title: Município de Barcelos — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The page has no addresses. Each team also has a mobile number on the page.

@@ -1,0 +1,43 @@
+id: braga-virar-a-pagina
+name: Virar a Página — refeições em Braga
+shortDescription: Refeições grátis todos os dias para quem precisa de ajuda para comer, na cidade de Braga.
+provider:
+  name: Virar a Página
+  type: ong
+  url: https://www.virarapagina.org/
+categories:
+  - alimentacao
+scope: concelhio
+locations:
+  - concelho: '0303'
+channels:
+  - type: phone
+    number: '253679860'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: vamos@virarapagina.org
+  - type: presencial
+    address: Rua Dr. Francisco Machado Owen, n.º 188, Braga
+    postalCode: 4715-021
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://www.virarapagina.org/
+    title: Virar a Página
+    accessedAt: 2026-12-15
+  - url: https://www.cm-braga.pt/pt/1101/viver/accao-social/intervencao-social/instituicoes-recursos-e-servicos/item/item-1-4784
+    title: Câmara Municipal de Braga — Rede de Apoio Alimentar
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Phone from the council page, address and email from the association. No opening hours.

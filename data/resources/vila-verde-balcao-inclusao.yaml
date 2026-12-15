@@ -1,0 +1,63 @@
+id: vila-verde-balcao-inclusao
+name: Balcão da Inclusão de Vila Verde
+shortDescription: Informação sobre direitos, apoios e serviços para pessoas com deficiência e famílias, em Vila Verde.
+provider:
+  name: Câmara Municipal de Vila Verde
+  type: autarquia
+  url: https://www.cm-vilaverde.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '0313'
+channels:
+  - type: phone
+    number: '253323002'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '926288134'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: balcao.inclusao@cm-vilaverde.pt
+  - type: presencial
+    address: Rua Dr. João Macedo da Cunha, n.º 42, Vila Verde
+    postalCode: 4730-760
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 08:30
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 16:30
+    requiresAppointment: true
+howToAccess:
+  - Para seres atendido no balcão, marca antes.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-vilaverde.pt/viver/acao-social/balcao-da-inclusao/
+    title: Município de Vila Verde — Balcão da Inclusão
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Page updated 2024-07-16.

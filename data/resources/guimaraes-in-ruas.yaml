@@ -1,0 +1,34 @@
+id: guimaraes-in-ruas
+name: Projeto In Ruas de Guimarães
+shortDescription: Equipa de rua que apoia pessoas que usam drogas, em Guimarães.
+provider:
+  name: Sol do Ave
+  type: ong
+categories:
+  - saude
+topics:
+  - dependencias
+scope: concelhio
+locations:
+  - concelho: '0308'
+channels:
+  - type: phone
+    number: '965190823'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: inruas@soldoave.pt
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-guimaraes.pt/areas-de-intervencao/acao-social-e-comunidade/grupos-estrategicos/pessoas-em-situacao-de-sem-abrigo/projeto-in-ruas
+    title: Município de Guimarães — Projeto In Ruas
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No opening hours on the page.

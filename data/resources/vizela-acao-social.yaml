@@ -1,0 +1,47 @@
+id: vizela-acao-social
+name: Ação social de Vizela
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Vizela.
+provider:
+  name: Câmara Municipal de Vizela
+  type: autarquia
+  url: https://www.cm-vizela.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0314'
+channels:
+  - type: phone
+    number: '253489630'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '253489640'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: accao.social@cm-vizela.pt
+  - type: presencial
+    address: Praça do Município, n.º 522, Vizela
+    postalCode: 4815-013
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-vizela.pt/areas-de-atividade/acao-social/acao-social-no-concelho
+    title: Município de Vizela — Ação Social no Concelho
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No opening hours on the page.

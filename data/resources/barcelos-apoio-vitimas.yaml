@@ -1,0 +1,47 @@
+id: barcelos-apoio-vitimas
+name: Apoio a vítimas de violência doméstica de Barcelos
+shortDescription: Atendimento a vítimas de violência doméstica, adultos, crianças e jovens, em Barcelos.
+provider:
+  name: GASC — Grupo de Ação Social Cristã
+  type: ipss
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '0302'
+channels:
+  - type: phone
+    number: '253816196'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '253181171'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '915697707'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: coracaocomvoz.rap@gmail.com
+howToAccess:
+  - O email é da resposta de apoio psicológico a crianças e jovens.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-barcelos.pt/viver/acao-social/linhas-de-atendimento-gerais-de-apoio/
+    title: Município de Barcelos — Linhas de atendimento
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The page has no address and no opening hours.

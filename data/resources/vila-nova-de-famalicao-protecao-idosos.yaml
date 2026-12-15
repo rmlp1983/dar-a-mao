@@ -1,0 +1,43 @@
+id: vila-nova-de-famalicao-protecao-idosos
+name: Comissão de Proteção da Pessoa Idosa de Famalicão
+shortDescription: Ajuda pessoas com mais de 65 anos que estão sozinhas, em risco ou são maltratadas.
+provider:
+  name: Câmara Municipal de Vila Nova de Famalicão
+  type: autarquia
+  url: https://www.famalicao.pt/
+categories:
+  - idosos
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '0312'
+channels:
+  - type: phone
+    number: '252320940'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: cmppi@famalicao.pt
+  - type: presencial
+    address: Rua Camilo Castelo Branco, n.º 94, Vila Nova de Famalicão
+    postalCode: 4760-127
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Qualquer pessoa pode avisar que alguém está em risco.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.famalicao.pt/residentes/desenvolvimento-social/acao-social/comissao-de-protecao-da-pessoa-idosa
+    title: Município de Vila Nova de Famalicão — Comissão de Proteção da Pessoa Idosa
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. No opening hours on the page.

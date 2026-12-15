@@ -1,0 +1,46 @@
+id: vila-verde-loja-social
+name: Loja Social de Vila Verde
+shortDescription: Roupa, calçado, brinquedos e alimentos para famílias com poucos rendimentos, em Vila de Prado.
+provider:
+  name: Câmara Municipal de Vila Verde
+  type: autarquia
+  url: https://www.cm-vilaverde.pt/
+categories:
+  - dinheiro
+  - alimentacao
+scope: concelhio
+locations:
+  - concelho: '0313'
+channels:
+  - type: phone
+    number: '253927114'
+    free: false
+    hours: desconhecido
+  - type: presencial
+    address: Avenida do Progresso, Vila de Prado
+    postalCode: 4730-460
+    hours:
+      periods:
+        - days:
+            - mo
+            - we
+            - fr
+          opens: 14:30
+          closes: 17:30
+    requiresAppointment: false
+howToAccess:
+  - Para receberes alimentos, precisas de uma ficha passada pelo atendimento social da tua zona.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-vilaverde.pt/viver/acao-social/rede-social/loja-social/
+    title: Município de Vila Verde — Loja Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Page updated 2026-06-18.

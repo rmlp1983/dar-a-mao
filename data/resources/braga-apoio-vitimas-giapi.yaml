@@ -1,0 +1,40 @@
+id: braga-apoio-vitimas-giapi
+name: Gabinete de Informação e Acolhimento para a Igualdade de Braga (GIAPI)
+shortDescription: Apoio social, psicológico e jurídico a vítimas de violência doméstica, em Braga.
+provider:
+  name: Câmara Municipal de Braga
+  type: autarquia
+  url: https://www.cm-braga.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '0303'
+channels:
+  - type: phone
+    number: '960467224'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: giapi@cm-braga.pt
+howToAccess:
+  - O atendimento presencial é à quarta-feira, com marcação.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-braga.pt/pt/1101/viver/accao-social/intervencao-social/informacao-e-orientacao-social/item/item-1-6886
+    title: Câmara Municipal de Braga — GIAPI
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The page has no address.

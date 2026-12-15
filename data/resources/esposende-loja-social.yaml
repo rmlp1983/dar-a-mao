@@ -1,0 +1,44 @@
+id: esposende-loja-social
+name: Loja Social de Esposende
+shortDescription: Bens para famílias com poucos rendimentos, no concelho de Esposende.
+provider:
+  name: Câmara Municipal de Esposende
+  type: autarquia
+  url: https://www.municipio.esposende.pt/
+categories:
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '0306'
+channels:
+  - type: phone
+    number: '253986577'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '930440401'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: loja.social@cm-esposende.pt
+  - type: presencial
+    address: Avenida de Palmeira, Zona Industrial de Palmeira, Pavilhão n.º 6, Palmeira de Faro
+    postalCode: 4740-591
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e como podes receber ajuda.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.municipio.esposende.pt/areas-de-intervencao/galeria-21
+    title: Município de Esposende — Coesão Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Contacts from the page updated 2026-11-25. The opening hours are only on a page from 2016 and were left out.

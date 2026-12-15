@@ -1,0 +1,256 @@
+id: guimaraes-saas
+name: Atendimento social de Guimarães (SAASI)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Guimarães.
+provider:
+  name: Câmara Municipal de Guimarães
+  type: autarquia
+  url: https://www.cm-guimaraes.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0308'
+channels:
+  - type: phone
+    number: '253421255'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    label: 'Câmara Municipal: todas as freguesias'
+  - type: phone
+    number: '253551071'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    label: São Torcato, Gonça, Atães, Rendufe e Aldão
+  - type: phone
+    number: '253408533'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    label: Selho, Gondar, Serzedelo, Moreira de Cónegos, Infantas, Briteiros e outras
+  - type: phone
+    number: '253471201'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    label: Ponte, Prazins e Corvite
+  - type: phone
+    number: '253547605'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    label: Ronfe, Airão, Vermil, Brito e Leitões
+  - type: phone
+    number: '253559139'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    label: Fermentões, Azurém, Creixomil, Pencelo e Silvares
+  - type: phone
+    number: '253784928'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    label: Oliveira, São Paio, São Sebastião, Mesão Frio, Costa e Urgeses
+  - type: phone
+    number: '910513636'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    label: Polvoreira, Nespereira, Candoso São Tiago e Mascotelos
+  - type: phone
+    number: '253577459'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    label: Caldelas, Sande, Balazar e Longos
+  - type: presencial
+    address: Largo Cónego José Maria Gomes, Guimarães
+    postalCode: 4804-534
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    requiresAppointment: desconhecido
+howToAccess:
+  - Liga para a equipa da tua freguesia e marca atendimento.
+  - Se não sabes qual é, liga para a Câmara.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-guimaraes.pt/cmguimaraes/uploads/writer_file/document/11509/saasi_gmr_02_03_2026.pdf
+    title: Município de Guimarães — Contactos do SAASI, março de 2026
+    accessedAt: 2026-12-15
+  - url: https://www.cm-guimaraes.pt/areas-de-intervencao/acao-social-e-comunidade/acao-social-integrada/gabinete-da-acao-social-integrada
+    title: Município de Guimarães — Ação Social Integrada
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. List dated 2026-03-02. Emails with the name of a person were left out.

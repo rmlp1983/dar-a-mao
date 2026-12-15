@@ -1,0 +1,50 @@
+id: esposende-apoio-vitimas
+name: Espaço Bem Me Querem de Esposende
+shortDescription: Apoio psicológico e social a vítimas de violência doméstica, em Esposende.
+provider:
+  name: Câmara Municipal de Esposende
+  type: autarquia
+  url: https://www.municipio.esposende.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '0306'
+channels:
+  - type: phone
+    number: '926595093'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: espaco.bemmequerem@cm-esposende.pt
+  - type: phone
+    number: '932032145'
+    free: false
+    hours: desconhecido
+    label: Apoio psicológico a crianças e jovens
+  - type: email
+    address: espaco.bemmequerem.rap@cm-esposende.pt
+howToAccess:
+  - Telefona para saberes onde e quando podes ir.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.municipio.esposende.pt/areas-de-intervencao/galeria-21
+    title: Município de Esposende — Coesão Social
+    accessedAt: 2026-12-15
+  - url: https://www.municipio.esposende.pt/areas-de-intervencao/coesao-social/familia-infancia-e-juventude/espaco-bem-me-querem/galeria-60
+    title: Município de Esposende — Resposta de apoio psicológico
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Pages updated 2026-11-25. Two council pages give different addresses, so the address was left out.

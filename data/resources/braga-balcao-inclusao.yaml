@@ -1,0 +1,38 @@
+id: braga-balcao-inclusao
+name: Balcão da Inclusão de Braga
+shortDescription: Informação sobre direitos, apoios e serviços para pessoas com deficiência e famílias, em Braga.
+provider:
+  name: Câmara Municipal de Braga
+  type: autarquia
+  url: https://www.cm-braga.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '0303'
+channels:
+  - type: phone
+    number: '253616060'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+howToAccess:
+  - Pede para falar com o Balcão da Inclusão.
+  - Atende sem marcação à segunda-feira, das 09:00 às 12:30 e das 14:00 às 17:30, e de terça a quinta-feira, das 09:00 às 12:30.
+  - Noutros horários, precisas de marcar.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-braga.pt/pt/1101/viver/accao-social/intervencao-social/informacao-e-orientacao-social/item/item-1-4778
+    title: Câmara Municipal de Braga — Balcão da Inclusão
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The page has no contact of its own; the phone is the general number shown on it.

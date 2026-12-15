@@ -1,0 +1,76 @@
+id: vila-nova-de-famalicao-lojas-sociais
+name: Lojas sociais de Vila Nova de Famalicão
+shortDescription: Roupa, móveis, alimentos e outros bens grátis para quem precisa, em Vila Nova de Famalicão.
+provider:
+  name: Câmara Municipal de Vila Nova de Famalicão
+  type: autarquia
+  url: https://www.famalicao.pt/
+categories:
+  - dinheiro
+  - alimentacao
+scope: concelhio
+locations:
+  - concelho: '0312'
+channels:
+  - type: phone
+    number: '252320940'
+    free: false
+    hours: desconhecido
+    label: Loja da Câmara, no centro da cidade
+  - type: phone
+    number: '252319058'
+    free: false
+    hours: desconhecido
+    label: Antas (associação Dar as Mãos)
+  - type: phone
+    number: '252932607'
+    free: false
+    hours: desconhecido
+    label: Carreira
+  - type: phone
+    number: '252932557'
+    free: false
+    hours: desconhecido
+    label: Delães
+  - type: phone
+    number: '252319355'
+    free: false
+    hours: desconhecido
+    label: Gavião
+  - type: phone
+    number: '252311434'
+    free: false
+    hours: desconhecido
+    label: Requião
+  - type: phone
+    number: '252993062'
+    free: false
+    hours: desconhecido
+    label: Ruivães e Novais
+  - type: phone
+    number: '252981458'
+    free: false
+    hours: desconhecido
+    label: Riba de Ave
+  - type: phone
+    number: '252493582'
+    free: false
+    hours: desconhecido
+    label: Ribeirão
+howToAccess:
+  - Primeiro, fala com o atendimento social ou com a tua junta de freguesia. Precisas de uma ficha passada por eles.
+  - Telefona antes de ir. Cada loja tem o seu horário.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://www.famalicao.pt/residentes/desenvolvimento-social/acao-social/banco-de-recursos/loja-social
+    title: Município de Vila Nova de Famalicão — Loja Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Addresses and opening hours of each shop are on the page.
