@@ -1,0 +1,48 @@
+id: amarante-balcao-inclusao
+name: Balcão da Inclusão de Amarante
+shortDescription: Informação sobre direitos, apoios e serviços para pessoas com deficiência e famílias, em Amarante.
+provider:
+  name: Câmara Municipal de Amarante
+  type: autarquia
+  url: https://www.cm-amarante.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '1301'
+channels:
+  - type: phone
+    number: '255420233'
+    free: false
+    hours: desconhecido
+  - type: presencial
+    address: Casa da Portela, Rua Dr. Miguel Pinto Martins, n.º 35, Amarante
+    postalCode: 4600-090
+    hours:
+      periods:
+        - days:
+            - mo
+          opens: 14:00
+          closes: 17:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - O atendimento presencial é à segunda-feira à tarde.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-amarante.pt/servicos/acao-social/inclusao-das-pessoas-com-deficiencia/
+    title: Município de Amarante — Inclusão das Pessoas com Deficiência
+    accessedAt: 2026-12-15
+  - url: https://www.cm-amarante.pt/servicos/acao-social/rede-social/radar-social/
+    title: Município de Amarante — Radar Social (morada)
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

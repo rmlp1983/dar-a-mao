@@ -1,0 +1,61 @@
+id: penafiel-saas
+name: Atendimento social de Penafiel (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Penafiel.
+provider:
+  name: Câmara Municipal de Penafiel
+  type: autarquia
+  url: https://www.cm-penafiel.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1311'
+channels:
+  - type: phone
+    number: '255710714'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+  - type: email
+    address: SAAS-penafiel@cm-penafiel.pt
+  - type: presencial
+    address: Praceta da Alegria, Edifício dos Correios, 1.º Dto., Penafiel
+    postalCode: 4560-455
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Há associações que também atendem, conforme a tua freguesia. Telefona para saberes onde deves ir.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-penafiel.pt/areas-de-intervencao/acao-social-educacao-e-saude/acao-social/familia-e-inclusao-social/atendimento-e-apoio-social/saas-servico-de-atendimento-e-acompanhamento-social-de-penafiel
+    title: Município de Penafiel — SAAS
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page.

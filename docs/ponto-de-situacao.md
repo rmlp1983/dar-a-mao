@@ -4,22 +4,23 @@ Para retomar o trabalho no dia seguinte. Atualizar este ficheiro no fim de cada 
 
 ## O que está publicado no `main`
 
-| Dados                       | Quantidade | Fonte                                                                        |
-| --------------------------- | ---------: | ---------------------------------------------------------------------------- |
-| Linhas e serviços nacionais |         12 | sites oficiais (PR #22)                                                      |
-| Guias de apoios             |         10 | seg-social.pt, gov.pt, DL 166/2026 (PSU)                                     |
-| Documentos comuns           |          4 | gov.pt, SNS24 (PR #32)                                                       |
-| Serviços locais Gaia/Porto  |         40 | cm-gaia.pt, cm-porto.pt, AIMA (PR #33)                                       |
-| Lojas e Espaços Cidadão     |      1 240 | ARTE, dados.gov.pt, CC BY 4.0 (PR #34), 252 de 308 concelhos                 |
-| CLAIM (apoio a migrantes)   |        149 | aima.gov.pt/pt/claim (PR #37, substitui #35)                                 |
-| Área Metropolitana do Porto |         23 | sites das 15 câmaras (PR #36)                                                |
-| CPCJ                        |        309 | cndcj.gov.pt/onde-estao (PR #39), com as 6 anteriores cobre os 308 concelhos |
-| Segurança Social            |        327 | seg-social.pt, Canal Presencial, com horários; 306 de 308 concelhos          |
-| Distrito de Lisboa          |         88 | sites das câmaras e da Santa Casa de Lisboa, 16 concelhos                    |
-| Distrito de Setúbal         |         55 | sites das 13 câmaras; GIP das listas do IEFP                                 |
-| Distrito de Braga           |         29 | sites de 11 das 14 câmaras                                                   |
-| Serviços de emprego (IEFP)  |         82 | iefp.pt, uma página por serviço                                              |
-| GIP (continente)            |        300 | listas do IEFP, uma por região; com os 31 anteriores são os 331 das listas   |
+| Dados                         | Quantidade | Fonte                                                                        |
+| ----------------------------- | ---------: | ---------------------------------------------------------------------------- |
+| Linhas e serviços nacionais   |         12 | sites oficiais (PR #22)                                                      |
+| Guias de apoios               |         10 | seg-social.pt, gov.pt, DL 166/2026 (PSU)                                     |
+| Documentos comuns             |          4 | gov.pt, SNS24 (PR #32)                                                       |
+| Serviços locais Gaia/Porto    |         40 | cm-gaia.pt, cm-porto.pt, AIMA (PR #33)                                       |
+| Lojas e Espaços Cidadão       |      1 240 | ARTE, dados.gov.pt, CC BY 4.0 (PR #34), 252 de 308 concelhos                 |
+| CLAIM (apoio a migrantes)     |        149 | aima.gov.pt/pt/claim (PR #37, substitui #35)                                 |
+| Área Metropolitana do Porto   |         23 | sites das 15 câmaras (PR #36)                                                |
+| CPCJ                          |        309 | cndcj.gov.pt/onde-estao (PR #39), com as 6 anteriores cobre os 308 concelhos |
+| Segurança Social              |        327 | seg-social.pt, Canal Presencial, com horários; 306 de 308 concelhos          |
+| Distrito de Lisboa            |         88 | sites das câmaras e da Santa Casa de Lisboa, 16 concelhos                    |
+| Distrito de Setúbal           |         55 | sites das 13 câmaras; GIP das listas do IEFP                                 |
+| Distrito de Braga             |         29 | sites de 11 das 14 câmaras                                                   |
+| Interior do distrito do Porto |         19 | sites de 5 das 7 câmaras; rede Unidas da CIM do Tâmega e Sousa               |
+| Serviços de emprego (IEFP)    |         82 | iefp.pt, uma página por serviço                                              |
+| GIP (continente)              |        300 | listas do IEFP, uma por região; com os 31 anteriores são os 331 das listas   |
 
 Código: os cartões de resultados e o índice de pesquisa estão divididos em parte nacional (no
 pré-cache, 206,6 KB de 250 KB) e parte local (um só ficheiro igual para todos, descarregado na
@@ -64,16 +65,24 @@ primeira utilização). Ver ADR 003, secção "Cartões locais num ficheiro à p
      horário da Loja Social é de 2016 e ficou de fora.
    - Famalicão: falta confirmar o que faz a PSI-ON (apoio a vítimas).
    - Falta o apoio alimentar em quase todos os concelhos.
-5. **Depois, distrito a distrito**, nas páginas de cada câmara, como na Área Metropolitana do Porto:
+5. **Interior do distrito do Porto: feito**, com falhas conhecidas:
+   - Baião e Felgueiras: os sites pedem uma verificação de acesso. Ver à mão, num browser. Por agora só
+     têm a rede Unidas (apoio a vítimas).
+   - Lousada: o site não tem página do SAAS; ficou o contacto geral da ação social.
+   - Marco de Canaveses: a página do SAAS é de 2023. O CLAIM só tem o contacto geral da câmara e ficou
+     de fora.
+   - Penafiel: falta o contacto direto do Gabinete Janela Aberta (apoio a vítimas); a Unidas cobre.
+   - A Unidas também cobre Celorico de Basto, Castelo de Paiva, Cinfães e Resende.
+6. **Depois, distrito a distrito**, nas páginas de cada câmara, como na Área Metropolitana do Porto:
    ação social/SAAS, CPCJ, GIP, apoio alimentar. Os ficheiros em `data/_a-recolher/` são modelos
    do que procurar em cada concelho.
-6. **Depois de 31/12/2026**: pôr o guia do RSI como `desatualizado`; rever as tarifas sociais da
+7. **Depois de 31/12/2026**: pôr o guia do RSI como `desatualizado`; rever as tarifas sociais da
    água e o aviso do subsídio social de desemprego.
-7. **15/01/2027**: rever o guia da PSU (página do serviço, canal de pedido, documentos).
-8. **15/03/2027**: rever todos os GIP. As autorizações atuais acabam até 30/06/2027 e o IEFP está a
+8. **15/01/2027**: rever o guia da PSU (página do serviço, canal de pedido, documentos).
+9. **15/03/2027**: rever todos os GIP. As autorizações atuais acabam até 30/06/2027 e o IEFP está a
    escolher uma nova rede (candidaturas de 19/11 a 18/12/2026). Moradas e contactos podem mudar.
-9. **Só quando o dono do projeto disser**: deploy na Vercel, registo de dar-a-mao.pt, testes manuais
-   com leitores de ecrã e pessoas reais (`docs/deploy-vercel.md`, `docs/testes-manuais.md`).
+10. **Só quando o dono do projeto disser**: deploy na Vercel, registo de dar-a-mao.pt, testes manuais
+    com leitores de ecrã e pessoas reais (`docs/deploy-vercel.md`, `docs/testes-manuais.md`).
 
 ## A vigiar: tamanho dos ficheiros
 

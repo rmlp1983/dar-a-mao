@@ -1,0 +1,100 @@
+id: marco-de-canaveses-apoio-vitimas
+name: VIVO — apoio a vítimas de violência do Marco de Canaveses
+shortDescription: Apoio social, psicológico e jurídico a vítimas de violência doméstica, no Marco de Canaveses.
+provider:
+  name: Câmara Municipal do Marco de Canaveses
+  type: autarquia
+  url: https://www.cm-marco-canaveses.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '1307'
+channels:
+  - type: phone
+    number: '926661530'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+  - type: phone
+    number: '255538855'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+  - type: presencial
+    address: Edifício Marco Fórum XXI, Avenida Dr. Francisco Sá Carneiro, n.º 235, piso 1, Marco de Canaveses
+    postalCode: 4630-205
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - O apoio é grátis e confidencial.
+  - Podes combinar outro horário ou outro local.
+  - Em perigo imediato, liga 112.
+cost: gratuito
+emergency: false
+available24h: false
+addressIsPublic: true
+sources:
+  - url: https://www.cm-marco-canaveses.pt/viver/acao-social-e-igualdade/vivo/
+    title: Município do Marco de Canaveses — VIVO
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Page updated 2026-03-26.

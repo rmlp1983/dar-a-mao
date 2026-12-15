@@ -1,0 +1,55 @@
+id: amarante-apoio-consumidor
+name: Centro de Informação ao Consumidor de Amarante (CIAC)
+shortDescription: Ajuda grátis com problemas de consumo, dívidas, energia e habitação, em Amarante.
+provider:
+  name: Câmara Municipal de Amarante
+  type: autarquia
+  url: https://www.cm-amarante.pt/
+categories:
+  - direitos
+  - dinheiro
+topics:
+  - dividas
+scope: concelhio
+locations:
+  - concelho: '1301'
+channels:
+  - type: phone
+    number: '255420233'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '255730013'
+    free: false
+    hours: desconhecido
+    label: Vila Meã, à sexta-feira de manhã, com marcação
+  - type: phone
+    number: '912104857'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: ciac@cm-amarante.pt
+  - type: presencial
+    address: Casa da Portela, Rua Dr. Miguel Pinto Martins, n.º 35, Amarante
+    postalCode: 4600-090
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-amarante.pt/servicos/acao-social/ciac-centro-de-informacao-autarquico-ao-consumidor/
+    title: Município de Amarante — CIAC
+    accessedAt: 2026-12-15
+  - url: https://www.cm-amarante.pt/servicos/acao-social/rede-social/radar-social/
+    title: Município de Amarante — Radar Social (morada)
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The page writes the opening days as "segunda/quinta-feira", which is ambiguous, so the hours were left out.

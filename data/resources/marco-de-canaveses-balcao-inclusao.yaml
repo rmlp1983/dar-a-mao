@@ -1,0 +1,46 @@
+id: marco-de-canaveses-balcao-inclusao
+name: Balcão da Inclusão do Marco de Canaveses
+shortDescription: Informação sobre direitos e apoios para pessoas com deficiência e famílias, no Marco de Canaveses.
+provider:
+  name: Câmara Municipal do Marco de Canaveses
+  type: autarquia
+  url: https://www.cm-marco-canaveses.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '1307'
+channels:
+  - type: phone
+    number: '255538800'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 08:30
+          closes: 16:00
+  - type: email
+    address: info@cm-marco-canaveses.pt
+howToAccess:
+  - Pede para falar com o Balcão da Inclusão.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-marco-canaveses.pt/viver/acao-social-e-igualdade/balcao-de-inclusao/
+    title: Município do Marco de Canaveses — Balcão de Inclusão
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Page updated 2023-02-27. Contacts are the general ones of the council.

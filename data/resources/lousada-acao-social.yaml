@@ -1,0 +1,45 @@
+id: lousada-acao-social
+name: Ação social de Lousada
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Lousada.
+provider:
+  name: Câmara Municipal de Lousada
+  type: autarquia
+  url: https://www.cm-lousada.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1305'
+channels:
+  - type: phone
+    number: '255820500'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: asocial@cm-lousada.pt
+  - type: email
+    address: radar.social@cm-lousada.pt
+howToAccess:
+  - Pede para falar com a ação social.
+  - O atendimento é à quarta-feira, das 09:00 às 12:30 e das 14:00 às 17:30, com marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-lousada.pt/servicos/cidadania-e-apoio-social/acao-social/familias
+    title: Município de Lousada — Famílias
+    accessedAt: 2026-12-15
+  - url: https://www.cm-lousada.pt/servicos/cidadania-e-apoio-social/rede-social/radar-social
+    title: Município de Lousada — Radar Social
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The site has no page for the SAAS. The appointment hours are those of the family and social housing service.

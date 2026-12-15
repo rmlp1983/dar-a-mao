@@ -1,0 +1,65 @@
+id: pacos-de-ferreira-acao-social
+name: Balcão Social Único de Paços de Ferreira
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Paços de Ferreira.
+provider:
+  name: Câmara Municipal de Paços de Ferreira
+  type: autarquia
+  url: https://cm-pacosdeferreira.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '1309'
+channels:
+  - type: phone
+    number: '255860700'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+  - type: email
+    address: geral@cm-pacosdeferreira.pt
+  - type: presencial
+    address: Praça da República, n.º 46, Paços de Ferreira
+    postalCode: 4590-527
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Pede para falar com a ação social.
+  - Também ajuda migrantes que chegaram há pouco tempo.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-pacosdeferreira.pt/2788/balcao-social-unico
+    title: Município de Paços de Ferreira — Balcão Social Único
+    accessedAt: 2026-12-15
+  - url: https://cm-pacosdeferreira.pt/2789/migrantes-alem-fronteiras
+    title: Município de Paços de Ferreira — Migrantes Além-Fronteiras
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. Page updated 2024-10-31.

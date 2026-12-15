@@ -1,0 +1,100 @@
+id: lousada-apoio-vitimas
+name: Flor-de-Lis — apoio a vítimas de violência doméstica de Lousada
+shortDescription: Apoio social, psicológico e jurídico a vítimas de violência doméstica, em Lousada.
+provider:
+  name: Câmara Municipal de Lousada
+  type: autarquia
+  url: https://www.cm-lousada.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '1305'
+channels:
+  - type: phone
+    number: '255820569'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: phone
+    number: '255820543'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: phone
+    number: '934001773'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: email
+    address: flordelis@cm-lousada.pt
+howToAccess:
+  - O apoio é grátis e confidencial.
+  - Telefona para saberes onde podes ir.
+  - Em perigo imediato, liga 112.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-lousada.pt/servicos/cidadania-e-apoio-social/acao-social/violencia-domestica
+    title: Município de Lousada — Violência Doméstica
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-15 on the official page. The page has no address.
