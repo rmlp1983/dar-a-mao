@@ -1,0 +1,39 @@
+id: cartaxo-gip
+name: Gabinete de Inserção Profissional do Cartaxo (GIP)
+shortDescription: Gabinete que ajuda a procurar emprego ou formação, no concelho do Cartaxo.
+provider:
+  name: Câmara Municipal do Cartaxo
+  type: autarquia
+categories:
+  - trabalho
+scope: concelhio
+locations:
+  - concelho: '1406'
+channels:
+  - type: phone
+    number: '243701260'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: gipcartaxo@gmail.com
+  - type: presencial
+    address: Rua Marcelino Mesquita, Edifício da Escola José Tagarro, Cartaxo
+    postalCode: 2070-102
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.iefp.pt/documents/10181/9270873/Rede+GIP+Lisboa+Portal_05-11-2026.pdf/70ebbcd0-9c8c-4f81-a9d9-f14cde0ecff0
+    title: IEFP — Rede GIP da região de Lisboa e Vale do Tejo em 2026
+    accessedAt: 2026-12-15
+verification:
+  status: verificado
+  verifiedAt: 2026-12-15
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-03-15
+notes: 'Contacts as in the IEFP list updated 2026-11-05. The list has no opening hours. Early review: the GIP network is replaced by 2027-06-30 at the latest.'
