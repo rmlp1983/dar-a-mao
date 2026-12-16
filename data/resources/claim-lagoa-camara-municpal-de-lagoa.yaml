@@ -10,17 +10,36 @@ audiences:
   - migrantes
 scope: concelhio
 locations:
-  - concelho: '4201'
+  - concelho: '0806'
 channels:
+  - type: phone
+    number: '282380429'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '800272475'
+    free: true
+    hours: desconhecido
   - type: email
     address: claim@cm-lagoa.pt
   - type: presencial
     address: Unidade de Ação Social, Rua Coronel Figueiredo, 17
     postalCode: 8400-306
-    hours: desconhecido
-    requiresAppointment: desconhecido
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - fr
+          opens: 14:00
+          closes: 17:00
+        - days:
+            - th
+          opens: 09:00
+          closes: 12:30
+    requiresAppointment: true
 howToAccess:
-  - Escreve por email antes de ir, para saber o horário e se precisas de marcação.
+  - Marca antes de ir, por telefone ou por email.
 cost: desconhecido
 emergency: false
 available24h: false
@@ -28,10 +47,13 @@ sources:
   - url: https://aima.gov.pt/pt/claim
     title: AIMA — Centros Locais de Apoio à Integração de Migrantes (CLAIM)
     accessedAt: 2026-12-14
+  - url: https://www.cm-lagoa.pt/viver/acao-social-saude-e-educacao/acao-social/parcerias/claim-centro-local-de-apoio-a-integracao-de-migrantes
+    title: Município de Lagoa — CLAIM
+    accessedAt: 2026-12-16
 verification:
   status: verificado
   verifiedAt: 2026-12-14
   verifiedBy: rmlp
   method: site-oficial
   nextReviewBy: 2027-06-14
-notes: Generated 2026-12-14 from the AIMA CLAIM list (name, address, postal code, email exactly as listed). Municipality from the postal locality "Lagoa". No phone or hours on the list.
+notes: 'Generated 2026-12-14 from the AIMA CLAIM list (name, address, postal code, email exactly as listed). Municipality from the postal locality "Lagoa". Phone from the council page, read 2026-12-16. Corrected 2026-12-16: this is Lagoa in the Algarve, not in the Azores.'

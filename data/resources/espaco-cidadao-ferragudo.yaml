@@ -9,7 +9,7 @@ categories:
   - direitos
 scope: concelhio
 locations:
-  - concelho: '4201'
+  - concelho: '0806'
 channels:
   - type: presencial
     address: Rua do Regato nº 9 /11
@@ -46,4 +46,4 @@ verification:
   verifiedBy: rmlp
   method: site-oficial
   nextReviewBy: 2027-06-14
-notes: Generated 2026-12-14 from the AMA/ARTE open dataset (espacos-cidadao.xlsx, 25/11/2026, CC BY), status "Aberto". Description from the gov.pt guide.
+notes: Generated 2026-12-14 from the AMA/ARTE open dataset (espacos-cidadao.xlsx, 25/11/2026, CC BY), status "Aberto". Description from the gov.pt guide. Corrected 2026-12-16 to Lagoa in the Algarve, not in the Azores.

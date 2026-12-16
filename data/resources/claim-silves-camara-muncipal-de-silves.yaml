@@ -12,15 +12,26 @@ scope: concelhio
 locations:
   - concelho: '0813'
 channels:
+  - type: phone
+    number: '282440833'
+    free: false
+    hours: desconhecido
   - type: email
     address: apoio.migrante@cm-silves.pt
   - type: presencial
     address: Rua João de Deus, 19
     postalCode: 8300-161
-    hours: desconhecido
+    hours:
+      periods:
+        - days:
+            - tu
+            - we
+            - th
+          opens: 09:30
+          closes: 16:30
     requiresAppointment: desconhecido
 howToAccess:
-  - Escreve por email antes de ir, para saber o horário e se precisas de marcação.
+  - Telefona antes de ir, para saberes se precisas de marcação.
 cost: desconhecido
 emergency: false
 available24h: false
@@ -28,10 +39,13 @@ sources:
   - url: https://aima.gov.pt/pt/claim
     title: AIMA — Centros Locais de Apoio à Integração de Migrantes (CLAIM)
     accessedAt: 2026-12-14
+  - url: https://www.cm-silves.pt/pt/5992/claim.aspx
+    title: Município de Silves — CLAIM
+    accessedAt: 2026-12-16
 verification:
   status: verificado
   verifiedAt: 2026-12-14
   verifiedBy: rmlp
   method: site-oficial
   nextReviewBy: 2027-06-14
-notes: Generated 2026-12-14 from the AIMA CLAIM list (name, address, postal code, email exactly as listed). Municipality from the postal locality "Silves". No phone or hours on the list.
+notes: Generated 2026-12-14 from the AIMA CLAIM list (name, address, postal code, email exactly as listed). Municipality from the postal locality "Silves". Phone from the council page, read 2026-12-16.
