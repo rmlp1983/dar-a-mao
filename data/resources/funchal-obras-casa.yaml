@@ -1,0 +1,47 @@
+id: funchal-obras-casa
+name: PRESERVA — obras em casa no Funchal
+shortDescription: Apoio até 8 000 euros para obras em casas em mau estado, no concelho do Funchal.
+provider:
+  name: Câmara Municipal do Funchal
+  type: autarquia
+  url: https://www.funchal.pt/
+categories:
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '3103'
+channels:
+  - type: phone
+    number: '291211000'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:30
+    label: Número geral da Câmara
+  - type: email
+    address: das@funchal.pt
+howToAccess:
+  - É para donos ou usufrutuários que vivem na casa há pelo menos 3 anos.
+  - Há um limite de rendimento.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.funchal.pt/apoios-sociais/habitacao/preserva/
+    title: Município do Funchal — PRESERVA
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

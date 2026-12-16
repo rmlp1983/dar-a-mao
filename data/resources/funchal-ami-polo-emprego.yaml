@@ -1,0 +1,40 @@
+id: funchal-ami-polo-emprego
+name: Polo de Emprego — AMI, no Funchal
+shortDescription: Ajuda a procurar emprego ou formação, no Funchal.
+provider:
+  name: AMI — Assistência Médica Internacional
+  type: ipss
+categories:
+  - trabalho
+scope: concelhio
+locations:
+  - concelho: '3103'
+channels:
+  - type: phone
+    number: '291201090'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: poloempregoami@ami.org.pt
+  - type: presencial
+    address: Rua das Pretas, n.º 57, Funchal
+    postalCode: 9000-049
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para marcares.
+  - 'Horário: das 14:00 às 17:30. Confirma os dias por telefone.'
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.iem.madeira.gov.pt/polos-emprego
+    title: IEM — Polos de Emprego
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: Verified 2026-12-16 on the official page. Contacts and hours from the map on the IEM page, which does not give the days. The authorisations run for one year from 1 January, so check again in January 2027.

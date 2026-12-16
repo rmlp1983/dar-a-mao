@@ -1,0 +1,49 @@
+id: madeira-presenca-feminina
+name: Associação Presença Feminina — apoio a vítimas de violência
+shortDescription: Apoio a vítimas de violência doméstica, na Madeira e no Porto Santo.
+provider:
+  name: Associação Presença Feminina
+  type: ipss
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '3103'
+  - concelho: '3101'
+  - concelho: '3102'
+  - concelho: '3104'
+  - concelho: '3105'
+  - concelho: '3106'
+  - concelho: '3107'
+  - concelho: '3108'
+  - concelho: '3109'
+  - concelho: '3110'
+  - concelho: '3201'
+channels:
+  - type: phone
+    number: '291759777'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: apfeminina1@sapo.pt
+howToAccess:
+  - Telefona, para marcares um atendimento.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://violenciadomestica.madeira.gov.pt/estruturas-de-apoio/estruturas-de-atendimento-especializado.html
+    title: Violência Doméstica na Madeira — Estruturas de Atendimento Especializado
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: Verified 2026-12-16 on the official page. The source gives the address; left out here, so people call first.

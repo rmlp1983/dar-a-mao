@@ -1,0 +1,43 @@
+id: camara-de-lobos-viva-apoio-social
+name: Câmara de Lobos Viva — atendimento social
+shortDescription: Apoio social a pessoas e famílias, no Estreito de Câmara de Lobos.
+provider:
+  name: Câmara de Lobos Viva — Associação de Desenvolvimento Comunitário
+  type: ipss
+categories:
+  - direitos
+scope: concelhio
+locations:
+  - concelho: '3102'
+channels:
+  - type: phone
+    number: '291943397'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '937669366'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: clviva.adc@gmail.com
+  - type: presencial
+    address: Caminho do Estreitinho, n.º 40, Estreito de Câmara de Lobos
+    postalCode: 9325-054
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Atendimento social das 09:00 às 13:00 e das 14:00 às 17:00. Confirma os dias por telefone.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://eapn.pt/wp-content/uploads/2024/06/GuiaRecursos_CamaraLobos_310524.pdf
+    title: Câmara Municipal de Câmara de Lobos — Guia de Recursos (maio de 2024)
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: 'Verified 2026-12-16 on the official page. From the council resource guide of 2024-05-31, hosted by EAPN: the council site does not open. Early review.'

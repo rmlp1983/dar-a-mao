@@ -1,0 +1,49 @@
+id: santana-loja-social
+name: Loja Social de Santana
+shortDescription: Alimentos e outros bens para pessoas com dificuldades, no concelho de Santana.
+provider:
+  name: Associação Santana Cidade Solidária
+  type: ipss
+  url: https://santanasolidaria.org/
+categories:
+  - alimentacao
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '3109'
+channels:
+  - type: phone
+    number: '291573825'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '913468732'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: lojasocial@santanasolidaria.org
+  - type: presencial
+    address: Estrada Dr. Luís Augusto Acciaioli, n.º 105, Santana
+    postalCode: 9230-106
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://santanasolidaria.org/contactos/ascs/loja-social
+    title: Associação Santana Cidade Solidária — Contactos da Loja Social
+    accessedAt: 2026-12-16
+  - url: https://santanasolidaria.org/o-que-fazemos/loja-social
+    title: Associação Santana Cidade Solidária — Loja Social
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. The service page gives another phone (291106572); the one on the contact page is used.

@@ -1,0 +1,37 @@
+id: porto-moniz-acao-social
+name: Ação social da Câmara do Porto Moniz
+shortDescription: Informação e apoio da Câmara a pessoas e famílias com dificuldades, no concelho do Porto Moniz.
+provider:
+  name: Câmara Municipal do Porto Moniz
+  type: autarquia
+  url: https://www.portomoniz.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '3106'
+channels:
+  - type: phone
+    number: '291850180'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+howToAccess:
+  - Pede para falar com a ação social.
+  - Também podes fazer o pedido no formulário da página da Câmara.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.portomoniz.pt/pt/atividade-municipal/social/pedidos-de-apoio
+    title: Município do Porto Moniz — Pedidos de Apoio
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts.

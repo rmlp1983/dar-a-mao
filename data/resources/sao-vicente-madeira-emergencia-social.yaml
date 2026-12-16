@@ -1,0 +1,79 @@
+id: sao-vicente-madeira-emergencia-social
+name: Fundo de Emergência Social de São Vicente (Madeira)
+shortDescription: Até 600 euros por ano para água, luz, gás, saúde e bens essenciais, em São Vicente (Madeira).
+provider:
+  name: Câmara Municipal de São Vicente
+  type: autarquia
+  url: https://cm-saovicente.pt/
+categories:
+  - dinheiro
+topics:
+  - fundos-emergencia
+scope: concelhio
+locations:
+  - concelho: '3110'
+channels:
+  - type: phone
+    number: '291840020'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-saovicente.pt
+  - type: presencial
+    address: Largo do Município, n.º 2, São Vicente
+    postalCode: 9240-225
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    requiresAppointment: desconhecido
+howToAccess:
+  - Podes pedir em qualquer altura do ano.
+  - Pede para falar com a ação social.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-saovicente.pt/atividade-municipal/proximo-dos-municipes/fundo-de-emergencia-social-do-municipio-de-sao-vicente
+    title: Município de São Vicente — Fundo de Emergência Social
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts.

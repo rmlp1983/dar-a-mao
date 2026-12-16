@@ -1,0 +1,36 @@
+id: calheta-madeira-ajudas-tecnicas
+name: Banco de Ajudas Técnicas da Calheta (Madeira)
+shortDescription: Serviço da Câmara com material de apoio para quem tem dificuldade em mexer-se, na Calheta (Madeira).
+provider:
+  name: Câmara Municipal da Calheta
+  type: autarquia
+  url: https://cmcalheta.pt/
+categories:
+  - deficiencia
+  - saude
+scope: concelhio
+locations:
+  - concelho: '3101'
+channels:
+  - type: phone
+    number: '291822799'
+    free: false
+    hours: desconhecido
+howToAccess:
+  - Fica na Estrada Simão Gonçalves da Câmara, n.º 71, 1.º andar.
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cmcalheta.pt/images/documentos/regulamentos/calheta_mais_saude/calheta_mais_saude_requerimento_freguesia_locais_102025.pdf
+    title: Município da Calheta — Cartão Calheta+Saúde, locais de inscrição (outubro de 2025)
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. The leaflet gives only the name, address and phone.

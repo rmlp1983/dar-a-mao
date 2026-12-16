@@ -1,0 +1,54 @@
+id: porto-santo-emergencia-social
+name: Fundo Municipal de Emergência Social do Porto Santo
+shortDescription: Apoio em dinheiro para pessoas e famílias em situação urgente, no Porto Santo.
+provider:
+  name: Câmara Municipal do Porto Santo
+  type: autarquia
+  url: https://cm-portosanto.pt/
+categories:
+  - dinheiro
+topics:
+  - fundos-emergencia
+scope: concelhio
+locations:
+  - concelho: '3201'
+channels:
+  - type: phone
+    number: '291980640'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-portosanto.pt
+  - type: presencial
+    address: Edifício de Serviços Públicos, Rua Dr. Nuno Silvestre Teixeira, Porto Santo
+    postalCode: 9400-162
+    hours:
+      periods:
+        - days:
+            - mo
+            - we
+            - th
+          opens: 09:00
+          closes: 12:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Pede para falar com o Serviço Municipal de Intervenção Social.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-portosanto.pt/fundo-municipal-de-emergencia-social-fmes/
+    title: Município do Porto Santo — Fundo Municipal de Emergência Social
+    accessedAt: 2026-12-16
+  - url: https://cm-portosanto.pt/servico-municipal-de-intervencao-social-2/
+    title: Município do Porto Santo — Serviço Municipal de Intervenção Social
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

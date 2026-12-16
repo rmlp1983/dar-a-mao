@@ -1,0 +1,40 @@
+id: machico-polo-emprego
+name: Polo de Emprego — Junta de Freguesia de Machico
+shortDescription: Ajuda a procurar emprego ou formação, em Machico.
+provider:
+  name: Junta de Freguesia de Machico
+  type: autarquia
+categories:
+  - trabalho
+scope: concelhio
+locations:
+  - concelho: '3104'
+channels:
+  - type: phone
+    number: '291965648'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: poloemprego@jf-machico.pt
+  - type: presencial
+    address: Travessa do Mercado, n.º 13, Machico
+    postalCode: 9200-097
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para marcares.
+  - 'Horário: das 09:00 às 16:00. Confirma os dias por telefone.'
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.iem.madeira.gov.pt/polos-emprego
+    title: IEM — Polos de Emprego
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: Verified 2026-12-16 on the official page. Contacts and hours from the map on the IEM page, which does not give the days. The authorisations run for one year from 1 January, so check again in January 2027.

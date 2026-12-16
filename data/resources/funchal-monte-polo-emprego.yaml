@@ -1,0 +1,44 @@
+id: funchal-monte-polo-emprego
+name: Polo de Emprego — Junta de Freguesia do Monte, no Funchal
+shortDescription: Ajuda a procurar emprego ou formação, no Funchal.
+provider:
+  name: Junta de Freguesia do Monte
+  type: autarquia
+categories:
+  - trabalho
+scope: concelhio
+locations:
+  - concelho: '3103'
+channels:
+  - type: phone
+    number: '291782555'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '967217458'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: poloempregojuntafreguesiamonte@gmail.com
+  - type: presencial
+    address: Caminho de Ferro, n.º 182, Funchal
+    postalCode: 9050-208
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para marcares.
+  - 'Horário: das 09:00 às 12:30. Confirma os dias por telefone.'
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.iem.madeira.gov.pt/polos-emprego
+    title: IEM — Polos de Emprego
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: Verified 2026-12-16 on the official page. Contacts and hours from the map on the IEM page, which does not give the days. The authorisations run for one year from 1 January, so check again in January 2027.

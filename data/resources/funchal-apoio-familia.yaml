@@ -1,0 +1,47 @@
+id: funchal-apoio-familia
+name: Apoio à natalidade e à família no Funchal
+shortDescription: Ajuda da Câmara com despesas dos filhos, como saúde, alimentação e material escolar, no Funchal.
+provider:
+  name: Câmara Municipal do Funchal
+  type: autarquia
+  url: https://www.funchal.pt/
+categories:
+  - familia
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '3103'
+channels:
+  - type: phone
+    number: '291211000'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 16:00
+    label: Número geral da Câmara
+  - type: email
+    address: das@funchal.pt
+howToAccess:
+  - Faz o pedido na Loja do Munícipe, junto à Câmara.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.funchal.pt/apoios-sociais/natalidade-e-familia/
+    title: Município do Funchal — Natalidade e Família
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

@@ -1,0 +1,90 @@
+id: madeira-ihm-habitacao-social
+name: Habitação social na Madeira (IHM)
+shortDescription: Casas com renda de acordo com os rendimentos da família, na Madeira e no Porto Santo.
+provider:
+  name: IHM — Investimentos Habitacionais da Madeira, EPERAM
+  type: publico
+  url: https://www.ihm.pt/
+categories:
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '3103'
+  - concelho: '3101'
+  - concelho: '3102'
+  - concelho: '3104'
+  - concelho: '3105'
+  - concelho: '3106'
+  - concelho: '3107'
+  - concelho: '3108'
+  - concelho: '3109'
+  - concelho: '3110'
+  - concelho: '3201'
+channels:
+  - type: phone
+    number: '291145240'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: email
+    address: ihm@ihm.pt
+  - type: presencial
+    address: Rua Dr. Pestana Júnior, n.º 6, Funchal
+    postalCode: 9064-506
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    requiresAppointment: desconhecido
+howToAccess:
+  - Tens de fazer a inscrição na IHM e de a manter atualizada.
+  - Pergunta quem tem direito e que documentos precisas.
+  - Também podes ir à Loja do Cidadão do Funchal (balcão 7).
+  - No Porto Santo, liga para o 291 145 133.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.ihm.pt/pt/os-nossos-apoios/programa-de-habitacao-social
+    title: IHM — Programa de Habitação Social
+    accessedAt: 2026-12-16
+  - url: https://www.ihm.pt/pt/contactos
+    title: IHM — Contactos
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

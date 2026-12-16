@@ -1,0 +1,40 @@
+id: canico-polo-emprego
+name: Polo de Emprego — Casa do Povo do Caniço
+shortDescription: Ajuda a procurar emprego ou formação, em Santa Cruz (Madeira).
+provider:
+  name: Casa do Povo do Caniço
+  type: outro
+categories:
+  - trabalho
+scope: concelhio
+locations:
+  - concelho: '3108'
+channels:
+  - type: phone
+    number: '938925665'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: poloempregocpcanico@gmail.com
+  - type: presencial
+    address: Rua Dr. Francisco Peres, Edifício Jardins do Caniço, loja 12, Caniço
+    postalCode: 9125-014
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para marcares.
+  - 'Horário: das 09:00 às 13:00 e das 14:00 às 17:00. Confirma os dias por telefone.'
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.iem.madeira.gov.pt/polos-emprego
+    title: IEM — Polos de Emprego
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: Verified 2026-12-16 on the official page. Contacts and hours from the map on the IEM page, which does not give the days. The authorisations run for one year from 1 January, so check again in January 2027.

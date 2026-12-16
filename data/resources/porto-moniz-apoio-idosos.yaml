@@ -1,0 +1,38 @@
+id: porto-moniz-apoio-idosos
+name: Gabinete de Apoio ao Idoso do Porto Moniz
+shortDescription: Ajuda com papéis, visitas a casa e material de apoio, para idosos e doentes crónicos, no Porto Moniz.
+provider:
+  name: Câmara Municipal do Porto Moniz
+  type: autarquia
+  url: https://www.portomoniz.pt/
+categories:
+  - idosos
+  - saude
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '3106'
+channels:
+  - type: phone
+    number: '291850180'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+howToAccess:
+  - Pede para falar com o Gabinete de Apoio ao Idoso.
+  - Com 65 anos ou mais, também podes ter 10 euros por mês para medicamentos com receita.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.portomoniz.pt/pt/atividade-municipal/social/gabinete-do-idoso
+    title: Município do Porto Moniz — Gabinete do Idoso
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts.

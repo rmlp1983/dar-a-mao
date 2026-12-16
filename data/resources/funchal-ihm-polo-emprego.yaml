@@ -1,0 +1,35 @@
+id: funchal-ihm-polo-emprego
+name: Polo de Emprego — IHM, no Funchal
+shortDescription: Ajuda a procurar emprego ou formação, no Funchal.
+provider:
+  name: IHM — Investimentos Habitacionais da Madeira, EPERAM
+  type: publico
+categories:
+  - trabalho
+scope: concelhio
+locations:
+  - concelho: '3103'
+channels:
+  - type: phone
+    number: '961581259'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: poloemprego@ihm.pt
+howToAccess:
+  - Telefona antes de ir. Esteve fechado até outubro de 2026.
+  - Fica na Avenida do Colégio Militar, n.º 17.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.iem.madeira.gov.pt/polos-emprego
+    title: IEM — Polos de Emprego
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: Verified 2026-12-16 on the official page. Contacts and hours from the map on the IEM page, which does not give the days. The authorisations run for one year from 1 January, so check again in January 2027.

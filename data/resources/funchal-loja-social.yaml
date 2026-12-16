@@ -1,0 +1,76 @@
+id: funchal-loja-social
+name: Loja social Botão Solidário, no Funchal
+shortDescription: Roupa, calçado e artigos para a casa, para famílias com dificuldades, no concelho do Funchal.
+provider:
+  name: SociohabitaFunchal, E.M.
+  type: autarquia
+  url: https://sociohabita.funchal.pt/
+categories:
+  - dinheiro
+  - familia
+scope: concelhio
+locations:
+  - concelho: '3103'
+channels:
+  - type: phone
+    number: '936775254'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: email
+    address: botao.solidario@funchal.pt
+  - type: presencial
+    address: Caminho do Cemitério, Conjunto Habitacional da Quinta Falcão, bloco C, cave C, Santo António, Funchal
+    postalCode: 9020-221
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    requiresAppointment: true
+howToAccess:
+  - Só com marcação.
+  - As famílias são indicadas por técnicos da SociohabitaFunchal ou de outras entidades. Pergunta como pedir.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://sociohabita.funchal.pt/loja_social_botao_solidario
+    title: SociohabitaFunchal — Loja Social Botão Solidário
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

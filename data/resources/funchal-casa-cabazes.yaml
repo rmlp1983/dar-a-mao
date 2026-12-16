@@ -1,0 +1,61 @@
+id: funchal-casa-cabazes
+name: CASA Madeira — cabazes de alimentos para famílias
+shortDescription: Cabaz de alimentos uma vez por mês e apoio social para famílias com dificuldades, no Funchal.
+provider:
+  name: CASA — Centro de Apoio ao Sem Abrigo
+  type: ipss
+  url: https://www.casa-apoioaosemabrigo.org/
+categories:
+  - alimentacao
+topics:
+  - cabazes
+scope: concelhio
+locations:
+  - concelho: '3103'
+channels:
+  - type: phone
+    number: '910365816'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 10:00
+          closes: 18:00
+  - type: email
+    address: madeira@casa-apoioaosemabrigo.org
+  - type: presencial
+    address: Rua Ribeira João Gomes, Auto Silo do Campo da Barca, piso 6, Funchal
+    postalCode: 9050-563
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 10:00
+          closes: 18:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Podes pedir diretamente. Uma assistente social fala contigo primeiro.
+  - Telefona antes de ir, para saberes se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.casa-apoioaosemabrigo.org/madeira/
+    title: CASA — Madeira
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

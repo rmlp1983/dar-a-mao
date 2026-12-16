@@ -1,0 +1,51 @@
+id: funchal-acao-social
+name: Apoio social da Câmara do Funchal
+shortDescription: Informação e apoio da Câmara a pessoas e famílias com dificuldades, no concelho do Funchal.
+provider:
+  name: Câmara Municipal do Funchal
+  type: autarquia
+  url: https://www.funchal.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '3103'
+channels:
+  - type: phone
+    number: '291211000'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 16:00
+    label: Número geral da Câmara
+  - type: email
+    address: das@funchal.pt
+howToAccess:
+  - Pede para falar com a ação social.
+  - Também podes ir à Loja do Munícipe, junto à Câmara.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.funchal.pt/programas-de-apoio-social/
+    title: Município do Funchal — Programas de Apoio Social
+    accessedAt: 2026-12-16
+  - url: https://www.funchal.pt/apoios-sociais/medicamentos/
+    title: Município do Funchal — Medicamentos
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. Email and call hours from the support programme pages.

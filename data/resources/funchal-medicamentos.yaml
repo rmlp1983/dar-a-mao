@@ -1,0 +1,49 @@
+id: funchal-medicamentos
+name: Ajuda da Câmara do Funchal para comprar medicamentos
+shortDescription: Entre 10 e 30 euros por mês para medicamentos com receita, no concelho do Funchal.
+provider:
+  name: Câmara Municipal do Funchal
+  type: autarquia
+  url: https://www.funchal.pt/
+categories:
+  - saude
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '3103'
+channels:
+  - type: phone
+    number: '291211000'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 16:00
+    label: Número geral da Câmara
+  - type: email
+    address: das@funchal.pt
+howToAccess:
+  - É para quem tem 55 anos ou mais, ou uma doença crónica incapacitante.
+  - Tens de viver no Funchal há pelo menos um ano.
+  - Há um limite de rendimento.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.funchal.pt/apoios-sociais/medicamentos/
+    title: Município do Funchal — Medicamentos
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

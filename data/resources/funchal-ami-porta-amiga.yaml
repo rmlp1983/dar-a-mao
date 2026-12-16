@@ -1,0 +1,57 @@
+id: funchal-ami-porta-amiga
+name: Centro Porta Amiga do Funchal (AMI)
+shortDescription: Centro de apoio social da AMI para pessoas com dificuldades, no Funchal.
+provider:
+  name: AMI — Assistência Médica Internacional
+  type: ipss
+  url: https://ami.org.pt/
+categories:
+  - direitos
+scope: concelhio
+locations:
+  - concelho: '3103'
+channels:
+  - type: phone
+    number: '291201090'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:30
+          closes: 17:30
+  - type: presencial
+    address: Rua das Pretas, n.º 57, Funchal
+    postalCode: 9000-049
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:30
+          closes: 17:30
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Pergunta que apoios há neste centro.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://ami.org.pt/a-ami/contactos/
+    title: AMI — Contactos
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. The contact page does not list the services of this centre.

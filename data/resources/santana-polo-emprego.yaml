@@ -1,0 +1,40 @@
+id: santana-polo-emprego
+name: Polo de Emprego — Associação Santana Cidade Solidária
+shortDescription: Ajuda a procurar emprego ou formação, em Santana.
+provider:
+  name: Associação Santana Cidade Solidária
+  type: ipss
+categories:
+  - trabalho
+scope: concelhio
+locations:
+  - concelho: '3109'
+channels:
+  - type: phone
+    number: '291573825'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: polodeemprego@santanasolidaria.org
+  - type: presencial
+    address: Estrada Dr. Luís Augusto Acciaioli, n.º 105, Santana
+    postalCode: 9230-106
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para marcares.
+  - 'Horário: das 09:30 às 13:00 e das 14:00 às 17:30. Confirma os dias por telefone.'
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.iem.madeira.gov.pt/polos-emprego
+    title: IEM — Polos de Emprego
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: Verified 2026-12-16 on the official page. Contacts and hours from the map on the IEM page, which does not give the days. The authorisations run for one year from 1 January, so check again in January 2027.

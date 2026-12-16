@@ -1,0 +1,35 @@
+id: porto-santo-polo-emprego
+name: Polo de Emprego — Porto Santo
+shortDescription: Ajuda a procurar emprego ou formação, no Porto Santo.
+provider:
+  name: Gabinete da Administração Pública no Porto Santo
+  type: publico
+categories:
+  - trabalho
+scope: concelhio
+locations:
+  - concelho: '3201'
+channels:
+  - type: phone
+    number: '291145135'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: poloemprego.gvps@madeira.gov.pt
+howToAccess:
+  - Está fechado até 4 de janeiro de 2027.
+  - 'Até lá, liga para o Centro de Emprego: 291 145 749.'
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.iem.madeira.gov.pt/polos-emprego
+    title: IEM — Polos de Emprego
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: Verified 2026-12-16 on the official page. Contacts and hours from the map on the IEM page, which does not give the days. The authorisations run for one year from 1 January, so check again in January 2027.

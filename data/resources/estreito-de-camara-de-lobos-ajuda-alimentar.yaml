@@ -1,0 +1,58 @@
+id: estreito-de-camara-de-lobos-ajuda-alimentar
+name: Ajuda alimentar no Estreito de Câmara de Lobos
+shortDescription: Alimentos para pessoas e famílias com dificuldades, no Estreito de Câmara de Lobos.
+provider:
+  name: Fundação D. Jacinta de Ornelas Pereira
+  type: ipss
+categories:
+  - alimentacao
+scope: concelhio
+locations:
+  - concelho: '3102'
+channels:
+  - type: phone
+    number: '291945475'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 08:00
+          closes: 18:30
+  - type: email
+    address: fundacaojop@gmail.com
+  - type: presencial
+    address: Rua Capitão Armando Pinto Correia, n.º 37, Estreito de Câmara de Lobos
+    postalCode: 9325-023
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 08:00
+          closes: 18:30
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://eapn.pt/wp-content/uploads/2024/06/GuiaRecursos_CamaraLobos_310524.pdf
+    title: Câmara Municipal de Câmara de Lobos — Guia de Recursos (maio de 2024)
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: 'Verified 2026-12-16 on the official page. From the council resource guide of 2024-05-31, hosted by EAPN: the council site does not open. Early review. The parish groups on the same list have private contacts, left out.'

@@ -1,0 +1,58 @@
+id: ponta-do-sol-ajudas-tecnicas
+name: Projeto Cuidar — camas e cadeiras de rodas na Ponta do Sol
+shortDescription: Empréstimo grátis de camas articuladas, cadeiras de rodas, cadeiras de banho e andarilhos.
+provider:
+  name: Câmara Municipal da Ponta do Sol
+  type: autarquia
+  url: https://cm-pontadosol.pt/
+categories:
+  - deficiencia
+  - saude
+scope: concelhio
+locations:
+  - concelho: '3105'
+channels:
+  - type: phone
+    number: '291972106'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 08:30
+          closes: 16:30
+  - type: presencial
+    address: Loja do Munícipe, Rua de Santo António, n.º 5, Ponta do Sol
+    postalCode: 9360-219
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 08:30
+          closes: 16:30
+    requiresAppointment: desconhecido
+howToAccess:
+  - Precisas de uma declaração do médico.
+  - Vai à Loja do Munícipe e pede para falar com a ação social.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-pontadosol.pt/viver/atividade-municipal/social/programa-cuidar
+    title: Município da Ponta do Sol — Programa Cuidar
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts.
