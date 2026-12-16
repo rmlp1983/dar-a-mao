@@ -44,6 +44,10 @@ primeira utilização). Ver ADR 003, secção "Cartões locais num ficheiro à p
 
 ## Próximos passos (por ordem)
 
+**Falhas conhecidas: ficam de fora** (decidido a 16/12/2026). Os serviços em falta nas listas acima, por o site
+não abrir, recusar leitura automática ou não ter contactos oficiais, não entram no guia nem travam o
+lançamento. As notas "voltar a tentar" ficam só como registo.
+
 1. **Redes nacionais: feitas** (CPCJ, Segurança Social, IEFP, GIP). Ficou por fazer:
    - GIP: as listas não têm horários. Só 213 dos 278 concelhos do continente têm GIP.
      Não há lista para a Madeira e os Açores nessa página.
@@ -311,31 +315,34 @@ primeira utilização). Ver ADR 003, secção "Cartões locais num ficheiro à p
 25. **Só quando o dono do projeto disser**: deploy na Vercel, registo de dar-a-mao.pt, testes manuais
     com leitores de ecrã e pessoas reais (`docs/deploy-vercel.md`, `docs/testes-manuais.md`).
 
-## Sites comprometidos (visto a 16/12/2026)
+## Sites sem confiança (decidido a 16/12/2026)
 
-Vários domínios de câmaras e associações apontam para o mesmo servidor (139.99.107.243), que mostra uma
-página de intrusos. Têm em comum os servidores de nomes `host-redirect.com`. Há 36 registos publicados
-no `main` com ligações, fontes ou emails nestes domínios. Os registos não foram alterados.
+A 16/12, vários domínios de câmaras e associações mostravam uma página de intrusos. Nesse mesmo dia voltaram
+a mostrar os sites próprios, mas continuam com os servidores de nomes `host-redirect.com`, os mesmos de
+quando foram desviados, e dois deles (cm-cartaxo.pt e cm-marvao.pt) têm o certificado inválido. O dono do
+projeto decidiu: **o que não é seguro fica fora do guia.**
 
 - Domínios: aaum.pt, adrat.pt, caritas.pt, caritasbraganca.pt, caritasportalegre.pt, caritasvilareal.pt,
-  cm-cartaxo.pt, cm-castromarim.pt, cm-felgueiras.pt, cm-fronteira.pt, cm-lousada.pt, cm-marvao.pt, cm-moncorvo.pt,
-  cm-ourique.pt, cm-penamacor.pt, cm-sbras.pt, cm-tavira.pt, cm-vagos.pt, cmpr.pt, fbb.pt,
-  fundacaocidadedelisboa.pt, moncao.pt, mun-aljustrel.pt, uf-gvj.pt, ufopac.pt.
-- **Atualização a 16/12, cerca das 10:20:** os 25 domínios já não apontam para esse servidor e quase todos mostram
-  o site próprio (cmpr.pt não abre). Continuam com os servidores de nomes
-  `host-redirect.com`. É recente: **confirmar outra vez nos próximos dias**, e depois verificar os
-  contactos dos 36 registos, antes de retirar o aviso.
-- **Não publicar o site (deploy) enquanto isto não estiver resolvido** ou enquanto as ligações e os
-  emails destes registos não forem retirados.
-- Não recolher dados destes domínios. Quando voltarem ao normal, confirmar outra vez os contactos.
+  cm-camaradelobos.pt, cm-cartaxo.pt, cm-castromarim.pt, cm-felgueiras.pt, cm-fronteira.pt, cm-lousada.pt,
+  cm-marvao.pt, cm-moncorvo.pt, cm-ourique.pt, cm-penamacor.pt, cm-sbras.pt, cm-tavira.pt, cm-vagos.pt,
+  cmpr.pt, fbb.pt, fundacaocidadedelisboa.pt, moncao.pt, mun-aljustrel.pt, mun-sines.pt,
+  torredemoncorvo.pt, uf-gvj.pt, ufopac.pt.
+- **Apagados: 22 registos** que só tinham fontes nestes domínios: Cartaxo (3), Fronteira (2), Lousada (3),
+  Marvão (4), Monção, Penamacor, Torre de Moncorvo, Vagos (2) e as Cáritas de Bragança, Guarda, Lamego,
+  Portalegre e Vila Real.
+- **Mantidos: 19 registos** com contactos de outra fonte oficial (IEFP, AIMA, outras câmaras). Saíram só os
+  emails, ligações e fontes destes domínios. Ficaram só com a morada: 4 CLAIM (ADRAT em Chaves, Fundação
+  Cidade de Lisboa, São Brás de Alportel, Tavira) e o GIP de Felgueiras.
+- Não recolher dados destes domínios. Os registos apagados estão no histórico do git, se um dia voltarem a
+  ser de confiança.
+- Os números da tabela "O que está publicado" são os da recolha; não descontam estes 22 registos.
 
 ## A vigiar: tamanho dos ficheiros
 
-- `/d/cartoes-locais.json` tem 292,5 KB comprimidos a 16/12 (3 370 recursos). O limite é 300 KB e é
-  verificado no CI. Ver ADR 003. Todas as regiões
-  estão recolhidas. Restam cerca de 7 KB: antes de juntar mais registos locais, dividir o ficheiro ou
-  encurtar os cartões.
-- O pré-cache está em 231,5 KB de 250 KB. Cresce com as listas de concelhos das páginas de cada
+- `/d/cartoes-locais.json` tem 246,3 KB comprimidos a 16/12 (3 348 recursos). O limite é 300 KB e é
+  verificado no CI. Ver ADR 003. O formato passou a guardar uma só vez os textos repetidos: menos 43 KB
+  com os mesmos cartões. Todas as regiões estão recolhidas; restam cerca de 53 KB.
+- O pré-cache está em 231,3 KB de 250 KB. Cresce com as listas de concelhos das páginas de cada
   necessidade e para quando todos os concelhos estiverem listados.
 
 ## Como repetir a recolha
