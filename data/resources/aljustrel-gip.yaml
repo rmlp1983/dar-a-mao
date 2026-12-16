@@ -14,8 +14,6 @@ channels:
     number: '284602921'
     free: false
     hours: desconhecido
-  - type: email
-    address: gip@mun-aljustrel.pt
   - type: presencial
     address: Largo Dr. Brito Camacho, Mercado Municipal, Aljustrel
     postalCode: 7600-010
@@ -36,4 +34,4 @@ verification:
   verifiedBy: rmlp
   method: site-oficial
   nextReviewBy: 2027-03-15
-notes: 'Contacts as in the IEFP list updated 2026-09-18. The list has no opening hours. Early review: the GIP network is replaced by 2027-06-30 at the latest.'
+notes: 'Contacts as in the IEFP list updated 2026-09-18. The list has no opening hours. Early review: the GIP network is replaced by 2027-06-30 at the latest. Email left out 2026-12-16: its domain is not trusted (docs/ponto-de-situacao.md).'

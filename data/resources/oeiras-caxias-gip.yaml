@@ -18,8 +18,6 @@ channels:
     number: '912175553'
     free: false
     hours: desconhecido
-  - type: email
-    address: gip.caxias@ufopac.pt
   - type: presencial
     address: Rua Dr. Manuel Rodrigues, Edifício da Junta, Caxias
     postalCode: 2760-048
@@ -40,4 +38,4 @@ verification:
   verifiedBy: rmlp
   method: site-oficial
   nextReviewBy: 2027-03-15
-notes: 'Contacts as in the IEFP list updated 2026-11-05. The list has no opening hours. Early review: the GIP network is replaced by 2027-06-30 at the latest.'
+notes: 'Contacts as in the IEFP list updated 2026-11-05. The list has no opening hours. Early review: the GIP network is replaced by 2027-06-30 at the latest. Email left out 2026-12-16: its domain is not trusted (docs/ponto-de-situacao.md).'

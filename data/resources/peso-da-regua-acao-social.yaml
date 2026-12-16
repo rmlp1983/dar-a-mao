@@ -35,8 +35,6 @@ channels:
           opens: 14:00
           closes: 17:30
     label: Número geral da Câmara
-  - type: email
-    address: accaosocial@cmpr.pt
   - type: presencial
     address: Câmara Municipal, Praça do Município, Peso da Régua
     postalCode: 5054-003
@@ -75,4 +73,4 @@ verification:
   verifiedBy: rmlp
   method: site-oficial
   nextReviewBy: 2027-06-15
-notes: Verified 2026-12-15 on the official page.
+notes: 'Verified 2026-12-15 on the official page. Email left out 2026-12-16: its domain is not trusted (docs/ponto-de-situacao.md).'

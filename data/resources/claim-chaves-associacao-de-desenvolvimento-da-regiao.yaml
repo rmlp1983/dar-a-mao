@@ -12,15 +12,13 @@ scope: concelhio
 locations:
   - concelho: '1703'
 channels:
-  - type: email
-    address: geral@adrat.pt
   - type: presencial
     address: Avenida da Cooperação, Edifício Inditrans, Lote A1, 2
     postalCode: 5400-673
     hours: desconhecido
     requiresAppointment: desconhecido
 howToAccess:
-  - Escreve por email antes de ir, para saber o horário e se precisas de marcação.
+  - Vai à morada, para pedires informações. O horário ainda está por confirmar.
 cost: desconhecido
 emergency: false
 available24h: false
@@ -34,4 +32,4 @@ verification:
   verifiedBy: rmlp
   method: site-oficial
   nextReviewBy: 2027-06-14
-notes: Generated 2026-12-14 from the AIMA CLAIM list (name, address, postal code, email exactly as listed). Municipality from the postal locality "Outeiro Seco, Chaves" (not a municipality), resolved from the parts of the postal line, the parish table in the generator or the entity name. No phone or hours on the list.
+notes: 'Generated 2026-12-14 from the AIMA CLAIM list (name, address, postal code, email exactly as listed). Municipality from the postal locality "Outeiro Seco, Chaves" (not a municipality), resolved from the parts of the postal line, the parish table in the generator or the entity name. No phone or hours on the list. Email left out 2026-12-16: its domain is not trusted (docs/ponto-de-situacao.md).'

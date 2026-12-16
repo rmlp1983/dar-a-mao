@@ -27,15 +27,11 @@ channels:
     hours: desconhecido
 howToAccess:
   - Telefona, para saberes onde e quando te podem atender.
-  - Em Marvão, o atendimento é à sexta-feira, das 10:00 às 13:00, na antiga escola primária.
   - Em perigo imediato, liga 112.
 cost: desconhecido
 emergency: false
 available24h: false
 sources:
-  - url: https://www.cm-marvao.pt/wp-content/uploads/2026/02/Guia-social-Versao-Final-1.pdf
-    title: Município de Marvão — Guia Social
-    accessedAt: 2026-12-15
   - url: https://comarca-portalegre.ministeriopublico.pt/sites/default/files/documentos/guia_de_recursos_area_violencia_domestica.pdf
     title: Ministério Público de Portalegre — Guia de recursos na área da violência doméstica
     accessedAt: 2026-12-15
@@ -45,4 +41,4 @@ verification:
   verifiedBy: rmlp
   method: site-oficial
   nextReviewBy: 2027-01-15
-notes: Verified 2026-12-15 on the official page. The two sources give different landlines, so only the mobile number, the same in both, is used. Check again in January 2027.
+notes: 'Verified 2026-12-15 on the official page. The two sources give different landlines, so only the mobile number, the same in both, is used. Check again in January 2027. The Marvão guide was removed as a source on 2026-12-16: its domain is not trusted (docs/ponto-de-situacao.md).'
