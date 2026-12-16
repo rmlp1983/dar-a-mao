@@ -26,6 +26,17 @@ test('the legal notice gives both licences and who is responsible', async ({ pag
   await expect(page.locator('main')).toContainText('Responsável pelo site: Ricardo Pereira');
 });
 
+test('the name of the person responsible always links to their public profile', async ({
+  page,
+}) => {
+  for (const path of ['/privacidade', '/aviso-legal', '/sobre']) {
+    await page.goto(path);
+    await expect(
+      page.locator('main').getByRole('link', { name: 'Ricardo Pereira' }),
+    ).toHaveAttribute('href', 'https://www.linkedin.com/in/ricardo-pereira-03385914a/');
+  }
+});
+
 test('every page points to the public address dar-a-mao.pt', async ({ page }) => {
   await page.goto('/sobre');
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(

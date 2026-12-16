@@ -22,6 +22,8 @@ export const site = {
   repoUrl: 'https://github.com/rmlp1983/dar-a-mao',
   /** Person responsible for the site and for the personal data in emails (GDPR art. 13). */
   owner: 'Ricardo Pereira',
+  /** Public profile of that person. Every mention of the name links here (OwnerLink.astro). */
+  ownerUrl: 'https://www.linkedin.com/in/ricardo-pereira-03385914a/',
   /** How long emails sent to the project are kept before they are deleted. */
   emailRetentionMonths: 12,
   defaultLocale: 'pt-PT',
