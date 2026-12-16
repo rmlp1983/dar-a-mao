@@ -1,0 +1,47 @@
+id: silves-transporte-idosos
+name: Transporte grátis para pessoas idosas em Silves
+shortDescription: Transporte até ao centro de saúde, à farmácia e às compras, para pessoas com mais de 65 anos, em Silves.
+provider:
+  name: Câmara Municipal de Silves
+  type: autarquia
+  url: https://www.cm-silves.pt/
+categories:
+  - idosos
+  - saude
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '0813'
+channels:
+  - type: phone
+    number: '282440800'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: phone
+    number: '282440831'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: sasocial@cm-silves.pt
+howToAccess:
+  - Pede para falar com a ação social.
+  - É para quem tem dificuldade em deslocar-se.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-silves.pt/pt/5983/transporte-de-apoio-a-comunidade.aspx
+    title: Município de Silves — Transporte de Apoio à Comunidade
+    accessedAt: 2026-12-16
+  - url: https://www.cm-silves.pt/pt/771/blat-banco-local-de-ajudas-tecnicas.aspx
+    title: Município de Silves — Banco Local de Ajudas Técnicas
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. The contacts are those of the council social service.

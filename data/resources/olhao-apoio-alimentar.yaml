@@ -1,0 +1,39 @@
+id: olhao-apoio-alimentar
+name: Apoio alimentar em Olhão
+shortDescription: Cabazes de alimentos e refeições, para pessoas e famílias com dificuldades, em Olhão.
+provider:
+  name: Câmara Municipal de Olhão
+  type: autarquia
+  url: https://cm-olhao.pt/
+categories:
+  - alimentacao
+scope: concelhio
+locations:
+  - concelho: '0810'
+channels:
+  - type: phone
+    number: '289700100'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: servicossociais@cm-olhao.pt
+howToAccess:
+  - A Câmara vê a tua situação e diz-te onde podes receber ajuda.
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://coesaosocial.cm-olhao.pt/menu/1827/apoio-alimentar
+    title: Município de Olhão — Apoio Alimentar
+    accessedAt: 2026-12-16
+  - url: https://coesaosocial.cm-olhao.pt/menu/1844/contactos
+    title: Município de Olhão — Coesão Social, Contactos
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. The contacts are those of the council social service.

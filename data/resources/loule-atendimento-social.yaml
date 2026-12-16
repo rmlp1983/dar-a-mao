@@ -1,0 +1,78 @@
+id: loule-atendimento-social
+name: Atendimento social da Câmara de Loulé
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Loulé.
+provider:
+  name: Câmara Municipal de Loulé
+  type: autarquia
+  url: https://www.cm-loule.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0808'
+channels:
+  - type: phone
+    number: '289400882'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:30
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+  - type: email
+    address: acao.social@cm-loule.pt
+  - type: presencial
+    address: Rua José da Costa Guerreiro, Edifício Via Parque, Bloco C, Loulé
+    postalCode: 8100-542
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:30
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Também atendem, uma vez por mês, em Alte, Ameixial, Benafim, Boliqueime, Querença, Salir e Tôr. Telefona para saberes os dias.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-loule.pt/pt/menu/311/acao-social.aspx
+    title: Município de Loulé — Ação Social
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

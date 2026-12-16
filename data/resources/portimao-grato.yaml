@@ -1,0 +1,47 @@
+id: portimao-grato
+name: GRATO — apoio a pessoas com dependências ou sem casa, em Portimão
+shortDescription: Apoio social e psicológico, alimentos, banho e roupa, para pessoas com dependências ou sem casa, em Portimão.
+provider:
+  name: GRATO — Grupo de Apoio aos Toxicodependentes
+  type: ipss
+  url: https://grato.pt/
+categories:
+  - saude
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0811'
+channels:
+  - type: phone
+    number: '282419306'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '969753177'
+    free: false
+    hours: desconhecido
+  - type: presencial
+    address: Avenida Guanaré (Pavilhão), Portimão
+    postalCode: 8500-507
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://grato.pt/contactos/
+    title: GRATO — Contactos
+    accessedAt: 2026-12-16
+  - url: https://grato.pt/respostas-sociais/
+    title: GRATO — Respostas Sociais
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

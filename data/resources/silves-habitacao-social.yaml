@@ -1,0 +1,51 @@
+id: silves-habitacao-social
+name: Pedidos de habitação social em Silves
+shortDescription: Inscrição para uma casa com renda apoiada, no concelho de Silves.
+provider:
+  name: Câmara Municipal de Silves
+  type: autarquia
+  url: https://www.cm-silves.pt/
+categories:
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0813'
+channels:
+  - type: phone
+    number: '282440800'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: phone
+    number: '282440831'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: sasocial@cm-silves.pt
+  - type: presencial
+    address: Rua João de Deus, n.º 19, Silves
+    postalCode: 8300-161
+    hours:
+      periods:
+        - days:
+            - fr
+          opens: 09:00
+          closes: 13:00
+    requiresAppointment: true
+howToAccess:
+  - Marca antes de ir, por telefone ou por email.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-silves.pt/pt/menu/467/habitacao-social.aspx
+    title: Município de Silves — Habitação Social
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

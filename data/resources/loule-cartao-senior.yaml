@@ -1,0 +1,60 @@
+id: loule-cartao-senior
+name: Cartão Municipal Sénior de Loulé
+shortDescription: Água mais barata e descontos, para reformados com 60 anos ou mais e poucos rendimentos, em Loulé.
+provider:
+  name: Câmara Municipal de Loulé
+  type: autarquia
+  url: https://www.cm-loule.pt/
+categories:
+  - idosos
+  - dinheiro
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '0808'
+channels:
+  - type: phone
+    number: '289400882'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:30
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+  - type: email
+    address: acao.social@cm-loule.pt
+howToAccess:
+  - Pede para falar com a ação social.
+  - Há um limite de rendimento.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-loule.pt/pt/menu/315/cartao-municipal-senior.aspx
+    title: Município de Loulé — Cartão Municipal Sénior
+    accessedAt: 2026-12-16
+  - url: https://www.cm-loule.pt/pt/menu/311/acao-social.aspx
+    title: Município de Loulé — Ação Social
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. The contacts are those of the council social service.

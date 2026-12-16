@@ -1,0 +1,50 @@
+id: lagos-balcao-inclusao
+name: Balcão da Inclusão de Lagos
+shortDescription: Informação sobre direitos, apoios e serviços para pessoas com deficiência e famílias, em Lagos.
+provider:
+  name: Câmara Municipal de Lagos
+  type: autarquia
+  url: https://www.cm-lagos.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '0807'
+channels:
+  - type: phone
+    number: '282771700'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: balcao.inclusao@cm-lagos.pt
+  - type: presencial
+    address: Paços do Concelho Séc. XXI, Praça do Município, Lagos
+    postalCode: 8600-293
+    hours:
+      periods:
+        - days:
+            - mo
+          opens: 09:30
+          closes: 12:30
+    requiresAppointment: true
+howToAccess:
+  - Marca antes de ir, por telefone ou por email.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-lagos.pt/areas-de-atuacao/intervencao-social/balcao-da-inclusao
+    title: Município de Lagos — Balcão da Inclusão
+    accessedAt: 2026-12-16
+  - url: https://www.cm-lagos.pt/areas-de-atuacao/intervencao-social/rede-social
+    title: Município de Lagos — Rede Social
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

@@ -1,0 +1,46 @@
+id: portimao-saas
+name: Atendimento social de Portimão (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Portimão.
+provider:
+  name: Câmara Municipal de Portimão
+  type: autarquia
+  url: https://www.cm-portimao.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0811'
+channels:
+  - type: phone
+    number: '282470830'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '282248582'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: accao.social@cm-portimao.pt
+howToAccess:
+  - Marca antes de ir, por telefone ou por email.
+  - O atendimento é na Rua Pé da Cruz, n.º 9, em Portimão.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-portimao.pt/menus/servicos/acao-social
+    title: Município de Portimão — Ação Social
+    accessedAt: 2026-12-16
+  - url: https://www.cm-portimao.pt/menus/servicos/acao-social/atendimento-e-apoio-social-integrado
+    title: Município de Portimão — Atendimento e Apoio Social Integrado
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

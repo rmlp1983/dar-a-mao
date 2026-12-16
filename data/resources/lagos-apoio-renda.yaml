@@ -1,0 +1,45 @@
+id: lagos-apoio-renda
+name: Ajuda da Câmara de Lagos para pagar a renda
+shortDescription: Apoio todos os meses para quem paga renda a um senhorio privado, no concelho de Lagos.
+provider:
+  name: Câmara Municipal de Lagos
+  type: autarquia
+  url: https://www.cm-lagos.pt/
+categories:
+  - habitacao
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '0807'
+channels:
+  - type: phone
+    number: '282780900'
+    free: false
+    hours: desconhecido
+  - type: presencial
+    address: Paços do Concelho Séc. XXI, Praça do Município, Lagos
+    postalCode: 8600-293
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Pede para falar com a ação social.
+  - Há um simulador na página da Câmara.
+  - Há um limite de rendimento.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-lagos.pt/areas-de-atuacao/intervencao-social/apoio-ao-arrendamento-privado
+    title: Município de Lagos — Apoio ao arrendamento privado
+    accessedAt: 2026-12-16
+  - url: https://www.cm-lagos.pt/areas-de-atuacao/intervencao-social/rede-social
+    title: Município de Lagos — Rede Social
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. Contacts of the housing and social cohesion division, from the Rede Social page.

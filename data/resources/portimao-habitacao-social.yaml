@@ -1,0 +1,36 @@
+id: portimao-habitacao-social
+name: Habitação social de Portimão
+shortDescription: Casas da Câmara com renda apoiada, no concelho de Portimão.
+provider:
+  name: Câmara Municipal de Portimão
+  type: autarquia
+  url: https://www.cm-portimao.pt/
+categories:
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0811'
+channels:
+  - type: phone
+    number: '282470830'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: habitacao@cm-portimao.pt
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-portimao.pt/menus/servicos/habitacao
+    title: Município de Portimão — Habitação
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

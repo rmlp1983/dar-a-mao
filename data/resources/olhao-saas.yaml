@@ -1,0 +1,77 @@
+id: olhao-saas
+name: Atendimento social de Olhão (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Olhão.
+provider:
+  name: Câmara Municipal de Olhão
+  type: autarquia
+  url: https://cm-olhao.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0810'
+channels:
+  - type: phone
+    number: '967103877'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 13:30
+          closes: 16:30
+  - type: email
+    address: saasolhao@cm-olhao.pt
+  - type: presencial
+    address: Rua Luís de Camões, n.º 4A, Olhão
+    postalCode: 8700-492
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 13:30
+          closes: 16:30
+    requiresAppointment: desconhecido
+howToAccess:
+  - É melhor marcar antes, por telefone ou por email.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://coesaosocial.cm-olhao.pt/menu/1823/saas---servico-de-atendimento-e-acompanhamento-soc
+    title: Município de Olhão — SAAS
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

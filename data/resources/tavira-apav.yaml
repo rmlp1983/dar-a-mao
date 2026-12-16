@@ -1,0 +1,55 @@
+id: tavira-apav
+name: APAV Tavira — apoio a vítimas de crime
+shortDescription: Apoio emocional, jurídico, psicológico e social a vítimas de crime e violência, em Tavira.
+provider:
+  name: APAV — Associação Portuguesa de Apoio à Vítima
+  type: ipss
+  url: https://apav.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '0814'
+channels:
+  - type: phone
+    number: '281381134'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:30
+        - days:
+            - we
+          opens: 14:30
+          closes: 17:00
+  - type: email
+    address: apav.tavira@apav.pt
+howToAccess:
+  - O apoio é grátis e confidencial.
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Também podes ligar para o 116 006 (grátis, dias úteis, das 08:00 às 23:00).
+  - Em perigo imediato, liga 112.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://contactos.apav.pt/
+    title: APAV — Contactos
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: Verified 2026-12-16 on the official page. The source gives the address; left out here, so people call first.

@@ -1,0 +1,39 @@
+id: olhao-sem-abrigo
+name: Apoio a pessoas em situação de sem-abrigo em Olhão
+shortDescription: Ajuda a pessoas sem casa, no concelho de Olhão. Qualquer pessoa pode avisar.
+provider:
+  name: Câmara Municipal de Olhão
+  type: autarquia
+  url: https://cm-olhao.pt/
+categories:
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0810'
+channels:
+  - type: phone
+    number: '289700100'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: npisaolhao@cm-olhao.pt
+howToAccess:
+  - Telefona ou escreve, para pedires ajuda ou para avisares de alguém que está na rua.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://coesaosocial.cm-olhao.pt/menu/1824/npisa---nucleo-de-planeamento-e-intervencao-sem-ab
+    title: Município de Olhão — NPISA
+    accessedAt: 2026-12-16
+  - url: https://coesaosocial.cm-olhao.pt/menu/1844/contactos
+    title: Município de Olhão — Coesão Social, Contactos
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. The phone is that of the social service.

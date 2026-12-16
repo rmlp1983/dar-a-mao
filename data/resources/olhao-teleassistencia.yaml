@@ -1,0 +1,40 @@
+id: olhao-teleassistencia
+name: Teleassistência de Olhão — Olhão Por Si
+shortDescription: Ajuda à distância, em casa, para pessoas com 65 anos ou mais, ou com deficiência, que vivem isoladas, em Olhão.
+provider:
+  name: Câmara Municipal de Olhão
+  type: autarquia
+  url: https://cm-olhao.pt/
+categories:
+  - idosos
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '0810'
+channels:
+  - type: phone
+    number: '289700100'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: servicossociais@cm-olhao.pt
+howToAccess:
+  - Tens de fazer uma candidatura. O apoio dura um ano e pode ser renovado.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://coesaosocial.cm-olhao.pt/menu/3156/programa-olhao-por-si
+    title: Município de Olhão — Programa Olhão Por Si
+    accessedAt: 2026-12-16
+  - url: https://coesaosocial.cm-olhao.pt/menu/1844/contactos
+    title: Município de Olhão — Coesão Social, Contactos
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. The contacts are those of the council social service.
