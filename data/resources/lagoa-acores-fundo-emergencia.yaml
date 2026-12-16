@@ -1,0 +1,57 @@
+id: lagoa-acores-fundo-emergencia
+name: Fundo de Emergência Social de Lagoa (Açores)
+shortDescription: Ajuda pontual para famílias sem dinheiro para o essencial, em Lagoa (São Miguel).
+provider:
+  name: Câmara Municipal de Lagoa
+  type: autarquia
+  url: https://lagoa-acores.pt/
+categories:
+  - dinheiro
+  - habitacao
+  - alimentacao
+topics:
+  - fundos-emergencia
+scope: concelhio
+locations:
+  - concelho: '4201'
+channels:
+  - type: phone
+    number: '296960600'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+          opens: 08:30
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+          opens: 13:30
+          closes: 17:00
+howToAccess:
+  - Pede para falar com a ação social.
+  - À sexta-feira, atendem só de manhã, das 08:30 às 12:30.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://lagoa-acores.pt/menu/viver/acao-social/fes
+    title: Câmara Municipal de Lagoa — Fundo de Emergência Social
+    accessedAt: 2026-12-16
+  - url: https://lagoa-acores.pt/menu/viver/acao-social
+    title: Câmara Municipal de Lagoa — Ação Social
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

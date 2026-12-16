@@ -1,0 +1,42 @@
+id: ponta-delgada-apoio-renda
+name: Apoio à renda de casa em Ponta Delgada
+shortDescription: Ajuda da Câmara para pagar parte da renda de casa, em Ponta Delgada.
+provider:
+  name: Câmara Municipal de Ponta Delgada
+  type: autarquia
+  url: https://www.cm-pontadelgada.pt/
+categories:
+  - habitacao
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '4203'
+channels:
+  - type: phone
+    number: '296304400'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@mpdelgada.pt
+howToAccess:
+  - Os pedidos fazem-se em fevereiro, todos os anos.
+  - Em casos especiais, podes pedir noutra altura.
+  - Pede para falar com a Divisão de Desenvolvimento Social.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-pontadelgada.pt/servicos/desenvolvimento-social/habitacao/apoio-ao-arrendamento-para-fins-habitacionais
+    title: Câmara Municipal de Ponta Delgada — Apoio ao Arrendamento
+    accessedAt: 2026-12-16
+  - url: https://www.cm-pontadelgada.pt/municipio/localizacao-e-contactos
+    title: Câmara Municipal de Ponta Delgada — Localização e Contactos
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts.

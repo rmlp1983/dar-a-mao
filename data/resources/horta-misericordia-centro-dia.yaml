@@ -1,0 +1,43 @@
+id: horta-misericordia-centro-dia
+name: Centro de dia — Misericórdia da Horta
+shortDescription: Atividades, refeições e cuidados durante o dia para pessoas com mais de 65 anos, na Horta.
+provider:
+  name: Santa Casa da Misericórdia da Horta
+  type: misericordia
+  url: https://scmhorta.pt/
+categories:
+  - idosos
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '4701'
+channels:
+  - type: phone
+    number: '292207500'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: geral@scmhorta.pt
+  - type: presencial
+    address: Rampa de S. Francisco, 1, Horta
+    postalCode: 9900-033
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona, para saberes se há vaga e o preço.
+  - O transporte é por tua conta.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://scmhorta.pt/centro-de-dia/
+    title: SCMH — Centro de Dia
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

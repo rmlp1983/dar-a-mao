@@ -1,0 +1,60 @@
+id: acores-apav-diap
+name: APAV no DIAP dos Açores — apoio a vítimas de crime
+shortDescription: Apoio a vítimas de crime e violência, nos tribunais de Ponta Delgada e da Ribeira Grande.
+provider:
+  name: APAV — Associação Portuguesa de Apoio à Vítima
+  type: ipss
+  url: https://apav.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '4203'
+  - concelho: '4205'
+channels:
+  - type: phone
+    number: '296209677'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 13:30
+          closes: 16:00
+  - type: email
+    address: gav.diap.acores@apav.pt
+howToAccess:
+  - O apoio é grátis e confidencial.
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Também podes ligar para o 116 006 (grátis, dias úteis, das 08:00 às 23:00).
+  - Em perigo imediato, liga 112.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://contactos.apav.pt/
+    title: APAV — Contactos
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: Verified 2026-12-16 on the official page. The source gives the address; left out here, so people call first.

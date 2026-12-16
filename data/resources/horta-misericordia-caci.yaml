@@ -1,0 +1,42 @@
+id: horta-misericordia-caci
+name: CACI — Misericórdia da Horta
+shortDescription: Centro de atividades para pessoas com deficiência a partir dos 18 anos, na Horta.
+provider:
+  name: Santa Casa da Misericórdia da Horta
+  type: misericordia
+  url: https://scmhorta.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '4701'
+channels:
+  - type: phone
+    number: '292207500'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: geral@scmhorta.pt
+  - type: presencial
+    address: Rampa de S. Francisco, 1, Horta
+    postalCode: 9900-033
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona, para saberes se há vaga e o preço.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://scmhorta.pt/caci/
+    title: SCMH — CACI
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

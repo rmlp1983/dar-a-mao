@@ -1,0 +1,38 @@
+id: nordeste-apoio-habitacao
+name: Apoios à habitação no Nordeste (Açores)
+shortDescription: Apoios da Câmara para obras, compra de casa e casas com renda apoiada, no Nordeste.
+provider:
+  name: Câmara Municipal do Nordeste
+  type: autarquia
+  url: https://cmnordeste.pt/
+categories:
+  - habitacao
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '4202'
+channels:
+  - type: phone
+    number: '296480060'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cmnordeste.pt
+howToAccess:
+  - Pede para falar com a ação social.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cmnordeste.pt/social/habitacao/
+    title: Câmara Municipal do Nordeste — Habitação
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts.

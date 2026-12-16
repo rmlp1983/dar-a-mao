@@ -1,0 +1,43 @@
+id: lajes-do-pico-apoio-familias
+name: Apoio às famílias e à natalidade nas Lajes do Pico
+shortDescription: Apoio da Câmara a famílias com filhos, nas Lajes do Pico.
+provider:
+  name: Câmara Municipal das Lajes do Pico
+  type: autarquia
+  url: https://cm-lajesdopico.pt/
+categories:
+  - familia
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '4601'
+channels:
+  - type: phone
+    number: '292679700'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-lajesdopico.pt
+  - type: presencial
+    address: Rua de São Francisco, Convento de São Francisco, Lajes do Pico
+    postalCode: 9930-135
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona, para saberes como fazer o pedido.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-lajesdopico.pt/menu/392/apoio-as-familias-e-incentivo-a-natalidade
+    title: Câmara Municipal das Lajes do Pico — Apoio às Famílias e Incentivo à Natalidade
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts.

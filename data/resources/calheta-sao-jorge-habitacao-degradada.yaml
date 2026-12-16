@@ -1,0 +1,47 @@
+id: calheta-sao-jorge-habitacao-degradada
+name: Apoio a obras em casa na Calheta (São Jorge)
+shortDescription: Ajuda para arranjar casas degradadas e melhorar os acessos, na Calheta (São Jorge).
+provider:
+  name: Câmara Municipal da Calheta (São Jorge)
+  type: autarquia
+  url: https://cm-calheta.pt/
+categories:
+  - habitacao
+  - dinheiro
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '4501'
+channels:
+  - type: phone
+    number: '295416324'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-calheta.pt
+  - type: presencial
+    address: Rua 25 de Abril, Calheta (São Jorge)
+    postalCode: 9850-032
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona, para saberes como fazer o pedido.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-calheta.pt/uploads/Autarquia/Documentos/Regulamentos_Municipais/RegHabitacao.pdf?file=kpvN3cFQBlcvxRgDZohP_A
+    title: Câmara Municipal da Calheta (São Jorge) — Regulamento n.º 690/2026
+    accessedAt: 2026-12-16
+  - url: https://cm-calheta.pt/
+    title: Câmara Municipal da Calheta (São Jorge)
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts.

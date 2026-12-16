@@ -1,0 +1,46 @@
+id: angra-do-heroismo-misericordia-ajudas-tecnicas
+name: Empréstimo de ajudas técnicas — Misericórdia de Angra do Heroísmo
+shortDescription: Empréstimo de equipamento a quem perdeu autonomia e vive em casa, em Angra do Heroísmo.
+provider:
+  name: Santa Casa da Misericórdia de Angra do Heroísmo
+  type: misericordia
+  url: https://www.scmah.pt/
+categories:
+  - deficiencia
+  - idosos
+audiences:
+  - deficiencia
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '4301'
+channels:
+  - type: phone
+    number: '295204840'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: scmah@scmah.pt
+  - type: presencial
+    address: Rua Professor Augusto Monjardino, s/n, Angra do Heroísmo
+    postalCode: 9700-020
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona e pede para falar com o Serviço Social.
+  - Pagas uma caução e um valor por ano.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: pago
+emergency: false
+available24h: false
+sources:
+  - url: https://www.scmah.pt/banco-de-ajudas-tecnicas/
+    title: SCMAH — Banco de Ajudas Técnicas
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

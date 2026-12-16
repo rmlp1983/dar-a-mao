@@ -1,0 +1,45 @@
+id: ponta-delgada-casa-manaias
+name: Casa Manaias — apoio a pessoas em situação de sem-abrigo
+shortDescription: Centro de dia da Câmara com atividades e apoio psicológico e social, em Ponta Delgada.
+provider:
+  name: Câmara Municipal de Ponta Delgada
+  type: autarquia
+  url: https://www.cm-pontadelgada.pt/
+categories:
+  - habitacao
+  - saude
+topics:
+  - sem-abrigo
+audiences:
+  - sem-abrigo
+scope: concelhio
+locations:
+  - concelho: '4203'
+channels:
+  - type: phone
+    number: '296304400'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@mpdelgada.pt
+howToAccess:
+  - Telefona para a Câmara e pergunta pela Casa Manaias.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-pontadelgada.pt/servicos/desenvolvimento-social/projeto-de-inclusao-social-casa-manaias/centro-ocupacional-casa-manaias
+    title: Câmara Municipal de Ponta Delgada — Casa Manaias
+    accessedAt: 2026-12-16
+  - url: https://www.cm-pontadelgada.pt/municipio/localizacao-e-contactos
+    title: Câmara Municipal de Ponta Delgada — Localização e Contactos
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts.

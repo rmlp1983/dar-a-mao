@@ -1,0 +1,46 @@
+id: madalena-apoio-habitacao
+name: Apoio à habitação na Madalena (Pico)
+shortDescription: Ajuda da Câmara à habitação de famílias com pouco dinheiro, na Madalena (Pico).
+provider:
+  name: Câmara Municipal da Madalena
+  type: autarquia
+  url: https://cm-madalena.pt/municipio
+categories:
+  - habitacao
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '4602'
+channels:
+  - type: phone
+    number: '292628700'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-madalena.pt
+  - type: presencial
+    address: Largo Cardeal Costa Nunes, Madalena
+    postalCode: 9950-324
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Pede para falar com a ação social.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-madalena.pt/municipio/camara-municipal/documentacao/normas-e-regulamentos-municipais
+    title: Câmara Municipal da Madalena — Normas e Regulamentos
+    accessedAt: 2026-12-16
+  - url: https://cm-madalena.pt/contactos
+    title: Câmara Municipal da Madalena — Contactos
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts. The page lists the regulation.

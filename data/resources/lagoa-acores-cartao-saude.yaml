@@ -1,0 +1,58 @@
+id: lagoa-acores-cartao-saude
+name: Cartão Lagoa + Saúde (Açores)
+shortDescription: Ajuda nos medicamentos, na água e no lixo para pessoas idosas ou com deficiência.
+provider:
+  name: Câmara Municipal de Lagoa
+  type: autarquia
+  url: https://lagoa-acores.pt/
+categories:
+  - idosos
+  - deficiencia
+  - saude
+audiences:
+  - idosos
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '4201'
+channels:
+  - type: phone
+    number: '296960600'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+          opens: 08:30
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+          opens: 13:30
+          closes: 17:00
+howToAccess:
+  - É para quem tem 65 anos ou mais.
+  - Com incapacidade de 70% ou mais, podes pedir a partir dos 45 anos.
+  - Pede na ação social da Câmara ou na tua junta de freguesia.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://lagoa-acores.pt/menu/viver/acao-social/cartao-lagoa-saude
+    title: Câmara Municipal de Lagoa — Cartão Lagoa + Saúde
+    accessedAt: 2026-12-16
+  - url: https://lagoa-acores.pt/menu/viver/acao-social
+    title: Câmara Municipal de Lagoa — Ação Social
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

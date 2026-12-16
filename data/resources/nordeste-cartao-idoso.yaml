@@ -1,0 +1,39 @@
+id: nordeste-cartao-idoso
+name: Cartão Municipal do Idoso do Nordeste (Açores)
+shortDescription: Cartão da Câmara com apoios para pessoas idosas, no Nordeste (São Miguel).
+provider:
+  name: Câmara Municipal do Nordeste
+  type: autarquia
+  url: https://cmnordeste.pt/
+categories:
+  - idosos
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '4202'
+channels:
+  - type: phone
+    number: '296480060'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cmnordeste.pt
+howToAccess:
+  - Pede para falar com a ação social.
+  - Pergunta que apoios dá e quem tem direito.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cmnordeste.pt/social/apoio-ao-idoso/cartao-dar-vida-aos-anos/
+    title: Câmara Municipal do Nordeste — Cartão Municipal do Idoso
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts.

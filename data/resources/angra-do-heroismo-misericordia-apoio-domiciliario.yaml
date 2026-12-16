@@ -1,0 +1,43 @@
+id: angra-do-heroismo-misericordia-apoio-domiciliario
+name: Apoio em casa — Misericórdia de Angra do Heroísmo
+shortDescription: Higiene, refeições e tratamento de roupa em casa, entre a Ribeirinha e as Cinco Ribeiras.
+provider:
+  name: Santa Casa da Misericórdia de Angra do Heroísmo
+  type: misericordia
+  url: https://www.scmah.pt/
+categories:
+  - idosos
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '4301'
+channels:
+  - type: phone
+    number: '295204840'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: scmah@scmah.pt
+  - type: presencial
+    address: Rua Professor Augusto Monjardino, s/n, Angra do Heroísmo
+    postalCode: 9700-020
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Pergunta o preço. Depende do serviço.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.scmah.pt/apoio-domiciliario/
+    title: SCMAH — Serviço de Apoio Domiciliário
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

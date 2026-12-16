@@ -1,0 +1,47 @@
+id: ponta-delgada-fundo-solidariedade
+name: Fundo Municipal de Solidariedade Social de Ponta Delgada
+shortDescription: Ajuda em dinheiro, pontual, para famílias em emergência social, em Ponta Delgada.
+provider:
+  name: Câmara Municipal de Ponta Delgada
+  type: autarquia
+  url: https://www.cm-pontadelgada.pt/
+categories:
+  - dinheiro
+  - habitacao
+  - alimentacao
+topics:
+  - fundos-emergencia
+scope: concelhio
+locations:
+  - concelho: '4203'
+channels:
+  - type: phone
+    number: '296304424'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '296304405'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: geral@mpdelgada.pt
+howToAccess:
+  - Telefona, para saberes como fazer o pedido.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://diretorio.cm-pontadelgada.pt/diretorio-de-servicos/directorio_de_servicos/desenvolvimento-social/candidatura-fundo-municipal-de-solidariedade-social?service_action_id=2
+    title: Câmara Municipal de Ponta Delgada — Fundo Municipal de Solidariedade Social
+    accessedAt: 2026-12-16
+  - url: https://www.cm-pontadelgada.pt/municipio/localizacao-e-contactos
+    title: Câmara Municipal de Ponta Delgada — Localização e Contactos
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

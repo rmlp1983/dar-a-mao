@@ -1,0 +1,70 @@
+id: lagoa-acores-acao-social
+name: Ação Social da Câmara de Lagoa (Açores)
+shortDescription: Informação e apoio da Câmara a pessoas e famílias com dificuldades, em Lagoa (São Miguel).
+provider:
+  name: Câmara Municipal de Lagoa
+  type: autarquia
+  url: https://lagoa-acores.pt/
+categories:
+  - direitos
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '4201'
+channels:
+  - type: phone
+    number: '296960600'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+          opens: 08:30
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+          opens: 13:30
+          closes: 17:00
+  - type: presencial
+    address: Rua General Bernardo do Canto, n.º 1-3, Santa Cruz, Lagoa
+    postalCode: 9560-106
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+          opens: 08:30
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+          opens: 13:30
+          closes: 17:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - À sexta-feira, atendem só de manhã, das 08:30 às 12:30.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://lagoa-acores.pt/menu/viver/acao-social
+    title: Câmara Municipal de Lagoa — Ação Social
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. The page gives only emails in staff names, so they are left out.

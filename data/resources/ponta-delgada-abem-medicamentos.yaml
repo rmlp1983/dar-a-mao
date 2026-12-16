@@ -1,0 +1,45 @@
+id: ponta-delgada-abem-medicamentos
+name: abem em Ponta Delgada — medicamentos grátis
+shortDescription: Medicamentos com receita para quem não os consegue pagar, em Ponta Delgada.
+provider:
+  name: Câmara Municipal de Ponta Delgada
+  type: autarquia
+  url: https://www.cm-pontadelgada.pt/
+categories:
+  - saude
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '4203'
+channels:
+  - type: phone
+    number: '296304424'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '296304405'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: geral@mpdelgada.pt
+howToAccess:
+  - Telefona, para saberes como fazer o pedido.
+  - Precisas de uma receita válida do Serviço Regional de Saúde.
+  - Há um limite de rendimento.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://diretorio.cm-pontadelgada.pt/diretorio-de-servicos/directorio_de_servicos/desenvolvimento-social/programa-abem-rede-solidaria-do-medicamento?service_action_id=2
+    title: Câmara Municipal de Ponta Delgada — Programa abem
+    accessedAt: 2026-12-16
+  - url: https://www.cm-pontadelgada.pt/municipio/localizacao-e-contactos
+    title: Câmara Municipal de Ponta Delgada — Localização e Contactos
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

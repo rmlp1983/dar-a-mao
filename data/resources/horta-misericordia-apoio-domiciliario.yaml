@@ -1,0 +1,43 @@
+id: horta-misericordia-apoio-domiciliario
+name: Apoio em casa — Misericórdia da Horta
+shortDescription: Refeições, higiene, limpeza e tratamento de roupa em casa, na Horta.
+provider:
+  name: Santa Casa da Misericórdia da Horta
+  type: misericordia
+  url: https://scmhorta.pt/
+categories:
+  - idosos
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '4701'
+channels:
+  - type: phone
+    number: '292207500'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: geral@scmhorta.pt
+  - type: presencial
+    address: Rampa de S. Francisco, 1, Horta
+    postalCode: 9900-033
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Pergunta o preço e se há vaga.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://scmhorta.pt/servico-de-apoio-domiciliario/
+    title: SCMH — Serviço de Apoio Domiciliário
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

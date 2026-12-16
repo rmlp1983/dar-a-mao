@@ -1,0 +1,39 @@
+id: angra-do-heroismo-casa-saude-espirito-santo
+name: Casa de Saúde do Espírito Santo — saúde mental
+shortDescription: Consultas, tratamento e reabilitação em saúde mental, em Angra do Heroísmo.
+provider:
+  name: Irmãs Hospitaleiras
+  type: ipss
+  url: https://irmashospitaleiras.pt/
+categories:
+  - saude
+topics:
+  - saude-mental
+scope: concelhio
+locations:
+  - concelho: '4301'
+channels:
+  - type: phone
+    number: '295401350'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: consultas.cses@irmashospitaleiras.pt
+howToAccess:
+  - Fica na Rua Dr. Aníbal de Bettencourt, 251, em Angra do Heroísmo.
+  - Telefona ou escreve, para saberes como marcar e quanto custa.
+  - Em emergência médica, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://irmashospitaleiras.pt/unidade-de-espirito-santo/
+    title: Irmãs Hospitaleiras — Angra do Heroísmo
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No postal code at the source, so the address is under howToAccess.
