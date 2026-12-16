@@ -1,0 +1,42 @@
+id: moura-saluquia-apoio-vitimas
+name: Núcleo de Apoio às Vítimas de Violência Doméstica de Moura
+shortDescription: Apoio a vítimas de violência doméstica, em Moura. Também há apoio psicológico para crianças e jovens.
+provider:
+  name: Moura Salúquia — Associação de Mulheres do Concelho de Moura
+  type: ipss
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '0210'
+channels:
+  - type: phone
+    number: '285252409'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: amcmoura@sapo.pt
+howToAccess:
+  - Telefona, para marcares um atendimento.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-moura.pt/wp-content/uploads/2026/06/Moura_GuiaRecursosSociais_mai2026-1.pdf
+    title: Município de Moura — Guia de Recursos Sociais (maio de 2026)
+    accessedAt: 2026-12-16
+  - url: https://www.cig.gov.pt/ong/moura-saluquia-associacao-de-mulheres-do-concelho-de-moura/
+    title: CIG — Moura Salúquia
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: Verified 2026-12-16 on the official page. End of funding not found, so check again in January 2027.

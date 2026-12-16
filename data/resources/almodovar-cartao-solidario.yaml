@@ -1,0 +1,42 @@
+id: almodovar-cartao-solidario
+name: Cartão Almodôvar Solidário
+shortDescription: Água, medicamentos e outros descontos, para pessoas idosas ou com deficiência e poucos rendimentos, em Almodôvar.
+provider:
+  name: Câmara Municipal de Almodôvar
+  type: autarquia
+  url: https://cm-almodovar.pt/
+categories:
+  - dinheiro
+  - saude
+  - idosos
+audiences:
+  - idosos
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '0202'
+channels:
+  - type: phone
+    number: '286660600'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-almodovar.pt
+howToAccess:
+  - Pede para falar com a ação social.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-almodovar.pt/atividades/acao-social/cartao-almodovar/
+    title: Município de Almodôvar — Cartão Almodôvar Solidário
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts.

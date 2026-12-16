@@ -1,0 +1,40 @@
+id: mertola-apoio-vitimas
+name: Serviço de Apoio à Vítima de Mértola
+shortDescription: Atendimento da Câmara a vítimas de violência doméstica, em Mértola.
+provider:
+  name: Câmara Municipal de Mértola
+  type: autarquia
+  url: https://www.cm-mertola.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '0209'
+channels:
+  - type: phone
+    number: '286610100'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+howToAccess:
+  - Pede para falar com o Serviço de Apoio à Vítima.
+  - Também podes ligar 800 202 148 (grátis, 24 horas) ou enviar SMS para o 3060.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-mertola.pt/viver/acao-social/igualdade-de-genero/servico-de-apoio-a-vitima
+    title: Município de Mértola — Serviço de Apoio à Vítima
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts.

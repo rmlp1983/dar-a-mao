@@ -1,0 +1,37 @@
+id: almodovar-fundo-emergencia
+name: Fundo de Emergência Social de Almodôvar
+shortDescription: Ajuda da Câmara a pessoas e famílias em situação grave de falta de dinheiro, em Almodôvar.
+provider:
+  name: Câmara Municipal de Almodôvar
+  type: autarquia
+  url: https://cm-almodovar.pt/
+categories:
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '0202'
+channels:
+  - type: phone
+    number: '286660600'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-almodovar.pt
+howToAccess:
+  - Pede para falar com a ação social.
+  - O pedido é feito num impresso, no Gabinete de Ação Social e Psicologia.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-almodovar.pt/atividades/acao-social/fundo-emergencia-social/
+    title: Município de Almodôvar — Fundo de Emergência Social
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts.

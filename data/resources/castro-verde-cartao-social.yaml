@@ -1,0 +1,44 @@
+id: castro-verde-cartao-social
+name: Cartão Social de Castro Verde
+shortDescription: Descontos na água, ajuda nos medicamentos e em obras em casa, para quem tem poucos rendimentos, em Castro Verde.
+provider:
+  name: Câmara Municipal de Castro Verde
+  type: autarquia
+  url: https://cm-castroverde.pt/
+categories:
+  - dinheiro
+  - saude
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0206'
+channels:
+  - type: phone
+    number: '286320700'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: phone
+    number: '966809185'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: geral@cm-castroverde.pt
+howToAccess:
+  - Pede para falar com a ação social.
+  - O impresso está na Câmara, nas Juntas de Freguesia e no site.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-castroverde.pt/viver/cidadaos/acao-social/cartao-social
+    title: Município de Castro Verde — Cartão Social
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

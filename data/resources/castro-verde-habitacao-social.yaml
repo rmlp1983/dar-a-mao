@@ -1,0 +1,41 @@
+id: castro-verde-habitacao-social
+name: Habitação social em Castro Verde
+shortDescription: Pedidos de casa com renda apoiada, no concelho de Castro Verde.
+provider:
+  name: Câmara Municipal de Castro Verde
+  type: autarquia
+  url: https://cm-castroverde.pt/
+categories:
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0206'
+channels:
+  - type: phone
+    number: '286320700'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: phone
+    number: '966809185'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: geral@cm-castroverde.pt
+howToAccess:
+  - Pede para falar com a ação social.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-castroverde.pt/viver/cidadaos/acao-social/habitacao-social
+    title: Município de Castro Verde — Habitação Social
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

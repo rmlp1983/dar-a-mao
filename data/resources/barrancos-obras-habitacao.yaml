@@ -1,0 +1,59 @@
+id: barrancos-obras-habitacao
+name: Apoio a obras em casa em Barrancos (PROMUFIN)
+shortDescription: Dinheiro para melhorar o conforto da casa, para famílias com poucos rendimentos, em Barrancos.
+provider:
+  name: Câmara Municipal de Barrancos
+  type: autarquia
+  url: https://www.cm-barrancos.pt/
+categories:
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0204'
+channels:
+  - type: phone
+    number: '285950630'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 16:00
+    label: Número geral da Câmara
+  - type: phone
+    number: '285950640'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 16:00
+  - type: email
+    address: cmb.dasc@cm-barrancos.pt
+howToAccess:
+  - Se tiveres dificuldade com os papéis, pede ajuda à Câmara.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-barrancos.pt/servicos-municipais/acao-social/promufin
+    title: Município de Barrancos — PROMUFIN
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

@@ -1,0 +1,38 @@
+id: mertola-banco-mobiliario
+name: Banco de Equipamento e Mobiliário de Mértola
+shortDescription: Móveis e equipamento para a casa, para famílias com dificuldades, no concelho de Mértola.
+provider:
+  name: Câmara Municipal de Mértola
+  type: autarquia
+  url: https://www.cm-mertola.pt/
+categories:
+  - familia
+scope: concelhio
+locations:
+  - concelho: '0209'
+channels:
+  - type: phone
+    number: '286610100'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-mertola.pt
+howToAccess:
+  - Pede para falar com a ação social.
+  - O projeto chama-se Não precisas, preciso eu!
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-mertola.pt/viver/acao-social/nao-precisas-preciso-eu
+    title: Município de Mértola — Não precisas, preciso eu!
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts.

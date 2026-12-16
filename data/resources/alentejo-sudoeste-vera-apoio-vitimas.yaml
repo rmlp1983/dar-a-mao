@@ -1,0 +1,54 @@
+id: alentejo-sudoeste-vera-apoio-vitimas
+name: Gabinete VERA — apoio a vítimas de violência doméstica
+shortDescription: Apoio a vítimas de violência doméstica em Aljustrel, Almodôvar, Castro Verde, Ferreira do Alentejo e Ourique.
+provider:
+  name: Esdime, Crl
+  type: ipss
+  url: https://www.esdime.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '0201'
+  - concelho: '0202'
+  - concelho: '0206'
+  - concelho: '0208'
+  - concelho: '0212'
+channels:
+  - type: phone
+    number: '932950015'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:30
+          closes: 17:30
+  - type: email
+    address: gabinete.vera@esdime.pt
+howToAccess:
+  - Telefona, para marcares um atendimento.
+  - A sede é em Aljustrel. Também atendem em Almodôvar (segunda), Castro Verde (terça), Ourique (quarta) e Ferreira do Alentejo (quinta).
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.esdime.pt/projeto/gabinete-vera
+    title: Esdime — Gabinete VERA
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: Verified 2026-12-16 on the official page. End of funding not found, so check again in January 2027.

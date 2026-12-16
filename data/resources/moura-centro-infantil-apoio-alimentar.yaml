@@ -1,0 +1,42 @@
+id: moura-centro-infantil-apoio-alimentar
+name: Cantina social e cabazes do Centro Infantil de Moura
+shortDescription: Refeições, cabazes de alimentos e cartão social, para famílias em dificuldade, em Moura.
+provider:
+  name: Centro Infantil Nossa Senhora do Carmo
+  type: ipss
+categories:
+  - alimentacao
+topics:
+  - cantinas-sociais
+scope: concelhio
+locations:
+  - concelho: '0210'
+channels:
+  - type: phone
+    number: '285251192'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: geral@centro-infantil.pt
+  - type: presencial
+    address: Largo de Santa Clara, n.º 18, Moura
+    postalCode: 7860-202
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona, para saberes quem tem direito e como pedir.
+  - Também têm uma loja social.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-moura.pt/wp-content/uploads/2026/06/Moura_GuiaRecursosSociais_mai2026-1.pdf
+    title: Município de Moura — Guia de Recursos Sociais (maio de 2026)
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. Contacts from the council guide of May 2026.

@@ -1,0 +1,45 @@
+id: almodovar-acao-social
+name: Gabinete de Ação Social e Psicologia de Almodôvar
+shortDescription: Apoio social e psicológico da Câmara a pessoas e famílias com dificuldades, em Almodôvar.
+provider:
+  name: Câmara Municipal de Almodôvar
+  type: autarquia
+  url: https://cm-almodovar.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0202'
+channels:
+  - type: phone
+    number: '286660600'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-almodovar.pt
+  - type: presencial
+    address: Câmara Municipal, Rua Serpa Pinto, Almodôvar
+    postalCode: 7700-081
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - À terça-feira, das 09:00 às 13:00, podes ir sem marcação.
+  - À segunda e à quinta-feira, das 09:00 às 16:00, o atendimento é com marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-almodovar.pt/gabinete-de-acao-social-e-psicologia-com-novos-horarios-de-atendimento-presencial/
+    title: Município de Almodôvar — Horários do Gabinete de Ação Social e Psicologia
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts.

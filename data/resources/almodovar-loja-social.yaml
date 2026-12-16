@@ -1,0 +1,40 @@
+id: almodovar-loja-social
+name: Loja Social e Banco de Ajudas Técnicas de Almodôvar
+shortDescription: Alimentos, roupa, calçado e produtos de higiene grátis, e empréstimo de equipamento de apoio, em Almodôvar.
+provider:
+  name: Câmara Municipal de Almodôvar
+  type: autarquia
+  url: https://cm-almodovar.pt/
+categories:
+  - alimentacao
+  - familia
+  - saude
+scope: concelhio
+locations:
+  - concelho: '0202'
+channels:
+  - type: phone
+    number: '286660600'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-almodovar.pt
+howToAccess:
+  - A loja fica na Rua do Arco, n.º 7.
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Pede para falar com a ação social.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-almodovar.pt/atividades/acao-social/lojas-social-ajuda-tecnica/
+    title: Município de Almodôvar — Loja Social e Banco de Ajudas Técnicas
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts.

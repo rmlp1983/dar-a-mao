@@ -1,0 +1,39 @@
+id: odemira-gava-apoio-vitimas
+name: Gabinete de Apoio à Vítima de Odemira (GAVA)
+shortDescription: Apoio psicológico, jurídico e social a vítimas de violência doméstica, em Odemira.
+provider:
+  name: TAIPA, Crl
+  type: ipss
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '0211'
+channels:
+  - type: phone
+    number: '924467767'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: gava@taipa-desenvolvimento.pt
+howToAccess:
+  - Telefona, para marcares um atendimento.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-odemira.pt/viver/inovacao-social/cidadania-e-igualdade/igualdade/gabinete-de-apoio-a-vitima
+    title: Município de Odemira — Gabinete de Apoio à Vítima
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: Verified 2026-12-16 on the official page. End of funding not found, so check again in January 2027.
