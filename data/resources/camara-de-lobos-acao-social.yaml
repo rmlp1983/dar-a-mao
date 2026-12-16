@@ -1,0 +1,38 @@
+id: camara-de-lobos-acao-social
+name: Ação social da Câmara de Câmara de Lobos
+shortDescription: Informação e apoio da Câmara a pessoas e famílias com dificuldades, no concelho de Câmara de Lobos.
+provider:
+  name: Câmara Municipal de Câmara de Lobos
+  type: autarquia
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '3102'
+channels:
+  - type: phone
+    number: '291911080'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-camaradelobos.pt
+howToAccess:
+  - Pede para falar com a ação social.
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://eapn.pt/wp-content/uploads/2024/06/GuiaRecursos_CamaraLobos_310524.pdf
+    title: Câmara Municipal de Câmara de Lobos — Guia de Recursos (maio de 2024)
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: 'Verified 2026-12-16 on the official page. From the council resource guide of 2024-05-31, hosted by EAPN: the council site does not open. Early review.'

@@ -1,0 +1,77 @@
+id: funchal-psicologia-habitacao-social
+name: Gabinete de Psicologia da SociohabitaFunchal
+shortDescription: Apoio psicológico para adultos e crianças que vivem em casas sociais da Câmara do Funchal.
+provider:
+  name: SociohabitaFunchal, E.M.
+  type: autarquia
+  url: https://sociohabita.funchal.pt/
+categories:
+  - saude
+topics:
+  - saude-mental
+scope: concelhio
+locations:
+  - concelho: '3103'
+channels:
+  - type: phone
+    number: '291616214'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+  - type: presencial
+    address: Rua 5 de Outubro, n.º 61, Funchal
+    postalCode: 9000-079
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://sociohabita.funchal.pt/inclusao_gabinete_psicologia
+    title: SociohabitaFunchal — Gabinete de Psicologia
+    accessedAt: 2026-12-16
+  - url: https://sociohabita.funchal.pt/contactos
+    title: SociohabitaFunchal — Contactos
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. Postal code from the contacts page, same address.

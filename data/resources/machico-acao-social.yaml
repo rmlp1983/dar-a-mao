@@ -1,0 +1,45 @@
+id: machico-acao-social
+name: Gabinete de Apoio Social de Machico
+shortDescription: Informação e apoio da Câmara a pessoas e famílias com dificuldades, no concelho de Machico.
+provider:
+  name: Câmara Municipal de Machico
+  type: autarquia
+  url: https://cm-machico.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '3104'
+channels:
+  - type: phone
+    number: '910831413'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '291102751'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: gabinete.social@cm-machico.pt
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Fica na Rua Conselheiro José Ribeiro da Cunha, Edifício Galerias da Foz, fração C.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-machico.pt/municipal/machico-atua/social
+    title: Município de Machico — Social
+    accessedAt: 2026-12-16
+  - url: https://cm-machico.pt/municipal/machico-apoia/bens-alimentares
+    title: Município de Machico — Bens alimentares
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. The source gives no postal code.

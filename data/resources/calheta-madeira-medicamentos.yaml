@@ -1,0 +1,43 @@
+id: calheta-madeira-medicamentos
+name: Calheta+Saúde — ajuda para medicamentos e fraldas (Madeira)
+shortDescription: Desconto em medicamentos e fraldas para pessoas com 65 anos ou mais, na Calheta (Madeira).
+provider:
+  name: Câmara Municipal da Calheta
+  type: autarquia
+  url: https://cmcalheta.pt/
+categories:
+  - saude
+  - dinheiro
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '3101'
+channels:
+  - type: phone
+    number: '291820200'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: camara@cmcalheta.pt
+howToAccess:
+  - A Câmara paga 25 por cento, com receita médica.
+  - Tens de viver na Calheta há mais de 2 anos.
+  - Podes pedir o cartão na Câmara ou no centro social da tua freguesia.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cmcalheta.pt/images/documentos/regulamentos/calheta_mais_saude/calheta_mais_saude_requerimento_freguesia_locais_102025.pdf
+    title: Município da Calheta — Cartão Calheta+Saúde, locais de inscrição (outubro de 2025)
+    accessedAt: 2026-12-16
+  - url: https://cmcalheta.pt/pt/social/programas
+    title: Município da Calheta — Projetos e Programas
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. Phone of the social section, from the Calheta+Saúde leaflet.

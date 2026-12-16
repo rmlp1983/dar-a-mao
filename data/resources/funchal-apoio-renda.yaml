@@ -1,0 +1,52 @@
+id: funchal-apoio-renda
+name: Ajuda da Câmara do Funchal para pagar a renda
+shortDescription: Apoio de 120, 145 ou 225 euros por mês para pagar a renda da casa, no concelho do Funchal.
+provider:
+  name: Câmara Municipal do Funchal
+  type: autarquia
+  url: https://www.funchal.pt/
+categories:
+  - habitacao
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '3103'
+channels:
+  - type: phone
+    number: '291211000'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:30
+    label: Número geral da Câmara
+  - type: email
+    address: das@funchal.pt
+  - type: web
+    url: https://cmfonline.funchal.pt/
+    label: CMFonline
+howToAccess:
+  - Faz o pedido na internet, entre os dias 1 e 10 de cada mês.
+  - A renda não pode passar de 1 100 euros. Tens de viver no Funchal há pelo menos um ano.
+  - Há um limite de rendimento.
+  - Se precisares de ajuda com o pedido, telefona.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.funchal.pt/apoios-sociais/habitacao/subsidio-municipal-ao-arrendamento/
+    title: Município do Funchal — Subsídio Municipal ao Arrendamento
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

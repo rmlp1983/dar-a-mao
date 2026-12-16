@@ -1,0 +1,67 @@
+id: funchal-casa-sem-abrigo
+name: CASA Madeira — apoio a pessoas sem-abrigo
+shortDescription: Refeições, roupa, higiene e apoio social para pessoas sem casa ou com dificuldades, no Funchal.
+provider:
+  name: CASA — Centro de Apoio ao Sem Abrigo
+  type: ipss
+  url: https://www.casa-apoioaosemabrigo.org/
+categories:
+  - alimentacao
+  - habitacao
+topics:
+  - sem-abrigo
+  - cantinas-sociais
+audiences:
+  - sem-abrigo
+scope: concelhio
+locations:
+  - concelho: '3103'
+channels:
+  - type: phone
+    number: '910365816'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 10:00
+          closes: 18:00
+  - type: email
+    address: madeira@casa-apoioaosemabrigo.org
+  - type: presencial
+    address: Rua Ribeira João Gomes, Auto Silo do Campo da Barca, piso 6, Funchal
+    postalCode: 9050-563
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 10:00
+          closes: 18:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - 'Dias úteis: pequeno-almoço das 11:00 às 11:30 e almoço das 12:30 às 13:30.'
+  - 'Sábado e domingo: jantar para levar, às 22:30.'
+  - Telefona antes, para saberes onde são servidas as refeições.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.casa-apoioaosemabrigo.org/madeira/
+    title: CASA — Madeira
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

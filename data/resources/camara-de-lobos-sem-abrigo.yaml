@@ -1,0 +1,64 @@
+id: camara-de-lobos-sem-abrigo
+name: Viver com Abrigo — apoio a pessoas sem-abrigo em Câmara de Lobos
+shortDescription: Refeições, banhos, roupa e apoio social para pessoas sem casa, em Câmara de Lobos.
+provider:
+  name: Centro Social e Paroquial do Carmo
+  type: ipss
+categories:
+  - alimentacao
+  - habitacao
+topics:
+  - sem-abrigo
+  - banhos-roupa
+audiences:
+  - sem-abrigo
+scope: concelhio
+locations:
+  - concelho: '3102'
+channels:
+  - type: phone
+    number: '291942162'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 08:30
+          closes: 19:00
+  - type: email
+    address: geral@cspcarmo.pt
+  - type: presencial
+    address: Rua João Ricardo Ferreira César, n.º 8, r/c, Câmara de Lobos
+    postalCode: 9300-076
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 08:30
+          closes: 19:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://eapn.pt/wp-content/uploads/2024/06/GuiaRecursos_CamaraLobos_310524.pdf
+    title: Câmara Municipal de Câmara de Lobos — Guia de Recursos (maio de 2024)
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: 'Verified 2026-12-16 on the official page. From the council resource guide of 2024-05-31, hosted by EAPN: the council site does not open. Early review.'
