@@ -17,7 +17,7 @@ Em cada página, confirma:
 - O título da página é lido logo ao abrir ("Guia Útil — …").
 - A ligação "Saltar para o conteúdo" é a primeira e funciona.
 - Os botões de emergência são lidos como "Ligar 112" e "Ligar 144" e abrem a chamada.
-- O botão "Sair já" é lido, e `Esc` duas vezes sai do site (só com teclado).
+- O botão "Sair rápido" é lido, e `Esc` duas vezes sai do site (só com teclado).
 - A lista de títulos faz sentido sozinha: um `h1`, depois `h2` por secção.
 - Os resultados anunciam quantos serviços foram encontrados, sem ser preciso procurar.
 - Nas páginas em inglês, os nomes e moradas dos serviços são lidos com pronúncia portuguesa.
