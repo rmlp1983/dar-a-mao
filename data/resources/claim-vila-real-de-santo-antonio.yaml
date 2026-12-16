@@ -12,15 +12,24 @@ scope: concelhio
 locations:
   - concelho: '0816'
 channels:
+  - type: phone
+    number: '281510000'
+    free: false
+    hours: desconhecido
   - type: email
     address: claim.vrsa@cm-vrsa.pt
   - type: presencial
     address: Rua Dr. Francisco Sá Carneiro, Edifício Lutgarda Guimarães de Caires
     postalCode: 8900-307
-    hours: desconhecido
+    hours:
+      periods:
+        - days:
+            - we
+          opens: 09:00
+          closes: 13:00
     requiresAppointment: desconhecido
 howToAccess:
-  - Escreve por email antes de ir, para saber o horário e se precisas de marcação.
+  - Telefona antes de ir, para saberes se precisas de marcação.
 cost: desconhecido
 emergency: false
 available24h: false
@@ -28,10 +37,13 @@ sources:
   - url: https://aima.gov.pt/pt/claim
     title: AIMA — Centros Locais de Apoio à Integração de Migrantes (CLAIM)
     accessedAt: 2026-12-14
+  - url: https://www.cm-vrsa.pt/pt/menu/1494/claim-vrsa.aspx
+    title: Município de Vila Real de Santo António — CLAIM
+    accessedAt: 2026-12-16
 verification:
   status: verificado
   verifiedAt: 2026-12-14
   verifiedBy: rmlp
   method: site-oficial
   nextReviewBy: 2027-06-14
-notes: Generated 2026-12-14 from the AIMA CLAIM list (name, address, postal code, email exactly as listed). Municipality from the postal locality "Vila Real de Santo António". No phone or hours on the list.
+notes: Generated 2026-12-14 from the AIMA CLAIM list (name, address, postal code, email exactly as listed). Municipality from the postal locality "Vila Real de Santo António". Phone from the council page, read 2026-12-16.

@@ -1,0 +1,41 @@
+id: olhao-apoio-renda
+name: Ajuda da Câmara de Olhão para pagar a renda
+shortDescription: Apoio todos os meses, durante um ano, para pagar a renda da casa, no concelho de Olhão.
+provider:
+  name: Câmara Municipal de Olhão
+  type: autarquia
+  url: https://cm-olhao.pt/
+categories:
+  - habitacao
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '0810'
+channels:
+  - type: phone
+    number: '289700100'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: servicossociais@cm-olhao.pt
+howToAccess:
+  - Pode ser renovado até três anos.
+  - Pergunta se as candidaturas estão abertas.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://coesaosocial.cm-olhao.pt/menu/1694/programa-de-apoio-ao-arrendamento
+    title: Município de Olhão — Programa de Apoio ao Arrendamento
+    accessedAt: 2026-12-16
+  - url: https://coesaosocial.cm-olhao.pt/menu/1844/contactos
+    title: Município de Olhão — Coesão Social, Contactos
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. The contacts are those of the council social service.

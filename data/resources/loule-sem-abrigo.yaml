@@ -1,0 +1,41 @@
+id: loule-sem-abrigo
+name: Apoio a pessoas em situação de sem-abrigo em Loulé
+shortDescription: Refeições, banhos e apoio social para pessoas sem casa, no concelho de Loulé.
+provider:
+  name: Câmara Municipal de Loulé
+  type: autarquia
+  url: https://www.cm-loule.pt/
+categories:
+  - habitacao
+  - alimentacao
+scope: concelhio
+locations:
+  - concelho: '0808'
+channels:
+  - type: phone
+    number: '289400882'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '924235944'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: npisa@cm-loule.pt
+howToAccess:
+  - Telefona ou escreve, para pedires ajuda ou para avisares de alguém que está na rua.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-loule.pt/pt/menu/2633/npisa.aspx
+    title: Município de Loulé — NPISA
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

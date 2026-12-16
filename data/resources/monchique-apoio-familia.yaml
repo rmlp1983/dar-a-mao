@@ -1,0 +1,43 @@
+id: monchique-apoio-familia
+name: Centro de Apoio à Família e à Comunidade de Monchique
+shortDescription: Apoio psicológico e social, roupa, calçado e brinquedos para famílias, em Monchique.
+provider:
+  name: Associação Vicentina
+  type: ipss
+categories:
+  - familia
+scope: concelhio
+locations:
+  - concelho: '0809'
+channels:
+  - type: phone
+    number: '282911711'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '967452986'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: cafcmonchique@vicentina.org
+  - type: presencial
+    address: Urbanização de São Roque, lote 7, r/c, Monchique
+    postalCode: 8550-387
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-monchique.pt/pt/menu/257/centro-de-apoio-a-familia-e-a-comunidade.aspx
+    title: Município de Monchique — Centro de Apoio à Família e à Comunidade
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

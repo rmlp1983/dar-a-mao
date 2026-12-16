@@ -1,0 +1,37 @@
+id: lagoa-faro-demencia
+name: Gabinete de Apoio à Demência de Lagoa
+shortDescription: Apoio a pessoas com demência, às famílias e a quem cuida, em Lagoa (Algarve).
+provider:
+  name: Câmara Municipal de Lagoa
+  type: autarquia
+  url: https://www.cm-lagoa.pt/
+categories:
+  - saude
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '0806'
+channels:
+  - type: phone
+    number: '282380429'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: lagoasocial@cm-lagoa.pt
+howToAccess:
+  - Marca antes de ir, por telefone ou por email.
+  - O atendimento é à quinta-feira, com a Alzheimer Portugal.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-lagoa.pt/viver/acao-social-saude-e-educacao/acao-social/parcerias/saude-e-bem-estar/saude-mental/gad-gabinete-de-apoio-a-demencia
+    title: Município de Lagoa — Gabinete de Apoio à Demência
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

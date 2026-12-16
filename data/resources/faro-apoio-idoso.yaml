@@ -1,0 +1,60 @@
+id: faro-apoio-idoso
+name: Gabinete de Apoio ao Idoso de Faro
+shortDescription: Ajuda a pessoas idosas em risco, que vivem sozinhas e sem apoio, no concelho de Faro.
+provider:
+  name: Câmara Municipal de Faro
+  type: autarquia
+  url: https://www.cm-faro.pt/
+categories:
+  - idosos
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '0805'
+channels:
+  - type: phone
+    number: '289870869'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 16:00
+  - type: email
+    address: promocaocoesaosocial@cm-faro.pt
+  - type: presencial
+    address: Praça José Afonso, n.º 1, Faro
+    postalCode: 8000-173
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 16:00
+    requiresAppointment: true
+howToAccess:
+  - Marca antes de ir, por telefone ou por email.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-faro.pt/pt/69172/gabinete-de-apoio-ao-idoso.aspx
+    title: Município de Faro — Gabinete de Apoio ao Idoso
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

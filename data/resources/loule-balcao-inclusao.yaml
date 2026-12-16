@@ -1,0 +1,38 @@
+id: loule-balcao-inclusao
+name: Balcão da Inclusão de Loulé
+shortDescription: Informação sobre direitos, apoios e serviços para pessoas com deficiência e famílias, em Loulé.
+provider:
+  name: Câmara Municipal de Loulé
+  type: autarquia
+  url: https://www.cm-loule.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '0808'
+channels:
+  - type: phone
+    number: '289400882'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: balcaodainclusao@cm-loule.pt
+howToAccess:
+  - Marca antes de ir, por telefone ou por email.
+  - O atendimento pode ser em vários locais do concelho.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-loule.pt/pt/menu/3910/balcao-da-inclusao.aspx
+    title: Município de Loulé — Balcão da Inclusão
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

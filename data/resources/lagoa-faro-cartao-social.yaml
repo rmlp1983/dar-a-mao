@@ -1,0 +1,46 @@
+id: lagoa-faro-cartao-social
+name: Cartão Lagoa Social
+shortDescription: Descontos e teleassistência, para pessoas idosas, com deficiência ou famílias com poucos rendimentos, em Lagoa.
+provider:
+  name: Câmara Municipal de Lagoa
+  type: autarquia
+  url: https://www.cm-lagoa.pt/
+categories:
+  - dinheiro
+  - idosos
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '0806'
+channels:
+  - type: phone
+    number: '282380429'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '800272475'
+    free: true
+    hours: desconhecido
+  - type: email
+    address: lagoasocial@cm-lagoa.pt
+howToAccess:
+  - Pede para falar com a ação social.
+  - Tens de viver no concelho há pelo menos três anos.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-lagoa.pt/viver/acao-social-saude-e-educacao/acao-social/programas-de-apoio-social
+    title: Município de Lagoa — Programas de Apoio Social
+    accessedAt: 2026-12-16
+  - url: https://www.cm-lagoa.pt/municipio/contactos
+    title: Município de Lagoa — Contactos
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. The contacts are those of the council social service.

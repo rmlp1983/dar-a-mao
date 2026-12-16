@@ -1,0 +1,77 @@
+id: albufeira-saas
+name: Atendimento social de Albufeira (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Albufeira.
+provider:
+  name: Câmara Municipal de Albufeira
+  type: autarquia
+  url: https://www.cm-albufeira.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0801'
+channels:
+  - type: phone
+    number: '289246996'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+  - type: email
+    address: saas@cm-albufeira.pt
+  - type: presencial
+    address: Rua do MFA, n.º 82, Albufeira
+    postalCode: 8200-091
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-albufeira.pt/acao-social
+    title: Município de Albufeira — Ação Social
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

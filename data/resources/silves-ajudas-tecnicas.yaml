@@ -1,0 +1,56 @@
+id: silves-ajudas-tecnicas
+name: Ajudas técnicas em Silves (BLAT)
+shortDescription: Empréstimo de equipamentos para quem tem dificuldade em andar, enquanto espera pelo apoio do Estado, em Silves.
+provider:
+  name: Câmara Municipal de Silves
+  type: autarquia
+  url: https://www.cm-silves.pt/
+categories:
+  - deficiencia
+  - saude
+scope: concelhio
+locations:
+  - concelho: '0813'
+channels:
+  - type: phone
+    number: '282440800'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: phone
+    number: '282440831'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: sasocial@cm-silves.pt
+  - type: presencial
+    address: Rua João de Deus, n.º 19, Silves
+    postalCode: 8300-161
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Pede para falar com a ação social.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-silves.pt/pt/771/blat-banco-local-de-ajudas-tecnicas.aspx
+    title: Município de Silves — Banco Local de Ajudas Técnicas
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

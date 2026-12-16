@@ -1,0 +1,53 @@
+id: faro-refeitorio-misericordia
+name: Refeitório Social da Misericórdia de Faro
+shortDescription: Uma refeição quente por dia, para pessoas sem casa ou com muitas dificuldades, em Faro.
+provider:
+  name: Santa Casa da Misericórdia de Faro
+  type: ipss
+categories:
+  - alimentacao
+scope: concelhio
+locations:
+  - concelho: '0805'
+channels:
+  - type: phone
+    number: '289805992'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '965390988'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: santacasafaro@mail.telepac.pt
+  - type: presencial
+    address: Rua João Dias, n.º 6, Faro
+    postalCode: 8000-369
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 13:30
+          closes: 14:30
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir. Se te pedirem um encaminhamento, liga à ação social da Câmara (289 870 869).
+  - Fecha aos feriados.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-faro.pt/pt/69180/resposta-integrada-de-vestuario-e-alimentacao--riva.aspx
+    title: Município de Faro — Rede de Apoio Alimentar e de Vestuário (RIVA)
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

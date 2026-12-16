@@ -1,0 +1,41 @@
+id: loule-apoio-familia
+name: Serviço de Apoio à Família de Loulé
+shortDescription: Psicologia, aconselhamento a pais e terapia da fala para crianças, no concelho de Loulé.
+provider:
+  name: Câmara Municipal de Loulé
+  type: autarquia
+  url: https://www.cm-loule.pt/
+categories:
+  - familia
+  - saude
+scope: concelhio
+locations:
+  - concelho: '0808'
+channels:
+  - type: phone
+    number: '289400882'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: acao.social@cm-loule.pt
+  - type: presencial
+    address: Rua José da Costa Guerreiro, Edifício Via Parque, Bloco C, Loulé
+    postalCode: 8100-542
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-loule.pt/pt/menu/314/servico-de-apoio-a-familia.aspx
+    title: Município de Loulé — Serviço de Apoio à Família
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

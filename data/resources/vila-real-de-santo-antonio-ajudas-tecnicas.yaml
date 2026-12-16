@@ -1,0 +1,51 @@
+id: vila-real-de-santo-antonio-ajudas-tecnicas
+name: Cadeiras de rodas e canadianas em Vila Real de Santo António
+shortDescription: Empréstimo de cadeiras de rodas, canadianas e outros equipamentos, em Vila Real de Santo António.
+provider:
+  name: Câmara Municipal de Vila Real de Santo António
+  type: autarquia
+  url: https://www.cm-vrsa.pt/
+categories:
+  - deficiencia
+  - saude
+scope: concelhio
+locations:
+  - concelho: '0816'
+channels:
+  - type: phone
+    number: '281510000'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-vrsa.pt
+howToAccess:
+  - Pede para falar com a Divisão de Saúde e Intervenção Social.
+  - É para famílias com dificuldades financeiras. Pode haver lista de espera.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-vrsa.pt/pt/menu/258/apoio-a-deficiencia-e-incapacidade.aspx
+    title: Município de Vila Real de Santo António — Apoio à Deficiência
+    accessedAt: 2026-12-16
+  - url: https://www.cm-vrsa.pt/pt/menu/1141/contactos.aspx
+    title: Município de Vila Real de Santo António — Contactos
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts.

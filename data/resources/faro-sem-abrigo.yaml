@@ -1,0 +1,63 @@
+id: faro-sem-abrigo
+name: Apoio a pessoas em situação de sem-abrigo em Faro
+shortDescription: Atendimento e acompanhamento a pessoas sem casa, no concelho de Faro. Qualquer pessoa pode avisar.
+provider:
+  name: Câmara Municipal de Faro
+  type: autarquia
+  url: https://www.cm-faro.pt/
+categories:
+  - habitacao
+  - alimentacao
+scope: concelhio
+locations:
+  - concelho: '0805'
+channels:
+  - type: phone
+    number: '289870869'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 16:00
+  - type: email
+    address: promocaocoesaosocial@cm-faro.pt
+  - type: presencial
+    address: Praça José Afonso, n.º 1, Faro
+    postalCode: 8000-173
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 16:00
+    requiresAppointment: true
+howToAccess:
+  - Telefona ou escreve, para pedires ajuda ou para avisares de alguém que está na rua.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-faro.pt/pt/69175/nucleo-de-planeamento-e-intervencao-sem-abrigo-de-faro--npisa.aspx
+    title: Município de Faro — NPISA
+    accessedAt: 2026-12-16
+  - url: https://www.cm-faro.pt/pt/menu/1877/atendimento-social-descentralizado.aspx
+    title: Município de Faro — Atendimento social descentralizado
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

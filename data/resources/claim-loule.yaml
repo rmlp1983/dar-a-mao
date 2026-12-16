@@ -12,15 +12,20 @@ scope: concelhio
 locations:
   - concelho: '0808'
 channels:
+  - type: phone
+    number: '289400882'
+    free: false
+    hours: desconhecido
   - type: email
     address: acao.social@cm-loule.pt
   - type: presencial
-    address: Praceta Comodoro Rivadavia, 5
-    postalCode: 8100-596
+    address: Rua José da Costa Guerreiro, Edifício Via Parque, Bloco C
+    postalCode: 8100-542
     hours: desconhecido
     requiresAppointment: desconhecido
 howToAccess:
-  - Escreve por email antes de ir, para saber o horário e se precisas de marcação.
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Também atendem em Almancil (289 400 887) e em Quarteira (289 400 862).
 cost: desconhecido
 emergency: false
 available24h: false
@@ -28,10 +33,13 @@ sources:
   - url: https://aima.gov.pt/pt/claim
     title: AIMA — Centros Locais de Apoio à Integração de Migrantes (CLAIM)
     accessedAt: 2026-12-14
+  - url: https://www.cm-loule.pt/pt/menu/1904/portal-loule-migrante.aspx
+    title: Município de Loulé — CLAIM
+    accessedAt: 2026-12-16
 verification:
   status: verificado
   verifiedAt: 2026-12-14
   verifiedBy: rmlp
   method: site-oficial
   nextReviewBy: 2027-06-14
-notes: Generated 2026-12-14 from the AIMA CLAIM list (name, address, postal code, email exactly as listed). Municipality from the postal locality "Loulé". No phone or hours on the list.
+notes: Generated 2026-12-14 from the AIMA CLAIM list (name, address, postal code, email exactly as listed). Municipality from the postal locality "Loulé". Phone from the council page, read 2026-12-16. Address changed to the one on the council page.

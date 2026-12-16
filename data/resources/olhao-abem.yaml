@@ -1,0 +1,41 @@
+id: olhao-abem
+name: Programa abem — medicamentos em Olhão
+shortDescription: Ajuda a pagar os medicamentos com receita, para pessoas com poucos rendimentos, em Olhão.
+provider:
+  name: Câmara Municipal de Olhão
+  type: autarquia
+  url: https://cm-olhao.pt/
+categories:
+  - saude
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '0810'
+channels:
+  - type: phone
+    number: '289700100'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '967103877'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: saasolhao@cm-olhao.pt
+howToAccess:
+  - O pedido é feito num impresso, no atendimento social ou no Balcão Único.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://coesaosocial.cm-olhao.pt/menu/1831/programa-abem-rede-solidaria-do-medicamento
+    title: Município de Olhão — Programa abem
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

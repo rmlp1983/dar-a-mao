@@ -1,0 +1,52 @@
+id: vila-real-de-santo-antonio-acao-social
+name: Ação social da Câmara de Vila Real de Santo António
+shortDescription: Informação e apoio da Câmara a pessoas e famílias com dificuldades, no concelho de Vila Real de Santo António.
+provider:
+  name: Câmara Municipal de Vila Real de Santo António
+  type: autarquia
+  url: https://www.cm-vrsa.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0816'
+channels:
+  - type: phone
+    number: '281510000'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-vrsa.pt
+howToAccess:
+  - Pede para falar com a Divisão de Saúde e Intervenção Social.
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-vrsa.pt/pt/menu/1259/competencias.aspx
+    title: Município de Vila Real de Santo António — Intervenção Social
+    accessedAt: 2026-12-16
+  - url: https://www.cm-vrsa.pt/pt/menu/1141/contactos.aspx
+    title: Município de Vila Real de Santo António — Contactos
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts.

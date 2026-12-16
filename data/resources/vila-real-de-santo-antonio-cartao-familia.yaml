@@ -1,0 +1,51 @@
+id: vila-real-de-santo-antonio-cartao-familia
+name: Cartão VRSA Família
+shortDescription: Ajuda para água, medicamentos e fraldas, para famílias com poucos rendimentos, em Vila Real de Santo António.
+provider:
+  name: Câmara Municipal de Vila Real de Santo António
+  type: autarquia
+  url: https://www.cm-vrsa.pt/
+categories:
+  - dinheiro
+  - saude
+  - familia
+scope: concelhio
+locations:
+  - concelho: '0816'
+channels:
+  - type: phone
+    number: '281510000'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-vrsa.pt
+howToAccess:
+  - Pede para falar com a Divisão de Saúde e Intervenção Social.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-vrsa.pt/pt/menu/1254/cartao-vrsa-familia.aspx
+    title: Município de Vila Real de Santo António — Cartão VRSA Família
+    accessedAt: 2026-12-16
+  - url: https://www.cm-vrsa.pt/pt/menu/1141/contactos.aspx
+    title: Município de Vila Real de Santo António — Contactos
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts.

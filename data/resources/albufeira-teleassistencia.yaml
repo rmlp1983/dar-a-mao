@@ -1,0 +1,51 @@
+id: albufeira-teleassistencia
+name: Teleassistência de Albufeira
+shortDescription: Aparelho para pedir ajuda a partir de casa, a qualquer hora, no concelho de Albufeira.
+provider:
+  name: Câmara Municipal de Albufeira
+  type: autarquia
+  url: https://www.cm-albufeira.pt/
+categories:
+  - idosos
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '0801'
+channels:
+  - type: phone
+    number: '289598881'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '289599509'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '289598867'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: clube.avo@cm-albufeira.pt
+  - type: presencial
+    address: Quinta da Palmeira, Rua da Oliveira, lote 57, Albufeira
+    postalCode: 8200-169
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-albufeira.pt/teleassistencia
+    title: Município de Albufeira — Teleassistência
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

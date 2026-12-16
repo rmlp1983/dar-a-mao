@@ -1,0 +1,64 @@
+id: albufeira-balcao-inclusao
+name: Balcão da Inclusão de Albufeira
+shortDescription: Informação sobre direitos, apoios e serviços para pessoas com deficiência e famílias, em Albufeira.
+provider:
+  name: Câmara Municipal de Albufeira
+  type: autarquia
+  url: https://www.cm-albufeira.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '0801'
+channels:
+  - type: phone
+    number: '289599509'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 16:00
+  - type: phone
+    number: '289598867'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 16:00
+  - type: email
+    address: espaco.integrar@cm-albufeira.pt
+  - type: presencial
+    address: Rua da Oliveira, lote 12, r/c, Albufeira
+    postalCode: 8200-164
+    hours: desconhecido
+    requiresAppointment: true
+howToAccess:
+  - Marca antes de ir, por telefone ou por email.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-albufeira.pt/balcao-da-inclusao
+    title: Município de Albufeira — Balcão da Inclusão
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

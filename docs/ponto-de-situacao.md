@@ -32,6 +32,7 @@ Para retomar o trabalho no dia seguinte. Atualizar este ficheiro no fim de cada 
 | Distrito de Portalegre        |         36 | sites das 15 câmaras; APAV; Cáritas de Portalegre; guias do Município de Marvão e do Ministério Público                 |
 | Distrito de Évora             |         45 | sites das 14 câmaras; Cáritas de Évora; Habévora; guia de recursos de Vila Viçosa                                       |
 | Distrito de Beja              |         51 | sites de 12 das 14 câmaras; Esdime (Gabinete VERA); guia de recursos de Moura (maio de 2026); mais 1 CLAIM com telefone |
+| Distrito de Faro              |         72 | sites de 13 das 16 câmaras; APAV; GATO; GRATO; mais 7 CLAIM com telefone                                                |
 | Serviços de emprego (IEFP)    |         82 | iefp.pt, uma página por serviço                                                                                         |
 | GIP (continente)              |        300 | listas do IEFP, uma por região; com os 31 anteriores são os 331 das listas                                              |
 
@@ -241,15 +242,36 @@ primeira utilização). Ver ADR 003, secção "Cartões locais num ficheiro à p
     - Cuba: as candidaturas ao Cartão Social de 2026 acabaram a 4 de dezembro. Rever quando reabrirem.
     - Radar Social e CLDS (vários concelhos): ficaram de fora, por serem projetos temporários.
     - CLAIM de Beja, Odemira e Serpa: continuam só com email e morada.
-19. **Depois, distrito a distrito**, nas páginas de cada câmara, como na Área Metropolitana do Porto:
+19. **Distrito de Faro: feito**, com falhas conhecidas:
+    - Castro Marim, São Brás de Alportel e Tavira: a 16/12/2026, os sites das câmaras mostram uma página
+      de intrusos (ver "Sites comprometidos"). Nada foi recolhido deles. Só têm o apoio a vítimas da
+      APAV; falta a ação social: **voltar a tentar**.
+    - Alcoutim, Aljezur e Vila Real de Santo António: a ação social só tem o contacto geral da câmara.
+      As páginas de Aljezur são de 2019 e 2020. Vila do Bispo tem email próprio, mas o telefone é o geral.
+    - APAV: os dias vêm da lista oficial. Nos sete concelhos sem telefone próprio, o telefone e o email
+      são os da APAV Algarve, que estão na página da Câmara de Olhão.
+    - GAVA (Lagos, Aljezur, Monchique e Vila do Bispo): falta saber os dias em cada concelho e até
+      quando há financiamento: **confirmar em janeiro de 2027**.
+    - CLAIM de Lagoa e Espaços Cidadão de Ferragudo e Porches: estavam em Lagoa dos Açores; passaram
+      para Lagoa do Algarve.
+    - CLAIM de Loulé: a morada da lista da AIMA é diferente da que está no site da câmara; ficou a da
+      câmara. CLAIM de Portimão: continua só com email e morada.
+    - Portimão: os centros comunitários só têm telefone, sem dizer o que fazem; ficaram de fora.
+    - Lagoa: o apoio da DECO (2015) não tem data recente e ficou de fora. O aviso de pessoas sem-abrigo
+      é só por formulário.
+    - Refood: as páginas de Faro e Almancil dão erro e as outras não mostram o email; ficaram de fora.
+      Faltam também os contactos do MAPS e da Cáritas do Algarve (sites não abrem).
+    - Banco Alimentar do Algarve: entrega às instituições, não diretamente às pessoas; ficou de fora.
+    - Radar Social e CLDS (vários concelhos): ficaram de fora, por serem projetos temporários.
+20. **Depois, distrito a distrito**, nas páginas de cada câmara, como na Área Metropolitana do Porto:
     ação social/SAAS, CPCJ, GIP, apoio alimentar. Os ficheiros em `data/_a-recolher/` são modelos
     do que procurar em cada concelho.
-20. **Depois de 31/12/2026**: pôr o guia do RSI como `desatualizado`; rever as tarifas sociais da
+21. **Depois de 31/12/2026**: pôr o guia do RSI como `desatualizado`; rever as tarifas sociais da
     água e o aviso do subsídio social de desemprego.
-21. **15/01/2027**: rever o guia da PSU (página do serviço, canal de pedido, documentos).
-22. **15/03/2027**: rever todos os GIP. As autorizações atuais acabam até 30/06/2027 e o IEFP está a
+22. **15/01/2027**: rever o guia da PSU (página do serviço, canal de pedido, documentos).
+23. **15/03/2027**: rever todos os GIP. As autorizações atuais acabam até 30/06/2027 e o IEFP está a
     escolher uma nova rede (candidaturas de 19/11 a 18/12/2026). Moradas e contactos podem mudar.
-23. **Só quando o dono do projeto disser**: deploy na Vercel, registo de dar-a-mao.pt, testes manuais
+24. **Só quando o dono do projeto disser**: deploy na Vercel, registo de dar-a-mao.pt, testes manuais
     com leitores de ecrã e pessoas reais (`docs/deploy-vercel.md`, `docs/testes-manuais.md`).
 
 ## Sites comprometidos (visto a 16/12/2026)
@@ -259,7 +281,7 @@ página de intrusos. Têm em comum os servidores de nomes `host-redirect.com`. H
 no `main` com ligações, fontes ou emails nestes domínios. Os registos não foram alterados.
 
 - Domínios: aaum.pt, adrat.pt, caritas.pt, caritasbraganca.pt, caritasportalegre.pt, caritasvilareal.pt,
-  cm-cartaxo.pt, cm-felgueiras.pt, cm-fronteira.pt, cm-lousada.pt, cm-marvao.pt, cm-moncorvo.pt,
+  cm-cartaxo.pt, cm-castromarim.pt, cm-felgueiras.pt, cm-fronteira.pt, cm-lousada.pt, cm-marvao.pt, cm-moncorvo.pt,
   cm-ourique.pt, cm-penamacor.pt, cm-sbras.pt, cm-tavira.pt, cm-vagos.pt, cmpr.pt, fbb.pt,
   fundacaocidadedelisboa.pt, moncao.pt, mun-aljustrel.pt, uf-gvj.pt, ufopac.pt.
 - **Não publicar o site (deploy) enquanto isto não estiver resolvido** ou enquanto as ligações e os
@@ -268,9 +290,9 @@ no `main` com ligações, fontes ou emails nestes domínios. Os registos não fo
 
 ## A vigiar: tamanho dos ficheiros
 
-- `/d/cartoes-locais.json` tem 260,8 KB comprimidos a 16/12 (3 152 recursos). O limite é 300 KB e é
-  verificado no CI. Ver ADR 003. Faltam Faro, Madeira e Açores: ver o valor a cada distrito.
-- O pré-cache está em 229,3 KB de 250 KB. Cresce com as listas de concelhos das páginas de cada
+- `/d/cartoes-locais.json` tem 270,9 KB comprimidos a 16/12 (3 224 recursos). O limite é 300 KB e é
+  verificado no CI. Ver ADR 003. Faltam a Madeira e os Açores: ver o valor a cada distrito.
+- O pré-cache está em 229,9 KB de 250 KB. Cresce com as listas de concelhos das páginas de cada
   necessidade e para quando todos os concelhos estiverem listados.
 
 ## Como repetir a recolha

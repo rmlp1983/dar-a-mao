@@ -1,0 +1,49 @@
+id: faro-gato-dependencias
+name: GATO — apoio a pessoas com dependências, em Faro
+shortDescription: Apoio psicológico e social a pessoas com problemas de droga e às famílias, em Faro.
+provider:
+  name: GATO — Grupo de Ajuda a Toxicodependentes
+  type: ipss
+  url: https://www.gato.org.pt/
+categories:
+  - saude
+scope: concelhio
+locations:
+  - concelho: '0805'
+channels:
+  - type: phone
+    number: '967151814'
+    free: false
+    hours: desconhecido
+    label: Gabinete de Apoio Psicossocial
+  - type: phone
+    number: '289878142'
+    free: false
+    hours: desconhecido
+    label: Informações
+  - type: email
+    address: gato.gap@gmail.com
+  - type: presencial
+    address: Rua Madre Teresa de Calcutá, lote 66, Faro
+    postalCode: 8000-536
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.gato.org.pt/?page_id=191
+    title: GATO — Contactos
+    accessedAt: 2026-12-16
+  - url: https://www.gato.org.pt/?portfolio=gabinete-de-consulta
+    title: GATO — Gabinete de Consulta
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

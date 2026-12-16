@@ -1,0 +1,60 @@
+id: faro-balcao-inclusao
+name: Balcão da Inclusão de Faro
+shortDescription: Informação sobre direitos, apoios e serviços para pessoas com deficiência e famílias, em Faro.
+provider:
+  name: Câmara Municipal de Faro
+  type: autarquia
+  url: https://www.cm-faro.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '0805'
+channels:
+  - type: phone
+    number: '289870869'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 16:00
+  - type: email
+    address: dis@cm-faro.pt
+  - type: presencial
+    address: Praça José Afonso, n.º 1, Faro
+    postalCode: 8000-173
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 16:00
+    requiresAppointment: true
+howToAccess:
+  - Marca antes de ir, por telefone ou por email.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-faro.pt/pt/69183/pessoas-com-deficiencia.aspx
+    title: Município de Faro — Pessoas com deficiência
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

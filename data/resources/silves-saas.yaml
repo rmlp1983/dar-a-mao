@@ -1,0 +1,64 @@
+id: silves-saas
+name: Atendimento social de Silves (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Silves.
+provider:
+  name: Câmara Municipal de Silves
+  type: autarquia
+  url: https://www.cm-silves.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0813'
+channels:
+  - type: phone
+    number: '282440800'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: phone
+    number: '282440831'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: sasocial@cm-silves.pt
+  - type: phone
+    number: '914423191'
+    free: false
+    hours: desconhecido
+  - type: presencial
+    address: Rua João de Deus, n.º 19, Silves
+    postalCode: 8300-161
+    hours:
+      periods:
+        - days:
+            - mo
+            - we
+          opens: 09:30
+          closes: 16:00
+    requiresAppointment: true
+howToAccess:
+  - Marca antes de ir, por telefone ou por email.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-silves.pt/pt/20732/servico-de-atendimento-e-acompanhamento-social-saas.aspx
+    title: Município de Silves — SAAS
+    accessedAt: 2026-12-16
+  - url: https://www.cm-silves.pt/pt/menu/69/acao-social.aspx
+    title: Município de Silves — Ação Social
+    accessedAt: 2026-12-16
+  - url: https://www.cm-silves.pt/pt/771/blat-banco-local-de-ajudas-tecnicas.aspx
+    title: Município de Silves — Banco Local de Ajudas Técnicas
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

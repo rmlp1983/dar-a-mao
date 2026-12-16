@@ -1,0 +1,76 @@
+id: albufeira-apoio-renda
+name: Ajuda da Câmara de Albufeira para pagar a renda
+shortDescription: Subsídio para ajudar a pagar a renda da casa, no concelho de Albufeira.
+provider:
+  name: Câmara Municipal de Albufeira
+  type: autarquia
+  url: https://www.cm-albufeira.pt/
+categories:
+  - habitacao
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '0801'
+channels:
+  - type: phone
+    number: '289246996'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+  - type: email
+    address: habitacao@cm-albufeira.pt
+  - type: presencial
+    address: Rua do MFA, n.º 82, Albufeira
+    postalCode: 8200-091
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+    requiresAppointment: true
+howToAccess:
+  - Marca antes de ir, por telefone ou por email.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-albufeira.pt/habitacao
+    title: Município de Albufeira — Habitação
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.
