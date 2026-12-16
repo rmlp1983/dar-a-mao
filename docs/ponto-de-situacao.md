@@ -312,8 +312,9 @@ lançamento. As notas "voltar a tentar" ficam só como registo.
 23. **15/01/2027**: rever o guia da PSU (página do serviço, canal de pedido, documentos).
 24. **15/03/2027**: rever todos os GIP. As autorizações atuais acabam até 30/06/2027 e o IEFP está a
     escolher uma nova rede (candidaturas de 19/11 a 18/12/2026). Moradas e contactos podem mudar.
-25. **Só quando o dono do projeto disser**: deploy na Vercel, registo de dar-a-mao.pt, testes manuais
-    com leitores de ecrã e pessoas reais (`docs/deploy-vercel.md`, `docs/testes-manuais.md`).
+25. **Site publicado a 16/12/2026** em https://dar-a-mao.pt (Vercel; domínio na Amen; `www` redireciona).
+    Cada merge na `main` fica logo publicado. Falta, antes de divulgar: testes manuais com leitores de
+    ecrã e pessoas reais (`docs/testes-manuais.md`).
 
 ## Sites sem confiança (decidido a 16/12/2026)
 
