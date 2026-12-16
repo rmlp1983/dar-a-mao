@@ -1,0 +1,35 @@
+id: moura-apoio-psicologico
+name: Apoio psicológico da Câmara de Moura
+shortDescription: Apoio psicológico e apoio no luto, no concelho de Moura.
+provider:
+  name: Câmara Municipal de Moura
+  type: autarquia
+  url: https://www.cm-moura.pt/
+categories:
+  - saude
+scope: concelhio
+locations:
+  - concelho: '0210'
+channels:
+  - type: phone
+    number: '285250485'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: psicologia@cm-moura.pt
+howToAccess:
+  - Telefona, para marcares.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-moura.pt/wp-content/uploads/2026/06/Moura_GuiaRecursosSociais_mai2026-1.pdf
+    title: Município de Moura — Guia de Recursos Sociais (maio de 2026)
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. Contacts from the council guide of May 2026.

@@ -1,0 +1,39 @@
+id: mertola-cartao-social
+name: Cartão Social de Mértola
+shortDescription: Descontos na água, em transportes, em taxas e nas despesas de saúde, para quem tem poucos rendimentos, em Mértola.
+provider:
+  name: Câmara Municipal de Mértola
+  type: autarquia
+  url: https://www.cm-mertola.pt/
+categories:
+  - dinheiro
+  - saude
+scope: concelhio
+locations:
+  - concelho: '0209'
+channels:
+  - type: phone
+    number: '286610100'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-mertola.pt
+howToAccess:
+  - Pede para falar com a ação social.
+  - Tens de viver no concelho há pelo menos 1 ano.
+  - Há um limite de rendimento.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-mertola.pt/viver/acao-social/cartao-social
+    title: Município de Mértola — Cartão Social
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts.

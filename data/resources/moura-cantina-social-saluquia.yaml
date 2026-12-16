@@ -1,0 +1,42 @@
+id: moura-cantina-social-saluquia
+name: Cantinas sociais da Moura Salúquia
+shortDescription: Refeições para pessoas e famílias em dificuldade, em Moura e na Amareleja.
+provider:
+  name: Moura Salúquia — Associação de Mulheres do Concelho de Moura
+  type: ipss
+categories:
+  - alimentacao
+topics:
+  - cantinas-sociais
+scope: concelhio
+locations:
+  - concelho: '0210'
+channels:
+  - type: phone
+    number: '285252409'
+    free: false
+    hours: desconhecido
+    label: Moura
+  - type: phone
+    number: '285982325'
+    free: false
+    hours: desconhecido
+    label: Amareleja
+  - type: email
+    address: amcmoura@sapo.pt
+howToAccess:
+  - Telefona, para saberes quem tem direito e como pedir.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-moura.pt/wp-content/uploads/2026/06/Moura_GuiaRecursosSociais_mai2026-1.pdf
+    title: Município de Moura — Guia de Recursos Sociais (maio de 2026)
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. Contacts from the council guide of May 2026.

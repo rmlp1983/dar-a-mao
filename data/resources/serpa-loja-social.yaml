@@ -1,0 +1,61 @@
+id: serpa-loja-social
+name: Loja Social de Serpa
+shortDescription: Roupa, calçado, eletrodomésticos e brinquedos, para famílias com dificuldades, em Serpa.
+provider:
+  name: Câmara Municipal de Serpa
+  type: autarquia
+  url: https://www.cm-serpa.pt/
+categories:
+  - familia
+scope: concelhio
+locations:
+  - concelho: '0213'
+channels:
+  - type: phone
+    number: '284540192'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: acaosocial@cm-serpa.pt
+  - type: presencial
+    address: Centro Social e Educativo, Rua Manuel de Moura Manuel, Serpa
+    postalCode: 7830-458
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 13:00
+          closes: 15:00
+    requiresAppointment: true
+howToAccess:
+  - Pede o apoio à ação social da Câmara.
+  - Só atendem com marcação, por telefone.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-serpa.pt/pt/menu/253/loja-social.aspx
+    title: Município de Serpa — Loja Social
+    accessedAt: 2026-12-16
+  - url: https://www.cm-serpa.pt/pt/menu/87/camara-municipal.aspx
+    title: Município de Serpa — Contactos
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

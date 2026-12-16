@@ -1,0 +1,52 @@
+id: barrancos-saas
+name: Atendimento social de Barrancos (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Barrancos.
+provider:
+  name: Câmara Municipal de Barrancos
+  type: autarquia
+  url: https://www.cm-barrancos.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0204'
+channels:
+  - type: phone
+    number: '285950630'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: phone
+    number: '969240413'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: saas.barrancos@cm-barrancos.pt
+  - type: presencial
+    address: Câmara Municipal, Praça do Município, n.º 2, Barrancos
+    postalCode: 7230-030
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - À segunda e à quarta-feira, das 09:00 às 16:00, podes ir sem marcação.
+  - À quinta e à sexta-feira, o atendimento é com marcação. Os casos urgentes são atendidos.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-barrancos.pt/servicos-municipais/acao-social/servico-de-atendimento-e-acompanhamento-social-saas
+    title: Município de Barrancos — SAAS
+    accessedAt: 2026-12-16
+  - url: https://www.cm-barrancos.pt/servicos-municipais/acao-social/promufin
+    title: Município de Barrancos — PROMUFIN
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

@@ -1,0 +1,66 @@
+id: castro-verde-saas
+name: Atendimento social de Castro Verde (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Castro Verde.
+provider:
+  name: Câmara Municipal de Castro Verde
+  type: autarquia
+  url: https://cm-castroverde.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0206'
+channels:
+  - type: phone
+    number: '286320700'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-castroverde.pt
+  - type: presencial
+    address: Fórum Municipal, Rua da Liberdade, n.º 1, Castro Verde
+    postalCode: 7780-160
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    requiresAppointment: desconhecido
+howToAccess:
+  - Pede para falar com a ação social.
+  - À terça-feira, o atendimento é só para quem tem processo de RSI.
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-castroverde.pt/viver/cidadaos/acao-social/servico-de-atendimento-e-acompanhamento-social-saas
+    title: Município de Castro Verde — SAAS
+    accessedAt: 2026-12-16
+  - url: https://cm-castroverde.pt/viver/cidadaos/acao-social/cartao-social
+    title: Município de Castro Verde — Cartão Social
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts.

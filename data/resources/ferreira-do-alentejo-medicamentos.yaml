@@ -1,0 +1,37 @@
+id: ferreira-do-alentejo-medicamentos
+name: Apoio aos medicamentos em Ferreira do Alentejo
+shortDescription: Ajuda a pagar os medicamentos com receita do SNS, para famílias com poucos rendimentos, em Ferreira do Alentejo.
+provider:
+  name: Câmara Municipal de Ferreira do Alentejo
+  type: autarquia
+  url: https://ferreiradoalentejo.pt/
+categories:
+  - saude
+scope: concelhio
+locations:
+  - concelho: '0208'
+channels:
+  - type: phone
+    number: '284738700'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-ferreira-alentejo.pt
+howToAccess:
+  - Pede para falar com a ação social.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://ferreiradoalentejo.pt/viver/acao-social/comparticipacao-de-despesas-com-medicamentos/
+    title: Município de Ferreira do Alentejo — Comparticipação de medicamentos
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts.

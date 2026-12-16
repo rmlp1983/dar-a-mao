@@ -1,0 +1,39 @@
+id: moura-loja-social-paroquia
+name: Loja Social do Centro Paroquial de Moura
+shortDescription: Bens para pessoas e famílias em dificuldade, em Moura.
+provider:
+  name: Centro Paroquial de Moura
+  type: ipss
+categories:
+  - familia
+scope: concelhio
+locations:
+  - concelho: '0210'
+channels:
+  - type: phone
+    number: '285030073'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: centroparoquialmoura@gmail.com
+  - type: presencial
+    address: Rua de Arouche, n.º 5, Moura
+    postalCode: 7860-151
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-moura.pt/wp-content/uploads/2026/06/Moura_GuiaRecursosSociais_mai2026-1.pdf
+    title: Município de Moura — Guia de Recursos Sociais (maio de 2026)
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. Contacts from the council guide of May 2026.

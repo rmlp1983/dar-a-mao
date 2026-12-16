@@ -1,0 +1,40 @@
+id: cuba-cartao-social
+name: Cartão Social de Cuba
+shortDescription: Descontos em serviços e atividades da Câmara, para quem tem poucos rendimentos, no concelho de Cuba.
+provider:
+  name: Câmara Municipal de Cuba
+  type: autarquia
+  url: https://www.cm-cuba.pt/
+categories:
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '0207'
+channels:
+  - type: phone
+    number: '284419900'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-cuba.pt
+howToAccess:
+  - As candidaturas de 2026 acabaram a 4 de dezembro. Telefona e pergunta quando voltam a abrir.
+  - Pede para falar com a ação social.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-cuba.pt/cartao-social-candidaturas-abertas-a-partir-de-2-de-novembro/
+    title: Município de Cuba — Cartão Social
+    accessedAt: 2026-12-16
+  - url: https://www.cm-cuba.pt/servicos/acao-social/
+    title: Município de Cuba — Ação Social
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts.

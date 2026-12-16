@@ -1,0 +1,74 @@
+id: odemira-balcao-inclusao
+name: Balcão da Inclusão de Odemira
+shortDescription: Informação sobre direitos, apoios e serviços para pessoas com deficiência e famílias, em Odemira.
+provider:
+  name: Câmara Municipal de Odemira
+  type: autarquia
+  url: https://www.cm-odemira.pt/
+categories:
+  - deficiencia
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '0211'
+channels:
+  - type: phone
+    number: '283320900'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+    label: Número geral da Câmara
+  - type: phone
+    number: '961620618'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+  - type: email
+    address: saas@cm-odemira.pt
+  - type: presencial
+    address: Edifício da Praça, Praça José Maria Lopes Falcão, n.º 11, Odemira
+    postalCode: 7630-141
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 17:00
+    requiresAppointment: true
+howToAccess:
+  - Marca antes de ir, por telefone ou por email.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-odemira.pt/viver/inovacao-social/balcao-da-inclusao
+    title: Município de Odemira — Balcão da Inclusão
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

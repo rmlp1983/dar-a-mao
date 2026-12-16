@@ -1,0 +1,43 @@
+id: beja-cartao-senior
+name: Cartão Municipal Sénior de Beja
+shortDescription: Descontos em serviços da Câmara e em medicamentos, para pessoas com 60 anos ou mais e poucos rendimentos, em Beja.
+provider:
+  name: Câmara Municipal de Beja
+  type: autarquia
+  url: https://www.cm-beja.pt/
+categories:
+  - idosos
+  - dinheiro
+  - saude
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '0205'
+channels:
+  - type: phone
+    number: '284311800'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+howToAccess:
+  - Pede para falar com a ação social.
+  - Tens de viver no concelho há pelo menos 6 meses.
+  - Há um limite de rendimento.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-beja.pt/pt/menu/852/servico-de-promocao-da-saude.aspx
+    title: Município de Beja — Serviço de Promoção da Saúde
+    accessedAt: 2026-12-16
+  - url: https://cm-beja.pt/pt/menu/855/desenvolvimento-social.aspx
+    title: Município de Beja — Desenvolvimento Social
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. The page has no phone, so the general council number on another page of the same site is used.

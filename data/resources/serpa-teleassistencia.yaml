@@ -1,0 +1,41 @@
+id: serpa-teleassistencia
+name: Teleassistência de Serpa — Em casa não estou só
+shortDescription: Aparelho grátis para pedir ajuda a partir de casa, a qualquer hora, para pessoas idosas ou dependentes, em Serpa.
+provider:
+  name: Câmara Municipal de Serpa
+  type: autarquia
+  url: https://www.cm-serpa.pt/
+categories:
+  - idosos
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '0213'
+channels:
+  - type: phone
+    number: '284540192'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: acaosocial@cm-serpa.pt
+howToAccess:
+  - O impresso está na Câmara e nas Juntas de Freguesia.
+  - Telefona e pergunta se há vagas.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-serpa.pt/pt/menu/252/teleassistencia-domiciliaria.aspx
+    title: Município de Serpa — Teleassistência Domiciliária
+    accessedAt: 2026-12-16
+  - url: https://www.cm-serpa.pt/pt/menu/87/camara-municipal.aspx
+    title: Município de Serpa — Contactos
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. The contacts are those of the council social service.

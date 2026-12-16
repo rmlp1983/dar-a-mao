@@ -1,0 +1,39 @@
+id: odemira-cartao-social
+name: Cartão Social Municipal de Odemira
+shortDescription: Descontos em serviços da Câmara e ajuda para óculos e dentista, para quem tem poucos rendimentos, em Odemira.
+provider:
+  name: Câmara Municipal de Odemira
+  type: autarquia
+  url: https://www.cm-odemira.pt/
+categories:
+  - dinheiro
+  - saude
+scope: concelhio
+locations:
+  - concelho: '0211'
+channels:
+  - type: phone
+    number: '283320900'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-odemira.pt
+howToAccess:
+  - O pedido entrega-se no Balcão Único ou por email.
+  - Tens de viver no concelho há mais de 1 ano.
+  - Há um limite de rendimento.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-odemira.pt/viver/inovacao-social/cartao-social-municipal
+    title: Município de Odemira — Cartão Social Municipal
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts.

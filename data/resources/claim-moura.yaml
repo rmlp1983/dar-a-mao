@@ -12,6 +12,10 @@ scope: concelhio
 locations:
   - concelho: '0210'
 channels:
+  - type: phone
+    number: '285200060'
+    free: false
+    hours: desconhecido
   - type: email
     address: comoiprel@comoiprel.pt
   - type: presencial
@@ -20,7 +24,7 @@ channels:
     hours: desconhecido
     requiresAppointment: desconhecido
 howToAccess:
-  - Escreve por email antes de ir, para saber o horário e se precisas de marcação.
+  - 'Telefona antes de ir, para saberes o horário e se precisas de marcação.'
 cost: desconhecido
 emergency: false
 available24h: false
@@ -28,10 +32,13 @@ sources:
   - url: https://aima.gov.pt/pt/claim
     title: AIMA — Centros Locais de Apoio à Integração de Migrantes (CLAIM)
     accessedAt: 2026-12-14
+  - url: https://www.cm-moura.pt/wp-content/uploads/2026/06/Moura_GuiaRecursosSociais_mai2026-1.pdf
+    title: Município de Moura — Guia de Recursos Sociais (maio de 2026)
+    accessedAt: 2026-12-16
 verification:
   status: verificado
   verifiedAt: 2026-12-14
   verifiedBy: rmlp
   method: site-oficial
   nextReviewBy: 2027-06-14
-notes: Generated 2026-12-14 from the AIMA CLAIM list (name, address, postal code, email exactly as listed). Municipality from the postal locality "Moura". No phone or hours on the list.
+notes: Generated 2026-12-14 from the AIMA CLAIM list (name, address, postal code, email exactly as listed). Municipality from the postal locality "Moura". Phone from the council guide of May 2026, read 2026-12-16.

@@ -1,0 +1,39 @@
+id: mertola-teleassistencia
+name: Mértola Voz Amiga (teleassistência)
+shortDescription: Aparelho para pedir ajuda a partir de casa, para pessoas idosas isoladas, no concelho de Mértola.
+provider:
+  name: Câmara Municipal de Mértola
+  type: autarquia
+  url: https://www.cm-mertola.pt/
+categories:
+  - idosos
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '0209'
+channels:
+  - type: phone
+    number: '286610100'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-mertola.pt
+howToAccess:
+  - Pede para falar com a ação social.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-mertola.pt/viver/acao-social/mertola-voz-amiga-teleassistencia
+    title: Município de Mértola — Voz Amiga
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts.
