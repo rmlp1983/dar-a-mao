@@ -1,0 +1,63 @@
+id: praia-da-vitoria-lar-d-pedro-v
+name: Lar D. Pedro V — apoio em casa e centro de dia
+shortDescription: Apoio em casa e centro de dia para pessoas idosas, na Praia da Vitória.
+provider:
+  name: Lar D. Pedro V
+  type: ipss
+  url: https://lardpedrov.com/
+categories:
+  - idosos
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '4302'
+channels:
+  - type: phone
+    number: '295540980'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 16:00
+  - type: email
+    address: lardpedrov@sapo.pt
+  - type: presencial
+    address: Largo do Conde da Praia, Santa Cruz, Praia da Vitória
+    postalCode: 9760-438
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 16:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona, para saberes se há vaga e o preço.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://lardpedrov.com/index.php?op=textos&codtexto=3
+    title: Lar D. Pedro V — Contatos Gerais
+    accessedAt: 2026-12-16
+  - url: https://www.cmpv.pt/index.php?op=43
+    title: Câmara Municipal da Praia da Vitória — Apoio Sénior
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. Hours are for the office. The council page gives another postal code; the home own page is used.

@@ -1,0 +1,42 @@
+id: ponta-delgada-sao-joao-de-deus
+name: Instituto S. João de Deus — Ponta Delgada
+shortDescription: Consultas e tratamento de saúde mental, álcool e outras dependências, em Ponta Delgada.
+provider:
+  name: Instituto S. João de Deus
+  type: ipss
+  url: https://www.isjd.pt/
+categories:
+  - saude
+topics:
+  - saude-mental
+  - dependencias
+scope: concelhio
+locations:
+  - concelho: '4203'
+channels:
+  - type: phone
+    number: '296201600'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: geral.pdelgada@isjd.pt
+howToAccess:
+  - Telefona ou escreve, para saberes como marcar e quanto custa.
+  - Em emergência médica, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.isjd.pt/contactos
+    title: ISJD — Contactos
+    accessedAt: 2026-12-16
+  - url: https://www.isjd.pt/onde-estamos/instituto-s-joao-de-deus-ponta-delgada
+    title: ISJD — Ponta Delgada
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

@@ -1,0 +1,43 @@
+id: vila-franca-do-campo-fundo-emergencia
+name: Fundo de Emergência Social de Vila Franca do Campo
+shortDescription: Ajuda para pagar água, luz, comida, saúde ou casa, em Vila Franca do Campo.
+provider:
+  name: Câmara Municipal de Vila Franca do Campo
+  type: autarquia
+  url: https://cmvfc.pt/
+categories:
+  - dinheiro
+  - habitacao
+  - alimentacao
+topics:
+  - fundos-emergencia
+scope: concelhio
+locations:
+  - concelho: '4206'
+channels:
+  - type: phone
+    number: '296539259'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: geral@cmvfc.pt
+howToAccess:
+  - Telefona, para saberes como fazer o pedido.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cmvfc.pt/areas-de-atuacao/accao-social/
+    title: Câmara Municipal de Vila Franca do Campo — Ação Social
+    accessedAt: 2026-12-16
+  - url: https://cmvfc.pt/contactos/
+    title: Câmara Municipal de Vila Franca do Campo — Contactos
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

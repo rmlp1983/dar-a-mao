@@ -1,0 +1,41 @@
+id: praia-da-vitoria-vila-nova-apoio-domiciliario
+name: Apoio em casa — Centro Comunitário de Vila Nova
+shortDescription: Apoio em casa a pessoas idosas, em Vila Nova (Praia da Vitória).
+provider:
+  name: Centro Comunitário do Espírito Santo de Vila Nova
+  type: ipss
+categories:
+  - idosos
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '4302'
+channels:
+  - type: phone
+    number: '925998134'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: centrocomunitario_esvn@hotmail.com
+  - type: presencial
+    address: Caminho d'Abrigada, Vila Nova
+    postalCode: 9760-171
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona, para saberes se há vaga e o preço.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cmpv.pt/index.php?op=43
+    title: Câmara Municipal da Praia da Vitória — Apoio Sénior
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

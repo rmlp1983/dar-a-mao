@@ -1,0 +1,41 @@
+id: ribeira-grande-fundo-emergencia
+name: Fundo de Emergência Social da Ribeira Grande
+shortDescription: Ajuda da Câmara para famílias sem dinheiro para o essencial, na Ribeira Grande.
+provider:
+  name: Câmara Municipal da Ribeira Grande
+  type: autarquia
+  url: https://www.cm-ribeiragrande.pt/
+categories:
+  - dinheiro
+  - habitacao
+  - alimentacao
+topics:
+  - fundos-emergencia
+scope: concelhio
+locations:
+  - concelho: '4205'
+channels:
+  - type: phone
+    number: '296470765'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: dase@cm-ribeiragrande.pt
+howToAccess:
+  - Tens de viver no concelho há pelo menos 1 ano.
+  - Há um limite de rendimento.
+  - Telefona, para saberes que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-ribeiragrande.pt/servicos-e-apoio/apoio-ao-municipe/fundo-de-emergencia-social
+    title: Câmara Municipal da Ribeira Grande — Fundo de Emergência Social
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

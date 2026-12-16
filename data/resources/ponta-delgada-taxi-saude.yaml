@@ -1,0 +1,46 @@
+id: ponta-delgada-taxi-saude
+name: Táxi+ em Ponta Delgada — transporte grátis para consultas
+shortDescription: Táxi grátis para consultas, exames e tratamentos, para pessoas idosas ou com deficiência.
+provider:
+  name: Câmara Municipal de Ponta Delgada
+  type: autarquia
+  url: https://www.cm-pontadelgada.pt/
+categories:
+  - idosos
+  - deficiencia
+  - saude
+audiences:
+  - idosos
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '4203'
+channels:
+  - type: phone
+    number: '296304400'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@mpdelgada.pt
+howToAccess:
+  - Tens de ter 65 anos ou mais, ou uma incapacidade de 60% ou mais.
+  - Tens de viver no concelho e ter prescrição médica.
+  - Pede para falar com a Divisão de Desenvolvimento Social.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-pontadelgada.pt/servicos/desenvolvimento-social/populacao-senior/programa-municipal-de-apoio-a-mobilidade-taxi-91
+    title: Câmara Municipal de Ponta Delgada — Programa Táxi+
+    accessedAt: 2026-12-16
+  - url: https://www.cm-pontadelgada.pt/municipio/localizacao-e-contactos
+    title: Câmara Municipal de Ponta Delgada — Localização e Contactos
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts.

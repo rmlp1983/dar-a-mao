@@ -1,0 +1,89 @@
+id: sao-miguel-arrisca
+name: ARRISCA — tratamento do álcool e das drogas
+shortDescription: Tratamento e apoio a pessoas com problemas de álcool ou drogas e às famílias, em São Miguel.
+provider:
+  name: ARRISCA — Associação Regional de Reabilitação e Integração Sócio-Cultural dos Açores
+  type: ipss
+  url: https://arrisca.pt/
+categories:
+  - saude
+topics:
+  - dependencias
+scope: concelhio
+locations:
+  - concelho: '4203'
+  - concelho: '4201'
+  - concelho: '4202'
+  - concelho: '4204'
+  - concelho: '4205'
+  - concelho: '4206'
+channels:
+  - type: phone
+    number: '296281658'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+  - type: email
+    address: arrisca.pdl@gmail.com
+  - type: presencial
+    address: Rua de Lisboa, 60, Santa Clara, Ponta Delgada
+    postalCode: 9500-216
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 13:00
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Podes pedir ajuda diretamente. Não precisas de carta do médico.
+  - Telefona antes de ir, para saberes se precisas de marcação.
+  - Há também unidades móveis nos 6 concelhos da ilha.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://arrisca.pt/contactos/
+    title: ARRISCA — Contactos
+    accessedAt: 2026-12-16
+  - url: https://arrisca.pt/area-de-intervencao/tratamento/
+    title: ARRISCA — Tratamento
+    accessedAt: 2026-12-16
+  - url: https://arrisca.pt/area-de-intervencao/reducao-de-riscos-e-minimizacao-de-danos/
+    title: ARRISCA — Redução de Riscos e Minimização de Danos
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

@@ -1,0 +1,42 @@
+id: santa-cruz-da-graciosa-apoios
+name: Apoios da Câmara de Santa Cruz da Graciosa
+shortDescription: Informação sobre os apoios sociais da Câmara, na ilha Graciosa.
+provider:
+  name: Câmara Municipal de Santa Cruz da Graciosa
+  type: autarquia
+  url: https://www.cm-graciosa.pt/
+categories:
+  - direitos
+scope: concelhio
+locations:
+  - concelho: '4401'
+channels:
+  - type: phone
+    number: '295730040'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-graciosa.pt
+  - type: presencial
+    address: Largo Vasco da Gama, Santa Cruz da Graciosa
+    postalCode: 9880-352
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Pede para falar com a ação social.
+  - Pergunta que apoios há para a tua situação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-graciosa.pt/cidadao/apoios
+    title: Câmara Municipal de Santa Cruz da Graciosa — Apoios
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts. The page does not list each support.

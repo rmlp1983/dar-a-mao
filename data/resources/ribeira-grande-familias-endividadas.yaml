@@ -1,0 +1,37 @@
+id: ribeira-grande-familias-endividadas
+name: Apoio a famílias endividadas na Ribeira Grande
+shortDescription: Ajuda da Câmara para rever o crédito da casa e baixar a prestação, na Ribeira Grande.
+provider:
+  name: Câmara Municipal da Ribeira Grande
+  type: autarquia
+  url: https://www.cm-ribeiragrande.pt/
+categories:
+  - habitacao
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '4205'
+channels:
+  - type: phone
+    number: '296470765'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: apoiosfamilia@cm-ribeiragrande.pt
+howToAccess:
+  - Faz o pedido por email, com os teus dados e documentos.
+  - Telefona, para saberes que documentos tens de enviar.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-ribeiragrande.pt/servicos-e-apoio/apoio-ao-municipe/servico-de-apoio-a-familias-endividadas
+    title: Câmara Municipal da Ribeira Grande — Serviço de Apoio a Famílias Endividadas
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

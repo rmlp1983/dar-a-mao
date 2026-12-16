@@ -1,0 +1,59 @@
+id: praia-da-vitoria-acao-social
+name: Gabinete de Ação Social da Praia da Vitória
+shortDescription: Informação e apoio da Câmara a pessoas e famílias com dificuldades, na Praia da Vitória.
+provider:
+  name: Câmara Municipal da Praia da Vitória
+  type: autarquia
+  url: https://cmpv.pt/
+categories:
+  - direitos
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '4302'
+channels:
+  - type: phone
+    number: '295540104'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 08:30
+          closes: 16:30
+  - type: email
+    address: geral@praiacultural.pt
+  - type: presencial
+    address: Rua São Salvador, n.º 42, Praia da Vitória
+    postalCode: 9760-541
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 08:30
+          closes: 16:30
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes se precisas de marcação.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cmpv.pt/index.php?op=1
+    title: Câmara Municipal da Praia da Vitória — Ação Social
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

@@ -1,0 +1,41 @@
+id: praia-da-vitoria-biscoitos-apoio-domiciliario
+name: Apoio em casa — Casa do Povo dos Biscoitos
+shortDescription: Apoio em casa a pessoas idosas, nos Biscoitos (Praia da Vitória).
+provider:
+  name: Casa do Povo dos Biscoitos
+  type: ipss
+categories:
+  - idosos
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '4302'
+channels:
+  - type: phone
+    number: '295908775'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: casapovobiscoitos@hotmail.com
+  - type: presencial
+    address: Caminho do Concelho, n.º 56, Biscoitos
+    postalCode: 9760-051
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona, para saberes se há vaga e o preço.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cmpv.pt/index.php?op=43
+    title: Câmara Municipal da Praia da Vitória — Apoio Sénior
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

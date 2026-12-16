@@ -1,0 +1,45 @@
+id: terceira-umar
+name: UMAR Açores na Terceira — apoio a mulheres
+shortDescription: Apoio psicológico, social e jurídico a mulheres vítimas de violência, na Terceira.
+provider:
+  name: UMAR Açores — Associação para a Igualdade e Direitos das Mulheres
+  type: ong
+  url: https://umaracores.org/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '4301'
+  - concelho: '4302'
+channels:
+  - type: phone
+    number: '295217860'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: umarterceira@gmail.com
+howToAccess:
+  - Telefona, para marcares um atendimento.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://umaracores.org/fale-connosco/
+    title: UMAR Açores — Fale connosco
+    accessedAt: 2026-12-16
+  - url: https://umaracores.org/servicos/
+    title: UMAR Açores — Serviços
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: Verified 2026-12-16 on the official page. The source gives the address; left out here, so people call first.
