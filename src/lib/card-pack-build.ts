@@ -1,5 +1,5 @@
 /** The build-time half of card-pack.ts: packs the cards and proves that nothing was lost. */
-import { unpackCards, type PackedCards, type PackedGroup } from './card-pack';
+import { unpackCards, type PackedCards, type PackedGroup, type Text } from './card-pack';
 
 /** Splits a card into fixed markup (even positions) and values (odd): attributes and text. */
 function split(html: string): string[] {
@@ -40,6 +40,45 @@ const TRANSFORMS = [
         .replace(/&(?:amp|#38);/g, '&'),
     ),
 ] as const;
+
+/** How many characters all the values have in common at the start and at the end. */
+function common(values: string[]): [start: number, end: number] {
+  const first = values[0]!;
+  const shortest = Math.min(...values.map((v) => v.length));
+  let start = 0;
+  while (start < shortest && values.every((v) => v[start] === first[start])) start++;
+  let end = 0;
+  while (end < shortest - start && values.every((v) => v.at(-1 - end) === first.at(-1 - end)))
+    end++;
+  return [start, end];
+}
+
+/** Cuts markup before each element, so that cards of different shapes have pieces in common. */
+const elements = (markup: string): string[] => markup.split(/(?=<(?:li|ul|p|a|span|h\d)\b)/);
+
+/** Moves the texts that appear more than once to one list, and leaves their position behind. */
+function shareTexts(groups: PackedGroup[]): string[] {
+  for (const g of groups)
+    g.p = g.p.flatMap((x): PackedGroup['p'] => (typeof x === 'string' ? elements(x) : [x]));
+  /** Replaces every text of the groups with what `fn` returns. */
+  const each = (fn: (text: string) => Text) => {
+    const run = (x: Text) => (typeof x === 'string' ? fn(x) : x);
+    for (const g of groups) {
+      g.p = g.p.map((x) => (Array.isArray(x) ? x : run(x)));
+      g.c = g.c.map((x) => (Array.isArray(x) ? x.map(run) : { v: x.v.map(run), i: x.i }));
+    }
+  };
+  const count = new Map<string, number>();
+  each((text) => {
+    count.set(text, (count.get(text) ?? 0) + 1);
+    return text;
+  });
+  // A very short text takes less space than its position.
+  const texts = [...count].filter(([text, n]) => n > 1 && text.length > 4).map(([text]) => text);
+  const position = new Map(texts.map((text, i) => [text, i]));
+  each((text) => position.get(text) ?? text);
+  return texts;
+}
 
 /** Packs rendered cards. Throws if unpacking does not give back exactly the same HTML. */
 export function packCards(cards: string[]): PackedCards {
@@ -84,8 +123,12 @@ export function packCards(cards: string[]): PackedCards {
           return;
         }
       }
-      stored.push(values);
+      // Store only what changes ("mailto:" stays in the template), so other values can reuse it.
+      const [start, end] = common(values);
+      stored.push(values.map((v) => v.slice(start, v.length - end)));
+      push(piece.slice(0, start));
       push([stored.length - 1, 0]);
+      push(piece.slice(piece.length - end));
     });
 
     // Columns with few distinct values keep each one once.
@@ -100,10 +143,10 @@ export function packCards(cards: string[]): PackedCards {
       if (same === undefined) seen.set(key, index);
       c.push({ v: distinct, i: same ?? indexes });
     });
-    return { n, p: parts, c };
+    return { n: n.map((at, row) => at - (n[row - 1] ?? 0)), p: parts, c };
   });
 
-  const packed = { size: cards.length, groups };
+  const packed = { size: cards.length, texts: shareTexts(groups), groups };
   const back = unpackCards(packed);
   const wrong = cards.findIndex((html, i) => html !== back[i]);
   if (wrong >= 0 || back.length !== cards.length)

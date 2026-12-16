@@ -58,5 +58,7 @@ Com os Espaços Cidadão e as Lojas do Cidadão de todo o país (mais de 1200 se
   - O build falha se, ao desempacotar, algum cartão não ficar exatamente igual ao original.
   - O dispositivo só constrói os cartões que servem o concelho escolhido.
   - **Rejeitado:** desenhar os cartões no dispositivo a partir dos dados. Seria preciso manter o mesmo cartão escrito em dois sítios, nas duas línguas.
+- **Textos repetidos uma só vez (2026-12-16):** com 3358 serviços locais, o ficheiro chegou a 292,5 KB. O formato mudou, com os mesmos cartões: os textos que aparecem mais de uma vez ficam numa lista única, o que é igual em todos os valores (`mailto:`) fica no modelo, e as posições são guardadas como distâncias. Ficou em 249,3 KB (menos 15 %), e em 246,3 KB depois de saírem 22 registos.
+  - **Rejeitado:** dividir o ficheiro em partes. O telemóvel teria de descarregar todas na mesma, ou o pedido revelaria a região escolhida.
 - **A vigiar:** os ficheiros locais crescem com os dados. `scripts/precache-report.mjs` falha se algum passar de 300 KB comprimidos.
 - **Índice de pesquisa, mesma regra:** `/d/pesquisa.json` (páginas, serviços nacionais, apoios, documentos e concelhos) continua no pré-cache. `/d/pesquisa-locais.json` tem os serviços locais e é descarregado na primeira pesquisa. Sem ele, a pesquisa offline usa só a parte guardada e diz que ainda não procurou nos serviços locais. Assim, o pré-cache deixa de crescer com os dados locais (205,9 KB em 14/12/2026).
