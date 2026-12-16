@@ -1,6 +1,7 @@
 ---
 /** Privacy policy (F12): what is and is not collected, and the person's rights. */
 import InfoPage from '../views/InfoPage.astro';
+import OwnerLink from '../components/OwnerLink.astro';
 import { site } from '../config/site';
 import { paths } from '../lib/paths';
 ---
@@ -18,7 +19,7 @@ import { paths } from '../lib/paths';
 
   <h2>Quem é responsável</h2>
   <p>
-    O responsável por este site e pelos dados pessoais referidos nesta página é {site.owner}.
+    O responsável por este site e pelos dados pessoais referidos nesta página é <OwnerLink />.
     Contacto: <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>.
   </p>
 

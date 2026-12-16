@@ -17,8 +17,6 @@ channels:
     free: false
     hours: desconhecido
     label: Número geral da Câmara
-  - type: email
-    address: espaco.solidario@cmpr.pt
 howToAccess:
   - Fica no Bairro da Azenha. Podes inscrever-te lá ou na ação social da Câmara.
   - Abre de terça a sexta-feira, das 14:30 às 17:00, e ao sábado, das 10:00 às 12:00 e das 14:00 às 17:00.
@@ -35,4 +33,4 @@ verification:
   verifiedBy: rmlp
   method: site-oficial
   nextReviewBy: 2027-06-15
-notes: Verified 2026-12-15 on the official page.
+notes: 'Verified 2026-12-15 on the official page. Email left out 2026-12-16: its domain is not trusted (docs/ponto-de-situacao.md).'

@@ -10,15 +10,13 @@ scope: concelhio
 locations:
   - concelho: '1303'
 channels:
-  - type: email
-    address: gipfelgueiras@cm-felgueiras.pt
   - type: presencial
     address: Praça de Santo António, Vila Cova da Lixa
     postalCode: 4615-651
     hours: desconhecido
     requiresAppointment: desconhecido
 howToAccess:
-  - Escreve antes de ir, para saberes o horário e se precisas de marcação.
+  - Vai à morada, para pedires informações. O horário ainda está por confirmar.
 cost: desconhecido
 emergency: false
 available24h: false
@@ -32,4 +30,4 @@ verification:
   verifiedBy: rmlp
   method: site-oficial
   nextReviewBy: 2027-03-15
-notes: 'Contacts as in the IEFP list updated 2026-11-23. The list has no opening hours. Phone left out because it cannot be right: 158261313. Early review: the GIP network is replaced by 2027-06-30 at the latest.'
+notes: 'Contacts as in the IEFP list updated 2026-11-23. The list has no opening hours. Phone left out because it cannot be right: 158261313. Early review: the GIP network is replaced by 2027-06-30 at the latest. Email left out 2026-12-16: its domain is not trusted (docs/ponto-de-situacao.md).'

@@ -17,8 +17,6 @@ channels:
     free: false
     hours: desconhecido
     label: Câmara Municipal, ação social
-  - type: email
-    address: intervencao.social@mun-sines.pt
   - type: presencial
     address: Avenida 25 de Abril, n.º 2, Sines
     postalCode: 7520-107
@@ -61,4 +59,4 @@ verification:
   verifiedBy: rmlp
   method: site-oficial
   nextReviewBy: 2027-06-15
-notes: Verified 2026-12-15 on the official page. The SAAS page only gives contacts of named staff; left out, the council social service contacts are used instead.
+notes: 'Verified 2026-12-15 on the official page. The SAAS page only gives contacts of named staff; left out, the council social service contacts are used instead. Email left out 2026-12-16: its domain is not trusted (docs/ponto-de-situacao.md).'

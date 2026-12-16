@@ -1,0 +1,8 @@
+---
+/** The name of the person responsible for the site, always as a link to their public profile. */
+import { site } from '../config/site';
+---
+
+<a href={site.ownerUrl} rel="noopener noreferrer">
+  {site.owner}
+</a>

@@ -1,6 +1,7 @@
 ---
 /** Legal notice (F12): what the guide is and is not, and the limits of the information. */
 import InfoPage from '../views/InfoPage.astro';
+import OwnerLink from '../components/OwnerLink.astro';
 import { site } from '../config/site';
 import { paths } from '../lib/paths';
 ---
@@ -59,7 +60,7 @@ import { paths } from '../lib/paths';
 
   <h2>Responsável e contacto</h2>
   <p>
-    Responsável pelo site: {site.owner}. Contacto:{' '}
+    Responsável pelo site: <OwnerLink />. Contacto:{' '}
     <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>.
   </p>
 </InfoPage>

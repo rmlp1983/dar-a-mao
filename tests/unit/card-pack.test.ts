@@ -38,8 +38,10 @@ describe('card-pack', () => {
 
   it('stores a repeated value once', () => {
     const text = JSON.stringify(packCards([cards[0]!, cards[1]!, cards[3]!]));
-    expect(text.split('210 000 002')).toHaveLength(2);
-    expect(text).not.toContain('tel:210000002');
+    expect(text.split('B &amp; C')).toHaveLength(2);
+    expect(text).not.toContain('210000002');
+    // What every card has in common ("210 000 00", "tel:") is in the template, not in each value.
+    expect(text).not.toContain('210 000 002');
   });
 
   it('works with no cards', () => {

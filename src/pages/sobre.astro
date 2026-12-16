@@ -1,6 +1,7 @@
 ---
 /** About the project (F12): who makes it, how it works, how to reach us. */
 import InfoPage from '../views/InfoPage.astro';
+import OwnerLink from '../components/OwnerLink.astro';
 import { site } from '../config/site';
 import { paths } from '../lib/paths';
 ---
@@ -39,7 +40,7 @@ import { paths } from '../lib/paths';
 
   <h2>Quem faz</h2>
   <p>
-    É um projeto independente e sem fins lucrativos, criado e mantido por {site.owner}. Não tem
+    É um projeto independente e sem fins lucrativos, criado e mantido por <OwnerLink />. Não tem
     ligação a nenhuma entidade pública ou privada, nem recebe dinheiro de ninguém. Os nomes das
     entidades aparecem só para indicar onde pedir ajuda.
   </p>

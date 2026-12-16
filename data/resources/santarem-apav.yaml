@@ -16,7 +16,6 @@ scope: concelhio
 locations:
   - concelho: '1416'
   - concelho: '1405'
-  - concelho: '1406'
   - concelho: '1409'
   - concelho: '1412'
   - concelho: '1415'
@@ -46,7 +45,7 @@ channels:
     requiresAppointment: desconhecido
 howToAccess:
   - Marca antes de ir, por telefone ou por email.
-  - 'Coruche: segunda-feira, das 14:00 às 17:00. Cartaxo: terça-feira, das 09:00 às 12:30.'
+  - 'Coruche: segunda-feira, das 14:00 às 17:00.'
   - 'Golegã: quarta-feira, das 10:00 às 12:00.'
   - 'Benavente: quinta-feira, das 14:00 às 17:00. Salvaterra de Magos: quinta-feira, das 09:30 às 12:30.'
   - Em perigo imediato, liga 112.
@@ -64,9 +63,6 @@ sources:
   - url: https://www.cm-coruche.pt/atividade-municipal/acao-social/saude
     title: Município de Coruche — APAV
     accessedAt: 2026-12-15
-  - url: https://www.cm-cartaxo.pt/servicos-municipais/acao-social-e-apoio-ao-emprego/servicos-de-apoio/gabinete-de-apoio-a-vitima
-    title: Município do Cartaxo — Gabinete de Apoio à Vítima
-    accessedAt: 2026-12-15
   - url: https://www.cm-salvaterrademagos.pt/servicos-municipais/accaosocial/gabinete-de-atendimento-e-apoio-a-vitima
     title: Município de Salvaterra de Magos — Apoio à Vítima
     accessedAt: 2026-12-15
@@ -79,4 +75,4 @@ verification:
   verifiedBy: rmlp
   method: site-oficial
   nextReviewBy: 2027-06-15
-notes: Verified 2026-12-15 on the official page.
+notes: 'Verified 2026-12-15 on the official page. Cartaxo left out 2026-12-16: its source is on a domain that is not trusted (docs/ponto-de-situacao.md).'
