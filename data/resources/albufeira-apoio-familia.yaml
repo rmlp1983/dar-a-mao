@@ -1,0 +1,44 @@
+id: albufeira-apoio-familia
+name: Gabinete de Apoio à Família de Albufeira
+shortDescription: Apoio psicológico e social a famílias em dificuldade, no concelho de Albufeira.
+provider:
+  name: Câmara Municipal de Albufeira
+  type: autarquia
+  url: https://www.cm-albufeira.pt/
+categories:
+  - familia
+scope: concelhio
+locations:
+  - concelho: '0801'
+channels:
+  - type: phone
+    number: '289599657'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '927246306'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: gaf@cm-albufeira.pt
+  - type: presencial
+    address: Rua dos Bombeiros Voluntários, Bloco A, lote 1, r/c esq., Albufeira
+    postalCode: 8200-100
+    hours: desconhecido
+    requiresAppointment: true
+howToAccess:
+  - Marca antes de ir, por telefone ou por email.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-albufeira.pt/gabinete-de-apoio-familia
+    title: Município de Albufeira — Gabinete de Apoio à Família
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

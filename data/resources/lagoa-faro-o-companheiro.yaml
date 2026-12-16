@@ -1,0 +1,35 @@
+id: lagoa-faro-o-companheiro
+name: O Companheiro — apoio a pessoas presas e ex-presas, em Lagoa
+shortDescription: Apoio a pessoas que estão ou estiveram presas e às famílias, em Lagoa (Algarve).
+provider:
+  name: O Companheiro
+  type: ipss
+categories:
+  - familia
+  - trabalho
+scope: concelhio
+locations:
+  - concelho: '0806'
+channels:
+  - type: phone
+    number: '963707413'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: gabinete.sul@companheiro.org
+howToAccess:
+  - Marca antes de ir, por telefone ou por email.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-lagoa.pt/viver/acao-social-saude-e-educacao/acao-social/parcerias/gabinete-de-apoio-a-pessoa-reclusa
+    title: Município de Lagoa — O Companheiro, Gabinete Sul
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

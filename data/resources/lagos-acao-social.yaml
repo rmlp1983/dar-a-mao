@@ -1,0 +1,45 @@
+id: lagos-acao-social
+name: Ação social da Câmara de Lagos
+shortDescription: Informação e apoio da Câmara a pessoas e famílias com dificuldades, no concelho de Lagos.
+provider:
+  name: Câmara Municipal de Lagos
+  type: autarquia
+  url: https://www.cm-lagos.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0807'
+channels:
+  - type: phone
+    number: '282780900'
+    free: false
+    hours: desconhecido
+  - type: presencial
+    address: Paços do Concelho Séc. XXI, Praça do Município, Lagos
+    postalCode: 8600-293
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Pede para falar com a ação social.
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-lagos.pt/areas-de-atuacao/intervencao-social/acao-social
+    title: Município de Lagos — Ação Social
+    accessedAt: 2026-12-16
+  - url: https://www.cm-lagos.pt/areas-de-atuacao/intervencao-social/rede-social
+    title: Município de Lagos — Rede Social
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. Contacts of the housing and social cohesion division, from the Rede Social page.

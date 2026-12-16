@@ -1,0 +1,53 @@
+id: algarve-apav-concelhos
+name: APAV Algarve — atendimento em vários concelhos
+shortDescription: Apoio a vítimas de crime e violência, um dia por semana, em sete concelhos do Algarve.
+provider:
+  name: APAV — Associação Portuguesa de Apoio à Vítima
+  type: ipss
+  url: https://apav.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '0802'
+  - concelho: '0804'
+  - concelho: '0806'
+  - concelho: '0810'
+  - concelho: '0812'
+  - concelho: '0813'
+  - concelho: '0816'
+channels:
+  - type: phone
+    number: '963725830'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: apav.algarve@apav.pt
+howToAccess:
+  - O apoio é grátis e confidencial.
+  - Segunda de manhã em Alcoutim. Terça à tarde em Olhão e Silves. Quarta de manhã em São Brás de Alportel.
+  - Quinta de manhã em Vila Real de Santo António. Sexta de manhã em Castro Marim e Lagoa.
+  - Telefona antes, para saberes o local e a hora.
+  - Também podes ligar para o 116 006 (grátis, dias úteis, das 08:00 às 23:00).
+  - Em perigo imediato, liga 112.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://contactos.apav.pt/
+    title: APAV — Contactos
+    accessedAt: 2026-12-16
+  - url: https://coesaosocial.cm-olhao.pt/menu/1826/protecao-a-vitimas-de-violencia-domestica
+    title: Município de Olhão — Proteção a Vítimas de Violência Doméstica
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: Verified 2026-12-16 on the official page. Days from the APAV list; phone and email from the Olhão council page.

@@ -1,0 +1,46 @@
+id: algarve-gava-apoio-vitimas
+name: Gabinete de Apoio à Vítima (GAVA) — Lagos, Aljezur, Monchique e Vila do Bispo
+shortDescription: Apoio a vítimas de violência doméstica em Lagos, Aljezur, Monchique e Vila do Bispo.
+provider:
+  name: TAIPA, Crl
+  type: ipss
+  url: https://www.taipa-desenvolvimento.pt/
+categories:
+  - protecao
+topics:
+  - violencia-domestica
+audiences:
+  - vitimas
+scope: concelhio
+locations:
+  - concelho: '0807'
+  - concelho: '0803'
+  - concelho: '0809'
+  - concelho: '0815'
+channels:
+  - type: phone
+    number: '924467767'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: gava@taipa-desenvolvimento.pt
+howToAccess:
+  - Telefona, para marcares um atendimento.
+  - Em perigo imediato, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-lagos.pt/areas-de-atuacao/intervencao-social/igualdade-e-nao-discriminacao
+    title: Município de Lagos — Igualdade e Não Discriminação
+    accessedAt: 2026-12-16
+  - url: https://www.cm-odemira.pt/viver/inovacao-social/cidadania-e-igualdade/igualdade/gabinete-de-apoio-a-vitima
+    title: Município de Odemira — Gabinete de Apoio à Vítima
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: Verified 2026-12-16 on the official page. End of funding not found, so check again in January 2027.

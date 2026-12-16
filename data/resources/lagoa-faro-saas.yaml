@@ -1,0 +1,50 @@
+id: lagoa-faro-saas
+name: Atendimento social de Lagoa (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, em Lagoa (Algarve).
+provider:
+  name: Câmara Municipal de Lagoa
+  type: autarquia
+  url: https://www.cm-lagoa.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0806'
+channels:
+  - type: phone
+    number: '282380429'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '800272475'
+    free: true
+    hours: desconhecido
+  - type: email
+    address: lagoasocial@cm-lagoa.pt
+  - type: presencial
+    address: Rua Coronel Figueiredo, n.º 31/33, Balcão do Mercado, Lagoa
+    postalCode: 8400-306
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Marca o atendimento nos dias úteis, das 09:00 às 12:30 e das 14:00 às 17:30.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-lagoa.pt/viver/acao-social-saude-e-educacao/acao-social/parcerias/saas-servico-de-atendimento-e-acompanhamento-social
+    title: Município de Lagoa — SAAS
+    accessedAt: 2026-12-16
+  - url: https://www.cm-lagoa.pt/municipio/contactos
+    title: Município de Lagoa — Contactos
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

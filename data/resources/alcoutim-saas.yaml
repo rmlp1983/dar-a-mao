@@ -1,0 +1,43 @@
+id: alcoutim-saas
+name: Atendimento social de Alcoutim (SAAS)
+shortDescription: Informação, orientação e apoio social para quem está em dificuldade, no concelho de Alcoutim.
+provider:
+  name: Câmara Municipal de Alcoutim
+  type: autarquia
+  url: https://cm-alcoutim.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '0802'
+channels:
+  - type: phone
+    number: '281540500'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-alcoutim.pt
+howToAccess:
+  - Pede para falar com a ação social.
+  - O atendimento é na Rua de Timor, em Alcoutim, nos dias úteis, das 08:30 às 15:00.
+  - Depois das 15:00, se for urgente, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-alcoutim.pt/areas-de-atuacao/accao-social/saas
+    title: Município de Alcoutim — SAAS
+    accessedAt: 2026-12-16
+  - url: https://cm-alcoutim.pt/contactos
+    title: Município de Alcoutim — Contactos
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts.
