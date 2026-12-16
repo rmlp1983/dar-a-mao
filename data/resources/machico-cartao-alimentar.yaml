@@ -1,0 +1,42 @@
+id: machico-cartao-alimentar
+name: Cartão para comprar alimentos em Machico
+shortDescription: Cartão com dinheiro para comprar alimentos, durante 4 meses, para famílias com dificuldades, em Machico.
+provider:
+  name: Câmara Municipal de Machico
+  type: autarquia
+  url: https://cm-machico.pt/
+categories:
+  - alimentacao
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '3104'
+channels:
+  - type: phone
+    number: '910831413'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '291102751'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: gabinete.social@cm-machico.pt
+howToAccess:
+  - Podes usar o cartão em várias lojas do concelho.
+  - Pergunta quem tem direito e que documentos precisas.
+  - Fica na Rua Conselheiro José Ribeiro da Cunha, Edifício Galerias da Foz, fração C.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-machico.pt/municipal/machico-apoia/bens-alimentares
+    title: Município de Machico — Bens alimentares
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. The source gives no postal code.

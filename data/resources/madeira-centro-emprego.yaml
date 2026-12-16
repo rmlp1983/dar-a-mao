@@ -1,0 +1,81 @@
+id: madeira-centro-emprego
+name: Centro de Emprego da Madeira
+shortDescription: Inscrição para emprego, ofertas de trabalho e formação, na Madeira e no Porto Santo.
+provider:
+  name: Instituto de Emprego da Madeira, IP-RAM
+  type: publico
+  url: https://www.iem.madeira.gov.pt/
+categories:
+  - trabalho
+scope: concelhio
+locations:
+  - concelho: '3103'
+  - concelho: '3101'
+  - concelho: '3102'
+  - concelho: '3104'
+  - concelho: '3105'
+  - concelho: '3106'
+  - concelho: '3107'
+  - concelho: '3108'
+  - concelho: '3109'
+  - concelho: '3110'
+  - concelho: '3201'
+channels:
+  - type: phone
+    number: '291145749'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 16:00
+  - type: email
+    address: ce@iem.madeira.gov.pt
+  - type: presencial
+    address: Rua do Hospital Velho, n.º 26, Funchal
+    postalCode: 9060-129
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 16:00
+    requiresAppointment: true
+  - type: web
+    url: https://www.iem.madeira.gov.pt/inscricao/
+    label: Inscrição no Centro de Emprego
+howToAccess:
+  - Podes inscrever-te na internet ou marcar atendimento por telefone.
+  - Também há atendimento na Loja do Cidadão do Funchal.
+  - O polo de emprego da tua zona também te pode ajudar.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.iem.madeira.gov.pt/inscricao/
+    title: IEM — Inscrição no Centro de Emprego
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

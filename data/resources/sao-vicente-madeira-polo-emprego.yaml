@@ -1,0 +1,35 @@
+id: sao-vicente-madeira-polo-emprego
+name: Polo de Emprego — São Vicente (Madeira)
+shortDescription: Ajuda a procurar emprego ou formação, em São Vicente (Madeira).
+provider:
+  name: Câmara Municipal de São Vicente
+  type: autarquia
+categories:
+  - trabalho
+scope: concelhio
+locations:
+  - concelho: '3110'
+channels:
+  - type: presencial
+    address: Rua Dr. António Jardim de Oliveira, n.º 3 A, São Vicente
+    postalCode: 9240-225
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - O polo está fechado por agora.
+  - O Instituto de Emprego atende aqui na terceira quarta-feira de cada mês, das 10:00 às 12:00.
+  - 'Para saberes mais, liga para o Centro de Emprego: 291 145 749.'
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.iem.madeira.gov.pt/polos-emprego
+    title: IEM — Polos de Emprego
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: Verified 2026-12-16 on the official page. Contacts and hours from the map on the IEM page, which does not give the days. The authorisations run for one year from 1 January, so check again in January 2027.

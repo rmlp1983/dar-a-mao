@@ -1,0 +1,41 @@
+id: santa-cruz-madeira-acao-social
+name: Coesão Social da Câmara de Santa Cruz (Madeira)
+shortDescription: Informação e apoio da Câmara a pessoas e famílias com dificuldades, no concelho de Santa Cruz (Madeira).
+provider:
+  name: Câmara Municipal de Santa Cruz
+  type: autarquia
+  url: https://cm-santacruz.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '3108'
+channels:
+  - type: phone
+    number: '291520118'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: social@cm-santacruz.pt
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Há apoios de emergência para bens básicos e para situações graves.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-santacruz.pt/index.php/contactos
+    title: Município de Santa Cruz — Contactos
+    accessedAt: 2026-12-16
+  - url: https://cm-santacruz.pt/index.php/viver/coesao-social/intervencao-e-habitacao-social
+    title: Município de Santa Cruz — Intervenção e Habitação Social
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

@@ -1,0 +1,58 @@
+id: ponta-do-sol-acao-social
+name: Ação social da Câmara da Ponta do Sol
+shortDescription: Informação e apoio da Câmara a pessoas e famílias com dificuldades, no concelho da Ponta do Sol.
+provider:
+  name: Câmara Municipal da Ponta do Sol
+  type: autarquia
+  url: https://cm-pontadosol.pt/
+categories:
+  - dinheiro
+  - alimentacao
+  - habitacao
+scope: concelhio
+locations:
+  - concelho: '3105'
+channels:
+  - type: phone
+    number: '291972106'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 08:30
+          closes: 16:30
+  - type: presencial
+    address: Loja do Munícipe, Rua de Santo António, n.º 5, Ponta do Sol
+    postalCode: 9360-219
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 08:30
+          closes: 16:30
+    requiresAppointment: desconhecido
+howToAccess:
+  - Vai à Loja do Munícipe e pede para falar com a ação social.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-pontadosol.pt/viver/atividade-municipal/social/cartao-apoio-alimentacao
+    title: Município da Ponta do Sol — Cartão Apoio Alimentação
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts.

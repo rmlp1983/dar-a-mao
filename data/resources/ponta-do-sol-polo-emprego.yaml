@@ -1,0 +1,44 @@
+id: ponta-do-sol-polo-emprego
+name: Polo de Emprego — Casa do Povo da Ponta do Sol
+shortDescription: Ajuda a procurar emprego ou formação, na Ponta do Sol.
+provider:
+  name: Casa do Povo da Ponta do Sol
+  type: outro
+categories:
+  - trabalho
+scope: concelhio
+locations:
+  - concelho: '3105'
+channels:
+  - type: phone
+    number: '291972356'
+    free: false
+    hours: desconhecido
+  - type: phone
+    number: '962036798'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: poloempregocppontadosol@gmail.com
+  - type: presencial
+    address: Rua Príncipe D. Luís, n.º 3, Centro Cultural John dos Passos, Ponta do Sol
+    postalCode: 9360-218
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para marcares.
+  - 'Horário: das 09:00 às 12:30 e das 13:00 às 16:30. Confirma os dias por telefone.'
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.iem.madeira.gov.pt/polos-emprego
+    title: IEM — Polos de Emprego
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-01-15
+notes: Verified 2026-12-16 on the official page. Contacts and hours from the map on the IEM page, which does not give the days. The authorisations run for one year from 1 January, so check again in January 2027.

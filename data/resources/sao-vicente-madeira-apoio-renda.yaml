@@ -1,0 +1,78 @@
+id: sao-vicente-madeira-apoio-renda
+name: Ajuda para pagar a renda em São Vicente (Madeira)
+shortDescription: Apoio temporário para pagar a renda da casa, no concelho de São Vicente (Madeira).
+provider:
+  name: Câmara Municipal de São Vicente
+  type: autarquia
+  url: https://cm-saovicente.pt/
+categories:
+  - habitacao
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '3110'
+channels:
+  - type: phone
+    number: '291840020'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-saovicente.pt
+  - type: presencial
+    address: Largo do Município, n.º 2, São Vicente
+    postalCode: 9240-225
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 14:00
+          closes: 17:30
+    requiresAppointment: desconhecido
+howToAccess:
+  - A renda tem de ser entre 150 e 350 euros por mês.
+  - Há um limite de rendimento.
+  - Pede para falar com a ação social.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-saovicente.pt/atividade-municipal/onde-atuamos/social/atribuicao-de-subsidio-municipal-ao-arrendamento
+    title: Município de São Vicente — Subsídio Municipal ao Arrendamento
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts.

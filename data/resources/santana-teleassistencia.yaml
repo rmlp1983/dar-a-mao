@@ -1,0 +1,41 @@
+id: santana-teleassistencia
+name: Teleassistência de Santana (Tele-Alarmes)
+shortDescription: Aparelho para idosos pedirem ajuda a partir de casa, no concelho de Santana.
+provider:
+  name: Associação Santana Cidade Solidária
+  type: ipss
+  url: https://santanasolidaria.org/
+categories:
+  - idosos
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '3109'
+channels:
+  - type: phone
+    number: '291573825'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: geral@santanasolidaria.org
+howToAccess:
+  - É para idosos isolados, com pouco apoio da família e poucos rendimentos.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://santanasolidaria.org/o-que-fazemos/projecto-tele-alarmes
+    title: Associação Santana Cidade Solidária — Tele-Alarmes
+    accessedAt: 2026-12-16
+  - url: https://santanasolidaria.org/contactos/ascs/geral-associacao-santana-cidade-solidaria
+    title: Associação Santana Cidade Solidária — Contactos
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. The service page swaps the phone and fax; the number on the contact page is used, as on the IEM page.

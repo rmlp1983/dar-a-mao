@@ -1,0 +1,40 @@
+id: santa-cruz-madeira-transporte-doentes
+name: Transporte de doentes em Santa Cruz (Madeira)
+shortDescription: Transporte para doentes em situações não urgentes, em Santa Cruz (Madeira).
+provider:
+  name: Câmara Municipal de Santa Cruz
+  type: autarquia
+  url: https://cm-santacruz.pt/
+categories:
+  - saude
+scope: concelhio
+locations:
+  - concelho: '3108'
+channels:
+  - type: phone
+    number: '291520118'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: social@cm-santacruz.pt
+howToAccess:
+  - É para quando o serviço regional de saúde não consegue dar resposta.
+  - Podes pedir em qualquer altura do ano.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-santacruz.pt/index.php/viver/coesao-social/intervencao-e-habitacao-social
+    title: Município de Santa Cruz — Intervenção e Habitação Social
+    accessedAt: 2026-12-16
+  - url: https://cm-santacruz.pt/index.php/contactos
+    title: Município de Santa Cruz — Contactos
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.
