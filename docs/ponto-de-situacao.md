@@ -34,6 +34,7 @@ Para retomar o trabalho no dia seguinte. Atualizar este ficheiro no fim de cada 
 | Distrito de Beja              |         51 | sites de 12 das 14 câmaras; Esdime (Gabinete VERA); guia de recursos de Moura (maio de 2026); mais 1 CLAIM com telefone   |
 | Distrito de Faro              |         72 | sites de 13 das 16 câmaras; APAV; GATO; GRATO; mais 7 CLAIM com telefone                                                  |
 | Madeira e Porto Santo         |         68 | sites de 10 das 11 câmaras; guia de recursos de Câmara de Lobos (maio de 2024); IEM (22 Polos de Emprego); IHM; CASA; AMI |
+| Açores                        |         78 | sites de 18 das 19 câmaras; APAV; UMAR Açores; Novo Dia; ARRISCA; Misericórdias de Angra, Horta e Ribeira Grande; AMI     |
 | Serviços de emprego (IEFP)    |         82 | iefp.pt, uma página por serviço                                                                                           |
 | GIP (continente)              |        300 | listas do IEFP, uma por região; com os 31 anteriores são os 331 das listas                                                |
 
@@ -282,9 +283,26 @@ primeira utilização). Ver ADR 003, secção "Cartões locais num ficheiro à p
     - Banco Alimentar da Madeira: entrega às instituições, não diretamente às pessoas; ficou de fora.
     - Atenção aos nomes repetidos: cm-calheta.pt é a Calheta dos Açores; a da Madeira é cmcalheta.pt.
       saovicente.pt é a freguesia de Lisboa.
-21. **Depois, distrito a distrito**, nas páginas de cada câmara, como na Área Metropolitana do Porto:
-    ação social/SAAS, CPCJ, GIP, apoio alimentar. Os ficheiros em `data/_a-recolher/` são modelos
-    do que procurar em cada concelho.
+21. **Açores: feito** (19 concelhos), com falhas conhecidas:
+    - Emprego: `azores.gov.pt` bloqueia a leitura automática, por isso faltam os Centros de Qualificação e
+      Emprego e os apoios do Governo Regional (habitação, «Famílias com Futuro»). **Ver à mão num browser**:
+      emprego.azores.gov.pt/contactos.
+    - Cáritas dos Açores (6 ilhas): ficaram de fora, porque acores.caritas.pt está num dos domínios da lista
+      de sites comprometidos. Recolher quando o domínio for confirmado. A página tem erros no telefone da
+      Graciosa e no email do Corvo.
+    - Horta: o site da câmara não tem página de ação social, por isso não há registo da câmara. Faltam
+      confirmar os programas «Faial Habita» e «Faial Reabilita».
+    - Vila do Porto: a página de cada apoio está "em atualização"; há um só registo, com o contacto geral.
+    - Santa Cruz da Graciosa: a página fala de apoios sociais, mas não diz quais.
+    - Várias câmaras só têm o contacto geral (dito nas notas de cada registo).
+    - UMAR na Ribeira Grande: as duas páginas da UMAR têm telefones diferentes, ambos da câmara. O registo
+      de São Miguel tem só o telefone da sede.
+    - APAV: os gabinetes do DIAP dos Açores abriram em outubro de 2026.
+    - Centros de acolhimento da Novo Dia: ficaram de fora; o contacto é o da equipa de rua.
+    - Faltam a Misericórdia da Praia da Vitória (site em construção), as de Ponta Delgada e das outras
+      ilhas, a Kairós, a APADIF e a Cruz Vermelha (sem contactos num site oficial legível).
+    - O guia de recursos para pessoas idosas da Segurança Social dos Açores é de 2017: não foi usado.
+    - Bancos Alimentares de São Miguel e da Terceira: entregam às instituições; ficaram de fora.
 22. **Depois de 31/12/2026**: pôr o guia do RSI como `desatualizado`; rever as tarifas sociais da
     água e o aviso do subsídio social de desemprego.
 23. **15/01/2027**: rever o guia da PSU (página do serviço, canal de pedido, documentos).
@@ -303,16 +321,21 @@ no `main` com ligações, fontes ou emails nestes domínios. Os registos não fo
   cm-cartaxo.pt, cm-castromarim.pt, cm-felgueiras.pt, cm-fronteira.pt, cm-lousada.pt, cm-marvao.pt, cm-moncorvo.pt,
   cm-ourique.pt, cm-penamacor.pt, cm-sbras.pt, cm-tavira.pt, cm-vagos.pt, cmpr.pt, fbb.pt,
   fundacaocidadedelisboa.pt, moncao.pt, mun-aljustrel.pt, uf-gvj.pt, ufopac.pt.
+- **Atualização a 16/12, cerca das 10:20:** os 25 domínios já não apontam para esse servidor e quase todos mostram
+  o site próprio (cmpr.pt não abre). Continuam com os servidores de nomes
+  `host-redirect.com`. É recente: **confirmar outra vez nos próximos dias**, e depois verificar os
+  contactos dos 36 registos, antes de retirar o aviso.
 - **Não publicar o site (deploy) enquanto isto não estiver resolvido** ou enquanto as ligações e os
   emails destes registos não forem retirados.
 - Não recolher dados destes domínios. Quando voltarem ao normal, confirmar outra vez os contactos.
 
 ## A vigiar: tamanho dos ficheiros
 
-- `/d/cartoes-locais.json` tem 281,2 KB comprimidos a 16/12 (3 292 recursos). O limite é 300 KB e é
-  verificado no CI. Ver ADR 003. Faltam os Açores. A Madeira
-  custou cerca de 10 KB com 68 registos; restam cerca de 19 KB.
-- O pré-cache está em 230,4 KB de 250 KB. Cresce com as listas de concelhos das páginas de cada
+- `/d/cartoes-locais.json` tem 292,5 KB comprimidos a 16/12 (3 370 recursos). O limite é 300 KB e é
+  verificado no CI. Ver ADR 003. Todas as regiões
+  estão recolhidas. Restam cerca de 7 KB: antes de juntar mais registos locais, dividir o ficheiro ou
+  encurtar os cartões.
+- O pré-cache está em 231,5 KB de 250 KB. Cresce com as listas de concelhos das páginas de cada
   necessidade e para quando todos os concelhos estiverem listados.
 
 ## Como repetir a recolha
