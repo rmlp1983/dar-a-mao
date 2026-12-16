@@ -1,0 +1,81 @@
+id: lajes-das-flores-lajes-solidaria
+name: Lajes Solidária — pequenas reparações em casa
+shortDescription: Pequenas reparações em casa, grátis, nas Lajes das Flores.
+provider:
+  name: Câmara Municipal das Lajes das Flores
+  type: autarquia
+  url: https://www.cmlajesdasflores.pt/
+categories:
+  - idosos
+  - deficiencia
+  - habitacao
+audiences:
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '4801'
+channels:
+  - type: phone
+    number: '292590800'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 08:30
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 13:30
+          closes: 16:30
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cmlajesdasflores.pt
+  - type: presencial
+    address: Avenida do Emigrante, Lajes das Flores
+    postalCode: 9960-431
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 08:30
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 13:30
+          closes: 16:30
+    requiresAppointment: desconhecido
+howToAccess:
+  - É para pensionistas por invalidez, pessoas com doença incapacitante ou com pouco dinheiro.
+  - Faz o pedido na Câmara ou nos serviços online.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cmlajesdasflores.pt/servico/lajes-solidaria
+    title: Câmara Municipal das Lajes das Flores — Lajes Solidária
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts.

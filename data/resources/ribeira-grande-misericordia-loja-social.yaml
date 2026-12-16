@@ -1,0 +1,41 @@
+id: ribeira-grande-misericordia-loja-social
+name: Loja social — Misericórdia da Ribeira Grande
+shortDescription: Loja social de apoio a pessoas e famílias com dificuldades, na Ribeira Grande.
+provider:
+  name: Santa Casa da Misericórdia da Ribeira Grande
+  type: misericordia
+  url: https://scmrg.pt/
+categories:
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '4205'
+channels:
+  - type: phone
+    number: '296470110'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: servicosocial@scmrg.pt
+  - type: presencial
+    address: Rua Luís de Camões, s/n, Conceição, Ribeira Grande
+    postalCode: 9600-563
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona antes de ir, para saberes o horário e se precisas de marcação.
+  - Pergunta que bens há e quem tem direito.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://scmrg.pt/apoio-comunitario/
+    title: SCMRG — Apoio Comunitário
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

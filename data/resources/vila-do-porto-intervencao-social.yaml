@@ -1,0 +1,43 @@
+id: vila-do-porto-intervencao-social
+name: Intervenção Social da Câmara de Vila do Porto
+shortDescription: Apoios da Câmara para casa, medicamentos, pessoas idosas e emergências, em Santa Maria.
+provider:
+  name: Câmara Municipal de Vila do Porto
+  type: autarquia
+  url: https://cm-viladoporto.pt/
+categories:
+  - direitos
+  - habitacao
+  - saude
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '4101'
+channels:
+  - type: phone
+    number: '296820000'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-viladoporto.pt
+howToAccess:
+  - Telefona e pede para falar com a intervenção social.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-viladoporto.pt/servicos/intervencao-social
+    title: Câmara Municipal de Vila do Porto — Intervenção Social
+    accessedAt: 2026-12-16
+  - url: https://cm-viladoporto.pt/contactos
+    title: Câmara Municipal de Vila do Porto — Contactos
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts. The page of each support still says it is being updated, so there is one record for all.

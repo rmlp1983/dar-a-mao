@@ -1,0 +1,42 @@
+id: ribeira-grande-cartao-idoso
+name: Cartão Municipal do Idoso da Ribeira Grande
+shortDescription: Descontos na água, no lixo e em atividades para quem tem 65 anos ou mais.
+provider:
+  name: Câmara Municipal da Ribeira Grande
+  type: autarquia
+  url: https://www.cm-ribeiragrande.pt/
+categories:
+  - idosos
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '4205'
+channels:
+  - type: phone
+    number: '296470765'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: dase@cm-ribeiragrande.pt
+howToAccess:
+  - Tens de ser pensionista e eleitor no concelho há mais de 1 ano.
+  - O desconto na água e no lixo tem limite de rendimento.
+  - Pede para falar com a ação social.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-ribeiragrande.pt/servicos-e-apoio/apoio-ao-municipe/cartao-municipal-do-idoso
+    title: Câmara Municipal da Ribeira Grande — Cartão Municipal do Idoso
+    accessedAt: 2026-12-16
+  - url: https://www.cm-ribeiragrande.pt/servicos-e-apoio/apoio-ao-municipe/fundo-de-emergencia-social
+    title: Câmara Municipal da Ribeira Grande — Fundo de Emergência Social
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. The phone and email of the social division come from the second page.

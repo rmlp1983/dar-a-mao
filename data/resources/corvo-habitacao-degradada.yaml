@@ -1,0 +1,64 @@
+id: corvo-habitacao-degradada
+name: Apoio a obras em casa no Corvo
+shortDescription: Ajuda da Câmara para obras em casas degradadas, na ilha do Corvo.
+provider:
+  name: Câmara Municipal do Corvo
+  type: autarquia
+  url: https://cm-corvo.pt/
+categories:
+  - habitacao
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '4901'
+channels:
+  - type: phone
+    number: '292590200'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 08:00
+          closes: 17:00
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cm-corvo.pt
+  - type: presencial
+    address: Rua Jogo da Bola, Corvo
+    postalCode: 9980-024
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 08:00
+          closes: 17:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona, para saberes como fazer o pedido.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cm-corvo.pt/documentos/regulamento-municipal-para-concessao-de-apoios-aos-municipes-em-materia-de-habitacao-degradada-e-energias-alternativas/
+    title: Câmara Municipal do Corvo — Regulamento de apoio à habitação degradada
+    accessedAt: 2026-12-16
+  - url: https://cm-corvo.pt/contactos/
+    title: Câmara Municipal do Corvo — Contactos
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts.

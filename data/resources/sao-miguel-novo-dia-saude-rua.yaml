@@ -1,0 +1,52 @@
+id: sao-miguel-novo-dia-saude-rua
+name: Equipa Saúde na Rua da Novo Dia
+shortDescription: Cuidados de saúde básicos e rastreios a pessoas em situação de sem-abrigo ou com consumos.
+provider:
+  name: Novo Dia — Associação para a Inclusão Social
+  type: ipss
+  url: https://novodia.org/
+categories:
+  - saude
+topics:
+  - dependencias
+audiences:
+  - sem-abrigo
+scope: concelhio
+locations:
+  - concelho: '4203'
+  - concelho: '4205'
+channels:
+  - type: phone
+    number: '912906241'
+    free: false
+    hours: desconhecido
+    label: Ponta Delgada
+  - type: phone
+    number: '912906251'
+    free: false
+    hours: desconhecido
+    label: Ribeira Grande
+  - type: email
+    address: saudenaruapdl@novodia.org
+  - type: email
+    address: saudenaruarg@novodia.org
+howToAccess:
+  - Telefona para a equipa do teu concelho.
+  - Em emergência médica, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://novodia.org/contactos/
+    title: Novo Dia — Contactos
+    accessedAt: 2026-12-16
+  - url: https://novodia.org/resposta/equipas-de-rua/
+    title: Novo Dia — Equipas de Rua
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

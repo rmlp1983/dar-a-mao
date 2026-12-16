@@ -1,0 +1,47 @@
+id: angra-do-heroismo-misericordia-cantina-social
+name: Cantina social — Misericórdia de Angra do Heroísmo
+shortDescription: Refeições para pessoas e famílias com pouco dinheiro, em Angra do Heroísmo.
+provider:
+  name: Santa Casa da Misericórdia de Angra do Heroísmo
+  type: misericordia
+  url: https://www.scmah.pt/
+categories:
+  - alimentacao
+topics:
+  - cantinas-sociais
+scope: concelhio
+locations:
+  - concelho: '4301'
+channels:
+  - type: phone
+    number: '295204840'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: scmah@scmah.pt
+  - type: presencial
+    address: Rua Professor Augusto Monjardino, s/n, Angra do Heroísmo
+    postalCode: 9700-020
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Podes pedir diretamente à Misericórdia.
+  - As refeições levantam-se de segunda a sexta, das 12:00 às 13:00.
+  - Telefona primeiro, para saberes se tens direito.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.scmah.pt/cantina-social/
+    title: SCMAH — Cantina Social
+    accessedAt: 2026-12-16
+  - url: https://www.scmah.pt/contacto/
+    title: SCMAH — Contacto
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

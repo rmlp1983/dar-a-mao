@@ -1,0 +1,43 @@
+id: ponta-delgada-casa-saude-conceicao
+name: Casa de Saúde Nossa Senhora da Conceição — saúde mental
+shortDescription: Consultas e tratamento de saúde mental e demências, em Ponta Delgada.
+provider:
+  name: Irmãs Hospitaleiras
+  type: ipss
+  url: https://irmashospitaleiras.pt/
+categories:
+  - saude
+topics:
+  - saude-mental
+scope: concelhio
+locations:
+  - concelho: '4203'
+channels:
+  - type: phone
+    number: '296306320'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: consultas.csnsc@irmashospitaleiras.pt
+  - type: presencial
+    address: Largo do Bom Despacho, 22, Ponta Delgada
+    postalCode: 9500-167
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona ou escreve, para saberes como marcar e quanto custa.
+  - Em emergência médica, liga 112.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://irmashospitaleiras.pt/unidade-de-n-sra-conceicao/
+    title: Irmãs Hospitaleiras — Ponta Delgada
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

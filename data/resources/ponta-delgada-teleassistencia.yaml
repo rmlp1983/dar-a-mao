@@ -1,0 +1,43 @@
+id: ponta-delgada-teleassistencia
+name: Teleassistência em Ponta Delgada
+shortDescription: Ajuda rápida por telefone para pessoas idosas sozinhas ou com pouco dinheiro.
+provider:
+  name: Câmara Municipal de Ponta Delgada
+  type: autarquia
+  url: https://www.cm-pontadelgada.pt/
+categories:
+  - idosos
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '4203'
+channels:
+  - type: phone
+    number: '296304400'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@mpdelgada.pt
+howToAccess:
+  - Tens de ter 65 anos ou mais e viver no concelho.
+  - Pede para falar com a Divisão de Desenvolvimento Social.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-pontadelgada.pt/servicos/desenvolvimento-social/populacao-senior/servico-de-teleassistencia
+    title: Câmara Municipal de Ponta Delgada — Serviço de Teleassistência
+    accessedAt: 2026-12-16
+  - url: https://www.cm-pontadelgada.pt/municipio/localizacao-e-contactos
+    title: Câmara Municipal de Ponta Delgada — Localização e Contactos
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts.

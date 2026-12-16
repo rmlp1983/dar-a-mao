@@ -1,0 +1,51 @@
+id: ribeira-grande-misericordia-atendimento-social
+name: Atendimento social — Misericórdia da Ribeira Grande
+shortDescription: Atendimento e apoio social a pessoas e famílias em dificuldade, na Ribeira Grande e em Rabo de Peixe.
+provider:
+  name: Santa Casa da Misericórdia da Ribeira Grande
+  type: misericordia
+  url: https://scmrg.pt/
+categories:
+  - direitos
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '4205'
+channels:
+  - type: phone
+    number: '296470110'
+    free: false
+    hours: desconhecido
+    label: Ribeira Grande
+  - type: phone
+    number: '296491969'
+    free: false
+    hours: desconhecido
+    label: Rabo de Peixe
+  - type: presencial
+    address: Rua Luís de Camões, s/n, Conceição, Ribeira Grande
+    postalCode: 9600-563
+    hours: desconhecido
+    requiresAppointment: desconhecido
+  - type: presencial
+    address: Rua Infante D. Henrique, Rabo de Peixe
+    postalCode: 9600-130
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Marca por telefone ou vai ao balcão.
+  - Em situações urgentes, há um técnico todos os dias.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://scmrg.pt/apoio-comunitario/
+    title: SCMRG — Apoio Comunitário
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

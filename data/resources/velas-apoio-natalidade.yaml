@@ -1,0 +1,46 @@
+id: velas-apoio-natalidade
+name: Apoio à natalidade em Velas (São Jorge)
+shortDescription: Apoio da Câmara a famílias com bebés, em Velas (São Jorge).
+provider:
+  name: Câmara Municipal de Velas
+  type: autarquia
+  url: https://cmvelas.pt/
+categories:
+  - familia
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '4502'
+channels:
+  - type: phone
+    number: '295412214'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cmvelas.pt
+  - type: presencial
+    address: Rua de São João, Velas
+    postalCode: 9800-539
+    hours: desconhecido
+    requiresAppointment: desconhecido
+howToAccess:
+  - Telefona, para saberes como fazer o pedido.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://cmvelas.pt/viver/apoios-e-bolsas/
+    title: Município de Velas — Apoios e Bolsas
+    accessedAt: 2026-12-16
+  - url: https://cmvelas.pt/contactos/contactos-gerais/
+    title: Município de Velas — Contactos gerais
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts.

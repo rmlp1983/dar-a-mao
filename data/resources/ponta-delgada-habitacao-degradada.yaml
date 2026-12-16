@@ -1,0 +1,42 @@
+id: ponta-delgada-habitacao-degradada
+name: Apoio a obras em casa em Ponta Delgada
+shortDescription: Ajuda da Câmara para arranjar casas degradadas de famílias com pouco dinheiro.
+provider:
+  name: Câmara Municipal de Ponta Delgada
+  type: autarquia
+  url: https://www.cm-pontadelgada.pt/
+categories:
+  - habitacao
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '4203'
+channels:
+  - type: phone
+    number: '296304400'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@mpdelgada.pt
+howToAccess:
+  - Podes pedir durante todo o ano.
+  - Há um limite de rendimento.
+  - Pede para falar com a Divisão de Desenvolvimento Social.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-pontadelgada.pt/servicos/desenvolvimento-social/habitacao/apoio-a-habitacao-degradada
+    title: Câmara Municipal de Ponta Delgada — Apoio à habitação degradada
+    accessedAt: 2026-12-16
+  - url: https://www.cm-pontadelgada.pt/municipio/localizacao-e-contactos
+    title: Câmara Municipal de Ponta Delgada — Localização e Contactos
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts.

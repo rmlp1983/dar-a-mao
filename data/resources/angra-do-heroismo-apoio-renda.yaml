@@ -1,0 +1,65 @@
+id: angra-do-heroismo-apoio-renda
+name: Apoio à renda de casa em Angra do Heroísmo
+shortDescription: Ajuda da Câmara para pagar parte da renda de casa, em Angra do Heroísmo.
+provider:
+  name: Câmara Municipal de Angra do Heroísmo
+  type: autarquia
+  url: https://angradoheroismo.pt/
+categories:
+  - habitacao
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '4301'
+channels:
+  - type: phone
+    number: '295401700'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 08:30
+          closes: 16:00
+    label: Número geral da Câmara
+  - type: email
+    address: angra@cmah.pt
+  - type: presencial
+    address: Praça Velha, s/n, Angra do Heroísmo
+    postalCode: 9701-857
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 08:30
+          closes: 16:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - Pede para falar com a ação social.
+  - Há um limite de rendimento.
+  - Pergunta se já recebes o apoio do Governo dos Açores («Famílias com Futuro»). Este é um complemento.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://angradoheroismo.pt/apoio-ao-arrendamento-das-familias/
+    title: Câmara Municipal de Angra do Heroísmo — Apoio ao Arrendamento às Famílias
+    accessedAt: 2026-12-16
+  - url: https://angradoheroismo.pt/contactos/
+    title: Câmara Municipal de Angra do Heroísmo — Contactos e horários
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts.

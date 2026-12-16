@@ -1,0 +1,45 @@
+id: ponta-delgada-projeto-conforto
+name: Projeto Conforto — cuidados em casa, Ponta Delgada
+shortDescription: Cuidados em casa e empréstimo de camas articuladas, cadeiras de rodas e andarilhos.
+provider:
+  name: Câmara Municipal de Ponta Delgada
+  type: autarquia
+  url: https://www.cm-pontadelgada.pt/
+categories:
+  - idosos
+  - deficiencia
+audiences:
+  - idosos
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '4203'
+channels:
+  - type: phone
+    number: '296304400'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@mpdelgada.pt
+howToAccess:
+  - É para quem não consegue tratar de si, por doença, deficiência ou outro motivo.
+  - Pede para falar com a Divisão de Desenvolvimento Social.
+  - Pergunta quem tem direito e que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-pontadelgada.pt/servicos/desenvolvimento-social/populacao-senior/projeto-conforto-apoio-geriatrico-ao-domicilio
+    title: Câmara Municipal de Ponta Delgada — Projeto Conforto
+    accessedAt: 2026-12-16
+  - url: https://www.cm-pontadelgada.pt/municipio/localizacao-e-contactos
+    title: Câmara Municipal de Ponta Delgada — Localização e Contactos
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts.

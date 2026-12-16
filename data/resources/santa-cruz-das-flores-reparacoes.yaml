@@ -1,0 +1,67 @@
+id: santa-cruz-das-flores-reparacoes
+name: Santa Cruz Ajuda — pequenas reparações em casa
+shortDescription: Pequenas reparações em casa, grátis, em Santa Cruz das Flores.
+provider:
+  name: Câmara Municipal de Santa Cruz das Flores
+  type: autarquia
+  url: https://cmscflores.pt/
+categories:
+  - idosos
+  - deficiencia
+  - habitacao
+audiences:
+  - idosos
+  - deficiencia
+scope: concelhio
+locations:
+  - concelho: '4802'
+channels:
+  - type: phone
+    number: '292590700'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cmscflores.pt
+  - type: presencial
+    address: Rua Senador André de Freitas, 13, Santa Cruz das Flores
+    postalCode: 9970-337
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 09:00
+          closes: 12:30
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 13:30
+          closes: 17:00
+    requiresAppointment: desconhecido
+howToAccess:
+  - É para quem tem 65 anos ou mais, é pensionista por invalidez, tem doença incapacitante ou pouco dinheiro.
+  - Faz o pedido na Câmara.
+cost: gratuito
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cmscflores.pt/accao/ver.php?id=4
+    title: Câmara Municipal de Santa Cruz das Flores — Santa Cruz Ajuda
+    accessedAt: 2026-12-16
+  - url: https://www.cmscflores.pt/contactos
+    title: Câmara Municipal de Santa Cruz das Flores — Contactos
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts.

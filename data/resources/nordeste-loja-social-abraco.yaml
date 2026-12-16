@@ -1,0 +1,37 @@
+id: nordeste-loja-social-abraco
+name: Loja Social Abraço do Nordeste (Açores)
+shortDescription: Roupa, calçado e brinquedos em segunda mão, a preços muito baixos, no Nordeste.
+provider:
+  name: Câmara Municipal do Nordeste
+  type: autarquia
+  url: https://cmnordeste.pt/
+categories:
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '4202'
+channels:
+  - type: phone
+    number: '296480060'
+    free: false
+    hours: desconhecido
+    label: Número geral da Câmara
+  - type: email
+    address: geral@cmnordeste.pt
+howToAccess:
+  - Fica no edifício da Santa Casa da Misericórdia, junto à farmácia da Vila do Nordeste.
+  - 'Horário: dias úteis, das 09:00 às 12:00 e das 13:00 às 15:30.'
+cost: pago
+emergency: false
+available24h: false
+sources:
+  - url: https://cmnordeste.pt/social/divulgacao-social/
+    title: Câmara Municipal do Nordeste — Loja Social Abraço
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page. No own contact on the page, so general council contacts. The postal code at the source is incomplete.

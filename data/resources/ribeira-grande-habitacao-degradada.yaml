@@ -1,0 +1,38 @@
+id: ribeira-grande-habitacao-degradada
+name: Apoio a obras em casa na Ribeira Grande
+shortDescription: Ajuda para arranjar casas degradadas de famílias com pouco dinheiro, na Ribeira Grande.
+provider:
+  name: Câmara Municipal da Ribeira Grande
+  type: autarquia
+  url: https://www.cm-ribeiragrande.pt/
+categories:
+  - habitacao
+  - dinheiro
+scope: concelhio
+locations:
+  - concelho: '4205'
+channels:
+  - type: phone
+    number: '296470765'
+    free: false
+    hours: desconhecido
+  - type: email
+    address: dase@cm-ribeiragrande.pt
+howToAccess:
+  - A casa tem de ser tua e tens de viver nela.
+  - Há um limite de rendimento.
+  - Telefona, para saberes que documentos precisas.
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://www.cm-ribeiragrande.pt/servicos-e-apoio/apoio-ao-municipe/apoio-a-habitacao-degradada
+    title: Câmara Municipal da Ribeira Grande — Apoio à Habitação Degradada
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

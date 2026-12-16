@@ -1,0 +1,52 @@
+id: angra-do-heroismo-misericordia-demencia
+name: Centro de dia para pessoas com demência — Angra do Heroísmo
+shortDescription: Centro de dia com atividades, terapias e refeições, para pessoas com demência.
+provider:
+  name: Santa Casa da Misericórdia de Angra do Heroísmo
+  type: misericordia
+  url: https://www.scmah.pt/
+categories:
+  - idosos
+  - saude
+topics:
+  - saude-mental
+audiences:
+  - idosos
+scope: concelhio
+locations:
+  - concelho: '4301'
+channels:
+  - type: phone
+    number: '295204840'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 08:00
+          closes: 18:00
+  - type: email
+    address: scmah@scmah.pt
+  - type: email
+    address: cdemencias@scmah.pt
+howToAccess:
+  - Telefona, para saberes se há vaga.
+  - O preço é 30% do rendimento por pessoa da família.
+cost: pago
+emergency: false
+available24h: false
+sources:
+  - url: https://www.scmah.pt/centro-de-dia/
+    title: SCMAH — Centro Especializado para Pessoas com Demência
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.

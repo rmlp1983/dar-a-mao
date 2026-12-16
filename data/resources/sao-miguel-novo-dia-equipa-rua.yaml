@@ -1,0 +1,61 @@
+id: sao-miguel-novo-dia-equipa-rua
+name: Equipa de rua da Novo Dia — pessoas em situação de sem-abrigo
+shortDescription: Refeições, roupa, higiene, cuidados de saúde e apoio social a quem vive na rua, em São Miguel.
+provider:
+  name: Novo Dia — Associação para a Inclusão Social
+  type: ipss
+  url: https://novodia.org/
+categories:
+  - habitacao
+  - alimentacao
+  - saude
+topics:
+  - sem-abrigo
+  - dependencias
+audiences:
+  - sem-abrigo
+scope: concelhio
+locations:
+  - concelho: '4203'
+  - concelho: '4201'
+  - concelho: '4202'
+  - concelho: '4204'
+  - concelho: '4205'
+  - concelho: '4206'
+channels:
+  - type: phone
+    number: '913305584'
+    free: false
+    hours:
+      periods:
+        - days:
+            - mo
+            - tu
+            - we
+            - th
+            - fr
+          opens: 08:30
+          closes: 17:00
+  - type: email
+    address: equipaderua@novodia.org
+howToAccess:
+  - Telefona ou escreve, para ti ou para alguém que precise.
+  - A equipa anda em Ponta Delgada. Vai aos outros concelhos da ilha quando alguém pede.
+  - Fora do horário, liga 144 (grátis, 24 horas).
+cost: desconhecido
+emergency: false
+available24h: false
+sources:
+  - url: https://novodia.org/resposta/equipas-de-rua/
+    title: Novo Dia — Equipas de Rua
+    accessedAt: 2026-12-16
+  - url: https://novodia.org/contactos/
+    title: Novo Dia — Contactos
+    accessedAt: 2026-12-16
+verification:
+  status: verificado
+  verifiedAt: 2026-12-16
+  verifiedBy: rmlp
+  method: site-oficial
+  nextReviewBy: 2027-06-15
+notes: Verified 2026-12-16 on the official page.
