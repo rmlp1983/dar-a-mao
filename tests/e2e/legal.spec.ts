@@ -10,9 +10,9 @@ test('the privacy page names the person responsible, the retention period and th
   await expect(main).toContainText('Ricardo Pereira');
   await expect(main).toContainText('são apagadas 12 meses depois da última resposta');
   await expect(main).toContainText('ver, corrigir ou apagar os teus dados, e opor-te');
-  await expect(page.getByRole('link', { name: 'rmlpsoftware@gmail.com' }).first()).toHaveAttribute(
+  await expect(page.getByRole('link', { name: 'info@dar-a-mao.pt' }).first()).toHaveAttribute(
     'href',
-    'mailto:rmlpsoftware@gmail.com',
+    'mailto:info@dar-a-mao.pt',
   );
 });
 

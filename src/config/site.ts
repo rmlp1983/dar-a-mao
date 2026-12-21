@@ -18,7 +18,7 @@ export const site = {
    * Dedicated project contact address (error reports, security.txt).
    * ⚠ Never a personal address. Replace before the first production deploy.
    */
-  contactEmail: 'rmlpsoftware@gmail.com',
+  contactEmail: 'info@dar-a-mao.pt',
   repoUrl: 'https://github.com/rmlp1983/dar-a-mao',
   /** Person responsible for the site and for the personal data in emails (GDPR art. 13). */
   owner: 'Ricardo Pereira',
